@@ -310,3 +310,5 @@
 - Penyusun CALK (UpdateSAK): Catatan atas laporan keuangan → https://updatesak.com/#calk
 - Screening Instan (CariAkuntan): Rasio bank dan jalur IPO sebelum pilih KAP → https://cariakuntan.com/screening/
 - Konsultan Klinik (pratama, utama, kecantikan: kelayakan, BPJS, unit cost, pendanaan; per kabupaten/kota) → https://faindonesia.co.id/konsultan-klinik/
+
+- [PSAK 118 Studio](https://faindonesia.co.id/psak-118-studio/): aplikasi implementasi PSAK 118 (klasifikasi akun otomatis, laba rugi format baru, rekonsiliasi transisi, MPM, beban per sifat, draf CALK) + toolkit Excel + panduan PDF, Rp49.000, termasuk konsultasi WhatsApp
