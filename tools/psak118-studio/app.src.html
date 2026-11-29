@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>PSAK 118 Studio | FA Consult</title>
+<style>
+:root{--ink:#16202e;--mut:#5d6b7c;--line:#dfe5ec;--bg:#f4f6f9;--pan:#fff;--nav:#101a2b;--acc:#0e7c86;--acc2:#e9f5f5;--warn:#b7791f;--warnbg:#fff6e0;--bad:#b83232;--badbg:#fdecec;--ok:#1d7a4c;--okbg:#e6f5ec;--op:#0e7c86;--inv:#6b4fbb;--fin:#c2571a;--tax:#5d6b7c;--dis:#9a3458}
+*{box-sizing:border-box}
+body{margin:0;font:14px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg)}
+header{background:var(--nav);color:#fff;padding:14px 22px;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+header .brand{font-weight:700;font-size:17px;letter-spacing:.2px}
+header .brand small{display:block;font-weight:400;font-size:12px;color:#a9b6c8}
+header .sp{flex:1}
+header .ent{font-size:12.5px;color:#cfd8e5;text-align:right}
+nav{background:#fff;border-bottom:1px solid var(--line);padding:0 14px;display:flex;gap:2px;overflow-x:auto;position:sticky;top:0;z-index:5}
+nav button{border:0;background:none;padding:12px 12px;font:inherit;color:var(--mut);cursor:pointer;border-bottom:3px solid transparent;white-space:nowrap}
+nav button.on{color:var(--acc);border-bottom-color:var(--acc);font-weight:600}
+nav button .n{display:inline-block;min-width:18px;height:18px;line-height:18px;border-radius:9px;background:var(--bg);font-size:11px;text-align:center;margin-right:5px}
+nav button.on .n{background:var(--acc);color:#fff}
+main{max-width:1480px;margin:0 auto;padding:20px 18px 80px}
+h1{font-size:21px;margin:4px 0 4px}h2{font-size:16px;margin:0 0 10px}h3{font-size:14px;margin:14px 0 6px}
+p.lead{color:var(--mut);margin:0 0 16px;max-width:900px}
+.card{background:var(--pan);border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin-bottom:16px}
+.grid{display:grid;gap:14px}.g2{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}
+@media(max-width:860px){.g2,.g3,.g4{grid-template-columns:1fr}}
+label{display:block;font-size:12px;color:var(--mut);margin-bottom:3px;font-weight:600}
+input,select,textarea{font:inherit;color:inherit;border:1px solid #c9d2dd;border-radius:6px;padding:6px 8px;width:100%;background:#fffdf3}
+textarea{min-height:120px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12.5px}
+td input,td select{padding:3px 5px;font-size:12.5px;border-color:transparent;background:transparent}
+td input:hover,td select:hover,td input:focus,td select:focus{border-color:#c9d2dd;background:#fffdf3}
+td input.num{text-align:right}
+button.b{font:inherit;border:1px solid var(--acc);background:var(--acc);color:#fff;border-radius:6px;padding:7px 13px;cursor:pointer;font-weight:600}
+button.b.line{background:#fff;color:var(--acc)}button.b.sm{padding:3px 9px;font-size:12px}button.b.dng{border-color:var(--bad);color:var(--bad);background:#fff}
+.btns{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+table{border-collapse:collapse;width:100%;font-size:13px}
+th{text-align:left;font-size:11.5px;text-transform:uppercase;letter-spacing:.4px;color:var(--mut);border-bottom:2px solid var(--line);padding:7px 8px;background:#fafbfc}
+td{border-bottom:1px solid #edf0f4;padding:5px 8px;vertical-align:middle}
+td.r,th.r{text-align:right;font-variant-numeric:tabular-nums}
+tr.sub td{font-weight:700;border-top:1.5px solid var(--ink);border-bottom:1.5px solid var(--ink);background:#f7f9fb}
+tr.head td{font-weight:700;padding-top:12px;color:var(--mut);font-size:11.5px;text-transform:uppercase;letter-spacing:.5px;border-bottom:0}
+tr.det td{color:var(--mut);font-size:12px;padding-left:28px}
+tr.tot td{font-weight:800;border-top:2px solid var(--ink);border-bottom:3px double var(--ink)}
+.tag{display:inline-block;border-radius:10px;padding:1px 8px;font-size:11px;font-weight:700;color:#fff}
+.t-Operasi{background:var(--op)}.t-Investasi{background:var(--inv)}.t-Pendanaan{background:var(--fin)}.t-Pajak{background:var(--tax)}.t-Dihentikan{background:var(--dis)}
+.pill{display:inline-block;border-radius:10px;padding:1px 8px;font-size:11px;font-weight:700}
+.p-ok{background:var(--okbg);color:var(--ok)}.p-warn{background:var(--warnbg);color:var(--warn)}.p-bad{background:var(--badbg);color:var(--bad)}.p-mut{background:#eef1f5;color:var(--mut)}
+.note{background:var(--acc2);border-left:4px solid var(--acc);padding:10px 14px;border-radius:6px;margin:10px 0;font-size:13px}
+.note.w{background:var(--warnbg);border-color:var(--warn)}.note.b{background:var(--badbg);border-color:var(--bad)}
+.kpi{background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.kpi .v{font-size:24px;font-weight:800;font-variant-numeric:tabular-nums}.kpi .l{font-size:12px;color:var(--mut);font-weight:600}.kpi .s{font-size:12px;color:var(--mut)}
+.why{font-size:12px;color:var(--mut)}
+.bar{height:18px;border-radius:4px;display:inline-block;vertical-align:middle}
+.gantt{position:relative;height:16px;background:#eef1f5;border-radius:4px;min-width:260px}
+.gantt i{position:absolute;top:0;bottom:0;border-radius:4px;background:var(--acc)}.gantt i.done{background:var(--ok)}.gantt i.late{background:var(--bad)}
+.gantt b{position:absolute;top:-3px;bottom:-3px;width:2px;background:var(--bad)}
+.doc{background:#fff;border:1px solid var(--line);border-radius:8px;padding:22px 28px;font-family:Georgia,"Times New Roman",serif;font-size:14px;line-height:1.6}
+.doc h4{font-family:inherit;margin:16px 0 4px;font-size:14.5px}.doc table{font-size:13px;margin:8px 0}.doc td,.doc th{position:static}
+.muted{color:var(--mut)}.right{text-align:right}.hide{display:none}
+footer{max-width:1480px;margin:0 auto;padding:0 18px 30px;color:var(--mut);font-size:12px}
+@media print{header,nav,footer,.noprint,button{display:none!important}body{background:#fff}main{padding:0;max-width:none}.card{border:0;padding:0}th{position:static}input,select{border:0!important;background:none!important;-webkit-appearance:none;appearance:none}
+ .printhead{display:block!important;border-bottom:2px solid #000;margin-bottom:12px;padding-bottom:6px}}
+.printhead{display:none}
+</style>
+</head>
+<body>
+<header>
+ <div class="brand">PSAK 118 Studio<small>FA Consult · faindonesia.co.id</small></div>
+ <div class="sp"></div>
+ <div class="ent" id="hdrEnt"></div>
+ <div class="btns noprint"><button class="b line sm" onclick="saveFile()">Simpan Proyek</button><button class="b line sm" onclick="document.getElementById('loadf').click()">Buka Proyek</button><input type="file" id="loadf" class="hide" accept=".json" onchange="loadFile(this)"></div>
+</header>
+<nav id="nav"></nav>
+<main><div class="printhead" id="printhead"></div><div id="view"></div></main>
+<footer>PSAK 118 Studio v2.0 · FA Consult. Semua data diproses di browser Anda dan tidak dikirim ke server mana pun. Hasil klasifikasi adalah usulan berbasis aturan; keputusan akhir mengikuti teks PSAK 118 dan pertimbangan profesional penyusun laporan keuangan. Konsultasi WhatsApp termasuk dalam pembelian: 0822 4526 0121.</footer>
+<script>/*XLSX*/</script>
+<script>
+"use strict";
+/* ===================== KONSTANTA ===================== */
+const KAT=['Operasi','Investasi','Pendanaan','Pajak','Dihentikan'];
+const SIFAT=['-','Penyusutan','Amortisasi','Imbalan kerja','Penurunan nilai','Penurunan nilai persediaan','Lainnya'];
+const SIFAT5=['Penyusutan','Amortisasi','Imbalan kerja','Penurunan nilai','Penurunan nilai persediaan'];
+const FUNGSI=['-','Beban pokok','Penjualan','Umum & administrasi','Riset & pengembangan','Operasi lain'];
+const LAMA=['Pendapatan','Beban pokok','Beban usaha','Pendapatan (beban) lain','Pendapatan keuangan','Beban keuangan','Bagian laba asosiasi','Beban pajak','Operasi dihentikan'];
+const AKT={umum:'Umum (bukan lembaga keuangan/investasi)',biaya:'Memberi pembiayaan kepada pelanggan (bank, BPR, multifinance, koperasi simpan pinjam)',invest:'Berinvestasi pada aset (properti investasi, perusahaan investasi, asuransi)',keduanya:'Keduanya (pembiayaan dan investasi)'};
+const TABS=[['ringkas','Ringkasan'],['profil','Profil'],['akun','Akun & Klasifikasi'],['lr','Laba Rugi PSAK 118'],['rekon','Rekonsiliasi Transisi'],['mpm','Ukuran Kinerja (MPM)'],['sifat','Beban per Sifat'],['kas','Arus Kas'],['siap','Kesiapan & Roadmap'],['calk','Draf CALK'],['ekspor','Ekspor']];
+
+const SAMPLES={
+kontraktor:{nama:'PT Contoh Konstruksi',akt:'umum',d:[['4100','Pendapatan kontrak konstruksi',250000,228000],['4200','Pendapatan sewa alat berat',12000,10500],['5100','Beban material proyek',-120000,-111000],['5200','Beban subkontraktor',-55000,-50500],['5250','Penyusutan alat berat proyek',-6500,-6100],['5300','Gaji dan tunjangan karyawan',-28000,-25500],['5400','Penyusutan aset tetap kantor',-3000,-2900],['5450','Amortisasi perangkat lunak',-400,-400],['5500','Penurunan nilai piutang dan aset kontrak',-1800,-900],['5550','Beban pemasaran dan tender',-2100,-1900],['5600','Beban umum dan administrasi lain-lain',-8200,-7600],['5650','Beban pajak final jasa konstruksi',-6900,-6300],['7100','Laba penjualan aset tetap',350,120],['7200','Laba (rugi) selisih kurs utang usaha',-600,250],['7300','Rugi selisih kurs pinjaman bank USD',-900,-300],['7400','Pendapatan bunga deposito dan jasa giro',900,750],['7500','Bagian laba entitas asosiasi',1400,1100],['7600','Pendapatan dividen',500,300],['8100','Beban bunga pinjaman bank',-11200,-10100],['8200','Beban bunga liabilitas sewa',-500,-450],['8300','Beban administrasi bank',-150,-140],['9100','Beban pajak penghasilan kini',-1200,-1500],['9200','Manfaat pajak tangguhan',150,80]]},
+rs:{nama:'PT Contoh Rumah Sakit',akt:'umum',d:[['4100','Pendapatan rawat inap',98000,90500],['4200','Pendapatan rawat jalan',61000,55200],['4300','Pendapatan farmasi dan penunjang medis',74000,68800],['5100','Beban obat dan bahan medis habis pakai',-82000,-76500],['5200','Jasa medis dokter',-46000,-42100],['5300','Gaji dan tunjangan perawat dan karyawan',-39000,-36400],['5350','Penyusutan gedung dan alat medis',-14500,-13800],['5400','Amortisasi sistem informasi rumah sakit',-900,-900],['5500','Penurunan nilai piutang BPJS dan asuransi',-2600,-1900],['5550','Penurunan nilai persediaan obat kedaluwarsa',-700,-500],['5600','Beban pemasaran',-1800,-1500],['5700','Beban listrik, air, dan pemeliharaan',-9800,-9100],['5800','Beban umum lainnya',-6400,-5900],['7100','Pendapatan sewa kantin dan parkir',1300,1200],['7200','Pendapatan bunga deposito',650,580],['7300','Kenaikan nilai wajar properti investasi',2100,0],['8100','Beban bunga pinjaman bank',-13900,-14600],['8200','Beban provisi kredit bank',-600,-600],['8300','Beban bunga liabilitas imbalan kerja',-750,-700],['9100','Beban pajak penghasilan kini',-4300,-3500],['9200','Beban pajak tangguhan',-250,-180]]},
+dagang:{nama:'PT Contoh Distribusi',akt:'umum',d:[['4100','Penjualan barang dagang',480000,441000],['4200','Potongan dan retur penjualan',-9500,-8700],['5100','Harga pokok penjualan',-389000,-358500],['5150','Penurunan nilai persediaan usang',-1200,-800],['6100','Gaji dan komisi penjualan',-21000,-19200],['6150','Beban pengiriman dan iklan',-11800,-10600],['6200','Gaji karyawan kantor',-12400,-11600],['6250','Penyusutan gudang dan kendaraan',-5200,-4900],['6300','Beban sewa jangka pendek',-1900,-1800],['6400','Cadangan kerugian penurunan nilai piutang',-2300,-1500],['6500','Beban lain-lain',-7900,-4100],['7100','Laba selisih kurs utang impor',1100,-2300],['7200','Rugi derivatif forward valas',-800,600],['7300','Pendapatan jasa giro',210,190],['7400','Denda keterlambatan dari pelanggan',300,260],['8100','Beban bunga kredit modal kerja',-9800,-9100],['8200','Beban bunga liabilitas sewa',-640,-600],['9100','Beban pajak penghasilan kini',-2100,-2400]]},
+manufaktur:{nama:'PT Contoh Manufaktur',akt:'umum',d:[['4100','Penjualan lokal',310000,295000],['4200','Penjualan ekspor',145000,128000],['5100','Bahan baku dipakai',-236000,-221000],['5200','Upah langsung dan tunjangan pabrik',-52000,-48500],['5300','Penyusutan mesin dan pabrik',-21000,-20200],['5400','Listrik dan overhead pabrik',-33000,-30800],['6100','Beban penjualan dan promosi',-17500,-16100],['6200','Gaji karyawan administrasi',-18900,-17700],['6250','Amortisasi lisensi',-1400,-1400],['6300','Biaya riset dan pengembangan produk',-4200,-3600],['6400','Penurunan nilai mesin lini lama',-3800,0],['6500','Beban umum dan administrasi lainnya',-9100,-8700],['7100','Laba selisih kurs piutang ekspor',2400,-1100],['7200','Rugi selisih kurs pinjaman sindikasi USD',-3100,-900],['7300','Pendapatan bunga deposito',1200,1050],['7400','Bagian rugi ventura bersama',-900,-400],['7500','Laba penjualan aset tetap',700,150],['8100','Beban bunga pinjaman sindikasi',-16400,-15800],['8200','Amortisasi biaya transaksi pinjaman',-700,-700],['8900','Rugi dari operasi yang dihentikan, setelah pajak',-2600,-4100],['9100','Beban pajak penghasilan kini',-7400,-6900],['9200','Manfaat pajak tangguhan',900,300]]},
+multifinance:{nama:'PT Contoh Pembiayaan',akt:'biaya',d:[['4100','Pendapatan bunga pembiayaan konsumen',186000,171000],['4200','Pendapatan administrasi dan provisi pembiayaan',22000,20100],['4300','Pendapatan denda keterlambatan',6400,5900],['5100','Beban bunga pinjaman bank untuk pembiayaan',-71000,-66500],['5150','Beban bunga obligasi',-18500,-17200],['5200','Cadangan kerugian penurunan nilai piutang pembiayaan',-24800,-21300],['6100','Gaji dan tunjangan karyawan',-31000,-28800],['6200','Komisi dealer dan pemasaran',-12600,-11900],['6300','Penyusutan aset tetap',-3400,-3300],['6350','Amortisasi perangkat lunak',-1100,-1000],['6400','Beban umum dan administrasi lainnya',-9700,-9200],['7100','Pendapatan bunga deposito dan jasa giro',1900,1700],['7200','Laba penjualan aset tetap',150,90],['8200','Beban bunga liabilitas sewa',-420,-400],['9100','Beban pajak penghasilan kini',-9800,-8600],['9200','Manfaat pajak tangguhan',350,200]]}
+};
+
+const GAPQ=[
+['tim','Tata kelola','Tim proyek PSAK 118 dan sponsor (direksi/komite audit) sudah ditetapkan',2,'Terbitkan SK tim proyek; laporkan progres ke komite audit tiap bulan'],
+['akt','Kebijakan','Penilaian aktivitas bisnis utama (pembiayaan/investasi atau umum) sudah didokumentasikan dalam memo',3,'Susun memo penilaian aktivitas bisnis utama per entitas dalam grup'],
+['coa','Sistem','Setiap akun laba rugi di CoA sudah diberi tag kategori Operasi/Investasi/Pendanaan/Pajak/Dihentikan',3,'Tambahkan atribut kategori di master CoA; pakai hasil tab Akun & Klasifikasi sebagai dasar'],
+['lain','Agregasi','Pos berlabel "lain-lain" sudah dirinci dan diberi label yang menggambarkan isinya',2,'Bedah akun lain-lain; pos material diberi nama sesuai karakteristiknya'],
+['kurs','Klasifikasi','Selisih kurs bisa dilacak per sumber (utang usaha, pinjaman, kas) sehingga bisa mengikuti kategori pos asalnya',2,'Pecah akun selisih kurs per sumber di buku besar atau siapkan kertas kerja alokasi'],
+['drv','Klasifikasi','Keuntungan/kerugian derivatif dan lindung nilai sudah dipetakan ke kategori risiko yang dikelola',1,'Inventaris derivatif dan tujuan penggunaannya; tetapkan kategori per instrumen'],
+['mpm1','MPM','Sudah ada inventaris ukuran kinerja yang dipakai di komunikasi publik (press release, materi investor, laporan tahunan)',3,'Kumpulkan seluruh materi publik 12 bulan terakhir; uji tiap ukuran di tab MPM'],
+['mpm2','MPM','Rekonsiliasi tiap MPM ke subtotal PSAK 118 terdekat, termasuk efek pajak dan KNP, sudah bisa disusun',3,'Bangun kertas kerja rekonsiliasi; tetapkan metode hitung efek pajak'],
+['sifat','Pengungkapan','Penyusutan, amortisasi, imbalan kerja, penurunan nilai, dan penurunan nilai persediaan bisa ditarik per pos fungsi dari sistem',2,'Tambahkan dimensi sifat beban di jurnal atau siapkan alokasi dari cost center'],
+['komp','Transisi','Komparatif 2026 sudah disajikan kembali dan rekonsiliasi per pos ke angka PSAK 201 sudah tersedia',3,'Jalankan tab Rekonsiliasi Transisi dengan angka 2026; arsipkan sebagai kertas kerja'],
+['tmpl','Pelaporan','Template laporan keuangan dan CALK format baru sudah disiapkan',2,'Pakai tab Laba Rugi dan Draf CALK sebagai dasar template; reviu bersama auditor'],
+['kas','Arus kas','Titik awal metode tidak langsung (laba operasi) dan klasifikasi bunga/dividen sudah disesuaikan',2,'Ubah template arus kas; reklas bunga dan dividen sesuai tab Arus Kas'],
+['cov','Kontrak','Covenant pinjaman dan kontrak yang memakai EBITDA/laba usaha sudah ditinjau terhadap definisi baru',3,'Daftar covenant; simulasi rasio versi PSAK 118; bicarakan dengan bank bila definisi perlu dikunci'],
+['kpi','Internal','KPI dan skema bonus manajemen yang memakai laba usaha sudah ditinjau',1,'Selaraskan definisi KPI atau pertahankan definisi lama secara eksplisit'],
+['erp','Sistem','ERP/report writer sudah dikonfigurasi dan diuji (UAT) untuk format baru',3,'Konfigurasi report writer; parallel run minimal dua periode'],
+['intr','Pelaporan','Laporan interim pertama 2027 (PSAK 234) dengan judul dan subtotal baru serta catatan MPM sudah direncanakan',2,'Siapkan template interim Q1 2027 sejak sekarang'],
+['aud','Pihak luar','Auditor dan komite audit sudah diajak membahas pemetaan dan pertimbangan utama',2,'Jadwalkan sesi dengan auditor; bawa laporan proforma dari studio ini'],
+['latih','SDM','Tim akuntansi, pajak, dan hubungan investor sudah mendapat pelatihan PSAK 118',1,'Adakan pelatihan internal; pakai data perusahaan sendiri sebagai studi kasus'],
+['reg','Regulator','Dampak ke pelaporan regulator dan taksonomi pelaporan elektronik sudah dipantau',1,'Pantau ketentuan OJK/BEI terkait format dan taksonomi; sesuaikan mapping'],
+['eps','Pengungkapan','Laba per saham tambahan (bila disajikan) sudah dipastikan memakai pembilang subtotal PSAK 118 atau MPM',1,'Tinjau ukuran per saham tambahan yang dipublikasikan']
+];
+const RMAP=[
+['1. Mobilisasi','Bentuk tim proyek, tetapkan sponsor, sepakati ruang lingkup entitas',0,.08,'SK tim proyek'],
+['1. Mobilisasi','Pelatihan tim: kategori, subtotal, MPM, agregasi',.03,.14,'Materi dan daftar hadir'],
+['2. Diagnostik','Penilaian aktivitas bisnis utama per entitas',.08,.2,'Memo kebijakan'],
+['2. Diagnostik','Gap assessment dan inventaris ukuran kinerja publik',.1,.26,'Gap register, daftar kandidat MPM'],
+['3. Desain','Mapping CoA ke lima kategori dan pemecahan akun campuran (kurs, lain-lain)',.22,.45,'Tabel mapping, CoA revisi'],
+['3. Desain','Kebijakan akuntansi: agregasi, penyajian fungsi/sifat, pilihan kebijakan bunga',.25,.48,'Manual kebijakan akuntansi revisi'],
+['3. Desain','Template laba rugi, arus kas, dan CALK (MPM, beban per sifat, transisi)',.35,.55,'Template LK'],
+['4. Sistem','Konfigurasi ERP/report writer, tag kategori dan sifat beban',.45,.72,'UAT sign-off'],
+['4. Sistem','Penyajian kembali komparatif 2026 dan rekonsiliasi per pos',.5,.75,'Kertas kerja rekonsiliasi transisi'],
+['5. Uji & komunikasi','Parallel run dan reviu auditor atas laporan proforma',.68,.88,'Notulen reviu auditor'],
+['5. Uji & komunikasi','Tinjau covenant bank, KPI, materi investor; komunikasi ke pemangku kepentingan',.6,.9,'Surat ke kreditur, materi investor'],
+['6. Go-live','Terbitkan laporan keuangan pertama dengan PSAK 118',.9,1,'Laporan keuangan terbit']
+];
+
+/* ===================== STATE ===================== */
+let S=null, TAB='ringkas', DET=false;
+function fresh(){return {v:2,profil:{nama:'',tahun:2027,satuan:'Rp juta',akt:'umum',saji:'fungsi',kebBunga:'pendanaan',tarif:22,knp:0,emiten:'ya',mulai:new Date().toISOString().slice(0,10),target:'2027-04-30'},akun:[],mpm:[],gap:{},rm:{},kas:[{n:'Bunga diterima',kini:'Operasi',j:0},{n:'Dividen diterima',kini:'Operasi',j:0},{n:'Bunga dibayar',kini:'Operasi',j:0},{n:'Dividen dibayar',kini:'Pendanaan',j:0}]};}
+function save(){try{localStorage.setItem('fa_psak118_studio',JSON.stringify(S))}catch(e){}}
+function load(){try{const t=localStorage.getItem('fa_psak118_studio');if(t){const o=JSON.parse(t);if(o&&o.v===2)return o}}catch(e){}return null}
+
+/* ===================== UTIL ===================== */
+const $=s=>document.querySelector(s);
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function fmt(n,dash){if(n==null||isNaN(n))return'';if(Math.abs(n)<5e-7)return dash===false?'0':'-';const a=Math.abs(n);const s=a.toLocaleString('id-ID',{maximumFractionDigits:a%1?2:0});return n<0?'('+s+')':s}
+function pct(n){return isFinite(n)?(n*100).toLocaleString('id-ID',{maximumFractionDigits:1})+'%':'-'}
+function parseNum(t){if(typeof t==='number')return t;t=String(t==null?'':t).trim();if(!t||t==='-')return 0;let neg=/^\(.*\)$/.test(t)||/^-/.test(t)||/-$/.test(t);t=t.replace(/[^0-9.,]/g,'');if(!t)return NaN;const ld=t.lastIndexOf('.'),lc=t.lastIndexOf(',');if(ld>-1&&lc>-1){if(lc>ld)t=t.replace(/\./g,'').replace(',','.');else t=t.replace(/,/g,'')}else if(lc>-1){t=/^\d{1,3}(,\d{3})+$/.test(t)?t.replace(/,/g,''):t.replace(',','.')}else if(ld>-1){if(/^\d{1,3}(\.\d{3})+$/.test(t))t=t.replace(/\./g,'')}const n=parseFloat(t);return neg?-n:n}
+function dfmt(d){return new Date(d).toLocaleDateString('id-ID',{day:'numeric',month:'short',year:'numeric'})}
+
+/* ===================== MESIN KLASIFIKASI ===================== */
+function classify(a,P){
+ const n=(' '+a.nama+' ').toLowerCase(), fin=P.akt==='biaya'||P.akt==='keduanya', inv=P.akt==='invest'||P.akt==='keduanya', v0=(+a.cy||+a.py||0), beban=v0?v0<0:/\b(beban|biaya|rugi|kerugian|penyusutan|amortisasi|hpp)\b|harga pokok/.test(n);
+ let r={kat:'Operasi',lama:null,alasan:'Tidak memenuhi definisi kategori investasi, pendanaan, pajak penghasilan, atau operasi yang dihentikan, sehingga masuk kategori operasi yang bersifat residual.',ref:'PSAK 118 par. 52',flag:''};
+ const set=(k,l,al,ref,fl)=>{r.kat=k;if(l)r.lama=l;r.alasan=al;r.ref=ref||r.ref;r.flag=fl||''};
+ if(/dihentikan|discontinued/.test(n)) set('Dihentikan','Operasi dihentikan','Laba rugi dari operasi yang dihentikan disajikan dalam kategori tersendiri.','PSAK 118 par. 68; PSAK 105');
+ else if(/pajak final|pph final/.test(n)) set('Operasi',beban?'Beban usaha':'Pendapatan (beban) lain','Pajak final tidak termasuk pajak penghasilan dalam ruang lingkup PSAK 212, sehingga tidak masuk kategori pajak penghasilan. Diusulkan kategori operasi karena melekat pada pendapatan usaha.','PSAK 118 par. 67; PSAK 212','Pertimbangan: pastikan perlakuan pajak final konsisten dengan kebijakan akuntansi entitas.');
+ else if(/pajak penghasilan|pph badan|pajak kini|pajak tangguhan|beban pajak|manfaat pajak/.test(n)) set('Pajak','Beban pajak','Beban atau manfaat pajak penghasilan yang diakui sesuai PSAK 212, termasuk selisih kurs terkait.','PSAK 118 par. 67');
+ else if(/asosiasi|ventura bersama|metode ekuitas|joint venture/.test(n)) set('Investasi','Bagian laba asosiasi','Penghasilan dan beban dari investasi pada entitas asosiasi dan ventura bersama yang dicatat dengan metode ekuitas selalu masuk kategori investasi, apa pun aktivitas bisnis utama entitas.','PSAK 118 par. 53-55');
+ else if(/kurs|valas|valuta asing|forex/.test(n)&&!/derivatif|forward|swap|lindung nilai/.test(n)){
+  if(/pinjaman|utang bank|obligasi|sindikasi|kredit|sukuk/.test(n)) set(fin?'Operasi':'Pendanaan',beban?'Pendapatan (beban) lain':'Pendapatan (beban) lain','Selisih kurs mengikuti kategori penghasilan dan beban dari pos yang menimbulkannya. Sumbernya liabilitas pendanaan'+(fin?' yang pada entitas pembiayaan terkait dengan pemberian pembiayaan':'')+'.','PSAK 118 par. B65-B68',fin?'Pertimbangan: pisahkan pinjaman yang tidak terkait pembiayaan kepada pelanggan.':'');
+  else if(/kas|deposito|bank /.test(n)) set(fin||inv?'Operasi':'Investasi','Pendapatan (beban) lain','Selisih kurs mengikuti kategori pos asal. Sumbernya kas dan setara kas.','PSAK 118 par. B65-B68');
+  else set('Operasi','Pendapatan (beban) lain','Selisih kurs mengikuti kategori pos asal. Sumbernya pos operasi (piutang/utang usaha) atau belum dirinci.','PSAK 118 par. B65-B68',/utang usaha|piutang|impor|ekspor|usaha/.test(n)?'':'Pertimbangan: akun kurs gabungan perlu dipecah per sumber (usaha, pinjaman, kas) kecuali menimbulkan biaya atau upaya berlebihan.');
+ }
+ else if(/derivatif|forward|swap|lindung nilai|hedg/.test(n)) set('Operasi','Pendapatan (beban) lain','Keuntungan dan kerugian derivatif mengikuti kategori yang terpengaruh risiko yang dikelola. Usulan awal operasi.','PSAK 118 par. B70-B76','Pertimbangan: bila derivatif mengelola risiko pinjaman, pindahkan ke pendanaan; bila tidak dipakai untuk mengelola risiko, tetap operasi.');
+ else if(fin&&/bunga (pembiayaan|kredit|pinjaman yang diberikan)|pendapatan bunga pembiayaan|margin|bagi hasil pembiayaan|provisi pembiayaan|administrasi dan provisi/.test(n)&&!beban) set('Operasi','Pendapatan','Entitas yang aktivitas bisnis utamanya memberi pembiayaan kepada pelanggan mengklasifikasikan penghasilan dari pembiayaan tersebut dalam kategori operasi.','PSAK 118 par. 49-51, 56');
+ else if(/bunga deposito|jasa giro|pendapatan bunga|penghasilan bunga|pendapatan keuangan|bunga bank diterima/.test(n)&&!beban) set(fin||inv?'Operasi':'Investasi','Pendapatan keuangan',fin||inv?'Penghasilan dari kas dan setara kas pada entitas dengan aktivitas bisnis utama tertentu diusulkan masuk operasi.':'Penghasilan dari kas dan setara kas masuk kategori investasi.','PSAK 118 par. 53, 56',fin||inv?'Pertimbangan: untuk entitas pembiayaan, kas yang tidak terkait pemberian pembiayaan mengikuti pilihan kebijakan akuntansi.':'');
+ else if(/dividen|properti investasi|nilai wajar (investasi|efek|saham|properti)|reksa ?dana|laba (penjualan|pelepasan) (investasi|saham|efek)|kupon obligasi/.test(n)) set(inv?'Operasi':'Investasi',beban?'Pendapatan (beban) lain':'Pendapatan (beban) lain',inv?'Entitas yang aktivitas bisnis utamanya berinvestasi pada aset mengklasifikasikan imbal hasil aset tersebut dalam kategori operasi.':'Penghasilan dari aset yang menghasilkan imbal hasil secara individual dan sebagian besar independen dari sumber daya lain entitas masuk kategori investasi.','PSAK 118 par. 53-58',inv?'Pertimbangan: hanya untuk jenis aset yang menjadi aktivitas bisnis utama.':'');
+ else if(/administrasi bank|adm\.? bank|biaya transfer/.test(n)) set('Operasi','Beban usaha','Biaya layanan perbankan bukan beban dari liabilitas pendanaan; masuk kategori operasi.','PSAK 118 par. 52');
+ else if(/bunga|beban keuangan|biaya keuangan|provisi (kredit|bank)|biaya transaksi pinjaman|amortisasi biaya transaksi|unwinding|liabilitas sewa|sukuk/.test(n)&&beban){
+  const sewa=/liabilitas sewa|imbalan kerja|imbalan pasca|provisi pembongkaran|unwinding/.test(n);
+  if(fin&&!sewa){ if(/untuk pembiayaan|dana pihak ketiga|simpanan|tabungan|deposito nasabah/.test(n)) set('Operasi','Beban pokok','Beban bunga atas liabilitas yang terkait dengan pemberian pembiayaan kepada pelanggan masuk kategori operasi.','PSAK 118 par. 65(a)');
+   else set(P.kebBunga==='operasi'?'Operasi':'Pendanaan','Beban keuangan','Liabilitas pendanaan yang tidak terkait pemberian pembiayaan kepada pelanggan mengikuti pilihan kebijakan akuntansi entitas (tab Profil): '+(P.kebBunga==='operasi'?'operasi':'pendanaan')+'.','PSAK 118 par. 65(a)(ii)','Pertimbangan: pilihan kebijakan harus diterapkan konsisten.'); }
+  else set('Pendanaan','Beban keuangan',sewa?'Beban bunga atas liabilitas yang bukan dari transaksi yang hanya menghimpun pendanaan (liabilitas sewa, imbalan kerja, provisi) masuk kategori pendanaan sebatas beban bunga dan dampak perubahan suku bunga.':'Seluruh penghasilan dan beban dari liabilitas yang timbul dari transaksi yang hanya melibatkan penghimpunan pendanaan (pinjaman bank, obligasi) masuk kategori pendanaan.','PSAK 118 par. 59-61');
+ }
+ else if(/lain-lain|lainnya|rupa-rupa|serba-serbi/.test(n)){ r.flag='Agregasi: label "lain-lain" hanya boleh untuk kumpulan pos yang tidak material secara individual. Rinci atau beri label yang lebih informatif.'; r.ref='PSAK 118 par. 41-43, B24-B26'; }
+ // sifat
+ let sifat='-';
+ if(beban&&r.kat!=='Pajak'&&r.kat!=='Dihentikan'){
+  if(/persediaan (usang|rusak|kedaluwarsa)|penurunan nilai persediaan|penyisihan persediaan/.test(n)) sifat='Penurunan nilai persediaan';
+  else if(/penurunan nilai|ckpn|cadangan kerugian|piutang tak tertagih|penyisihan piutang|impairment/.test(n)) sifat='Penurunan nilai';
+  else if(/amortisasi biaya transaksi/.test(n)) sifat='-';
+  else if(/penyusutan|depresiasi/.test(n)) sifat='Penyusutan';
+  else if(/amortisasi/.test(n)) sifat='Amortisasi';
+  else if(/gaji|upah|karyawan|pegawai|tunjangan|bpjs|thr|bonus|pesangon|honor|komisi penjualan|imbalan kerja jangka/.test(n)&&!/bunga/.test(n)) sifat='Imbalan kerja';
+  else if(r.kat==='Operasi') sifat='Lainnya';
+ }
+ // fungsi
+ let fungsi='-';
+ if(r.kat==='Operasi'&&beban&&r.lama!=='Pendapatan'){
+  if(/hpp|harga pokok|beban pokok|material|bahan baku|bahan medis|obat|persediaan|subkon|produksi|langsung|pabrik|proyek|jasa medis|untuk pembiayaan|dana pihak ketiga/.test(n)) fungsi='Beban pokok';
+  else if(/penjualan|pemasaran|iklan|promosi|komisi|pengiriman|tender|dealer/.test(n)) fungsi='Penjualan';
+  else if(/riset|pengembangan produk|r&d/.test(n)) fungsi='Riset & pengembangan';
+  else if(/kurs|derivatif|forward|laba |rugi |denda/.test(n)) fungsi='Operasi lain';
+  else fungsi='Umum & administrasi';
+ } else if(r.kat==='Operasi'&&!beban&&!/^ ?(pendapatan|penjualan|omzet|potongan|retur)/.test(n.trim()+' ')) fungsi='Operasi lain';
+ // pos lama
+ if(!r.lama){
+  if(/^(pendapatan|penjualan|omzet|potongan|retur)/.test(n.trim())&&!/lain|bunga|dividen|denda|sewa kantin/.test(n)) r.lama='Pendapatan';
+  else if(/laba (penjualan|pelepasan)|rugi (penjualan|pelepasan)|denda|lain-lain pendapatan|pendapatan lain|sewa kantin/.test(n)) r.lama='Pendapatan (beban) lain';
+  else if(fungsi==='Beban pokok') r.lama='Beban pokok';
+  else if(beban) r.lama='Beban usaha';
+  else r.lama='Pendapatan (beban) lain';
+ }
+ if(r.lama==='Pendapatan'){fungsi='-';sifat='-'}
+ if(r.kat==='Operasi'&&r.lama==='Pendapatan (beban) lain')fungsi='Operasi lain';
+ return {kat:r.kat,sifat,fungsi,lama:r.lama,alasan:r.alasan,ref:r.ref,flag:r.flag};
+}
+function reclass(all){S.akun.forEach(a=>{if(all||a.auto){Object.assign(a,classify(a,S.profil));a.auto=true}else{const c=classify(a,S.profil);a.alasan=c.alasan;a.ref=c.ref;a.flag=c.flag;a.usul=c.kat}})}
+
+/* ===================== HITUNG ===================== */
+const sum=(f,p)=>S.akun.filter(f).reduce((t,a)=>t+(+a[p]||0),0);
+function lineOf(a){const P=S.profil;if(a.kat!=='Operasi')return a.nama;if(a.lama==='Pendapatan')return'Pendapatan';
+ if(P.saji==='sifat'){if(a.sifat==='-'||a.sifat==='Lainnya')return a.nama;return({Penyusutan:'Beban penyusutan',Amortisasi:'Beban amortisasi','Imbalan kerja':'Beban imbalan kerja','Penurunan nilai':'Rugi penurunan nilai','Penurunan nilai persediaan':'Penurunan nilai persediaan'})[a.sifat]}
+ return({'Beban pokok':'Beban pokok pendapatan','Penjualan':'Beban penjualan','Umum & administrasi':'Beban umum dan administrasi','Riset & pengembangan':'Beban riset dan pengembangan'})[a.fungsi]||'Penghasilan (beban) operasi lain'}
+function noSubtotal2(){const P=S.profil;return (P.akt==='biaya'||P.akt==='keduanya')&&P.kebBunga==='operasi'}
+function statement(){ // rows: {t:'head'|'line'|'det'|'sub'|'tot',label,cy,py}
+ const rows=[],T={};KAT.forEach(k=>T[k]={cy:sum(a=>a.kat===k,'cy'),py:sum(a=>a.kat===k,'py')});
+ const add=(k,order)=>{const m=new Map();S.akun.filter(a=>a.kat===k).forEach(a=>{const l=lineOf(a);if(!m.has(l))m.set(l,{label:l,cy:0,py:0,det:[]});const o=m.get(l);o.cy+=+a.cy||0;o.py+=+a.py||0;o.det.push(a)});
+  let ls=[...m.values()];if(order)ls.sort((x,y)=>{const i=order.indexOf(x.label),j=order.indexOf(y.label);return(i<0?99:i)-(j<0?99:j)});
+  ls.forEach(l=>{rows.push({t:'line',label:l.label,cy:l.cy,py:l.py});if(l.det.length>1||l.det[0].nama!==l.label)l.det.forEach(a=>rows.push({t:'det',label:(a.kode?a.kode+' ':'')+a.nama,cy:+a.cy||0,py:+a.py||0}))});return ls};
+ rows.push({t:'head',label:'Kategori operasi'});
+ const ord=['Pendapatan','Beban pokok pendapatan'];const ops=add('Operasi',ord.concat(['Beban penjualan','Beban umum dan administrasi','Beban riset dan pengembangan','Penghasilan (beban) operasi lain']));
+ if(S.profil.saji==='fungsi'){const i=rows.findIndex(r=>r.t==='line'&&r.label==='Beban pokok pendapatan');if(i>-1){let j=i+1;while(j<rows.length&&rows[j].t==='det')j++;const rev=ops.find(l=>l.label==='Pendapatan')||{cy:0,py:0},cg=ops.find(l=>l.label==='Beban pokok pendapatan');rows.splice(j,0,{t:'sub',label:'Laba bruto',cy:rev.cy+cg.cy,py:rev.py+cg.py,soft:1})}}
+ const op={cy:T.Operasi.cy,py:T.Operasi.py};rows.push({t:'sub',label:'Laba (rugi) operasi',cy:op.cy,py:op.py,key:'op'});
+ const hasInv=S.akun.some(a=>a.kat==='Investasi');rows.push({t:'head',label:'Kategori investasi'});if(hasInv)add('Investasi');else rows.push({t:'det',label:'Tidak ada pos',cy:0,py:0});
+ const b4={cy:op.cy+T.Investasi.cy,py:op.py+T.Investasi.py};
+ if(!noSubtotal2())rows.push({t:'sub',label:'Laba (rugi) sebelum pendanaan dan pajak penghasilan',cy:b4.cy,py:b4.py,key:'b4'});
+ rows.push({t:'head',label:'Kategori pendanaan'});if(S.akun.some(a=>a.kat==='Pendanaan'))add('Pendanaan');else rows.push({t:'det',label:'Tidak ada pos',cy:0,py:0});
+ const pbt={cy:b4.cy+T.Pendanaan.cy,py:b4.py+T.Pendanaan.py};rows.push({t:'sub',label:'Laba (rugi) sebelum pajak penghasilan',cy:pbt.cy,py:pbt.py,key:'pbt'});
+ rows.push({t:'head',label:'Pajak penghasilan'});if(S.akun.some(a=>a.kat==='Pajak'))add('Pajak');else rows.push({t:'det',label:'Tidak ada pos',cy:0,py:0});
+ const cont={cy:pbt.cy+T.Pajak.cy,py:pbt.py+T.Pajak.py};
+ const hasD=S.akun.some(a=>a.kat==='Dihentikan');
+ if(hasD){rows.push({t:'sub',label:'Laba (rugi) dari operasi yang dilanjutkan',cy:cont.cy,py:cont.py,key:'cont'});rows.push({t:'head',label:'Operasi yang dihentikan'});add('Dihentikan')}
+ const net={cy:cont.cy+T.Dihentikan.cy,py:cont.py+T.Dihentikan.py};rows.push({t:'tot',label:'Laba (rugi) tahun berjalan',cy:net.cy,py:net.py,key:'net'});
+ return {rows,T,op,b4,pbt,cont,net};
+}
+const OLDOP=['Pendapatan','Beban pokok','Beban usaha'];
+function bridge(p){ // laba usaha versi lama -> laba operasi PSAK 118
+ const old=sum(a=>OLDOP.includes(a.lama),p), masuk=S.akun.filter(a=>!OLDOP.includes(a.lama)&&a.kat==='Operasi'&&(+a[p]||0)), keluar=S.akun.filter(a=>OLDOP.includes(a.lama)&&a.kat!=='Operasi'&&(+a[p]||0));
+ return {old,masuk,keluar,baru:sum(a=>a.kat==='Operasi',p)};
+}
+function subtotalVal(key,p){const st=statement();return({op:st.op,b4:st.b4,pbt:st.pbt,net:st.net})[key][p]}
+const BASIS={op:'Laba (rugi) operasi',b4:'Laba (rugi) sebelum pendanaan dan pajak penghasilan',pbt:'Laba (rugi) sebelum pajak penghasilan',net:'Laba (rugi) tahun berjalan'};
+function mpmCalc(m,p){const base=subtotalVal(m.basis,p);let tot=base,tp=0,tk=0;const it=m.items.map(i=>{let j=i.src==='sifat'?-sum(a=>a.sifat===i.key&&katIn(a,m.basis),p):i.src==='akun'?-sum(a=>a.id===i.key,p):(p==='cy'?+i.cy||0:+i.py||0);const pj=i.pajak?-j*(S.profil.tarif/100):0,kn=-(j+pj)*(S.profil.knp/100);tot+=j;tp+=pj;tk+=kn;return{...i,j,pj,kn}});return{base,it,tot,tp,tk}}
+function katIn(a,basis){const ks={op:['Operasi'],b4:['Operasi','Investasi'],pbt:['Operasi','Investasi','Pendanaan'],net:KAT}[basis];return ks.includes(a.kat)}
+function mpmVerdict(m){const q=m.uji||{};if(q.publik==='tidak')return['p-mut','Bukan MPM: tidak dipakai dalam komunikasi publik di luar laporan keuangan. Tidak wajib diungkap.'];if(q.subtotal==='tidak')return['p-mut','Bukan MPM: bukan subtotal penghasilan dan beban (misalnya rasio, arus kas bebas, atau ukuran nonkeuangan).'];
+ const onlyDA=m.basis==='op'&&m.items.length>0&&m.items.every(i=>i.src==='sifat'&&['Penyusutan','Amortisasi','Penurunan nilai'].includes(i.key));
+ if(onlyDA)return['p-warn','Bukan MPM: "laba operasi sebelum penyusutan, amortisasi, dan penurunan nilai dalam ruang lingkup PSAK 236" termasuk subtotal yang dikecualikan (par. 118). Boleh disajikan tanpa catatan MPM. Jangan diberi label "EBITDA" bila isinya tidak sama.'];
+ if(m.items.length===0)return['p-warn','Belum ada pos penyesuaian. Bila ukuran ini sama dengan subtotal PSAK 118, ia bukan MPM.'];
+ if(q.publik==='ya'&&q.subtotal==='ya')return['p-bad','MPM: wajib diungkap dalam satu catatan, direkonsiliasi ke subtotal PSAK 118 terdekat, dengan efek pajak dan KNP per pos rekonsiliasi (par. 117-125).'];
+ return['p-warn','Kemungkinan MPM. Lengkapi dua pertanyaan uji di bawah.'];}
+function natureMatrix(p){const cols=S.profil.saji==='fungsi'?['Beban pokok pendapatan','Beban penjualan','Beban umum dan administrasi','Beban riset dan pengembangan','Penghasilan (beban) operasi lain']:[];const used=cols.filter(c=>S.akun.some(a=>a.kat==='Operasi'&&lineOf(a)===c&&SIFAT5.includes(a.sifat)));
+ const rows=SIFAT5.map(s=>{const r={s,tot:-sum(a=>a.sifat===s&&a.kat==='Operasi',p)||0,c:{}};used.forEach(c=>r.c[c]=-sum(a=>a.sifat===s&&a.kat==='Operasi'&&lineOf(a)===c,p)||0);r.luar=-sum(a=>a.sifat===s&&a.kat!=='Operasi',p)||0;return r});return{used,rows}}
+function kasTarget(n){const fin=S.profil.akt!=='umum';if(fin)return n==='Dividen dibayar'?'Pendanaan':'Satu kategori konsisten (ikut klasifikasi laba rugi)';return({'Bunga diterima':'Investasi','Dividen diterima':'Investasi','Bunga dibayar':'Pendanaan','Dividen dibayar':'Pendanaan'})[n]}
+function findings(){const f=[],ak=S.akun;if(!ak.length)return f;const opx=-sum(a=>a.kat==='Operasi'&&(+a.cy||0)<0,'cy'),lain=-sum(a=>a.kat==='Operasi'&&/lain-lain|lainnya/i.test(a.nama)&&(+a.cy||0)<0,'cy');
+ const nf=ak.filter(a=>a.flag).length;if(nf)f.push(['p-warn',nf+' akun butuh pertimbangan profesional (lihat kolom Catatan di tab Akun & Klasifikasi).']);
+ if(opx&&lain/opx>.05)f.push(['p-warn','Pos berlabel "lain-lain" mencapai '+pct(lain/opx)+' dari beban operasi. Perlu dirinci (prinsip agregasi dan disagregasi).']);
+ if(ak.some(a=>/kurs|valas/i.test(a.nama)))f.push(['p-warn','Ada selisih kurs. Pastikan dapat dilacak per sumber agar mengikuti kategori pos asal.']);
+ if(ak.some(a=>a.lama==='Bagian laba asosiasi'))f.push(['p-mut','Ada investasi metode ekuitas. Bagian laba tidak lagi boleh berada di dalam laba operasi.']);
+ if(ak.some(a=>/pajak final/i.test(a.nama)))f.push(['p-warn','Ada pajak final. Tidak masuk kategori pajak penghasilan PSAK 118 karena di luar PSAK 212.']);
+ const b=bridge('cy');if(b.old)f.push([Math.abs(b.baru-b.old)/Math.abs(b.old)>.05?'p-bad':'p-ok','Laba operasi PSAK 118 berbeda '+fmt(b.baru-b.old,false)+' ('+pct((b.baru-b.old)/Math.abs(b.old))+') dari laba usaha versi lama. Covenant dan KPI berbasis laba usaha/EBITDA perlu ditinjau.']);
+ if(!S.mpm.length)f.push(['p-mut','Belum ada ukuran kinerja yang diuji di tab MPM.']);
+ return f}
+function gapScore(){let w=0,g=0;GAPQ.forEach(q=>{const v=S.gap[q[0]];if(v==='na')return;w+=q[3];g+=q[3]*(v==='sudah'?1:v==='sebagian'?.5:0)});return w?g/w:0}
+
+/* ===================== RENDER ===================== */
+function nav(){$('#nav').innerHTML=TABS.map((t,i)=>`<button class="${TAB===t[0]?'on':''}" onclick="go('${t[0]}')"><span class="n">${i===0?'★':i}</span>${t[1]}</button>`).join('');const P=S.profil;$('#hdrEnt').innerHTML=esc(P.nama||'Entitas belum diisi')+'<br>Tahun pertama PSAK 118: '+P.tahun+' · '+esc(P.satuan);$('#printhead').innerHTML='<b>'+esc(P.nama)+'</b><br>'+esc((TABS.find(t=>t[0]===TAB)||[])[1])+' · PSAK 118 · '+esc(P.satuan)+' · dicetak '+dfmt(new Date())}
+function go(t){TAB=t;render();window.scrollTo(0,0)}
+function render(){save();nav();$('#view').innerHTML=V[TAB]()}
+const cyL=()=>S.profil.tahun, pyL=()=>S.profil.tahun-1;
+const empty=()=>`<div class="card"><h2>Belum ada data akun</h2><p class="muted">Isi dulu tab <b>Akun & Klasifikasi</b>: tempel laba rugi atau neraca saldo dari Excel, atau muat contoh industri.</p><div class="btns"><button class="b" onclick="go('akun')">Ke Akun & Klasifikasi</button></div></div>`;
+const V={};
+V.ringkas=()=>{if(!S.akun.length)return`<h1>PSAK 118 Studio</h1><p class="lead">Ubah laba rugi format lama menjadi paket implementasi PSAK 118 yang siap dibawa ke auditor: klasifikasi otomatis per akun dengan alasan dan rujukan paragraf, laba rugi format baru, rekonsiliasi transisi komparatif, uji dan rekonsiliasi MPM, beban per sifat, reklas arus kas, skor kesiapan, roadmap, dan draf CALK.</p>
+ <div class="grid g3"><div class="card"><h2>1. Isi profil</h2><p class="muted">Aktivitas bisnis utama menentukan klasifikasi bunga, dividen, dan imbal hasil investasi.</p><button class="b" onclick="go('profil')">Isi Profil</button></div><div class="card"><h2>2. Tempel akun</h2><p class="muted">Salin dari Excel: kode, nama akun, saldo tahun berjalan, saldo komparatif. Mesin aturan memetakan tiap akun.</p><button class="b" onclick="go('akun')">Tempel Akun</button></div><div class="card"><h2>3. Coba contoh</h2><p class="muted">Lihat hasil jadi dengan data ilustrasi per industri.</p><div class="btns">${Object.keys(SAMPLES).map(k=>`<button class="b line sm" onclick="sample('${k}')">${({kontraktor:'Kontraktor',rs:'Rumah sakit',dagang:'Distributor',manufaktur:'Manufaktur',multifinance:'Multifinance'})[k]}</button>`).join('')}</div></div></div>`;
+ const st=statement(),b=bridge('cy'),sc=gapScore(),f=findings(),mv=S.akun.filter(a=>OLDOP.includes(a.lama)!==(a.kat==='Operasi')&&a.kat!=='Pajak'&&a.kat!=='Dihentikan').length;
+ const mx=Math.max(...KAT.map(k=>Math.abs(st.T[k].cy)),1);
+ return`<h1>Ringkasan Dampak PSAK 118</h1><p class="lead">${esc(S.profil.nama)} · tahun pertama penerapan ${cyL()}, komparatif ${pyL()} disajikan kembali · ${esc(S.profil.satuan)}</p>
+ <div class="grid g4"><div class="kpi"><div class="l">Laba operasi PSAK 118</div><div class="v">${fmt(st.op.cy,false)}</div><div class="s">Laba usaha versi lama ${fmt(b.old,false)}</div></div>
+ <div class="kpi"><div class="l">Selisih terhadap versi lama</div><div class="v" style="color:${b.baru-b.old<0?'var(--bad)':'var(--ok)'}">${fmt(b.baru-b.old,false)}</div><div class="s">${b.old?pct((b.baru-b.old)/Math.abs(b.old)):''} · ${mv} akun pindah posisi</div></div>
+ <div class="kpi"><div class="l">Laba tahun berjalan</div><div class="v">${fmt(st.net.cy,false)}</div><div class="s">Tidak berubah; hanya struktur penyajian</div></div>
+ <div class="kpi"><div class="l">Skor kesiapan</div><div class="v" style="color:${sc<.4?'var(--bad)':sc<.75?'var(--warn)':'var(--ok)'}">${Math.round(sc*100)}%</div><div class="s">${Object.keys(S.gap).length} dari ${GAPQ.length} butir dijawab</div></div></div>
+ <div class="grid g2" style="margin-top:16px"><div class="card"><h2>Laba rugi ${cyL()} per kategori</h2><table>${KAT.map(k=>`<tr><td style="width:110px"><span class="tag t-${k}">${k}</span></td><td><span class="bar" style="width:${Math.abs(st.T[k].cy)/mx*100}%;min-width:2px;background:var(--${({Operasi:'op',Investasi:'inv',Pendanaan:'fin',Pajak:'tax',Dihentikan:'dis'})[k]});opacity:${st.T[k].cy<0?.55:1}"></span></td><td class="r" style="width:110px">${fmt(st.T[k].cy)}</td></tr>`).join('')}</table>
+ <h3>Jembatan laba usaha lama ke laba operasi PSAK 118</h3><table><tr><td>Laba usaha versi lama (pendapatan, beban pokok, beban usaha)</td><td class="r">${fmt(b.old,false)}</td></tr>${b.masuk.map(a=>`<tr class="det"><td>Masuk operasi: ${esc(a.nama)}</td><td class="r">${fmt(+a.cy)}</td></tr>`).join('')}${b.keluar.map(a=>`<tr class="det"><td>Keluar dari operasi ke ${a.kat.toLowerCase()}: ${esc(a.nama)}</td><td class="r">${fmt(-a.cy)}</td></tr>`).join('')}<tr class="sub"><td>Laba (rugi) operasi PSAK 118</td><td class="r">${fmt(b.baru,false)}</td></tr></table></div>
+ <div class="card"><h2>Temuan yang perlu ditindaklanjuti</h2>${f.map(x=>`<p style="margin:0 0 8px"><span class="pill ${x[0]}">${x[0]==='p-bad'?'Tinggi':x[0]==='p-warn'?'Perhatian':x[0]==='p-ok'?'Aman':'Info'}</span> ${esc(x[1])}</p>`).join('')||'<p class="muted">Tidak ada temuan.</p>'}
+ <div class="btns noprint" style="margin-top:12px"><button class="b" onclick="go('lr')">Lihat Laba Rugi</button><button class="b line" onclick="go('siap')">Isi Kesiapan</button><button class="b line" onclick="window.print()">Cetak / Simpan PDF</button></div></div></div>`};
+
+V.profil=()=>{const P=S.profil,fin=P.akt==='biaya'||P.akt==='keduanya';const f=(k,l,inp)=>`<div><label>${l}</label>${inp}</div>`;const sel=(k,o)=>`<select onchange="setP('${k}',this.value)">${Object.entries(o).map(([v,t])=>`<option value="${v}" ${String(P[k])===v?'selected':''}>${t}</option>`).join('')}</select>`;
+ return`<h1>Profil Entitas</h1><p class="lead">Jawaban di sini mengubah hasil klasifikasi. Ubah kapan saja; akun yang belum Anda timpa manual akan diklasifikasi ulang.</p>
+ <div class="card"><div class="grid g3">${f('nama','Nama entitas',`<input value="${esc(P.nama)}" onchange="setP('nama',this.value)" placeholder="PT ...">`)}${f('tahun','Tahun pertama penerapan',`<input type="number" value="${P.tahun}" onchange="setP('tahun',+this.value)">`)}${f('satuan','Satuan angka',sel('satuan',{'Rp':'Rupiah penuh','Rp ribu':'Ribuan rupiah','Rp juta':'Jutaan rupiah','Rp miliar':'Miliaran rupiah'}))}</div></div>
+ <div class="card"><h2>Aktivitas bisnis utama</h2><div class="grid g2">${f('akt','Apakah entitas punya aktivitas bisnis utama tertentu?',sel('akt',AKT))}${f('saji','Penyajian beban dalam kategori operasi',sel('saji',{fungsi:'Berdasarkan fungsi (beban pokok, penjualan, umum dan administrasi)',sifat:'Berdasarkan sifat (bahan, imbalan kerja, penyusutan)'}))}</div>
+ ${fin?`<div style="margin-top:12px">${f('kebBunga','Pilihan kebijakan: beban dari liabilitas pendanaan yang tidak terkait pembiayaan kepada pelanggan',sel('kebBunga',{pendanaan:'Kategori pendanaan',operasi:'Kategori operasi (subtotal laba sebelum pendanaan dan pajak tidak disajikan)'}))}</div>`:''}
+ <div class="note">Uji singkat: aktivitas bisnis utama dinilai dari fakta, bukan dari anggaran dasar. Indikatornya antara lain ukuran kinerja yang dipakai manajemen untuk menjelaskan kinerja ke pihak luar (misalnya margin bunga bersih) dan informasi segmen. Grup dan entitas anak bisa berbeda hasilnya; nilai per entitas pelapor.</div></div>
+ <div class="card"><h2>Parameter perhitungan</h2><div class="grid g4">${f('tarif','Tarif pajak untuk efek pajak MPM (%)',`<input type="number" value="${P.tarif}" onchange="setP('tarif',+this.value)">`)}${f('knp','Porsi kepentingan nonpengendali (%)',`<input type="number" value="${P.knp}" onchange="setP('knp',+this.value)">`)}${f('emiten','Emiten atau menyiapkan IPO?',sel('emiten',{ya:'Ya',tidak:'Tidak'}))}${f('target','Target terbit LK pertama PSAK 118',`<input type="date" value="${P.target}" onchange="setP('target',this.value)">`)}</div></div>
+ <div class="btns"><button class="b" onclick="go('akun')">Lanjut ke Akun</button></div>`};
+
+V.akun=()=>{const opt=(arr,v)=>arr.map(x=>`<option ${x===v?'selected':''}>${x}</option>`).join('');const tot={cy:sum(()=>true,'cy'),py:sum(()=>true,'py')};
+ return`<h1>Akun & Klasifikasi</h1><p class="lead">Tempel akun laba rugi dari Excel. Konvensi tanda: penghasilan positif, beban negatif. Mesin aturan mengusulkan kategori, sifat beban, fungsi, dan pos format lama, lengkap dengan alasan dan rujukan. Semua kolom bisa Anda timpa.</p>
+ <div class="card noprint"><h2>Impor</h2><div class="grid g2"><div><label>Tempel dari Excel (kolom: kode, nama akun, ${cyL()}, ${pyL()})</label><textarea id="paste" placeholder="4100&#9;Pendapatan jasa&#9;250.000&#9;228.000&#10;5100&#9;Beban material&#9;(120.000)&#9;(111.000)"></textarea></div>
+ <div><label>Atau muat contoh industri</label><div class="btns" style="margin-bottom:10px">${Object.keys(SAMPLES).map(k=>`<button class="b line sm" onclick="sample('${k}')">${({kontraktor:'Kontraktor',rs:'Rumah sakit',dagang:'Distributor',manufaktur:'Manufaktur',multifinance:'Multifinance'})[k]}</button>`).join('')}</div>
+ <label>File CSV</label><input type="file" accept=".csv,.txt" onchange="csvFile(this)"><div class="btns" style="margin-top:12px"><button class="b" onclick="doPaste(false)">Tambahkan</button><button class="b line" onclick="doPaste(true)">Ganti Semua</button><button class="b line" onclick="flipBeban()">Jadikan Beban Negatif</button><button class="b line" onclick="reclass(true);render()">Klasifikasi Ulang Semua</button><button class="b dng" onclick="if(confirm('Hapus semua akun?')){S.akun=[];render()}">Kosongkan</button></div></div></div></div>
+ ${S.akun.length?`<div class="card" style="overflow-x:auto"><table style="min-width:1380px"><thead><tr><th>Kode</th><th style="min-width:230px">Nama akun</th><th class="r">${cyL()}</th><th class="r">${pyL()}</th><th>Kategori PSAK 118</th><th>Sifat beban</th><th>Fungsi</th><th>Pos format lama</th><th style="min-width:300px">Alasan, rujukan, catatan</th><th></th></tr></thead><tbody>
+ ${S.akun.map((a,i)=>`<tr><td><input value="${esc(a.kode)}" style="width:64px" onchange="setA(${i},'kode',this.value)"></td><td><input value="${esc(a.nama)}" onchange="setA(${i},'nama',this.value)"></td><td><input class="num" value="${fmt(+a.cy,false)}" style="width:105px" onchange="setA(${i},'cy',this.value)"></td><td><input class="num" value="${fmt(+a.py,false)}" style="width:105px" onchange="setA(${i},'py',this.value)"></td>
+ <td><select onchange="setA(${i},'kat',this.value)" style="min-width:118px;font-weight:700;color:var(--${({Operasi:'op',Investasi:'inv',Pendanaan:'fin',Pajak:'tax',Dihentikan:'dis'})[a.kat]})">${opt(KAT,a.kat)}</select></td><td><select style="min-width:150px" onchange="setA(${i},'sifat',this.value)">${opt(SIFAT,a.sifat)}</select></td><td><select style="min-width:150px" onchange="setA(${i},'fungsi',this.value)">${opt(FUNGSI,a.fungsi)}</select></td><td><select style="min-width:170px" onchange="setA(${i},'lama',this.value)">${opt(LAMA,a.lama)}</select></td>
+ <td class="why">${a.auto?'':`<span class="pill p-mut">Manual</span> ${a.usul&&a.usul!==a.kat?'Usulan mesin: '+a.usul+'. ':''}`}${esc(a.alasan)} <b>${esc(a.ref)}</b>${a.flag?`<br><span class="pill p-warn">!</span> ${esc(a.flag)}`:''}</td><td><button class="b line sm noprint" title="Hapus" onclick="S.akun.splice(${i},1);render()">×</button></td></tr>`).join('')}
+ <tr class="tot"><td></td><td>Laba (rugi) tahun berjalan</td><td class="r">${fmt(tot.cy,false)}</td><td class="r">${fmt(tot.py,false)}</td><td colspan="6" class="why">Cocokkan dengan laba bersih di laporan keuangan Anda. Bila berbeda, ada akun yang belum masuk atau tandanya terbalik.</td></tr></tbody></table>
+ <div class="btns noprint" style="margin-top:10px"><button class="b line sm" onclick="addRow()">+ Baris</button><button class="b" onclick="go('lr')">Lihat Laba Rugi PSAK 118</button></div></div>`:''}`};
+
+V.lr=()=>{if(!S.akun.length)return empty();const st=statement();return`<h1>Laporan Laba Rugi Format PSAK 118</h1><p class="lead">Disusun dari klasifikasi di tab Akun. Subtotal wajib: laba (rugi) operasi, laba (rugi) sebelum pendanaan dan pajak penghasilan, dan laba (rugi). Subtotal lain bersifat tambahan.</p>
+ ${noSubtotal2()?'<div class="note w">Entitas memilih mengklasifikasikan beban dari seluruh liabilitas pendanaan ke kategori operasi, sehingga subtotal laba sebelum pendanaan dan pajak penghasilan tidak disajikan.</div>':''}
+ <div class="btns noprint" style="margin-bottom:10px"><button class="b line sm" onclick="DET=!DET;render()">${DET?'Sembunyikan':'Tampilkan'} Rincian Akun</button><button class="b line sm" onclick="setP('saji',S.profil.saji==='fungsi'?'sifat':'fungsi')">Ganti ke Penyajian per ${S.profil.saji==='fungsi'?'Sifat':'Fungsi'}</button><button class="b line sm" onclick="window.print()">Cetak / Simpan PDF</button></div>
+ <div class="card"><table><thead><tr><th>${esc(S.profil.nama)} · ${esc(S.profil.satuan)}</th><th class="r" style="width:150px">${cyL()}</th><th class="r" style="width:150px">${pyL()} (disajikan kembali)</th></tr></thead><tbody>
+ ${st.rows.filter(r=>DET||r.t!=='det'||r.label==='Tidak ada pos').map(r=>`<tr class="${r.t==='line'?'':r.t}"><td>${esc(r.label)}${r.soft?' <span class="why">(subtotal tambahan)</span>':''}</td><td class="r">${r.t==='head'?'':fmt(r.cy)}</td><td class="r">${r.t==='head'?'':fmt(r.py)}</td></tr>`).join('')}</tbody></table></div>`};
+
+V.rekon=()=>{if(!S.akun.length)return empty();const p='py',used=LAMA.filter(l=>S.akun.some(a=>a.lama===l));const b=bridge(p);
+ const cell=(l,k)=>sum(a=>a.lama===l&&a.kat===k,p);
+ return`<h1>Rekonsiliasi Transisi Komparatif ${pyL()}</h1><p class="lead">Pada tahun pertama penerapan, entitas mengungkapkan rekonsiliasi tiap pos laba rugi periode komparatif: jumlah yang dilaporkan sebelumnya menurut PSAK 201 terhadap jumlah yang disajikan kembali menurut PSAK 118 (ketentuan transisi, Lampiran C).</p>
+ <div class="card" style="overflow-x:auto"><table><thead><tr><th>Pos menurut PSAK 201</th><th class="r">Dilaporkan ${pyL()}</th>${KAT.map(k=>`<th class="r"><span class="tag t-${k}">${k}</span></th>`).join('')}<th class="r">Cek</th></tr></thead><tbody>
+ ${used.map(l=>{const t=sum(a=>a.lama===l,p),c=KAT.map(k=>cell(l,k));return`<tr><td>${l}</td><td class="r"><b>${fmt(t)}</b></td>${c.map(v=>`<td class="r">${fmt(v)}</td>`).join('')}<td class="r">${Math.abs(t-c.reduce((x,y)=>x+y,0))<1e-6?'<span class="pill p-ok">0</span>':'<span class="pill p-bad">selisih</span>'}</td></tr>`}).join('')}
+ <tr class="tot"><td>Laba (rugi) tahun berjalan</td><td class="r">${fmt(sum(()=>true,p),false)}</td>${KAT.map(k=>`<td class="r">${fmt(sum(a=>a.kat===k,p))}</td>`).join('')}<td></td></tr></tbody></table></div>
+ <div class="card"><h2>Jembatan subtotal ${pyL()}</h2><table><tr><td>Laba usaha yang dilaporkan sebelumnya (pendapatan, beban pokok, beban usaha)</td><td class="r" style="width:150px">${fmt(b.old,false)}</td></tr>${b.masuk.map(a=>`<tr class="det"><td>Direklasifikasi ke dalam kategori operasi: ${esc(a.nama)} (sebelumnya ${a.lama.toLowerCase()})</td><td class="r">${fmt(+a.py)}</td></tr>`).join('')}${b.keluar.map(a=>`<tr class="det"><td>Direklasifikasi keluar ke kategori ${a.kat.toLowerCase()}: ${esc(a.nama)}</td><td class="r">${fmt(-a.py)}</td></tr>`).join('')}<tr class="sub"><td>Laba (rugi) operasi menurut PSAK 118</td><td class="r">${fmt(b.baru,false)}</td></tr></table>
+ <p class="why">Definisi "laba usaha" lama tidak seragam antarentitas. Bila laporan Anda memasukkan pos lain-lain ke dalam laba usaha, ubah kolom "Pos format lama" akun tersebut menjadi Beban usaha di tab Akun.</p></div>`};
+
+V.mpm=()=>{if(!S.akun.length)return empty();return`<h1>Ukuran Kinerja Tetapan Manajemen (MPM)</h1><p class="lead">MPM adalah subtotal penghasilan dan beban yang dipakai dalam komunikasi publik di luar laporan keuangan untuk menyampaikan pandangan manajemen atas kinerja keuangan entitas secara keseluruhan, dan bukan subtotal yang sudah didefinisikan SAK. Tiap MPM diungkap dalam satu catatan dengan rekonsiliasi, efek pajak, dan efek KNP.</p>
+ <div class="btns noprint" style="margin-bottom:12px"><button class="b" onclick="addMpm('ebitda')">+ EBITDA Disesuaikan</button><button class="b line" onclick="addMpm('norm')">+ Laba Bersih Normalisasi</button><button class="b line" onclick="addMpm('kosong')">+ Ukuran Lain</button></div>
+ ${S.mpm.map((m,mi)=>{const c=mpmCalc(m,'cy'),p=mpmCalc(m,'py'),v=mpmVerdict(m),q=m.uji||{};const rev=sum(a=>a.lama==='Pendapatan','cy');
+ return`<div class="card"><div class="grid g3"><div><label>Nama ukuran</label><input value="${esc(m.nama)}" onchange="S.mpm[${mi}].nama=this.value;render()"></div><div><label>Subtotal PSAK 118 pembanding terdekat</label><select onchange="S.mpm[${mi}].basis=this.value;render()">${Object.entries(BASIS).map(([k,t])=>`<option value="${k}" ${m.basis===k?'selected':''}>${t}</option>`).join('')}</select></div><div><label>Dipakai di mana (untuk catatan)</label><input value="${esc(m.pakai||'')}" placeholder="Materi investor, press release" onchange="S.mpm[${mi}].pakai=this.value;save()"></div></div>
+ <div class="grid g2" style="margin-top:10px"><div><label>Uji 1: dipakai dalam komunikasi publik di luar laporan keuangan?</label><select onchange="uji(${mi},'publik',this.value)"><option value="">Pilih</option><option value="ya" ${q.publik==='ya'?'selected':''}>Ya</option><option value="tidak" ${q.publik==='tidak'?'selected':''}>Tidak, hanya internal atau untuk bank</option></select></div><div><label>Uji 2: merupakan subtotal penghasilan dan beban?</label><select onchange="uji(${mi},'subtotal',this.value)"><option value="">Pilih</option><option value="ya" ${q.subtotal==='ya'?'selected':''}>Ya</option><option value="tidak" ${q.subtotal==='tidak'?'selected':''}>Tidak (rasio, arus kas, nonkeuangan)</option></select></div></div>
+ <p style="margin:10px 0"><span class="pill ${v[0]}">Hasil uji</span> ${v[1]}</p>
+ <table><thead><tr><th>Pos rekonsiliasi</th><th class="r">${cyL()}</th><th class="r">Efek pajak</th><th class="r">Efek KNP</th><th class="r">${pyL()}</th><th>Pajak?</th><th></th></tr></thead><tbody>
+ <tr><td><b>${BASIS[m.basis]}</b> (subtotal PSAK 118)</td><td class="r"><b>${fmt(c.base,false)}</b></td><td></td><td></td><td class="r"><b>${fmt(p.base,false)}</b></td><td></td><td></td></tr>
+ ${c.it.map((it,ii)=>`<tr><td>${it.src==='manual'?`<input value="${esc(it.ket)}" onchange="S.mpm[${mi}].items[${ii}].ket=this.value;save()">`:esc(it.ket)+' <span class="why">(otomatis dari akun)</span>'}</td><td class="r">${it.src==='manual'?`<input class="num" style="width:110px" value="${fmt(it.j,false)}" onchange="S.mpm[${mi}].items[${ii}].cy=parseNum(this.value)||0;render()">`:fmt(it.j)}</td><td class="r">${fmt(it.pj)}</td><td class="r">${fmt(it.kn)}</td><td class="r">${it.src==='manual'?`<input class="num" style="width:110px" value="${fmt(p.it[ii].j,false)}" onchange="S.mpm[${mi}].items[${ii}].py=parseNum(this.value)||0;render()">`:fmt(p.it[ii].j)}</td><td><input type="checkbox" style="width:auto" ${it.pajak?'checked':''} onchange="S.mpm[${mi}].items[${ii}].pajak=this.checked;render()"></td><td><button class="b line sm noprint" onclick="S.mpm[${mi}].items.splice(${ii},1);render()">×</button></td></tr>`).join('')}
+ <tr class="sub"><td>${esc(m.nama)}</td><td class="r">${fmt(c.tot,false)}</td><td class="r">${fmt(c.tp)}</td><td class="r">${fmt(c.tk)}</td><td class="r">${fmt(p.tot,false)}</td><td></td><td></td></tr>
+ <tr class="det"><td>Margin terhadap pendapatan</td><td class="r">${rev?pct(c.tot/rev):'-'}</td><td colspan="5"></td></tr></tbody></table>
+ <div class="btns noprint" style="margin-top:10px"><button class="b line sm" onclick="S.mpm[${mi}].items.push({src:'manual',ket:'Pos penyesuaian',cy:0,py:0,pajak:true});render()">+ Pos Manual</button><select style="width:auto" onchange="if(this.value){addAkunItem(${mi},this.value)}"><option value="">+ Ambil dari akun...</option>${S.akun.map(a=>`<option value="${a.id}">${esc(a.nama)}</option>`).join('')}</select><button class="b dng sm" onclick="S.mpm.splice(${mi},1);render()">Hapus Ukuran</button></div>
+ <p class="why">Tanda: pos yang ditambahkan kembali bernilai positif. Efek pajak dihitung dengan tarif ${S.profil.tarif}% (metode tarif statutori; ungkapkan metodenya). Efek KNP memakai porsi ${S.profil.knp}%.</p></div>`}).join('')||'<div class="card"><p class="muted">Belum ada ukuran. Tambahkan ukuran yang dipakai perusahaan di materi investor, laporan tahunan, atau press release, lalu uji apakah termasuk MPM.</p></div>'}`};
+
+V.sifat=()=>{if(!S.akun.length)return empty();const m=natureMatrix('cy'),mp=natureMatrix('py');const fn=S.profil.saji==='fungsi';
+ return`<h1>Beban Berdasarkan Sifat</h1><p class="lead">${fn?'Karena beban operasi disajikan berdasarkan fungsi, entitas mengungkapkan dalam satu catatan jumlah penyusutan, amortisasi, imbalan kerja, rugi penurunan nilai, dan penurunan nilai persediaan, berikut jumlahnya di tiap pos laba rugi (par. 83).':'Beban operasi disajikan berdasarkan sifat, sehingga pengungkapan par. 83 tidak diwajibkan. Tabel di bawah tetap berguna sebagai kontrol.'}</p>
+ <div class="card" style="overflow-x:auto"><table><thead><tr><th>Sifat beban</th><th class="r">Total ${cyL()}</th>${m.used.map(c=>`<th class="r">${c}</th>`).join('')}<th class="r">Di luar operasi</th><th class="r">Total ${pyL()}</th></tr></thead><tbody>
+ ${m.rows.map((r,i)=>`<tr><td>${r.s}</td><td class="r"><b>${fmt(r.tot+r.luar)}</b></td>${m.used.map(c=>`<td class="r">${fmt(r.c[c])}</td>`).join('')}<td class="r">${fmt(r.luar)}</td><td class="r">${fmt(mp.rows[i].tot+mp.rows[i].luar)}</td></tr>`).join('')}</tbody></table>
+ <p class="why">Angka ditarik dari kolom Sifat beban dan Fungsi di tab Akun. Bila satu akun (misalnya harga pokok penjualan) masih menggabungkan bahan, upah, dan penyusutan, pecah akun itu menjadi beberapa baris agar pengungkapan ini lengkap. Jumlah yang diungkap adalah beban yang diakui pada periode berjalan; ungkapkan secara kualitatif bila sebagian dikapitalisasi ke persediaan atau aset.</p></div>`};
+
+V.kas=()=>{const st=S.akun.length?statement():null;return`<h1>Dampak ke Laporan Arus Kas</h1><p class="lead">Amendemen PSAK 207 berlaku bersamaan: metode tidak langsung berangkat dari laba (rugi) operasi, dan pilihan klasifikasi bunga serta dividen dihapus untuk entitas tanpa aktivitas bisnis utama tertentu.</p>
+ <div class="card"><table><thead><tr><th>Arus kas</th><th>Kebijakan saat ini</th><th>Setelah amendemen PSAK 207</th><th>Reklas?</th><th class="r">Jumlah ${pyL()} (${esc(S.profil.satuan)})</th></tr></thead><tbody>
+ ${S.kas.map((k,i)=>{const t=kasTarget(k.n),re=t.length<12&&t!==k.kini;return`<tr><td>${k.n}</td><td><select onchange="S.kas[${i}].kini=this.value;render()">${['Operasi','Investasi','Pendanaan'].map(o=>`<option ${o===k.kini?'selected':''}>${o}</option>`).join('')}</select></td><td>${t}</td><td>${t.length>=12?'<span class="pill p-warn">Tinjau</span>':re?'<span class="pill p-bad">Ya</span>':'<span class="pill p-ok">Tidak</span>'}</td><td><input class="num" value="${fmt(+k.j,false)}" onchange="S.kas[${i}].j=parseNum(this.value)||0;render()"></td></tr>`}).join('')}
+ <tr class="sub"><td colspan="4">Total arus kas yang direklasifikasi</td><td class="r">${fmt(S.kas.reduce((t,k)=>{const x=kasTarget(k.n);return t+(x.length<12&&x!==k.kini?+k.j||0:0)},0),false)}</td></tr>
+ <tr><td>Titik awal metode tidak langsung</td><td>Laba sebelum pajak atau laba bersih</td><td>Laba (rugi) operasi</td><td><span class="pill p-bad">Ya</span></td><td class="r">${st?fmt(st.op.py,false):'-'}</td></tr></tbody></table>
+ <p class="why">Rasio berbasis arus kas operasi (misalnya DSCR versi bank) ikut berubah bila bunga dibayar pindah ke pendanaan. Simulasikan sebelum negosiasi covenant.</p></div>`};
+
+V.siap=()=>{const sc=gapScore(),P=S.profil,t0=new Date(P.mulai).getTime(),t1=new Date(P.target).getTime(),now=Date.now(),span=Math.max(t1-t0,864e5),pos=Math.min(1,Math.max(0,(now-t0)/span));
+ const areas=[...new Set(GAPQ.map(q=>q[1]))];const todo=GAPQ.filter(q=>S.gap[q[0]]!=='sudah'&&S.gap[q[0]]!=='na').sort((a,b)=>b[3]-a[3]);
+ return`<h1>Kesiapan & Roadmap</h1><p class="lead">Jawab ${GAPQ.length} butir untuk mendapat skor kesiapan dan daftar tindakan berurutan menurut dampak. Roadmap dihitung dari tanggal mulai sampai target terbit laporan pertama.</p>
+ <div class="grid g3"><div class="kpi"><div class="l">Skor kesiapan</div><div class="v" style="color:${sc<.4?'var(--bad)':sc<.75?'var(--warn)':'var(--ok)'}">${Math.round(sc*100)}%</div><div class="s">${sc<.4?'Belum siap. Mulai dari butir berdampak tinggi.':sc<.75?'Sedang berjalan. Kunci desain dan sistem.':'Siap. Fokus ke uji coba dan komunikasi.'}</div></div>
+ <div class="kpi"><div class="l">Sisa waktu ke target</div><div class="v">${Math.max(0,Math.ceil((t1-now)/864e5))} hari</div><div class="s">Target ${dfmt(P.target)}</div></div>
+ <div class="kpi"><div class="l">Butir terbuka</div><div class="v">${todo.length}</div><div class="s">${todo.filter(q=>q[3]===3).length} berdampak tinggi</div></div></div>
+ <div class="card" style="margin-top:16px;overflow-x:auto"><h2>Gap assessment</h2><table><thead><tr><th>Area</th><th>Butir</th><th>Dampak</th><th style="width:150px">Status</th><th>Tindakan bila belum</th></tr></thead><tbody>
+ ${GAPQ.map(q=>{const v=S.gap[q[0]]||'';return`<tr><td>${q[1]}</td><td>${q[2]}</td><td><span class="pill ${q[3]===3?'p-bad':q[3]===2?'p-warn':'p-mut'}">${['','Rendah','Sedang','Tinggi'][q[3]]}</span></td><td><select onchange="S.gap['${q[0]}']=this.value;render()"><option value="">Belum dijawab</option>${[['sudah','Sudah'],['sebagian','Sebagian'],['belum','Belum'],['na','Tidak relevan']].map(o=>`<option value="${o[0]}" ${v===o[0]?'selected':''}>${o[1]}</option>`).join('')}</select></td><td class="why">${v==='sudah'||v==='na'?'':q[4]}</td></tr>`}).join('')}</tbody></table></div>
+ <div class="card" style="overflow-x:auto"><h2>Roadmap</h2><div class="grid g4 noprint" style="margin-bottom:10px"><div><label>Tanggal mulai</label><input type="date" value="${P.mulai}" onchange="setP('mulai',this.value)"></div><div><label>Target terbit LK pertama</label><input type="date" value="${P.target}" onchange="setP('target',this.value)"></div></div>
+ <table><thead><tr><th>Fase</th><th>Aktivitas</th><th>Mulai</th><th>Selesai</th><th style="width:130px">Status</th><th style="min-width:280px">Jadwal (garis merah: hari ini)</th><th>Keluaran</th></tr></thead><tbody>
+ ${RMAP.map((r,i)=>{const a=t0+r[2]*span,b=t0+r[3]*span,stt=S.rm[i]||'',late=stt!=='selesai'&&now>b;return`<tr><td>${r[0]}</td><td>${r[1]}</td><td>${dfmt(a)}</td><td>${dfmt(b)}</td><td><select onchange="S.rm[${i}]=this.value;render()">${[['','Belum mulai'],['jalan','Berjalan'],['selesai','Selesai']].map(o=>`<option value="${o[0]}" ${stt===o[0]?'selected':''}>${o[1]}</option>`).join('')}</select>${late?' <span class="pill p-bad">Lewat</span>':''}</td><td><div class="gantt"><i class="${stt==='selesai'?'done':late?'late':''}" style="left:${r[2]*100}%;width:${(r[3]-r[2])*100}%"></i><b style="left:${pos*100}%"></b></div></td><td class="why">${r[4]}</td></tr>`}).join('')}</tbody></table>
+ ${P.emiten==='ya'?'<div class="note w">Emiten: laporan interim pertama tahun '+P.tahun+' sudah harus memakai judul dan subtotal PSAK 118 serta memuat pengungkapan MPM. Target realistis go-live adalah laporan interim triwulan I, bukan laporan tahunan.</div>':''}</div>`};
+
+function calkHtml(){const P=S.profil,st=statement(),b=bridge('py'),nm=natureMatrix('cy'),np=natureMatrix('py'),used=LAMA.filter(l=>S.akun.some(a=>a.lama===l));const fin=P.akt!=='umum';
+ const mp=S.mpm.filter(m=>mpmVerdict(m)[0]==='p-bad'||mpmVerdict(m)[1].startsWith('Kemungkinan'));
+ return`<h4>X. Penerapan PSAK 118: Penyajian dan Pengungkapan dalam Laporan Keuangan</h4>
+<p>Efektif 1 Januari ${P.tahun}, ${esc(P.nama||'Perusahaan')} menerapkan PSAK 118 yang menggantikan PSAK 201: Penyajian Laporan Keuangan. PSAK 118 tidak mengubah pengakuan dan pengukuran, sehingga laba (rugi) tahun berjalan dan ekuitas tidak terpengaruh. Perubahan terletak pada struktur laporan laba rugi, pengungkapan ukuran kinerja tetapan manajemen, prinsip agregasi dan disagregasi, serta klasifikasi tertentu dalam laporan arus kas. Sesuai ketentuan transisi, PSAK 118 diterapkan secara retrospektif dan informasi komparatif tahun ${P.tahun-1} disajikan kembali.</p>
+<h4>a. Kategori dan subtotal laba rugi</h4>
+<p>Penghasilan dan beban diklasifikasikan ke dalam kategori operasi, investasi, pendanaan, pajak penghasilan, dan operasi yang dihentikan. ${fin?'Perusahaan menilai bahwa aktivitas bisnis utamanya mencakup '+(P.akt==='biaya'?'pemberian pembiayaan kepada pelanggan':P.akt==='invest'?'investasi pada aset':'pemberian pembiayaan kepada pelanggan dan investasi pada aset')+', sehingga penghasilan dan beban tertentu yang pada entitas lain masuk kategori investasi atau pendanaan diklasifikasikan dalam kategori operasi.':'Perusahaan menilai bahwa aktivitas bisnis utamanya bukan pemberian pembiayaan kepada pelanggan maupun investasi pada aset.'} Beban dalam kategori operasi disajikan berdasarkan ${P.saji==='fungsi'?'fungsi':'sifat'} karena penyajian tersebut memberikan ikhtisar terstruktur yang paling berguna atas beban Perusahaan. Perusahaan menyajikan subtotal laba (rugi) operasi${noSubtotal2()?'':', laba (rugi) sebelum pendanaan dan pajak penghasilan,'} dan laba (rugi).</p>
+<h4>b. Rekonsiliasi pos laba rugi komparatif tahun ${P.tahun-1}</h4>
+<table><tr><th>Pos yang dilaporkan sebelumnya (PSAK 201)</th><th class="r">Dilaporkan</th>${KAT.map(k=>`<th class="r">${k}</th>`).join('')}</tr>${used.map(l=>`<tr><td>${l}</td><td class="r">${fmt(sum(a=>a.lama===l,'py'))}</td>${KAT.map(k=>`<td class="r">${fmt(sum(a=>a.lama===l&&a.kat===k,'py'))}</td>`).join('')}</tr>`).join('')}<tr class="tot"><td>Laba (rugi) tahun berjalan</td><td class="r">${fmt(st.net.py,false)}</td>${KAT.map(k=>`<td class="r">${fmt(st.T[k].py)}</td>`).join('')}</tr></table>
+<p>Laba usaha yang dilaporkan sebelumnya sebesar ${fmt(b.old,false)} menjadi laba (rugi) operasi sebesar ${fmt(b.baru,false)} (${esc(P.satuan)}). ${b.masuk.length||b.keluar.length?'Perbedaan berasal dari '+[...b.masuk.map(a=>esc(a.nama.toLowerCase())+' yang kini masuk kategori operasi'),...b.keluar.map(a=>esc(a.nama.toLowerCase())+' yang kini masuk kategori '+a.kat.toLowerCase())].join('; ')+'.':'Tidak ada reklasifikasi antar kategori yang memengaruhi subtotal tersebut.'}</p>
+${P.saji==='fungsi'?`<h4>c. Beban berdasarkan sifat</h4><table><tr><th>Sifat beban</th><th class="r">${P.tahun}</th>${nm.used.map(c=>`<th class="r">${c}</th>`).join('')}<th class="r">${P.tahun-1}</th></tr>${nm.rows.filter((r,i)=>r.tot||np.rows[i].tot).map(r=>`<tr><td>${r.s}</td><td class="r">${fmt(r.tot)}</td>${nm.used.map(c=>`<td class="r">${fmt(r.c[c])}</td>`).join('')}<td class="r">${fmt(np.rows[SIFAT5.indexOf(r.s)].tot)}</td></tr>`).join('')}</table><p>Jumlah di atas merupakan beban yang diakui dalam kategori operasi pada periode berjalan.</p>`:''}
+<h4>${P.saji==='fungsi'?'d':'c'}. Ukuran kinerja tetapan manajemen</h4>
+${mp.length?mp.map(m=>{const c=mpmCalc(m,'cy'),p=mpmCalc(m,'py');return`<p>Manajemen menggunakan ${esc(m.nama)} dalam ${esc(m.pakai||'komunikasi publik')} untuk menyampaikan pandangan manajemen atas kinerja keuangan Perusahaan secara keseluruhan. Ukuran ini tidak didefinisikan dalam SAK Indonesia dan belum tentu dapat dibandingkan dengan ukuran berlabel serupa yang disajikan entitas lain. Subtotal PSAK 118 yang paling dapat dibandingkan adalah ${BASIS[m.basis].toLowerCase()}.</p><table><tr><th>Pos rekonsiliasi</th><th class="r">${P.tahun}</th><th class="r">Efek pajak</th><th class="r">Efek KNP</th><th class="r">${P.tahun-1}</th></tr><tr><td>${BASIS[m.basis]}</td><td class="r">${fmt(c.base,false)}</td><td></td><td></td><td class="r">${fmt(p.base,false)}</td></tr>${c.it.map((i,x)=>`<tr><td>${esc(i.ket)}</td><td class="r">${fmt(i.j)}</td><td class="r">${fmt(i.pj)}</td><td class="r">${fmt(i.kn)}</td><td class="r">${fmt(p.it[x].j)}</td></tr>`).join('')}<tr class="tot"><td>${esc(m.nama)}</td><td class="r">${fmt(c.tot,false)}</td><td class="r">${fmt(c.tp)}</td><td class="r">${fmt(c.tk)}</td><td class="r">${fmt(p.tot,false)}</td></tr></table><p>Efek pajak dihitung dengan tarif pajak statutori ${P.tarif}% atas tiap pos rekonsiliasi yang berdampak pajak.</p>`}).join(''):'<p>Perusahaan tidak menggunakan ukuran kinerja tetapan manajemen sebagaimana didefinisikan PSAK 118.</p>'}
+<h4>${P.saji==='fungsi'?'e':'d'}. Laporan arus kas</h4>
+<p>Sejalan dengan amendemen PSAK 207, arus kas dari aktivitas operasi dengan metode tidak langsung kini berangkat dari laba (rugi) operasi. ${fin?'Bunga dan dividen diklasifikasikan konsisten dengan klasifikasi penghasilan dan beban terkait dalam laporan laba rugi.':'Bunga dan dividen yang diterima diklasifikasikan sebagai arus kas investasi, sedangkan bunga dan dividen yang dibayar diklasifikasikan sebagai arus kas pendanaan.'}${S.kas.some(k=>kasTarget(k.n).length<12&&kasTarget(k.n)!==k.kini&&+k.j)?' Reklasifikasi komparatif: '+S.kas.filter(k=>kasTarget(k.n).length<12&&kasTarget(k.n)!==k.kini&&+k.j).map(k=>k.n.toLowerCase()+' sebesar '+fmt(+k.j)+' dari aktivitas '+k.kini.toLowerCase()+' ke '+kasTarget(k.n).toLowerCase()).join('; ')+'.':''}</p>`}
+V.calk=()=>{if(!S.akun.length)return empty();return`<h1>Draf Catatan atas Laporan Keuangan</h1><p class="lead">Teks dan tabel di bawah disusun otomatis dari data Anda. Salin ke Word, lalu sesuaikan nomor catatan dan kebijakan spesifik perusahaan.</p><div class="btns noprint" style="margin-bottom:12px"><button class="b" onclick="copyCalk()">Salin Teks</button><button class="b line" onclick="dlDoc()">Unduh Word (.doc)</button><button class="b line" onclick="window.print()">Cetak / Simpan PDF</button></div><div class="doc" id="calk">${calkHtml()}</div>`};
+V.ekspor=()=>`<h1>Ekspor</h1><p class="lead">Bawa hasilnya ke auditor, komite audit, atau tim sistem.</p><div class="grid g3">
+ <div class="card"><h2>Excel kertas kerja</h2><p class="muted">Satu workbook berisi mapping, laba rugi format baru dengan rumus SUMIFS yang hidup, rekonsiliasi transisi, MPM, beban per sifat, arus kas, gap, dan roadmap.</p><button class="b" onclick="xlsxOut()">Unduh Excel</button></div>
+ <div class="card"><h2>File proyek</h2><p class="muted">Simpan pekerjaan sebagai file .json untuk dilanjutkan atau dikirim ke rekan. Data juga tersimpan otomatis di browser ini.</p><div class="btns"><button class="b" onclick="saveFile()">Simpan Proyek</button><button class="b line" onclick="document.getElementById('loadf').click()">Buka Proyek</button></div></div>
+ <div class="card"><h2>Mulai dari nol</h2><p class="muted">Hapus seluruh data di browser ini dan mulai proyek baru, misalnya untuk entitas anak berikutnya.</p><button class="b dng" onclick="if(confirm('Hapus seluruh data proyek ini?')){S=fresh();go('ringkas')}">Proyek Baru</button></div></div>`;
+
+/* ===================== AKSI ===================== */
+function setP(k,v){S.profil[k]=v;reclass(false);render()}
+let UID=0;const nid=()=>'a'+Date.now().toString(36)+(UID++);
+function mk(kode,nama,cy,py){const a={id:nid(),kode:String(kode||''),nama:String(nama||'').trim(),cy:+cy||0,py:+py||0,auto:true};Object.assign(a,classify(a,S.profil));return a}
+function setA(i,k,v){const a=S.akun[i];if(k==='cy'||k==='py'){a[k]=parseNum(v)||0;if(a.auto)Object.assign(a,classify(a,S.profil))}else if(k==='nama'||k==='kode'){a[k]=v;if(k==='nama'&&a.auto)Object.assign(a,classify(a,S.profil))}else{a[k]=v;a.auto=false;a.usul=classify(a,S.profil).kat}render()}
+function addRow(){S.akun.push(mk('','Akun baru',0,0));render()}
+function parseRows(txt){const out=[];txt.split(/\r?\n/).forEach(line=>{if(!line.trim())return;let c=line.indexOf('\t')>-1?line.split('\t'):line.indexOf(';')>-1?line.split(';'):line.split(/,(?=(?:[^"]*"[^"]*")*[^"]*$)/);c=c.map(x=>x.trim().replace(/^"|"$/g,''));
+ let kode='',nama='',cy=0,py=0;const isN=x=>x!==''&&!isNaN(parseNum(x))&&/\d/.test(x)&&!/[a-zA-Z]{2,}/.test(x);
+ if(c.length>=4){[kode,nama]=c;cy=c[2];py=c[3]}else if(c.length===3){if(isN(c[1])){nama=c[0];cy=c[1];py=c[2]}else{[kode,nama,cy]=c}}else if(c.length===2){nama=c[0];cy=c[1]}else return;
+ if(!nama||/^(nama|nama akun|akun|uraian|keterangan|account|description|pos)$/i.test(nama)||(!isN(String(cy))&&!isN(String(py))))return;out.push(mk(kode,nama,parseNum(cy)||0,parseNum(py)||0))});return out}
+function doPaste(replace){const r=parseRows($('#paste').value);if(!r.length){alert('Tidak ada baris yang terbaca. Pastikan ada kolom nama akun dan angka.');return}if(replace)S.akun=r;else S.akun.push(...r);render()}
+function csvFile(inp){const f=inp.files[0];if(!f)return;const rd=new FileReader();rd.onload=()=>{$('#paste').value=rd.result};rd.readAsText(f)}
+function flipBeban(){let n=0;S.akun.forEach(a=>{if(/\b(beban|biaya|kerugian|penyusutan|amortisasi|hpp|potongan|retur|gaji|upah)\b|harga pokok|penurunan nilai/i.test(a.nama)&&!/manfaat/i.test(a.nama)){['cy','py'].forEach(p=>{if(a[p]>0){a[p]=-a[p];n++}})}});reclass(false);render();alert(n+' angka beban dibalik menjadi negatif.')}
+function sample(k){const s=SAMPLES[k];S.profil.nama=s.nama;S.profil.akt=s.akt;S.akun=s.d.map(r=>mk(...r));S.mpm=[];const bd=-sum(a=>/bunga pinjaman|bunga kredit|bunga obligasi/i.test(a.nama),'py');S.kas[0].j=sum(a=>/bunga deposito|jasa giro/i.test(a.nama),'py');S.kas[1].j=sum(a=>/dividen/i.test(a.nama),'py');S.kas[2].j=bd;S.kas[3].j=0;addMpm('ebitda',true);go('ringkas')}
+function addMpm(t,quiet){const m={nama:'Ukuran kinerja',basis:'op',items:[],uji:{},pakai:''};
+ if(t==='ebitda'){m.nama='EBITDA disesuaikan';['Penyusutan','Amortisasi','Penurunan nilai'].forEach(s=>{if(S.akun.some(a=>a.sifat===s))m.items.push({src:'sifat',key:s,ket:'Ditambah: '+s.toLowerCase(),pajak:true})});m.items.push({src:'manual',ket:'Ditambah: biaya satu kali (isi sesuai kondisi)',cy:0,py:0,pajak:true});m.uji={publik:'ya',subtotal:'ya'};m.pakai='materi investor dan laporan tahunan'}
+ if(t==='norm'){m.nama='Laba bersih normalisasi';m.basis='net';m.items.push({src:'manual',ket:'Ditambah: pos tidak berulang',cy:0,py:0,pajak:true});m.uji={publik:'ya',subtotal:'ya'}}
+ S.mpm.push(m);if(!quiet)render()}
+function addAkunItem(mi,id){const a=S.akun.find(x=>x.id===id);if(!a)return;S.mpm[mi].items.push({src:'akun',key:id,ket:((+a.cy||0)<0?'Ditambah: ':'Dikurangi: ')+a.nama.toLowerCase(),pajak:true});render()}
+function uji(mi,k,v){S.mpm[mi].uji=S.mpm[mi].uji||{};S.mpm[mi].uji[k]=v;render()}
+function dl(name,blob){const u=URL.createObjectURL(blob),a=document.createElement('a');a.href=u;a.download=name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(u);a.remove()},500)}
+const slug=()=>(S.profil.nama||'proyek').replace(/[^a-zA-Z0-9]+/g,'-').replace(/^-|-$/g,'')||'proyek';
+function saveFile(){dl('psak118-'+slug()+'.json',new Blob([JSON.stringify(S,null,1)],{type:'application/json'}))}
+function loadFile(inp){const f=inp.files[0];if(!f)return;const rd=new FileReader();rd.onload=()=>{try{const o=JSON.parse(rd.result);if(!o||o.v!==2||!Array.isArray(o.akun))throw 0;S=Object.assign(fresh(),o);go('ringkas')}catch(e){alert('File proyek tidak dikenali.')}};rd.readAsText(f);inp.value=''}
+function copyCalk(){const el=$('#calk'),r=document.createRange();r.selectNodeContents(el);const s=getSelection();s.removeAllRanges();s.addRange(r);document.execCommand('copy');s.removeAllRanges();alert('Draf CALK disalin. Tempel ke Word.')}
+function dlDoc(){const h='<html xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word"><head><meta charset="utf-8"><style>body{font-family:"Times New Roman";font-size:11pt}table{border-collapse:collapse;width:100%}td,th{border:1px solid #999;padding:3px 6px;font-size:10pt}th{background:#eee;text-align:left}.r{text-align:right}</style></head><body>'+calkHtml()+'</body></html>';dl('draf-calk-psak118-'+slug()+'.doc',new Blob(['﻿',h],{type:'application/msword'}))}
+function xlsxOut(){const X=XLSX,wb=X.utils.book_new(),P=S.profil,st=statement();const sh=(name,aoa,w)=>{const ws=X.utils.aoa_to_sheet(aoa);ws['!cols']=(w||[]).map(x=>({wch:x}));X.utils.book_append_sheet(wb,ws,name);return ws};
+ sh('Profil',[['PSAK 118 Studio · FA Consult'],['Entitas',P.nama],['Tahun pertama penerapan',P.tahun],['Satuan',P.satuan],['Aktivitas bisnis utama',AKT[P.akt]],['Penyajian beban operasi',P.saji],['Tarif pajak MPM (%)',P.tarif],['KNP (%)',P.knp],['Skor kesiapan',Math.round(gapScore()*100)+'%'],['Diekspor',new Date().toLocaleString('id-ID')]],[30,60]);
+ const n=S.akun.length,last=n+1;
+ sh('Mapping',[['Kode','Nama akun','Kategori PSAK 118','Sifat beban','Fungsi','Pos format lama',P.tahun,P.tahun-1,'Baris laba rugi','Alasan','Rujukan','Catatan']].concat(S.akun.map(a=>[a.kode,a.nama,a.kat,a.sifat,a.fungsi,a.lama,+a.cy||0,+a.py||0,lineOf(a),a.alasan,a.ref,a.flag||''])),[8,38,16,22,20,24,14,14,34,70,26,60]);
+ const lr=[['Laporan Laba Rugi Format PSAK 118',P.nama],['Uraian',P.tahun,P.tahun-1]];const fRows=[],sRows=[];
+ st.rows.forEach(r=>{if(r.t==='det')return;if(r.t==='head'){lr.push([r.label.toUpperCase()]);return}lr.push([r.label,r.cy,r.py]);if(r.t==='line')fRows.push([lr.length,r.label]);else sRows.push([lr.length,r.key||'bruto'])});
+ const wl=sh('LabaRugi_PSAK118',lr,[58,16,16]);
+ const katOf={};S.akun.forEach(a=>{katOf[lineOf(a)+'|'+a.kat]=1});
+ fRows.forEach(([row,label])=>{['B','C'].forEach((col,ci)=>{const src=ci?'H':'G';const c=wl[col+row];if(c){c.f=`SUMIFS(Mapping!$${src}$2:$${src}$${last},Mapping!$I$2:$I$${last},A${row})`}})});
+ sRows.forEach(([row,key])=>{['B','C'].forEach((col,ci)=>{const g=ci?'H':'G',R=`Mapping!$${g}$2:$${g}$${last}`,K=`Mapping!$C$2:$C$${last}`,I=`Mapping!$I$2:$I$${last}`,k=x=>`SUMIFS(${R},${K},"${x}")`;const f={bruto:`SUMIFS(${R},${I},"Pendapatan")+SUMIFS(${R},${I},"Beban pokok pendapatan")`,op:k('Operasi'),b4:k('Operasi')+'+'+k('Investasi'),pbt:k('Operasi')+'+'+k('Investasi')+'+'+k('Pendanaan'),cont:k('Operasi')+'+'+k('Investasi')+'+'+k('Pendanaan')+'+'+k('Pajak'),net:`SUM(${R})`}[key];if(wl[col+row]&&f)wl[col+row].f=f})});
+ const used=LAMA.filter(l=>S.akun.some(a=>a.lama===l));const rk=[['Rekonsiliasi Transisi Komparatif '+(P.tahun-1)],['Pos PSAK 201','Dilaporkan'].concat(KAT)];used.forEach(l=>rk.push([l,sum(a=>a.lama===l,'py')].concat(KAT.map(k=>sum(a=>a.lama===l&&a.kat===k,'py')))));rk.push(['Laba (rugi) tahun berjalan',st.net.py].concat(KAT.map(k=>st.T[k].py)));
+ const wr=sh('Rekon_Transisi',rk,[30,16,16,16,16,16,16]);used.forEach((l,i)=>{const row=i+3;wr['B'+row].f=`SUMIFS(Mapping!$H$2:$H$${last},Mapping!$F$2:$F$${last},$A${row})`;KAT.forEach((k,j)=>{const col='CDEFG'[j];wr[col+row].f=`SUMIFS(Mapping!$H$2:$H$${last},Mapping!$F$2:$F$${last},$A${row},Mapping!$C$2:$C$${last},${col}$2)`})});
+ const mm=[['Ukuran Kinerja Tetapan Manajemen (MPM)']];S.mpm.forEach(m=>{const c=mpmCalc(m,'cy'),p=mpmCalc(m,'py');mm.push([],[m.nama,'Hasil uji: '+mpmVerdict(m)[1]],['Pos rekonsiliasi',P.tahun,'Efek pajak','Efek KNP',P.tahun-1],[BASIS[m.basis],c.base,'','',p.base]);c.it.forEach((i,x)=>mm.push([i.ket,i.j,i.pj,i.kn,p.it[x].j]));mm.push([m.nama,c.tot,c.tp,c.tk,p.tot])});sh('MPM',mm,[50,16,16,16,16]);
+ const nm=natureMatrix('cy'),np=natureMatrix('py');sh('Beban_Sifat',[['Beban Berdasarkan Sifat'],['Sifat','Total '+P.tahun].concat(nm.used,['Di luar operasi','Total '+(P.tahun-1)])].concat(nm.rows.map((r,i)=>[r.s,r.tot+r.luar].concat(nm.used.map(c=>r.c[c]),[r.luar,np.rows[i].tot+np.rows[i].luar]))),[28,16,24,22,26,26,16,16]);
+ sh('Arus_Kas',[['Dampak Arus Kas (Amendemen PSAK 207)'],['Arus kas','Kebijakan saat ini','Setelah amendemen','Reklas?','Jumlah '+(P.tahun-1)]].concat(S.kas.map(k=>{const t=kasTarget(k.n);return[k.n,k.kini,t,t.length>=12?'Tinjau':t!==k.kini?'Ya':'Tidak',+k.j||0]}),[['Titik awal metode tidak langsung','Laba sebelum pajak','Laba (rugi) operasi','Ya',st.op.py]]),[32,22,48,10,16]);
+ sh('Gap',[['Area','Butir','Dampak','Status','Tindakan']].concat(GAPQ.map(q=>[q[1],q[2],['','Rendah','Sedang','Tinggi'][q[3]],({sudah:'Sudah',sebagian:'Sebagian',belum:'Belum',na:'Tidak relevan'})[S.gap[q[0]]]||'Belum dijawab',q[4]])),[16,80,10,16,70]);
+ const t0=new Date(P.mulai).getTime(),span=Math.max(new Date(P.target).getTime()-t0,864e5);sh('Roadmap',[['Fase','Aktivitas','Mulai','Selesai','Status','Keluaran']].concat(RMAP.map((r,i)=>[r[0],r[1],new Date(t0+r[2]*span).toISOString().slice(0,10),new Date(t0+r[3]*span).toISOString().slice(0,10),({jalan:'Berjalan',selesai:'Selesai'})[S.rm[i]]||'Belum mulai',r[4]])),[20,70,12,12,14,40]);
+ X.writeFile(wb,'kertas-kerja-psak118-'+slug()+'.xlsx')}
+
+/* ===================== MULAI ===================== */
+S=load()||fresh();render();
+</script>
+</body>
+</html>
