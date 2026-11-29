@@ -260,16 +260,15 @@ h2{{font:500 clamp(34px,4.8vw,56px)/1.03 Newsreader,Georgia,serif;letter-spacing
 details{{background:#fff;border:1px solid var(--line);border-radius:16px;padding:0 20px}}
 summary{{cursor:pointer;padding:16px 0;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:12px}}summary::-webkit-details-marker{{display:none}}
 summary:after{{content:"+";color:var(--ac);font-size:20px;line-height:1}}details[open] summary:after{{content:"−"}}details p{{margin:0 0 16px;color:#444;font-size:15px}}
-.cta{{background:linear-gradient(135deg,var(--dk),var(--dk2));color:#fff;border-radius:32px;display:grid;grid-template-columns:1fr 300px;align-items:end;overflow:hidden;position:relative}}
-.cta .tx{{padding:56px 0 56px 56px}}.cta .k{{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--ac2)}}
+.cta{{background:linear-gradient(135deg,var(--dk),var(--dk2));color:#fff;border-radius:32px;display:block;overflow:hidden;position:relative}}
+.cta .tx{{padding:56px;position:relative}}.cta .k{{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--ac2)}}
 .cta h2{{margin:10px 0 22px}}.cb2{{display:flex;flex-wrap:wrap;gap:10px}}
 .soc{{display:flex;flex-wrap:wrap;gap:14px;margin-top:18px;font-size:14px}}.soc a{{color:rgba(255,255,255,.75)}}
-.cta img{{width:100%;height:auto;align-self:end}}
 .cta:before{{content:"";position:absolute;right:40px;top:-80px;width:360px;height:360px;border-radius:50%;background:radial-gradient(var(--ac2),transparent 65%);opacity:.25}}
 footer{{padding:28px 0 46px;font-size:13px;color:var(--mut)}}footer .w{{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}}
 .rv{{opacity:0;transform:translateY(24px);transition:opacity .8s,transform .8s}}.rv.in{{opacity:1;transform:none}}
 @media (max-width:960px){{.pill{{display:none}}.hg{{grid-template-columns:1fr}}.chain{{grid-template-columns:1fr}}.arw{{width:auto;height:46px}}.arw:before{{left:50%;right:auto;top:0;bottom:0;width:2px;height:auto;background:repeating-linear-gradient(180deg,var(--ac) 0 6px,transparent 6px 12px)}}.arw i{{transform:rotate(90deg)}}
-.cases{{grid-template-columns:1fr 1fr}}.works{{grid-template-columns:1fr 1fr}}.nums{{grid-template-columns:1fr 1fr}}.tl{{grid-template-columns:1fr 1fr;row-gap:26px}}.tl:before{{display:none}}.photo{{max-width:420px;width:100%;margin:0 auto}}.st.a{{left:12px;bottom:14px}}.st.b{{right:12px;top:auto;bottom:14px}}.st{{padding:10px 14px}}.st b{{font-size:24px}}.cta{{grid-template-columns:1fr}}.cta .tx{{padding:40px 26px 10px}}.cta img{{max-width:260px;margin:0 auto}}}}
+.cases{{grid-template-columns:1fr 1fr}}.works{{grid-template-columns:1fr 1fr}}.nums{{grid-template-columns:1fr 1fr}}.tl{{grid-template-columns:1fr 1fr;row-gap:26px}}.tl:before{{display:none}}.photo{{max-width:420px;width:100%;margin:0 auto}}.st.a{{left:12px;bottom:14px}}.st.b{{right:12px;top:auto;bottom:14px}}.st{{padding:10px 14px}}.st b{{font-size:24px}}.cta .tx{{padding:40px 26px}}}}
 @media (max-width:600px){{.w{{padding-inline:18px}}.brand small{{display:none}}.nav .btn{{padding:10px 14px;font-size:14px}}.cases,.works,.certs,.fq{{grid-template-columns:1fr}}.cert:nth-child(odd){{border-right:0}}.lead{{font-size:18px}}section{{padding:60px 0}}.ask form{{flex-direction:column}}.tl{{grid-template-columns:1fr}}}}
 @media (prefers-reduced-motion:reduce){{*{{animation:none!important;transition:none!important}}h1 span,.rv{{opacity:1;transform:none}}.fund i{{width:52px}}.chk b{{transform:none}}}}
 </style>
@@ -337,7 +336,6 @@ footer{{padding:28px 0 46px;font-size:13px;color:var(--mut)}}footer .w{{display:
 <div class="tx"><span class="k">Audit · Kredit bank · Investor · IPO</span><h2>Siap diaudit,<br>lalu dana cair?</h2>
 <div class="cb2"><a class="btn wa" href="{chat}" target="_blank" rel="noopener" data-pf="cta">Chat Ananta, CPA</a><a class="btn gh" href="{mail}" data-pf="mail">Kirim Email</a></div>
 <div class="soc"><a href="https://www.linkedin.com/in/anantawsasongko/" target="_blank" rel="noopener me">LinkedIn</a><a href="https://scholar.google.com/citations?user=duZVuXUAAAAJ" target="_blank" rel="noopener me">Google Scholar</a><a href="https://www.researchgate.net/profile/Ananta-Wahyu-Sasongko" target="_blank" rel="noopener me">ResearchGate</a><a href="{cv}" target="_blank" rel="noopener" data-pf="cv">Minta CV</a></div></div>
-<img src="{img}ananta-w-sasongko-kursi.webp" alt="Ananta W. Sasongko" width="420" height="440" loading="lazy">
 </div></div></section>
 </main>
 <footer><div class="w"><span>{full}</span><span>{other} · <a href="{homeurl}">{home}</a> · © FA Indonesia, since 2016</span></div></footer>
@@ -357,11 +355,11 @@ document.addEventListener('click',e=>{{const a=e.target.closest('[data-pf]');if(
 
 def images(dst, key):
     os.makedirs(dst, exist_ok=True)
-    for src, name, size in [("out/faindonesia/img/ananta-w-sasongko-fcfo-green.jpg", "ananta-w-sasongko-profil.webp", (640, 800)), ("shared/ananta/ananta-kursi-hitam.png", "ananta-w-sasongko-kursi.webp", (420, 440))]:
+    for src, name, size in [("out/faindonesia/img/ananta-w-sasongko-fcfo-green.jpg", "ananta-w-sasongko-profil.webp", (640, 800))]:
         im = Image.open(os.path.join(ROOT, src)); im = im.convert("RGBA" if im.mode == "RGBA" else "RGB"); im.thumbnail(size)
         im.save(os.path.join(dst, name), "WEBP", quality=84)
-    old = os.path.join(dst, "buku-audit.webp")
-    if os.path.exists(old): os.remove(old)
+    for old in ("buku-audit.webp", "ananta-w-sasongko-kursi.webp"):
+        if os.path.exists(os.path.join(dst, old)): os.remove(os.path.join(dst, old))
     if key == "fa": shutil.copy(os.path.join(ROOT, "out/faindonesia/img/brand/wm-dark.png"), os.path.join(dst, "wm-dark.png"))
 
 HERO = [  # (file, anchor pattern) tombol Chat Ananta paling atas di beranda tiap situs -> halaman profil
