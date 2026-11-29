@@ -50,12 +50,29 @@ def box(title, body, links):
             f'<p style="margin:0">{a}</p></aside>')
 
 
-X_LINKS = [("PSAK 118 Studio (aplikasi)", "https://faindonesia.co.id/psak-118-studio/"),
+X_LINKS = [("PSAK 118 Studio", "https://faindonesia.co.id/psak-118-studio/"),
            ("Konsultan PSAK 118", "https://faindonesia.co.id/jasa-implementasi-psak-118/"),
-           ("Konverter laba rugi PSAK 118 gratis", "https://faindonesia.co.id/cek-psak-118/")]
-X_BOX = box("Siap implementasi PSAK 118?",
-            "Klasifikasi akun ke kategori operasi, investasi, dan pendanaan, laba rugi format baru, rekonsiliasi transisi 2026, MPM, dan draf CALK.",
-            X_LINKS)
+           ("Konverter gratis", "https://faindonesia.co.id/cek-psak-118/")]
+THEME = {"us": dict(bg="#0E2A24", ac="#7EE0C3", btn="#0E7C66"), "ca": dict(bg="#0B1F33", ac="#8FB2FF", btn="#1F5BFF")}
+
+
+def xbox(site):
+    t = THEME[site]
+    a = "".join(
+        f'<a href="{u}" style="display:inline-block;padding:11px 18px;border-radius:999px;font-weight:600;font-size:.95rem;'
+        f'text-decoration:none;{"background:" + t["btn"] + ";color:#fff;border:1px solid " + t["btn"] if i == 0 else "color:#fff;border:1px solid rgba(255,255,255,.45)"}">{l}</a>'
+        for i, (l, u) in enumerate(X_LINKS))
+    return ('<!--psak118x--><aside class="psak118x" style="background:' + t["bg"] + ';color:#fff;border-radius:14px;'
+            'padding:28px 30px;margin:36px auto;width:min(1080px,calc(100% - 32px));box-sizing:border-box;line-height:1.6">'
+            f'<p style="margin:0 0 8px;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:{t["ac"]}">PSAK 118 · Berlaku 1 Januari 2027</p>'
+            '<p style="margin:0 0 8px;font-family:Georgia,\'Times New Roman\',serif;font-size:1.45rem;line-height:1.25;color:#fff">Siap implementasi PSAK 118?</p>'
+            '<p style="margin:0 0 18px;color:rgba(255,255,255,.82)">Klasifikasi akun ke kategori operasi, investasi, dan pendanaan, laba rugi format baru, '
+            'rekonsiliasi transisi 2026, MPM, dan draf CALK.</p>'
+            f'<div style="display:flex;flex-wrap:wrap;gap:10px">{a}</div></aside><!--/psak118x-->')
+
+
+def strip_box(s):
+    return re.sub(r"<!--psak118x--><aside class=\"psak118x\".*?</aside>(<!--/psak118x-->)?", "", s, flags=re.S)
 
 
 def insert_before(s, keys, html):
@@ -132,9 +149,9 @@ def facek(s):
 # ---------- US ----------
 US = "out/updatesak"
 US_PAGES = [
-    ("psak/118", ["<h2>Perlu Menerapkan Standar Ini"]),
+    ("psak/118", ['<section aria-label="Bantuan Tim" class="fa-cta2">', "<h2>Perlu Menerapkan Standar Ini"]),
     ("update-sak-2027", ['<h2><i aria-hidden="true"></i>Konsultasi, Audit, dan Penyusunan']),
-    ("penerapan-psak", ["<h2>Perlu Menerapkan Standar Ini"]),
+    ("penerapan-psak", ['<section aria-label="Bantuan Tim" class="fa-cta2">', "<h2>Perlu Menerapkan Standar Ini"]),
     ("artikel/contoh-laba-rugi-psak-118", ["<h2>Artikel Lainnya</h2>"]),
     ("artikel/psak-118-untuk-pemilik-usaha", ["<h2>Artikel Lainnya</h2>"]),
 ]
@@ -174,7 +191,7 @@ def run():
         def fn(s, keys=keys, p=p):
             if p == "psak/118":
                 s = set_title(s, US118_T)
-            return insert_before(s, keys + ["</article>", "</main>"], X_BOX)
+            return insert_before(strip_box(s), keys + ["</article>", "</main>"], xbox("us"))
         edit(os.path.join(ROOT, US, p, "index.html"), fn, "updatesak.com", f"https://updatesak.com/{p}/")
     print("## CA")
     for p, keys in CA_PAGES:
@@ -183,7 +200,7 @@ def run():
                 s = set_title(s, CAK_T)
                 s = s.replace('data-tool="Konsultan PSAK: Standar Mana yang Berlaku untuk Usaha Anda"', f'data-tool="{CAK_T}"')
                 s = set_h1(s, CAK_T)
-            return insert_before(s, keys + ["</article>", "</main>"], X_BOX)
+            return insert_before(strip_box(s), keys + ["</article>", "</main>"], xbox("ca"))
         edit(os.path.join(ROOT, CA, p, "index.html"), fn, "cariakuntan.com", f"https://cariakuntan.com/{p}/")
     sitemap_bump(os.path.join(ROOT, "out/faindonesia/sitemap.xml"), CHANGED["faindonesia.co.id"] | {"https://faindonesia.co.id/psak-118-studio/"})
     sitemap_bump(os.path.join(ROOT, US, "sitemap.xml"), CHANGED["updatesak.com"])
