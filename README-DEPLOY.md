@@ -861,3 +861,12 @@ shared/dhn/dhn.py (dipanggil prep.py sebelum zip): kartu KAP DHN (logo, izin KMK
 - Tab Toko di menu 13 halaman apps dan kalkulator FA (nav class="main", tanpa data-i18n) ikut dibuang. Masih ada 5 link "Toko FA" di dalam isi (/kalkulator-keuangan/, /kalkulator-pajak/, /aplikasi-audit-kap/, /aplikasi-akuntansi-gratis/, versi EN); belum dibuang karena Bos hanya minta tab disembunyikan.
 - Sekalian (Bos: tabel US "gak rapi"): tabel rx28 di halaman dalam US melebar selebar layar karena disisipkan di luar kolom isi. `caus_reach_20261128.py`: kelas `rx28c` (maks 748 px, rata tengah, sama dengan kolom H1) + versi CSS jadi 20261129.
 - Cek: rerun --dry dua script 0 perubahan; 419 halaman sampel konsisten (FA tanpa tab, CA/US tepat satu tab); Playwright 8 halaman x 1280/375: menu satu baris, tanpa scroll horizontal, tabel US sejajar kolom isi; layout_check LAYOUT OK.
+
+## 29 Nov 2026 sore: CA dan US Punya Latar Header Sendiri (Foto Hero FA Dicabut)
+- Bos 29 Nov: "Karena dagangnya sama sama FA. Siapa suruh gambar background-nya aja sama hero-nya." Sejak `caus_hero_fa_20261117.py`, header halaman dalam CA dan US (.rxh) memakai /img/fa-landscape.jpg (foto hero beranda FA, hitam putih) dan bilah menu hitam yang sama dengan FA.
+- `caus_hero_sendiri_20261129.py` (out/cariakuntan + out/updatesak, idempoten, --dry; JALANKAN SESUDAH caus_hero_fa_20261117.py karena script lama menulis ulang rujukan foto dan menyalin filenya): rujukan foto dibuang dari css/rx17.css, blok `/*hs29*/` per situs, file img/fa-landscape.jpg dihapus dari dua situs.
+  - CA: biru tua #0B1F33, pola titik, pendar biru #1F5BFF (bilah menu, header halaman dalam, bilah bawah).
+  - US: hijau tua #0E2A24, garis buku besar, pendar toska #12A39A.
+- Tidak ada HTML yang berubah (hanya CSS dan satu gambar per situs), jadi title, isi, dan link tetap.
+- Cek: rerun --dry 0 perubahan; Playwright 4 halaman x 1280/375 tanpa scroll horizontal, teks putih terbaca; layout_check.
+- Catatan diagnosis lead CA/US (GSC, jatuh 9 dan 10 Nov): claude/status-29nov-diagnosis-anjlok.md.

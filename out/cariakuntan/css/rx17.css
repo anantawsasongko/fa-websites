@@ -18,7 +18,7 @@ header.top .btn:hover{background:transparent!important;color:#fff!important}
 body.rx17{overflow-x:clip}
 body.rx17 main.wrap.art,body.rx17 article.art{padding-top:0!important}
 .rxh{position:relative;isolation:isolate;box-sizing:border-box;color:#fff;margin:0 calc(50% - 50vw) 34px;padding:58px calc(50vw - 50%) 44px;background:#141414}
-.rxh:before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(180deg,rgba(20,20,20,.42) 0%,rgba(20,20,20,.78) 55%,#141414 100%),url(/img/fa-landscape.jpg) center 30%/cover no-repeat;filter:grayscale(1)}
+.rxh:before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(180deg,rgba(20,20,20,.42) 0%,rgba(20,20,20,.78) 55%,#141414 100%)}
 .rxh>*{max-width:760px}
 .rxh .crumb,.rxh .crumb a{color:rgba(255,255,255,.58)!important;font-size:12.5px}
 .rxh .crumb a:hover{color:#fff!important}
@@ -55,3 +55,4 @@ main .tldr{background:#F7F7F5!important;border-left-color:#141414!important}
 main .btn-wa,.prose .btn-wa{background:#141414;color:#fff;border-radius:2px}
 @media(max-width:640px){.rxh{padding-top:40px;padding-bottom:34px}.rxs{grid-template-columns:1fr}.rxs a,.rxs a+a{padding:14px 0;border-left:0}.rxs a+a{border-top:1px solid rgba(255,255,255,.12)}
 .rxh .sub,.rxh .lede,.rxh>p{font-size:16px!important}}
+/*hs29*/header.top,.bar{background:#0B1F33!important}.rxh{background:#0B1F33}.rxh:before{background:radial-gradient(900px 420px at 88% -20%,rgba(31,91,255,.55),transparent 62%),radial-gradient(rgba(255,255,255,.15) 1px,transparent 1.5px) 0 0/22px 22px,linear-gradient(180deg,#0B1F33,#081726);filter:none}/*/hs29*/
