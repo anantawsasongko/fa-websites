@@ -366,8 +366,10 @@ HERO = [  # (file, anchor pattern) tombol Chat Ananta paling atas di beranda tia
  ("out/faindonesia/index.html", r'<a class="btn red" data-i18n="k10" href="[^"]*"[^>]*>'),
  ("FA-Indonesia_Website_SIAP-UPLOAD-v58/index.html", r'<a class="btn red" data-i18n="k10" href="[^"]*"[^>]*>'),
  ("out/cariakuntan/index.html", r'<a class="rx-link" href="(?:https://wa\.me/[^"]*|/ananta-w-sasongko/)"[^>]*>(?=Chat Ananta, CPA</a>)'),
- ("out/updatesak/index.html", r'<a class="btn btn-sm" href="(?:https://wa\.me/[^"]*|/ananta-w-sasongko/)"[^>]*>(?=Chat Ananta, CPA</a>)'),
 ]
+US_WA = "https://wa.me/6282245260121?text=Halo%20Pak%20Ananta%2C%20saya%20baca%20PSAK%20dan%20SAK%20terbaru%20di%20updatesak.com.%20Mau%20tanya%3A%20"
+US_LINK = ('<a class="us-pf30" href="/ananta-w-sasongko/" data-pf="hero-profil">Chat Ananta, CPA</a>'
+           '<style id="us-pf30">.us-pf30{display:inline-block;margin-top:18px;font-weight:600;font-size:.95rem;color:#fff;text-decoration:underline;text-underline-offset:5px}.us-pf30:hover{opacity:.85}</style>')
 NEW = {"k10": '<a class="btn red" data-i18n="k10" href="/ananta-w-sasongko/" data-pf="hero-profil">',
        "rx-link": '<a class="rx-link" href="/ananta-w-sasongko/" data-pf="hero-profil">',
        "btn-sm": '<a class="btn btn-sm" href="/ananta-w-sasongko/" data-pf="hero-profil">'}
@@ -382,6 +384,16 @@ def hero_links():
         s2, n = re.subn(pat, NEW[key], s, count=1)
         if s2 != s: open(fp, "w").write(s2)
         print("hero", f, n)
+    # US: tombol header kembali ke WA, link profil masuk ke hero (Bos 30 Nov: "Kasih lah di US ada hero nya")
+    fp = os.path.join(ROOT, "out/updatesak/index.html")
+    if os.path.exists(fp):
+        s = open(fp).read(); o = s
+        s = s.replace('<a class="btn btn-sm" href="/ananta-w-sasongko/" data-pf="hero-profil">Chat Ananta, CPA</a>',
+                      '<a class="btn btn-sm" href="%s" rel="noopener" target="_blank">Chat Ananta, CPA</a>' % US_WA)
+        if 'class="us-pf30"' not in s:
+            s = s.replace('Cek PSAK 118</div>\n<!--/us-hero12-->', 'Cek PSAK 118</div>\n' + US_LINK + '\n<!--/us-hero12-->', 1)
+        if s != o: open(fp, "w").write(s)
+        print("hero US", 'class="us-pf30"' in s, US_WA in s)
 
 def main():
     if "--draft" in sys.argv:
