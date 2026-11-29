@@ -2,7 +2,7 @@
 """Halaman profil Dr. (C) Ananta W. Sasongko, CPA (30 Nov 2026, revisi 2).
 Satu desain, tiga versi (FA, CA, US) dengan sudut dan warna masing-masing.
 Tanpa tab menu; ditemukan lewat Google (title, JSON-LD Person, sitemap).
-Pesan inti: pendampingan audit sampai WTP, nilai tambahnya pencairan pendanaan.
+Pesan inti: pendampingan audit sampai WTP/WTM, nilai tambahnya pencairan pendanaan.
 Pakai: python3 profil_ananta_20261130.py [--draft DIR]  (idempoten)
 """
 import os, sys, json, shutil, urllib.parse
@@ -19,23 +19,23 @@ SITES = {
  "fa": dict(domain="faindonesia.co.id", out="out/faindonesia", src="FA-Indonesia_Website_SIAP-UPLOAD-v58", home="FA Indonesia",
    accent="#A97C0E", accent2="#E9B949", dark="#101010", dark2="#1d1a14", bg="#F3F1EC",
    title="Dr. (C) Ananta W. Sasongko, CPA | Big 4, Audit, Pendanaan",
-   desc="Dr. (C) Ananta W. Sasongko, CPA: berlatar audit Big 4, mendampingi ratusan klien sampai audit WTP, dan pencairan pendanaan bank serta investor Rp1,1 triliun.",
+   desc="Dr. (C) Ananta W. Sasongko, CPA: berlatar audit Big 4, mendampingi ratusan klien sampai audit WTP/WTM dan pencairan pendanaan Rp1,1 triliun.",
    eyebrow="Group CFO dan Direktur di Perusahaan Pre IPO · Managing Partner FA Indonesia",
-   intro="Berlatar audit <b>Big 4</b>, <b>CPA</b>, dan <b>kandidat doktor</b> akuntansi. Mendampingi perusahaan sampai audit WTP, lalu mengubahnya jadi <b>pencairan pendanaan</b>.",
+   intro="Berlatar audit <b>Big 4</b>, <b>CPA</b>, dan <b>kandidat doktor</b> akuntansi. Mendampingi perusahaan sampai audit WTP/WTM, lalu mengubahnya jadi <b>pencairan pendanaan</b>.",
    src_tag="profil FA Indonesia"),
  "ca": dict(domain="cariakuntan.com", out="out/cariakuntan", src=None, home="CariAkuntan",
    accent="#1F5BFF", accent2="#7FA2FF", dark="#0B1F33", dark2="#10294a", bg="#F1F3F7",
    title="Dr. (C) Ananta W. Sasongko, CPA | Konsultan CariAkuntan",
-   desc="Konsultan di balik CariAkuntan: Dr. (C) Ananta W. Sasongko, CPA, berlatar audit Big 4, mendampingi audit sampai WTP dan pencairan kredit bank serta investor.",
+   desc="Konsultan di balik CariAkuntan: Dr. (C) Ananta W. Sasongko, CPA, berlatar audit Big 4, mendampingi audit sampai WTP/WTM dan pencairan kredit bank.",
    eyebrow="Konsultan CariAkuntan · CPA · Kandidat Doktor Akuntansi",
-   intro="Konsultan di balik CariAkuntan. Berlatar audit <b>Big 4</b>, <b>CPA</b>, dan <b>kandidat doktor</b>. Pilih kantor yang tepat, audit sampai WTP, lalu <b>pencairan pendanaan</b>.",
+   intro="Konsultan di balik CariAkuntan. Berlatar audit <b>Big 4</b>, <b>CPA</b>, dan <b>kandidat doktor</b>. Pilih kantor yang tepat, audit sampai WTP/WTM, lalu <b>pencairan pendanaan</b>.",
    src_tag="profil CariAkuntan"),
  "us": dict(domain="updatesak.com", out="out/updatesak", src=None, home="UpdateSAK",
    accent="#0E8A82", accent2="#4FD1C5", dark="#0E2A24", dark2="#123830", bg="#F1F4F2",
    title="Dr. (C) Ananta W. Sasongko, CPA | Peninjau Materi UpdateSAK",
-   desc="Peninjau materi UpdateSAK: Dr. (C) Ananta W. Sasongko, CPA, berlatar audit Big 4, kandidat doktor akuntansi, praktisi audit WTP dan pendanaan perusahaan.",
+   desc="Peninjau materi UpdateSAK: Dr. (C) Ananta W. Sasongko, CPA, berlatar audit Big 4, kandidat doktor akuntansi, praktisi audit WTP/WTM dan pendanaan perusahaan.",
    eyebrow="Peninjau Materi UpdateSAK · CPA · Kandidat Doktor Akuntansi",
-   intro="Peninjau materi UpdateSAK. Berlatar audit <b>Big 4</b>, <b>CPA</b>, dan <b>kandidat doktor</b>. Standar yang diterapkan benar membuat audit WTP, dan audit WTP membuat <b>pendanaan cair</b>.",
+   intro="Peninjau materi UpdateSAK. Berlatar audit <b>Big 4</b>, <b>CPA</b>, dan <b>kandidat doktor</b>. Standar yang diterapkan benar membuat audit WTP/WTM, dan audit WTP/WTM membuat <b>pendanaan cair</b>.",
    src_tag="profil UpdateSAK"),
 }
 
@@ -43,10 +43,10 @@ CASES = [
  ("Holding Rumah Sakit", "Akuisisi 3 RS, ekspansi dibiayai bank dan investor", [("3 RS", "diakuisisi"), ("D ke B", "kelas RS")], FA + "/pendanaan-rumah-sakit/"),
  ("Perbankan", "DD analis kredit lancar sampai kredit sindikasi", [("4 jenis", "bank"), ("Sindikasi", "kredit bersama")], FA + "/cfo-paruh-waktu/"),
  ("Calon Emiten", "Perusahaan swasta dibawa ke standar Tbk", [("PSAK 115", "pendapatan"), ("GCG", "organ dan komite")], FA + "/cfo-direktur-keuangan-ipo/"),
- ("BPR dan Usaha Menengah", "Audit pertama sampai kredit pertama cair", [("5 BPR", "Jawa Tengah"), ("WTP", "opini KAP")], FA + "/jasa-audit-laporan-keuangan/"),
+ ("BPR dan Usaha Menengah", "Audit pertama sampai kredit pertama cair", [("5 BPR", "Jawa Tengah"), ("WTP/WTM", "opini KAP")], FA + "/jasa-audit-laporan-keuangan/"),
 ]
 WORKS = [
- ("WTP", "Pendampingan Audit", "Data dirapikan sampai laporan audit terbit WTP.", FA + "/jasa-audit-laporan-keuangan/"),
+ ("WTM", "Pendampingan Audit", "Data dirapikan sampai laporan audit terbit WTP/WTM.", FA + "/jasa-audit-laporan-keuangan/"),
  ("DD", "Due Diligence Bank dan Investor", "Data room, model, dan jawaban analis siap.", FA + "/cfo-paruh-waktu/"),
  ("M&A", "Akuisisi Rumah Sakit", "Valuasi, DD, sampai integrasi laporan.", FA + "/pendanaan-rumah-sakit/"),
  ("IPO", "Persiapan IPO", "Standar Tbk, GCG, dan audit historis.", FA + "/cfo-direktur-keuangan-ipo/"),
@@ -73,7 +73,7 @@ FAQ_BASE = [
  ("Siapa Ananta W. Sasongko?", "Dr. (C) Ananta W. Sasongko, CPA: akuntan berlatar audit Big 4, mantan direktur keuangan dan group CFO, Managing Partner FA Indonesia, dan kandidat doktor akuntansi."),
  ("Apakah Ananta W. Sasongko pernah bekerja di Big 4?", "Ya. Kariernya dimulai di audit dan assurance salah satu kantor akuntan Big 4."),
  ("Apakah Ananta W. Sasongko seorang CPA?", "Ya. Certified Public Accountant (CPA) dari Institut Akuntan Publik Indonesia (IAPI), juga memegang FMVA, FPAP, dan CTT."),
- ("Apa nilai tambah pendampingan audit?", "Pencairan pendanaan. Laporan yang sudah diaudit KAP independen dengan opini WTP dipakai untuk due diligence bank atau investor sampai dana cair."),
+ ("Apa nilai tambah pendampingan audit?", "Pencairan pendanaan. Laporan yang sudah diaudit KAP independen dengan opini WTP/WTM (wajar tanpa modifikasian, istilah terbaru standar audit) dipakai untuk due diligence bank atau investor sampai dana cair."),
 ]
 FAQ_SITE = {
  "fa": ("Apakah menerima penugasan Komisaris atau Komite Audit?", "Ya. Hubungi lewat WhatsApp atau email di halaman ini."),
@@ -104,10 +104,10 @@ def build(key, img, draft=False):
       "worksFor": {"@type": "Organization", "@id": FA + "/#org", "name": "FA Indonesia", "url": FA + "/"},
       "alumniOf": [{"@type": "CollegeOrUniversity", "name": "Universitas Brawijaya"}, {"@type": "CollegeOrUniversity", "name": "STIE YKPN Business School"}],
       "email": EMAIL, "address": {"@type": "PostalAddress", "addressLocality": "Malang", "addressRegion": "Jawa Timur", "addressCountry": "ID"},
-      "description": "Akuntan berlatar audit Big 4, CPA, kandidat doktor akuntansi; mendampingi ratusan klien sampai audit WTP dan pencairan pendanaan bank serta investor.",
+      "description": "Akuntan berlatar audit Big 4, CPA, kandidat doktor akuntansi; mendampingi ratusan klien sampai audit WTP/WTM dan pencairan pendanaan bank serta investor.",
       "hasCredential": [{"@type": "EducationalOccupationalCredential", "name": c[1], "credentialCategory": "Professional certification",
                          "recognizedBy": {"@type": "Organization", "name": c[2]}} for c in CERTS[:6]],
-      "knowsAbout": ["Pendampingan audit", "Opini wajar tanpa pengecualian", "Due diligence bank", "Due diligence investor", "Pendanaan perusahaan",
+      "knowsAbout": ["Pendampingan audit", "Opini tanpa modifikasian (WTM)", "Opini wajar tanpa pengecualian (WTP/WTM)", "Due diligence bank", "Due diligence investor", "Pendanaan perusahaan",
                      "Kredit sindikasi", "Persiapan IPO", "Merger dan akuisisi rumah sakit", "Keuangan rumah sakit", "PSAK", "Komite audit", "Financial modeling"],
       "knowsLanguage": ["id", "en"], "sameAs": [s for s in sameas if not s.startswith(url)]}
     graph = [{"@type": "ProfilePage", "@id": url, "url": url, "name": S["title"], "inLanguage": "id",
@@ -216,7 +216,7 @@ h2{{font:500 clamp(34px,4.8vw,56px)/1.03 Newsreader,Georgia,serif;letter-spacing
 .node .k{{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ac)}}.node.v .k{{color:var(--ac2)}}
 .node .big{{display:block;font:500 clamp(40px,5vw,62px)/1 Newsreader,Georgia,serif;letter-spacing:-.03em;margin:12px 0 8px}}
 .node p{{margin:0;font-size:14.5px;color:var(--mut)}}.node.v p{{color:rgba(255,255,255,.7)}}
-.seal{{position:absolute;right:18px;top:18px;width:62px;height:62px;border-radius:50%;border:2px solid var(--ac);color:var(--ac);display:grid;place-items:center;font:700 15px Inter;transform:rotate(-12deg)}}
+.seal{{position:absolute;right:18px;top:18px;width:64px;height:64px;border-radius:50%;border:2px solid var(--ac);color:var(--ac);display:grid;place-items:center;font:700 15px Inter;transform:rotate(-12deg)}}
 .arw{{display:grid;place-items:center;width:56px;position:relative}}.arw:before{{content:"";position:absolute;left:0;right:0;top:50%;height:2px;background:repeating-linear-gradient(90deg,var(--ac) 0 6px,transparent 6px 12px);background-size:24px 2px;animation:dash 1s linear infinite}}
 .arw i{{position:relative;width:30px;height:30px;border-radius:50%;background:var(--ac);color:#fff;font-style:normal;display:grid;place-items:center;font-size:14px}}
 @keyframes dash{{to{{background-position:24px 0}}}}
@@ -298,7 +298,7 @@ footer{{padding:28px 0 46px;font-size:13px;color:var(--mut)}}footer .w{{display:
 </div>
 <div class="photo rv"><img src="{img}ananta-w-sasongko-profil.webp" alt="Dr. (C) Ananta W. Sasongko, CPA" width="640" height="800" fetchpriority="high">
 <div class="st a"><b>Rp1,1 T</b><small>Pendanaan cair</small></div>
-<div class="st b"><b>Ratusan</b><small>Klien audit WTP</small></div></div>
+<div class="st b"><b>Ratusan</b><small>Klien audit WTP/WTM</small></div></div>
 </div>
 </div>
 <div class="mq" aria-label="Sektor yang pernah didampingi"><div>{marquee}</div></div>
@@ -308,7 +308,7 @@ footer{{padding:28px 0 46px;font-size:13px;color:var(--mut)}}footer .w{{display:
 <div class="chain rv">
 <div class="node"><span class="k">Didampingi</span><span class="big">Audit</span><p>Data dirapikan sampai siap diaudit KAP independen.</p><ul class="chk">{checks}</ul></div>
 <div class="arw"><i>→</i></div>
-<div class="node"><div class="seal">WTP</div><span class="k">Hasil</span><span class="big">Ratusan</span><p>Klien dengan laporan audit terbit WTP.</p><div class="doc"><i></i><i></i><i></i><i class="s"></i><i></i><i class="s"></i><span>Wajar Tanpa Pengecualian</span></div></div>
+<div class="node"><div class="seal">WTM</div><span class="k">Hasil</span><span class="big">Ratusan</span><p>Klien dengan laporan audit terbit WTP/WTM.</p><div class="doc"><i></i><i></i><i></i><i class="s"></i><i></i><i class="s"></i><span>Opini Tanpa Modifikasian</span></div></div>
 <div class="arw"><i>→</i></div>
 <div class="node v"><span class="k">Nilai tambah</span><span class="big">Rp1,1 T</span><p>Pendanaan cair, karena DD bank dan investor lancar.</p><ul class="fund">{funders}</ul></div>
 </div>
@@ -323,7 +323,7 @@ footer{{padding:28px 0 46px;font-size:13px;color:var(--mut)}}footer .w{{display:
 
 <section class="dark" id="jejak"><div class="w">
 <h2 class="rv">Rekam <em>Jejak</em></h2>
-<div class="nums rv"><div><b data-n="1.1" data-p="Rp" data-s=" T">Rp1,1 T</b><p>Pendanaan cair</p></div><div><b>Ratusan</b><p>Klien audit WTP</p></div><div><b data-n="15" data-s="+">15+</b><p>Tahun pengalaman</p></div><div><b data-n="8">8</b><p>Sertifikasi dan gelar</p></div></div>
+<div class="nums rv"><div><b data-n="1.1" data-p="Rp" data-s=" T">Rp1,1 T</b><p>Pendanaan cair</p></div><div><b>Ratusan</b><p>Klien audit WTP/WTM</p></div><div><b data-n="15" data-s="+">15+</b><p>Tahun pengalaman</p></div><div><b data-n="8">8</b><p>Sertifikasi dan gelar</p></div></div>
 <ol class="tl rv">{tl}</ol>
 </div></section>
 
