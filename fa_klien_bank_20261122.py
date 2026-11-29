@@ -11,9 +11,7 @@ Idempoten, --dry. Penanda <!--kb22-->.
 import sys, re, hashlib, os
 from PIL import Image, ImageDraw, ImageFont
 DRY='--dry' in sys.argv
-KLIEN=["PT GPMS","PT Inni Joa","Rumah sakit swasta di Jawa Barat dan Banten (seller side)",
-       "PT Semesta Cipta Lab Indonesia","PT Rinda Setya Renjana","PT Akazaya Sinergi Indonesia",
-       "PT Odo Multi Aero","PT Garuda Lintas Cakrawala"]
+KLIEN=[]  # 29 Nov: nama klien tanpa logo dicabut (Bos: "sensor, logo doang gapapa"); blok diganti fa_klien_anonim_20261129.py
 BANK=[]  # nama bank tanpa logo (gambar teks)
 LOGO_BANK=[("uob","UOB Indonesia",338,24),("ccb","China Construction Bank Indonesia",901,28)]
 FONT='/usr/share/fonts/truetype/google-fonts/Poppins-Regular.ttf'
