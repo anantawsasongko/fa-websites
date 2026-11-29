@@ -5,7 +5,7 @@ Bos 29 Nov: "Toko di FA itu pindah aja ke US dan CA. FA bersih dari toko." lalu 
 Midtrans dan Mayar-nya, jadi hide aja tab di FA, dan munculkan sebagai toko di US dan CA, domainnya tetap di FA."
 
 Bekerja di out/. Idempoten, --dry. JALANKAN PALING AKHIR (prep.py dan generator lama masih menulis tab Toko di FA).
-1. FA: <a data-i18n="ktoko" href=".../toko/">Toko</a> dibuang dari menu atas semua halaman. Halaman /toko/, /bayar/,
+1. FA: <a data-i18n="ktoko" href=".../toko/">Toko</a> dibuang dari menu atas semua halaman, termasuk menu halaman apps dan kalkulator (nav class="main"). Halaman /toko/, /bayar/,
    Mayar, dan Midtrans TIDAK diubah; URL toko tetap faindonesia.co.id/toko/.
 2. CA dan US (halaman bahasa Indonesia saja): tab kelima "Toko" di nav.tabs + <style id="tk29-css"> supaya lima tab muat satu baris di HP, menuju
    https://faindonesia.co.id/toko/?dari=cariakuntan|updatesak (halaman toko sudah mengenali ?dari= untuk rekomendasi).
@@ -18,6 +18,7 @@ OUT = os.path.join(ROOT, "out")
 DRY = "--dry" in sys.argv
 stat = {}
 FA_TAB = re.compile(r'\s*<a data-i18n="ktoko" href="[^"]*toko/">[^<]*</a>')
+FA_TAB2 = re.compile(r'\s*<a href="(?:https://faindonesia\.co\.id)?/toko/">Toko</a>')
 OLD = re.compile(r'<a data-tk29="1"[^>]*>[^<]*</a>')
 CSS = '<style id="tk29-css">@media(max-width:480px){header.top .tabs a{font-size:.8rem;padding:8px 2px}}</style>'
 NAV = re.compile(r'(<nav\b[^>]*\bclass="tabs"[^>]*>)(.*?)(</nav>)', re.S)
@@ -41,11 +42,11 @@ def save(p, old, new, key):
 def fa():
     for p, rel in pages("faindonesia"):
         old = open(p, encoding="utf-8").read()
-        if "ktoko" not in old:
+        if "toko/" not in old:
             continue
-        i = old.find("</nav>")
-        head, tail = old[:i], old[i:]
-        save(p, old, FA_TAB.sub("", head) + tail, "FA tab Toko dibuang")
+        # tab Toko di dalam <nav> mana pun (menu utama class="links" maupun menu halaman apps/kalkulator class="main")
+        new = re.sub(r"<nav\b.*?</nav>", lambda m: FA_TAB2.sub("", FA_TAB.sub("", m.group(0))), old, flags=re.S)
+        save(p, old, new, "FA tab Toko dibuang")
 
 
 def caus(site, dari):
