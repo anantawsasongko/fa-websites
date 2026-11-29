@@ -32,7 +32,7 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(ROOT, "out")
 DRY = "--dry" in sys.argv
 WA = "https://wa.me/6282245260121?text="
-VER = "20261128"
+VER = "20261129"
 stat = {}
 
 
@@ -50,6 +50,7 @@ CSS = """/* rx28 (28 Nov 2026): pita mudah di-reach + tabel tiga produk. Dibuat 
 .rx28s li small{display:block;margin-top:2px;font-weight:400;font-size:.78rem;color:var(--muted,#6b6b66)}
 .rx28s::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:25%;background:#1fa855;animation:rx28run 6s linear infinite}
 .rx28{margin:26px 0 8px}
+.rx28.rx28c{max-width:748px;margin-left:auto;margin-right:auto;padding:0 16px}
 .rx28 h2{margin:0 0 12px;font:500 clamp(1.25rem,2.2vw,1.6rem)/1.2 var(--rx-serif,Georgia,serif);color:var(--ink,#141414);border:0;padding:0}
 .rx28 h2 i{display:inline-block;width:9px;height:9px;margin-right:10px;border-radius:50%;background:#1fa855;vertical-align:middle;animation:rx28pulse 1.8s ease-out infinite}
 .rx28 table{width:100%;border-collapse:collapse;margin:0;font-size:.93rem;background:#fff;border:1px solid var(--line,#e4e4e0)}
@@ -323,7 +324,7 @@ def us():
         s, ok = after_rxh(s, STRIP)
         if not ok:
             continue
-        t = table("updatesak.com", where)
+        t = table("updatesak.com", where).replace('class="rx28"', 'class="rx28 rx28c"', 1)  # 29 Nov: selebar kolom isi
         i = s.find('<section aria-label="Bantuan Tim" class="fa-cta2">')
         if i < 0:
             i = s.find("<!--rx13f-->")
