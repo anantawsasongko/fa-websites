@@ -867,6 +867,6 @@ shared/dhn/dhn.py (dipanggil prep.py sebelum zip): kartu KAP DHN (logo, izin KMK
 - `caus_hero_sendiri_20261129.py` (out/cariakuntan + out/updatesak, idempoten, --dry; JALANKAN SESUDAH caus_hero_fa_20261117.py karena script lama menulis ulang rujukan foto dan menyalin filenya): rujukan foto dibuang dari css/rx17.css, blok `/*hs29*/` per situs, file img/fa-landscape.jpg dihapus dari dua situs.
   - CA: biru tua #0B1F33, pola titik, pendar biru #1F5BFF (bilah menu, header halaman dalam, bilah bawah).
   - US: hijau tua #0E2A24, garis buku besar, pendar toska #12A39A.
-- Tidak ada HTML yang berubah (hanya CSS dan satu gambar per situs), jadi title, isi, dan link tetap.
+- HTML hanya berubah di nomor versi link rx17.css (20261117 jadi 20261129) supaya CSS baru langsung terpakai; push pertama tanpa menaikkan versi membuat edge masih menyajikan CSS lama. Title, isi, dan link tetap. PELAJARAN: setiap mengubah isi file CSS berversi (?v=), naikkan versinya di HTML.
 - Cek: rerun --dry 0 perubahan; Playwright 4 halaman x 1280/375 tanpa scroll horizontal, teks putih terbaca; layout_check.
 - Catatan diagnosis lead CA/US (GSC, jatuh 9 dan 10 Nov): claude/status-29nov-diagnosis-anjlok.md.

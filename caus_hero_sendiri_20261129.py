@@ -11,6 +11,7 @@ Bekerja di out/cariakuntan dan out/updatesak. Idempoten, --dry. JALANKAN SESUDAH
    US = hijau tua #0E2A24 + garis buku besar + pendar hijau toska #12A39A.
    Berlaku untuk bilah menu, header halaman dalam, bilah bawah, dan pola hero beranda.
 2. img/fa-landscape.jpg dihapus dari dua situs.
+3. Link rx17.css?v= dinaikkan ke 20261129 di semua halaman supaya CSS baru langsung terpakai.
 """
 import os, re, sys
 
@@ -50,4 +51,17 @@ for site, css in BLOCK.items():
         n += 1
         if not DRY:
             os.remove(img)
+# 3. versi link rx17.css dinaikkan di semua halaman (edge menyimpan URL berversi lama)
+for site in BLOCK:
+    for d, _, fs in os.walk(os.path.join(ROOT, "out", site)):
+        for f in fs:
+            if not f.endswith(".html"):
+                continue
+            p = os.path.join(d, f)
+            old = open(p, encoding="utf-8").read()
+            s = re.sub(r"(rx17\.css\?v=)[0-9a-z]+", r"\g<1>20261129", old)
+            if s != old:
+                n += 1
+                if not DRY:
+                    open(p, "w", encoding="utf-8").write(s)
 print("%d perubahan" % n)
