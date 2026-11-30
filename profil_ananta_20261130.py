@@ -66,6 +66,7 @@ CERTS = [  # (badge, nama, lembaga, warna, file gambar sertifikat atau None)
  ("FPAP", "Financial Planning & Analysis Professional (FPAP)", "Corporate Finance Institute (CFI)", "#14233f", "fpap"),
  ("CTT", "Certified Tax Technician (CTT)", "Asosiasi Teknisi Perpajakan Indonesia (ATPI)", "#7a1d1d", "ctt"),
  ("Ak.", "Akuntan Beregister (Ak.), Register Negara Akuntan", "Kementerian Keuangan Republik Indonesia", "#123b7a", "rna"),
+ ("PPAk", "Pendidikan Profesi Akuntansi, Lulus Dengan Pujian (Cumlaude)", "Universitas Brawijaya", "#6b1d2e", "ppak"),
  ("M.S.A.", "Magister Sains Akuntansi (M.S.A.)", "Universitas Brawijaya", "#123b7a", "msa"),
  ("Dr. (C)", "Kandidat Doktor Ilmu Akuntansi", "STIE YKPN Business School", "#1f4d3a", "doktor"),
 ]
@@ -259,7 +260,7 @@ h2{{font:500 clamp(34px,4.8vw,56px)/1.03 Newsreader,Georgia,serif;letter-spacing
 /* certs */
 .certs{{display:grid;grid-template-columns:repeat(2,1fr);gap:0;background:#fff;border:1px solid var(--line);border-radius:22px;overflow:hidden}}
 .cert{{display:flex;gap:16px;padding:20px 22px;border-bottom:1px solid var(--line)}}.cert:nth-child(odd){{border-right:1px solid var(--line)}}
-.cert.has{{font:inherit;color:inherit;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);cursor:pointer;width:100%;transition:background .2s}}.cert.has:nth-child(odd){{border-right:1px solid var(--line)}}.cert.has:hover{{background:color-mix(in srgb,var(--ac) 6%,transparent)}}
+.cert.has{{font:inherit;color:inherit;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);cursor:pointer;width:100%;transition:background .2s}}.cert.has:nth-child(odd){{border-right:1px solid var(--line)}}.cert:last-child:nth-child(odd){{grid-column:1/-1;border-right:0;border-bottom:0}}.cert.has:hover{{background:color-mix(in srgb,var(--ac) 6%,transparent)}}
 .th{{position:relative;flex:0 0 112px;height:80px;border-radius:8px;overflow:hidden;box-shadow:0 6px 16px rgba(0,0,0,.14);background:#eee}}.th img{{width:100%;height:100%;object-fit:cover}}
 .th i{{position:absolute;inset:auto 0 0 0;background:rgba(0,0,0,.55);color:#fff;font:600 11px Inter;font-style:normal;text-align:center;padding:3px 0}}
 .ct2{{display:block}}.vw{{margin-top:6px!important;font-size:13px!important;font-weight:600;color:var(--ac)!important}}
@@ -335,7 +336,7 @@ footer{{padding:28px 0 46px;font-size:13px;color:var(--mut)}}footer .w{{display:
 
 <section class="dark" id="jejak"><div class="w">
 <h2 class="rv">Rekam <em>Jejak</em></h2>
-<div class="nums rv"><div><b data-n="1.1" data-p="Rp" data-s=" T">Rp1,1 T</b><p>Pendanaan cair</p></div><div><b>Ratusan</b><p>Klien audit WTP/WTM</p></div><div><b data-n="15" data-s="+">15+</b><p>Tahun pengalaman</p></div><div><b data-n="8">8</b><p>Sertifikasi dan gelar</p></div></div>
+<div class="nums rv"><div><b data-n="1.1" data-p="Rp" data-s=" T">Rp1,1 T</b><p>Pendanaan cair</p></div><div><b>Ratusan</b><p>Klien audit WTP/WTM</p></div><div><b data-n="15" data-s="+">15+</b><p>Tahun pengalaman</p></div><div><b data-n="9">9</b><p>Sertifikasi dan gelar</p></div></div>
 <ol class="tl rv">{tl}</ol>
 </div></section>
 
