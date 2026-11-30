@@ -21,21 +21,21 @@ SITES = {
    title="Dr. (C) Ananta W. Sasongko, CPA | Big 4, Audit, Pendanaan",
    desc="Dr. (C) Ananta W. Sasongko, CPA: berlatar audit Big 4, mendampingi ratusan klien sampai audit WTP/WTM dan pencairan pendanaan Rp1,1 triliun.",
    eyebrow="Group CFO dan Direktur di Perusahaan Pre IPO · Managing Partner FA Indonesia",
-   intro="Berlatar audit <b>Big 4</b>, <b>CPA</b>, dan <b>kandidat doktor</b> akuntansi. Mendampingi perusahaan sampai audit WTP/WTM, lalu mengubahnya jadi <b>pencairan pendanaan</b>.",
+   intro="Berlatar <b>Assurance Big 4</b> dan <b>Business-Financial Advisory</b>, <b>CPA</b>. Menyusun laporan keuangan standalone sampai konsolidasi, mendampingi proses audit perusahaan sampai menghasilkan opini wajar, lalu mengubahnya jadi <b>pencairan pendanaan</b> dan <b>chip in investasi</b>.",
    src_tag="profil FA Indonesia"),
  "ca": dict(domain="cariakuntan.com", out="out/cariakuntan", src=None, home="CariAkuntan",
    accent="#1F5BFF", accent2="#7FA2FF", dark="#0B1F33", dark2="#10294a", bg="#F1F3F7",
    title="Dr. (C) Ananta W. Sasongko, CPA | Konsultan CariAkuntan",
    desc="Konsultan di balik CariAkuntan: Dr. (C) Ananta W. Sasongko, CPA, berlatar audit Big 4, mendampingi audit sampai WTP/WTM dan pencairan kredit bank.",
-   eyebrow="Konsultan CariAkuntan · CPA · Kandidat Doktor Akuntansi",
-   intro="Konsultan di balik CariAkuntan. Berlatar audit <b>Big 4</b>, <b>CPA</b>, dan <b>kandidat doktor</b>. Pilih kantor yang tepat, audit sampai WTP/WTM, lalu <b>pencairan pendanaan</b>.",
+   eyebrow="Konsultan CariAkuntan · CPA · Business-Financial Advisory",
+   intro="Konsultan di balik CariAkuntan. Berlatar <b>Assurance Big 4</b> dan <b>Business-Financial Advisory</b>, <b>CPA</b>. Menyusun laporan keuangan standalone sampai konsolidasi, mendampingi proses audit perusahaan sampai menghasilkan opini wajar, lalu mengubahnya jadi <b>pencairan pendanaan</b> dan <b>chip in investasi</b>.",
    src_tag="profil CariAkuntan"),
  "us": dict(domain="updatesak.com", out="out/updatesak", src=None, home="UpdateSAK",
    accent="#0E8A82", accent2="#4FD1C5", dark="#0E2A24", dark2="#123830", bg="#F1F4F2",
    title="Dr. (C) Ananta W. Sasongko, CPA | Peninjau Materi UpdateSAK",
    desc="Peninjau materi UpdateSAK: Dr. (C) Ananta W. Sasongko, CPA, berlatar audit Big 4, kandidat doktor akuntansi, praktisi audit WTP/WTM dan pendanaan perusahaan.",
-   eyebrow="Peninjau Materi UpdateSAK · CPA · Kandidat Doktor Akuntansi",
-   intro="Peninjau materi UpdateSAK. Berlatar audit <b>Big 4</b>, <b>CPA</b>, dan <b>kandidat doktor</b>. Standar yang diterapkan benar membuat audit WTP/WTM, dan audit WTP/WTM membuat <b>pendanaan cair</b>.",
+   eyebrow="Peninjau Materi UpdateSAK · CPA · Business-Financial Advisory",
+   intro="Peninjau materi UpdateSAK. Berlatar <b>Assurance Big 4</b> dan <b>Business-Financial Advisory</b>, <b>CPA</b>. Menyusun laporan keuangan standalone sampai konsolidasi, mendampingi proses audit perusahaan sampai menghasilkan opini wajar, lalu mengubahnya jadi <b>pencairan pendanaan</b> dan <b>chip in investasi</b>.",
    src_tag="profil UpdateSAK"),
 }
 
@@ -123,7 +123,7 @@ def build(key, img, draft=False):
              ("Dampingi pengajuan kredit bank?", "bisa dampingi pengajuan kredit bank?"),
              ("Cari investor, apa disiapkan?", "kami sedang cari investor, apa yang perlu disiapkan?")]
     chip_html = "".join('<a class="chip" href="%s" target="_blank" rel="noopener" data-pf="chip">%s</a>' % (wa(b, tag), esc(a)) for a, b in chips)
-    badges = "".join('<span>%s</span>' % b for b in ["Big 4", "CPA", "Kandidat Doktor", "FMVA", "FPAP", "CTT"])
+    badges = "".join('<span>%s</span>' % b for b in ["Assurance Big 4", "Business-Financial Advisory", "CPA", "FMVA", "FPAP", "CTT"])
     marquee = "".join('<span>%s</span><i>✦</i>' % s for s in SECTORS) * 2
     checks = "".join('<li style="--d:%.2fs"><b>✓</b>%s</li>' % (0.15 * i, c) for i, c in enumerate(["Rekonsiliasi bank", "Piutang dan utang", "Aset tetap", "Pajak", "Konsolidasi", "Kertas kerja"]))
     funders = "".join('<li style="--d:%.2fs"><i></i><span>%s</span></li>' % (0.15 * i, f) for i, f in enumerate(FUNDERS))
