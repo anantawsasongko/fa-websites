@@ -59,15 +59,15 @@ TIMELINE = [
  ("Pendamping", "Ratusan klien audit, pembiayaan bank dan investor"),
  ("Sekarang", "Group CFO dan Direktur di Perusahaan Pre IPO"),
 ]
-CERTS = [
- ("CPA", "Certified Public Accountant (CPA)", "Institut Akuntan Publik Indonesia (IAPI)", "#0b3a6e"),
- ("ACPA", "Associate Certified Public Accountant (ACPA)", "Institut Akuntan Publik Indonesia (IAPI)", "#0b3a6e"),
- ("Ak.", "Akuntan (Ak.), Pendidikan Profesi Akuntansi", "Universitas Brawijaya", "#123b7a"),
- ("FMVA", "Financial Modeling & Valuation Analyst (FMVA)", "Corporate Finance Institute (CFI)", "#14233f"),
- ("FPAP", "Financial Planning & Analysis Professional (FPAP)", "Corporate Finance Institute (CFI)", "#14233f"),
- ("CTT", "Certified Tax Technician (CTT)", "Asosiasi Teknisi Perpajakan Indonesia (ATPI)", "#7a1d1d"),
- ("M.S.A.", "Magister Sains Akuntansi (M.S.A.)", "Universitas Brawijaya", "#123b7a"),
- ("Dr. (C)", "Kandidat Doktor Ilmu Akuntansi", "STIE YKPN Business School", "#1f4d3a"),
+CERTS = [  # (badge, nama, lembaga, warna, file gambar sertifikat atau None)
+ ("CPA", "Certified Public Accountant (CPA)", "Institut Akuntan Publik Indonesia (IAPI)", "#0b3a6e", "cpa"),
+ ("ACPA", "Associate Certified Public Accountant (ACPA)", "Institut Akuntan Publik Indonesia (IAPI)", "#0b3a6e", "acpa"),
+ ("FMVA", "Financial Modeling & Valuation Analyst (FMVA)", "Corporate Finance Institute (CFI)", "#14233f", "fmva"),
+ ("FPAP", "Financial Planning & Analysis Professional (FPAP)", "Corporate Finance Institute (CFI)", "#14233f", "fpap"),
+ ("CTT", "Certified Tax Technician (CTT)", "Asosiasi Teknisi Perpajakan Indonesia (ATPI)", "#7a1d1d", "ctt"),
+ ("Ak.", "Akuntan (Ak.), Pendidikan Profesi Akuntansi", "Universitas Brawijaya", "#123b7a", None),
+ ("M.S.A.", "Magister Sains Akuntansi (M.S.A.)", "Universitas Brawijaya", "#123b7a", None),
+ ("Dr. (C)", "Kandidat Doktor Ilmu Akuntansi", "STIE YKPN Business School", "#1f4d3a", None),
 ]
 FAQ_BASE = [
  ("Siapa Ananta W. Sasongko?", "Dr. (C) Ananta W. Sasongko, CPA: akuntan berlatar audit Big 4, mantan direktur keuangan dan group CFO, Managing Partner FA Indonesia, dan kandidat doktor akuntansi."),
@@ -106,7 +106,7 @@ def build(key, img, draft=False):
       "email": EMAIL, "address": {"@type": "PostalAddress", "addressLocality": "Malang", "addressRegion": "Jawa Timur", "addressCountry": "ID"},
       "description": "Akuntan berlatar audit Big 4, CPA, kandidat doktor akuntansi; mendampingi ratusan klien sampai audit WTP/WTM dan pencairan pendanaan bank serta investor.",
       "hasCredential": [{"@type": "EducationalOccupationalCredential", "name": c[1], "credentialCategory": "Professional certification",
-                         "recognizedBy": {"@type": "Organization", "name": c[2]}} for c in CERTS[:6]],
+                         "recognizedBy": {"@type": "Organization", "name": c[2]}} for c in CERTS[:5]],
       "knowsAbout": ["Pendampingan audit", "Opini tanpa modifikasian (WTM)", "Opini wajar tanpa pengecualian (WTP/WTM)", "Due diligence bank", "Due diligence investor", "Pendanaan perusahaan",
                      "Kredit sindikasi", "Persiapan IPO", "Merger dan akuisisi rumah sakit", "Keuangan rumah sakit", "PSAK", "Komite audit", "Financial modeling"],
       "knowsLanguage": ["id", "en"], "sameAs": [s for s in sameas if not s.startswith(url)]}
@@ -130,9 +130,15 @@ def build(key, img, draft=False):
         h, esc(l), esc(t), "".join('<div><b>%s</b><small>%s</small></div>' % (esc(a), esc(b)) for a, b in ms)) for l, t, ms, h in CASES)
     works = "".join('<a class="work" href="%s"><div class="ic">%s</div><b>%s</b><p>%s</p></a>' % (h, esc(i), esc(t), esc(d)) for i, t, d, h in WORKS)
     tl = "".join('<li><span>%s</span><b>%s</b></li>' % (esc(a), esc(b)) for a, b in TIMELINE)
-    certs = "".join('<div class="cert"><div class="cb" style="background:%s">%s</div><div><b>%s</b><p>%s</p>'
-                    '<p class="cx">Diterbitkan <span class="bl">0000</span></p><p class="cx">ID kredensial <span class="bl">000000-XXXX</span></p></div></div>'
-                    % (c, esc(a), esc(n), esc(o)) for a, n, o, c in CERTS)
+    def cert(a, n, o, c, f):
+        meta = '<p class="cx">Diterbitkan <span class="bl">0000</span></p><p class="cx">ID kredensial <span class="bl">000000-XXXX</span></p>'
+        if f:
+            return ('<button type="button" class="cert has" data-img="%ssertifikat-%s.webp" data-cap="%s" aria-label="Lihat sertifikat %s">'
+                    '<span class="th"><img src="%ssertifikat-%s-th.webp" alt="Sertifikat %s, Ananta W. Sasongko" width="112" height="80" loading="lazy"><i>Lihat</i></span>'
+                    '<span class="ct2"><b>%s</b><p>%s</p>%s<p class="vw">Lihat sertifikat →</p></span></button>') % (
+                    img, f, esc(n + " · " + o), esc(a), img, f, esc(n), esc(n), esc(o), meta)
+        return '<div class="cert"><div class="cb" style="background:%s">%s</div><div><b>%s</b><p>%s</p>%s</div></div>' % (c, esc(a), esc(n), esc(o), meta)
+    certs = "".join(cert(*c) for c in CERTS)
     fq = "".join('<details><summary>%s</summary><p>%s</p></details>' % (esc(q), esc(a)) for q, a in faq)
     other = {"fa": [("CariAkuntan", "https://cariakuntan.com/ananta-w-sasongko/"), ("UpdateSAK", "https://updatesak.com/ananta-w-sasongko/")],
              "ca": [("FA Indonesia", FA + "/ananta-w-sasongko/"), ("UpdateSAK", "https://updatesak.com/ananta-w-sasongko/")],
@@ -253,6 +259,13 @@ h2{{font:500 clamp(34px,4.8vw,56px)/1.03 Newsreader,Georgia,serif;letter-spacing
 /* certs */
 .certs{{display:grid;grid-template-columns:repeat(2,1fr);gap:0;background:#fff;border:1px solid var(--line);border-radius:22px;overflow:hidden}}
 .cert{{display:flex;gap:16px;padding:20px 22px;border-bottom:1px solid var(--line)}}.cert:nth-child(odd){{border-right:1px solid var(--line)}}
+.cert.has{{font:inherit;color:inherit;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);cursor:pointer;width:100%;transition:background .2s}}.cert.has:nth-child(odd){{border-right:1px solid var(--line)}}.cert.has:hover{{background:color-mix(in srgb,var(--ac) 6%,transparent)}}
+.th{{position:relative;flex:0 0 112px;height:80px;border-radius:8px;overflow:hidden;box-shadow:0 6px 16px rgba(0,0,0,.14);background:#eee}}.th img{{width:100%;height:100%;object-fit:cover}}
+.th i{{position:absolute;inset:auto 0 0 0;background:rgba(0,0,0,.55);color:#fff;font:600 11px Inter;font-style:normal;text-align:center;padding:3px 0}}
+.ct2{{display:block}}.vw{{margin-top:6px!important;font-size:13px!important;font-weight:600;color:var(--ac)!important}}
+.lb{{position:fixed;inset:0;z-index:99;background:rgba(10,10,10,.86);display:none;align-items:center;justify-content:center;padding:24px;flex-direction:column;gap:14px}}.lb.on{{display:flex}}
+.lb img{{max-width:min(1100px,100%);max-height:80vh;width:auto;height:auto;border-radius:8px;box-shadow:0 30px 80px rgba(0,0,0,.5);background:#fff}}
+.lb p{{color:#fff;margin:0;font-size:14px;text-align:center}}.lb button{{position:absolute;top:16px;right:16px;width:44px;height:44px;border-radius:50%;border:0;background:#fff;font-size:22px;cursor:pointer}}
 .cb{{flex:0 0 56px;height:56px;border-radius:10px;color:#fff;display:grid;place-items:center;font:700 13px Inter;text-align:center;line-height:1.1;padding:4px}}
 .cert b{{display:block;font-size:15.5px;line-height:1.35}}.cert p{{margin:2px 0 0;font-size:13.5px;color:var(--mut)}}
 .cx{{font-size:12.5px!important}}.bl{{filter:blur(5px);user-select:none;background:#ddd;border-radius:4px;padding:0 6px;color:#555}}
@@ -269,7 +282,7 @@ footer{{padding:28px 0 46px;font-size:13px;color:var(--mut)}}footer .w{{display:
 .rv{{opacity:0;transform:translateY(24px);transition:opacity .8s,transform .8s}}.rv.in{{opacity:1;transform:none}}
 @media (max-width:960px){{.pill{{display:none}}.hg{{grid-template-columns:1fr}}.chain{{grid-template-columns:1fr}}.arw{{width:auto;height:46px}}.arw:before{{left:50%;right:auto;top:0;bottom:0;width:2px;height:auto;background:repeating-linear-gradient(180deg,var(--ac) 0 6px,transparent 6px 12px)}}.arw i{{transform:rotate(90deg)}}
 .cases{{grid-template-columns:1fr 1fr}}.works{{grid-template-columns:1fr 1fr}}.nums{{grid-template-columns:1fr 1fr}}.tl{{grid-template-columns:1fr 1fr;row-gap:26px}}.tl:before{{display:none}}.photo{{max-width:420px;width:100%;margin:0 auto}}.st.a{{left:12px;bottom:14px}}.st.b{{right:12px;top:auto;bottom:14px}}.st{{padding:10px 14px}}.st b{{font-size:24px}}.cta .tx{{padding:40px 26px}}}}
-@media (max-width:600px){{.w{{padding-inline:18px}}.brand small{{display:none}}.nav .btn{{padding:10px 14px;font-size:14px}}.cases,.works,.certs,.fq{{grid-template-columns:1fr}}.cert:nth-child(odd){{border-right:0}}.lead{{font-size:18px}}section{{padding:60px 0}}.ask form{{flex-direction:column}}.tl{{grid-template-columns:1fr}}}}
+@media (max-width:600px){{.w{{padding-inline:18px}}.brand small{{display:none}}.nav .btn{{padding:10px 14px;font-size:14px}}.cases,.works,.certs,.fq{{grid-template-columns:1fr}}.cert:nth-child(odd),.cert.has:nth-child(odd){{border-right:0}}.th{{flex-basis:92px;height:66px}}.lead{{font-size:18px}}section{{padding:60px 0}}.ask form{{flex-direction:column}}.tl{{grid-template-columns:1fr}}}}
 @media (prefers-reduced-motion:reduce){{*{{animation:none!important;transition:none!important}}h1 span,.rv{{opacity:1;transform:none}}.fund i{{width:52px}}.chk b{{transform:none}}}}
 </style>
 </head>
@@ -338,11 +351,15 @@ footer{{padding:28px 0 46px;font-size:13px;color:var(--mut)}}footer .w{{display:
 <div class="soc"><a href="https://www.linkedin.com/in/anantawsasongko/" target="_blank" rel="noopener me">LinkedIn</a><a href="https://scholar.google.com/citations?user=duZVuXUAAAAJ" target="_blank" rel="noopener me">Google Scholar</a><a href="https://www.researchgate.net/profile/Ananta-Wahyu-Sasongko" target="_blank" rel="noopener me">ResearchGate</a><a href="{cv}" target="_blank" rel="noopener" data-pf="cv">Minta CV</a></div></div>
 </div></div></section>
 </main>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Sertifikat"><button type="button" aria-label="Tutup">×</button><img alt=""><p></p></div>
 <footer><div class="w"><span>{full}</span><span>{other} · <a href="{homeurl}">{home}</a> · © FA Indonesia, since 2016</span></div></footer>
 <script>
 {{
 const f=document.getElementById('askf');f.addEventListener('submit',e=>{{e.preventDefault();const q=document.getElementById('q').value.trim()||'saya mau konsultasi.';location.href='https://wa.me/__WA__?text='+encodeURIComponent('Halo Pak Ananta, '+q+' (dari {tag})');}});
 const run=el=>el.querySelectorAll('[data-n]').forEach(b=>{{const n=+b.dataset.n,p=b.dataset.p||'',s=b.dataset.s||'',dec=n%1?1:0;let t0=null;const st=t=>{{t0=t0||t;const k=Math.min((t-t0)/1500,1),v=n*(1-Math.pow(1-k,3));b.textContent=p+v.toFixed(dec).replace('.',',')+(k==1?s:'');if(k<1)requestAnimationFrame(st);}};requestAnimationFrame(st);}});
+const lb=document.getElementById('lb'),li=lb.querySelector('img'),lp=lb.querySelector('p');
+document.querySelectorAll('.cert.has').forEach(b=>b.addEventListener('click',()=>{{li.src=b.dataset.img;li.alt=b.dataset.cap;lp.textContent=b.dataset.cap;lb.classList.add('on');document.body.style.overflow='hidden';if(window.gtag)gtag('event','view_item',{{item_name:'sertifikat '+b.getAttribute('aria-label')}});}}));
+const cl=()=>{{lb.classList.remove('on');document.body.style.overflow='';}};lb.addEventListener('click',e=>{{if(e.target!==li)cl();}});addEventListener('keydown',e=>{{if(e.key==='Escape')cl();}});
 const io='IntersectionObserver' in window?new IntersectionObserver(es=>es.forEach(e=>{{if(e.isIntersecting){{e.target.classList.add('in');run(e.target);io.unobserve(e.target);}}}}),{{threshold:.15}}):null;
 document.querySelectorAll('.rv').forEach(el=>io?io.observe(el):el.classList.add('in'));
 const ls=document.querySelectorAll('.pill a');addEventListener('scroll',()=>{{const y=scrollY+130;ls.forEach(a=>{{const s=document.querySelector(a.getAttribute('href'));a.classList.toggle('on',!!s&&s.offsetTop<=y&&s.offsetTop+s.offsetHeight>y);}});}},{{passive:true}});
@@ -358,6 +375,12 @@ def images(dst, key):
     for src, name, size in [("out/faindonesia/img/ananta-w-sasongko-fcfo-green.jpg", "ananta-w-sasongko-profil.webp", (640, 800))]:
         im = Image.open(os.path.join(ROOT, src)); im = im.convert("RGBA" if im.mode == "RGBA" else "RGB"); im.thumbnail(size)
         im.save(os.path.join(dst, name), "WEBP", quality=84)
+    sd = os.path.join(ROOT, "shared/ananta/sertifikat")
+    for f in sorted(os.listdir(sd)):
+        if not f.endswith(".webp"): continue
+        shutil.copy(os.path.join(sd, f), os.path.join(dst, f))
+        t = Image.open(os.path.join(sd, f)).convert("RGB"); t.thumbnail((360, 360))
+        t.save(os.path.join(dst, f.replace(".webp", "-th.webp")), "WEBP", quality=78)
     for old in ("buku-audit.webp", "ananta-w-sasongko-kursi.webp"):
         if os.path.exists(os.path.join(dst, old)): os.remove(os.path.join(dst, old))
     if key == "fa": shutil.copy(os.path.join(ROOT, "out/faindonesia/img/brand/wm-dark.png"), os.path.join(dst, "wm-dark.png"))
