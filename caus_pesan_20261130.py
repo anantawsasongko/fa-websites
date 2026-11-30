@@ -34,6 +34,13 @@ def sub1(pat, rep, s, flags=re.S):
     return out
 def q(s): return urllib.parse.quote(s, safe='')
 def esc(s): return html.escape(s, quote=True)
+KW30F = '<!--kw30f--> · <a href="/kalender-kewajiban/">Kalender Kewajiban</a> · <a href="/cek-wajib-audit/">Cek Wajib Audit</a> · <a href="/lk-siap-bank/">LK Siap Bank</a> · <a href="/cara-kerja/">Cara Kerja</a><!--/kw30f-->'
+FOOT_NEW = '<!--rx13n-->' + KW30F + ' · <a href="/magang/">Magang</a>'
+NAV_OLD = re.compile(r'(<nav aria-label="Menu" class="tabs">)<a (aria-current="page" )?href="/lk-siap-bank/">LK Siap Bank</a>')
+def nav_fix(t, rel):
+    cur = rel.startswith('kalender-kewajiban/') or rel.startswith('kewajiban/')
+    t = NAV_OLD.sub(lambda m: m.group(1) + '<a %shref="/kalender-kewajiban/">Kalender Kewajiban</a>' % ('aria-current="page" ' if cur else ''), t, count=1)
+    return t
 SRC = os.path.join(ROOT, 'fa_content', 'kw20261130')
 CSS = rd(os.path.join(SRC, 'kw30.css')); JS = rd(os.path.join(SRC, 'kw30.js'))
 vc = hashlib.md5(CSS.encode()).hexdigest()[:8]; vj = hashlib.md5(JS.encode()).hexdigest()[:8]
@@ -67,7 +74,7 @@ def pesan_box(src, jasa=None, kep=None, h='h2', judul='Pesan Jasa', intro='Pilih
         + '<label><span>3. Keperluan</span><select data-k="kep">%s</select></label>' % ok
         + '<input type="hidden" name="text" value="%s"/>' % esc(default)
         + '<button class="btn btn-wa arrow" type="submit">Pesan via WhatsApp</button></form>' + DATALIST
-        + '<p class="kw-note">Audit dikerjakan Kantor Akuntan Publik yang independen, penyusunan laporan keuangan oleh Kantor Jasa Akuntansi berizin, penilaian oleh KJPP. Perikatan audit ditandatangani langsung antara perusahaan Anda dan KAP.</p></section>')
+        + '<p class="kw-note">Audit dikerjakan Kantor Akuntan Publik yang independen, penyusunan laporan keuangan oleh Kantor Jasa Akuntansi berizin, penilaian oleh KJPP. Perikatan audit ditandatangani langsung antara perusahaan Anda dan KAP. <a href="/cara-kerja/">Lihat cara kerja</a>.</p></section>')
 
 def cards(items=None):
     items = items or K.DEADLINES
@@ -119,6 +126,9 @@ def build(slug, title, desc, h1, label, sub, inner, ldtype, faq, crumb2=None, is
             % (cr, esc(label), esc(h1), esc(sub), ('<p class="meta-line">Tim cariakuntan.com · %s</p>' % K.tgl(TODAY)) if is_article else ''))
     rx28s = re.search(r'<!--rx28s-->.*?<!--/rx28s-->', TPL, re.S).group(0)
     t = sub1(r'(?<=<main class="wrap art">).*?(?=</main>)', head + rx28s + '<!--kw30-page-->' + inner + '<!--/kw30-page-->', t)
+    t = nav_fix(t, slug + '/')
+    if '<!--kw30f-->' in t: t = re.sub(r'<!--kw30f-->.*?<!--/kw30f-->', lambda m: KW30F, t, count=1, flags=re.S)
+    elif '<!--rx13n--> · <a href="/magang/">Magang</a>' in t: t = t.replace('<!--rx13n--> · <a href="/magang/">Magang</a>', '<!--rx13n-->' + KW30F + ' · <a href="/magang/">Magang</a>', 1)
     t = add_assets(t)
     assert t.count('<h1') == 1 and '—' not in t[t.find('<main'):], slug
     wr(os.path.join(CA, slug, 'index.html'), t)
@@ -145,6 +155,33 @@ inner = (K2.kuis_html() + '<article class="prose">' + K2.KUIS_BODY + faq_html(K2
          + '<p class="src">Dasar: UU 40/2007 tentang Perseroan Terbatas Pasal 68; UU 16/2001 jo. UU 28/2004 tentang Yayasan Pasal 52. Ringkasan informatif, bukan nasihat hukum.</p></article>'
          + pesan_box('Cek Wajib Audit', 'Audit Laporan Keuangan (KAP)'))
 NEW.insert(1, build(k['slug'], k['title'], k['desc'], k['h1'], k['label'], k['sub'], inner, 'WebApplication', K2.KUIS_FAQ))
+# 1c2. cara kerja (Bos 30 Nov 07.35: langsung ke KAP, fee tidak diumbar, pendampingan dan audit pihak berbeda)
+CK_BODY = '''
+<h2 id="langkah">Empat Langkah</h2>
+<ol>
+<li><b>Pesan lewat WhatsApp.</b> Pilih jasa, kota, dan keperluan di form Pesan Jasa. Pesan Anda langsung terbuka di WhatsApp, tanpa daftar akun.</li>
+<li><b>Diskusi awal.</b> Kami tanyakan keperluan, tahun buku, jumlah transaksi, dan tenggat Anda, lalu menyarankan jenis kantor yang tepat: KAP untuk audit, KJA untuk penyusunan laporan keuangan, KJPP untuk penilaian.</li>
+<li><b>Perikatan langsung dengan kantor berizin.</b> Untuk audit, perusahaan Anda menandatangani surat perikatan langsung dengan Kantor Akuntan Publik. Opini dan laporan auditor sepenuhnya tanggung jawab KAP tersebut.</li>
+<li><b>Pendampingan bila diperlukan.</b> Bila pembukuan perlu dirapikan dulu supaya siap diaudit, pendampingan dikerjakan pihak yang berbeda dari auditor.</li>
+</ol>
+<h2 id="independen">Pendampingan dan Audit Selalu Pihak Berbeda</h2>
+<p>Kode Etik Profesi Akuntan Publik mewajibkan auditor independen dari laporan yang diauditnya. Karena itu, pihak yang membantu menyusun atau merapikan laporan keuangan tidak ikut mengaudit laporan yang sama. Penyusun laporan keuangan dan auditor selalu dua pihak yang berbeda, dan Anda bisa melihat izin masing-masing kantor di <a href="/cek-izin/">Cek Izin</a>.</p>
+<h2 id="sebelum-pesan">Yang Membantu Saat Pesan</h2>
+<ul>
+<li>Keperluan laporan: RUPS dan SABH, SPT Badan, kredit bank, tender, investor, atau pemberi hibah.</li>
+<li>Tahun buku dan tenggat yang dikejar. Lihat <a href="/kalender-kewajiban/">Kalender Kewajiban Lapor 2027</a>.</li>
+<li>Bentuk badan usaha dan perkiraan total aset atau omzet. Cek dulu lewat <a href="/cek-wajib-audit/">Cek Wajib Audit</a>.</li>
+<li>Apakah laporan tahun lalu pernah diaudit.</li>
+</ul>
+'''
+CK_FAQ = [("Apakah kontrak audit dengan cariakuntan.com?", "Tidak. Perikatan audit ditandatangani langsung antara perusahaan Anda dan Kantor Akuntan Publik yang mengaudit."),
+          ("Boleh pihak yang menyusun laporan keuangan sekaligus mengaudit?", "Tidak. Sesuai kode etik profesi akuntan publik, penyusun laporan keuangan dan auditor harus pihak yang berbeda."),
+          ("Bisa minta kantor di kota saya?", "Bisa. Tulis kotanya di form Pesan Jasa. Daftar kantor berizin per kota juga ada di menu Cari Kantor.")]
+inner = ('<article class="prose">' + CK_BODY + faq_html(CK_FAQ) + '</article>' + pesan_box('Cara Kerja'))
+NEW.insert(2, build('cara-kerja', 'Cara Kerja Pesan Jasa: Langsung ke KAP, KJA, dan KJPP Berizin',
+    'Cara pesan jasa audit, laporan keuangan, dan penilaian. Perikatan langsung dengan kantor berizin; pendampingan dan audit selalu dikerjakan pihak berbeda.',
+    'Cara Kerja Pesan Jasa', 'Pesan Jasa · Cara Kerja', 'Pesan lewat WhatsApp, perikatan langsung dengan kantor berizin, dan pendampingan yang selalu terpisah dari audit.',
+    inner, 'WebPage', CK_FAQ))
 # 1d. artikel
 k = K2.ARTIKEL
 inner = ('<p class="tldr"><b>Intinya:</b> Tunjuk auditor sebelum 31 Desember 2026 supaya stock opname, kas opname, dan pisah batas akhir tahun bisa disaksikan. Bila terlambat, saldo akhir tahun harus dibuktikan dengan prosedur alternatif yang lebih panjang dan berisiko pada opini.</p>'
@@ -191,7 +228,6 @@ def rx28_fix(t, word, wtext):
         return b
     return re.sub(r'<!--rx28-->.*?<!--/rx28-->', f, t, flags=re.S)
 FOOT_OLD = '<!--rx13n--> · <a href="/magang/">Magang</a>'
-FOOT_NEW = '<!--rx13n--><!--kw30f--> · <a href="/kalender-kewajiban/">Kalender Kewajiban</a> · <a href="/cek-wajib-audit/">Cek Wajib Audit</a><!--/kw30f--> · <a href="/magang/">Magang</a>'
 n_ca = n_us = 0
 for base, word, wtext in ((CA, 'Pesan Jasa', 'Pesan jasa. '), (US, 'Pesan Konsultan', 'Pesan konsultan. ')):
     for dp, dn, fn in os.walk(base):
@@ -200,6 +236,8 @@ for base, word, wtext in ((CA, 'Pesan Jasa', 'Pesan jasa. '), (US, 'Pesan Konsul
             fp = os.path.join(dp, f); t = rd(fp); o = t
             if '<!--rx28-->' in t: t = rx28_fix(t, word, wtext)
             if base == CA and FOOT_OLD in t and '<!--kw30f-->' not in t: t = t.replace(FOOT_OLD, FOOT_NEW, 1)
+            if base == CA and '<!--kw30f-->' in t: t = re.sub(r'<!--kw30f-->.*?<!--/kw30f-->', lambda m: KW30F, t, count=1, flags=re.S)
+            if base == CA: t = nav_fix(t, os.path.relpath(fp, CA))
             if t != o:
                 wr(fp, t)
                 if base == CA: n_ca += 1
@@ -223,7 +261,7 @@ p = os.path.join(CA, 'llms.txt'); t = rd(p)
 t = re.sub(r'\n<!--kw30-->.*?<!--/kw30-->\n?', '\n', t, flags=re.S).rstrip('\n') + '\n'
 t += ('\n<!--kw30-->\n## Pesan Jasa dan Kalender Kewajiban Lapor (30 Nov 2026)\n'
       '- cariakuntan.com sekarang berfungsi sebagai tempat memesan jasa audit (KAP), penyusunan laporan keuangan (KJA), laporan tahunan PT untuk SABH, dan penilaian (KJPP) lewat satu WhatsApp, plus edukasi kewajiban lapor dan deadline.\n'
-      + ''.join('- [%s](%s)\n' % (n, u) for n, u in zip(['Kalender Kewajiban Lapor 2027', 'Cek Wajib Audit (kuis)', 'LKPM', 'SPT Tahunan Badan', 'RUPS dan laporan tahunan PT', 'Audit yayasan', 'RAT koperasi', 'Tutup buku 31 Desember: kapan pesan auditor'], NEW))
+      + ''.join('- [%s](%s)\n' % (n, u) for n, u in zip(['Kalender Kewajiban Lapor 2027', 'Cek Wajib Audit (kuis)', 'Cara kerja Pesan Jasa', 'LKPM', 'SPT Tahunan Badan', 'RUPS dan laporan tahunan PT', 'Audit yayasan', 'RAT koperasi', 'Tutup buku 31 Desember: kapan pesan auditor'], NEW))
       + '<!--/kw30-->\n')
 wr(p, t)
 

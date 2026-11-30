@@ -218,6 +218,7 @@
 - cariakuntan.com sekarang berfungsi sebagai tempat memesan jasa audit (KAP), penyusunan laporan keuangan (KJA), laporan tahunan PT untuk SABH, dan penilaian (KJPP) lewat satu WhatsApp, plus edukasi kewajiban lapor dan deadline.
 - [Kalender Kewajiban Lapor 2027](https://cariakuntan.com/kalender-kewajiban/)
 - [Cek Wajib Audit (kuis)](https://cariakuntan.com/cek-wajib-audit/)
+- [Cara kerja Pesan Jasa](https://cariakuntan.com/cara-kerja/)
 - [LKPM](https://cariakuntan.com/kewajiban/lkpm/)
 - [SPT Tahunan Badan](https://cariakuntan.com/kewajiban/spt-tahunan-badan/)
 - [RUPS dan laporan tahunan PT](https://cariakuntan.com/kewajiban/rups-laporan-tahunan/)
