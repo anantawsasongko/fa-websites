@@ -65,9 +65,9 @@ CERTS = [  # (badge, nama, lembaga, warna, file gambar sertifikat atau None)
  ("FMVA", "Financial Modeling & Valuation Analyst (FMVA)", "Corporate Finance Institute (CFI)", "#14233f", "fmva"),
  ("FPAP", "Financial Planning & Analysis Professional (FPAP)", "Corporate Finance Institute (CFI)", "#14233f", "fpap"),
  ("CTT", "Certified Tax Technician (CTT)", "Asosiasi Teknisi Perpajakan Indonesia (ATPI)", "#7a1d1d", "ctt"),
- ("Ak.", "Akuntan (Ak.), Pendidikan Profesi Akuntansi", "Universitas Brawijaya", "#123b7a", None),
- ("M.S.A.", "Magister Sains Akuntansi (M.S.A.)", "Universitas Brawijaya", "#123b7a", None),
- ("Dr. (C)", "Kandidat Doktor Ilmu Akuntansi", "STIE YKPN Business School", "#1f4d3a", None),
+ ("Ak.", "Akuntan Beregister (Ak.), Register Negara Akuntan", "Kementerian Keuangan Republik Indonesia", "#123b7a", "rna"),
+ ("M.S.A.", "Magister Sains Akuntansi (M.S.A.)", "Universitas Brawijaya", "#123b7a", "msa"),
+ ("Dr. (C)", "Kandidat Doktor Ilmu Akuntansi", "STIE YKPN Business School", "#1f4d3a", "doktor"),
 ]
 FAQ_BASE = [
  ("Siapa Ananta W. Sasongko?", "Dr. (C) Ananta W. Sasongko, CPA: akuntan berlatar audit Big 4, mantan direktur keuangan dan group CFO, Managing Partner FA Indonesia, dan kandidat doktor akuntansi."),
