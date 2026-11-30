@@ -14,6 +14,10 @@ Yang tetap index: /kota/<kota>/ dan /kota/<kota>/{kap,kja,kjpp}/ yang punya daft
 27 Nov 2026 (Bos: "tidak berbenturan di google"): 10 halaman pilar jasa CA (CA_PILAR) ikut noindex,follow; kueri jasa milik FA.
 28 Nov 2026 (Bos: CA jualan sendiri konsultasi, audit, penyusunan LK per kota): /kota/<kota>/jasa-laporan-keuangan/ dikeluarkan
 dari CA_JASA dan index lagi dengan sudut "Susun Laporan Keuangan di <Kota> oleh KJA Berizin" (caus_reach_20261128.py).
+30 Nov 2026 (Bos: "hilangkan dan selesaikan risiko" SEO): (a) /kota/<kota>/{kap,kja,kjpp,jasa-laporan-keuangan}/ yang 0 impresi
+di GSC 23 Okt sampai 27 Nov 2026 -> noindex,follow (daftar yang DAPAT impresi: fa_content/kw20261130/gsc_kota_impresi.txt, 162 URL;
+hub /kota/<kota>/ tetap index); (b) /cek-wajib-audit/ noindex,follow karena kueri "wajib audit" milik artikel FA
+/artikel/kapan-perusahaan-wajib-diaudit/ (hindari kanibalisasi; kuis tetap bisa dipakai dari kalender).
 Idempoten. Dipanggil dari prep.py setelah semua build. Mode lokal: python3 shared/thin_noindex.py out cariakuntan [--dry]
 """
 import os, re
@@ -24,12 +28,16 @@ CA_JASA = ("kap-murah|konsultan-rumah-sakit|laporan-tahunan-pt|konsultan-psak|"
 # 27 Nov 2026 (tiga situs, tiga niat): pilar jasa CA yang kuerinya milik FA -> noindex,follow.
 CA_PILAR = ("konsultan-rumah-sakit|konsultan-psak|jasa-buku-besar|pendampingan-audit|akuntan-forensik|"
             "laporan-keuangan-sabh|jasa-pembukuan(?:/[^/]+)?|layanan/jasa-laporan-keuangan|layanan/laporan-tahunan-pt")
+_GSC = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "fa_content", "kw20261130", "gsc_kota_impresi.txt")
+CA_GSC_KEEP = set(open(_GSC, encoding="utf-8").read().split()) if os.path.exists(_GSC) else None
+CA_SVC = re.compile(r"^kota/([^/]+/(?:kap|kja|kjpp|jasa-laporan-keuangan))/index\.html$")
 CA_REG = re.compile(r"^kota/[^/]+/(kap|kja|kjpp)/index\.html$")
 RULES = {
     "cariakuntan": [re.compile(r"^kdmp/(?:[^/]+/)*index\.html$"),
                     re.compile(r"^kota/[^/]+/kecamatan/(?:[^/]+/)?index\.html$"),
                     re.compile(r"^kota/[^/]+/(?:%s)/index\.html$" % CA_JASA),
-                    re.compile(r"^(?:%s)/index\.html$" % CA_PILAR)],
+                    re.compile(r"^(?:%s)/index\.html$" % CA_PILAR),
+                    re.compile(r"^cek-wajib-audit/index\.html$")],
     "faindonesia": [re.compile(r"^wilayah/[^/]+/kecamatan/[^/]+/index\.html$")],
 }
 DOMAIN = {"cariakuntan": "https://cariakuntan.com", "faindonesia": "https://faindonesia.co.id"}
@@ -85,6 +93,9 @@ def run(out_root, sites=None, dry=False):
             if not hit and site == "cariakuntan":
                 mr = CA_REG.match(rel)
                 hit = bool(mr) and _reg_kosong(p, mr.group(1))
+            if not hit and site == "cariakuntan" and CA_GSC_KEEP is not None:
+                ms = CA_SVC.match(rel)
+                hit = bool(ms) and ms.group(1) not in CA_GSC_KEEP
             if not hit:
                 continue
             urls.add(_url(site, rel))
