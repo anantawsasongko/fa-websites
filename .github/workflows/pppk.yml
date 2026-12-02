@@ -14,9 +14,25 @@ jobs:
       - uses: actions/checkout@v4
       - name: Ambil registri
         run: python3 shared/pppk/fetch.py
-      - name: Terapkan ke halaman yang sudah di-build (out/), bila modul sudah ada
+      - name: Perbarui data di blok Cek Izin yang sudah ada (di tempat, tanpa memindah atau menyisipkan blok)
         run: |
-          if [ -f shared/pppk/izin.py ] && [ -d out/cariakuntan ]; then python3 shared/pppk/izin.py out; fi
+          if [ -f shared/pppk/izin.py ] && [ -d out/cariakuntan ]; then python3 shared/pppk/izin.py out --refresh-only; fi
+      # Pengaman 2 Des 2026: update 1 Des menyisipkan ulang blok dan merusak tata letak 791 halaman.
+      # Kalau cek layout gagal, job berhenti di sini dan TIDAK ada commit (situs tidak berubah).
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - name: Cek layout halaman yang berubah sebelum commit
+        run: |
+          git diff --name-only -- out | grep 'index.html$' | shuf -n 80 --random-source=<(yes) \
+            | sed -E 's#^out/([a-z]+)/(.*)index\.html$#\1 /\2#' > /tmp/berubah.txt || true
+          if [ -s /tmp/berubah.txt ]; then
+            npm i --no-save playwright@1.47.2 >/dev/null && npx playwright install --with-deps chromium >/dev/null
+            (python3 -m http.server 8801 -d out/faindonesia >/dev/null 2>&1 &)
+            (python3 -m http.server 8802 -d out/cariakuntan >/dev/null 2>&1 &)
+            (python3 -m http.server 8803 -d out/updatesak >/dev/null 2>&1 &)
+            sleep 2
+            node tools/layout_sweep.js 1 /tmp/berubah.txt
+          fi
       - name: Commit
         run: |
           git config user.name "github-actions"

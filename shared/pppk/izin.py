@@ -193,9 +193,38 @@ def ensure_assets(site_root, reg):
     json.dump(slim, open(os.path.join(site_root, "data", "izin.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
     open(os.path.join(site_root, "js", "izin.js"), "w", encoding="utf-8").write(JS)
 
-def inject(path, blk, where):
+def _note_start(b):
+    """Awal catatan penutup blok (ikut pembungkus lipatan pf-fold bila ada)."""
+    k = b.rfind('<p class="pk-note"')
+    if k < 0: return -1
+    m = re.search(r'<div class="pf-fold"[^>]*>\s*$', b[:k])
+    return m.start() if m else k
+
+def refresh(s, blk):
+    """2 Des 2026: perbarui blok yang SUDAH ADA di tempatnya. Hanya tanggal dan data registri (bagian pk-city) yang
+    diganti; posisi blok, lipatan pembungkus, id judul, tombol, dan semua penataan dari script lain tidak disentuh.
+    Sebelumnya blok dibuang lalu disisipkan ulang di posisi bawaan, sehingga update bulanan 1 Des 2026 membatalkan
+    penataan 13 dan 20 Nov di 791 halaman (blok keluar dari kolom di FA /wilayah/, pindah posisi di CA /kota/)."""
+    m = re.search(r"<!--pk-->.*?<!--/pk-->", s, re.S)
+    if not m: return None
+    old = m.group(0)
+    a0, a1 = old.find('<div class="pk-city"'), _note_start(old)
+    b0, b1 = blk.find('<div class="pk-city"'), _note_start(blk)
+    if min(a0, a1, b0, b1) < 0 or a0 > a1 or b0 > b1: return None
+    new = old[:a0] + blk[b0:b1] + old[a1:]
+    d = re.search(r"terakhir (\d{4}-\d{2}-\d{2})", blk)
+    if d: new = re.sub(r"terakhir \d{4}-\d{2}-\d{2}", "terakhir " + d.group(1), new, count=1)
+    return s[:m.start()] + new + s[m.end():]
+
+def inject(path, blk, where, fresh=True):
     s = open(path, encoding="utf-8").read()
-    s = re.sub(r"<!--pk-->.*?<!--/pk-->", "", s, flags=re.S)
+    if "<!--pk-->" in s:
+        r = refresh(s, blk)
+        if r is None:
+            print("izin: blok tidak dikenali, TIDAK diubah:", path); return False
+        if r != s: open(path, "w", encoding="utf-8").write(r)
+        return True
+    if not fresh: return False   # update bulanan tidak pernah menyisipkan blok baru
     s = re.sub(r'<style id="pk-css">.*?</style>', "", s, flags=re.S).replace('<script src="/js/izin.js" defer></script>', "")
     k = -1
     if where == "ca-scr":
@@ -208,7 +237,8 @@ def inject(path, blk, where):
             m = re.search(r"<!--fa-kk-all-->", s); k = m.start() if m else s.rfind("</main>")
     if k < 0: return False
     s = s[:k] + blk + s[k:]
-    s = s.replace("</head>", CSS + "</head>", 1).replace("</body>", '<script src="/js/izin.js" defer></script></body>', 1)
+    s = s.replace("</head>", CSS + "</head>", 1)
+    if "/js/izin.js" not in s: s = s.replace("</body>", '<script src="/js/izin.js" defer></script></body>', 1)
     open(path, "w", encoding="utf-8").write(s); return True
 
 def city_names():
@@ -218,25 +248,7 @@ def city_names():
     except Exception:
         return {}
 
-def hub_page(site_root, reg, idx, names):
-    tpl = os.path.join(site_root, "screening", "index.html")
-    if not os.path.exists(tpl): return False
-    s = open(tpl, encoding="utf-8").read()
-    s = re.sub(r"<!--ca-scr-->.*?<!--/ca-scr-->", "", s, flags=re.S)
-    s = re.sub(r"<!--pk-->.*?<!--/pk-->", "", s, flags=re.S)
-    s = re.sub(r'<script type="application/ld\+json">.*?</script>', "", s, flags=re.S)
-    title = "Cek Izin KAP, KJA, KJPP, Konsultan Pajak, dan Penilai Publik Seluruh Indonesia | cariakuntan.com"
-    desc = ("Cari nama kantor atau nomor izin di registri resmi PPPK Kementerian Keuangan: KAP, akuntan publik, KJA, akuntan berpraktik, KJPP, penilai publik, dan konsultan pajak. "
-            "Status aktif atau non-aktif, link ke halaman registri, diperbarui tiap bulan.")
-    s = re.sub(r"<title>.*?</title>", "<title>" + E(title) + "</title>", s, count=1, flags=re.S)
-    s = re.sub(r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{E(desc)}">', s, count=1)
-    s = re.sub(r'<link rel="canonical" href="[^"]*">', '<link rel="canonical" href="https://cariakuntan.com/cek-izin/">', s, count=1)
-    s = re.sub(r'<meta property="og:title" content="[^"]*">', f'<meta property="og:title" content="{E(title)}">', s, count=1)
-    s = re.sub(r'<meta property="og:description" content="[^"]*">', f'<meta property="og:description" content="{E(desc)}">', s, count=1)
-    s = re.sub(r'<meta property="og:url" content="[^"]*">', '<meta property="og:url" content="https://cariakuntan.com/cek-izin/">', s, count=1)
-    s = re.sub(r'<meta property="og:image"[^>]*>', "", s)
-    s = s.replace(' aria-current="page"', "")
-    # tabel provinsi
+def _prov_rows(reg, names):
     prov = {}
     for k in CITY_SETS:
         for r in reg["sets"].get(k, []):
@@ -256,6 +268,41 @@ def hub_page(site_root, reg, idx, names):
             if sl in names: links.append(f'<a href="/kota/{sl}/">{E(names[sl])}</a> ({n})')
             else: links.append(f"{E(c.title())} ({n})")
         rows.append(f"<tr><th scope=\"row\">{E(p)}</th><td>{d['kap']}</td><td>{d['kja']}</td><td>{d['kjpp']}</td><td>{', '.join(links)}</td></tr>")
+    return rows
+
+def hub_page(site_root, reg, idx, names, fresh=True):
+    tpl = os.path.join(site_root, "screening", "index.html")
+    cur = os.path.join(site_root, "cek-izin", "index.html")
+    if os.path.exists(cur) and "<!--pk-->" in open(cur, encoding="utf-8").read():
+        # halaman sudah ada: perbarui di tempat (blok + isi tabel provinsi), penataan lain tidak disentuh
+        s = open(cur, encoding="utf-8").read()
+        r = refresh(s, block(reg, idx, "", None, "ca", hub=True))
+        if r is None:
+            print("izin: blok hub tidak dikenali, TIDAK diubah"); return False
+        tb = _prov_rows(reg, names)
+        k = r.find("Sebaran Kantor Berizin per Provinsi")
+        a, b = (r.find("<tbody>", k), r.find("</tbody>", k)) if k >= 0 else (-1, -1)
+        if 0 <= a < b and r.count("<tr", a, b) == len(tb):
+            r = r[:a + 7] + "".join(tb) + r[b:]
+        if r != s: open(cur, "w", encoding="utf-8").write(r)
+        return True
+    if not fresh or not os.path.exists(tpl): return False
+    s = open(tpl, encoding="utf-8").read()
+    s = re.sub(r"<!--ca-scr-->.*?<!--/ca-scr-->", "", s, flags=re.S)
+    s = re.sub(r"<!--pk-->.*?<!--/pk-->", "", s, flags=re.S)
+    s = re.sub(r'<script type="application/ld\+json">.*?</script>', "", s, flags=re.S)
+    title = "Cek Izin KAP, KJA, KJPP, Konsultan Pajak, dan Penilai Publik Seluruh Indonesia | cariakuntan.com"
+    desc = ("Cari nama kantor atau nomor izin di registri resmi PPPK Kementerian Keuangan: KAP, akuntan publik, KJA, akuntan berpraktik, KJPP, penilai publik, dan konsultan pajak. "
+            "Status aktif atau non-aktif, link ke halaman registri, diperbarui tiap bulan.")
+    s = re.sub(r"<title>.*?</title>", "<title>" + E(title) + "</title>", s, count=1, flags=re.S)
+    s = re.sub(r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{E(desc)}">', s, count=1)
+    s = re.sub(r'<link rel="canonical" href="[^"]*">', '<link rel="canonical" href="https://cariakuntan.com/cek-izin/">', s, count=1)
+    s = re.sub(r'<meta property="og:title" content="[^"]*">', f'<meta property="og:title" content="{E(title)}">', s, count=1)
+    s = re.sub(r'<meta property="og:description" content="[^"]*">', f'<meta property="og:description" content="{E(desc)}">', s, count=1)
+    s = re.sub(r'<meta property="og:url" content="[^"]*">', '<meta property="og:url" content="https://cariakuntan.com/cek-izin/">', s, count=1)
+    s = re.sub(r'<meta property="og:image"[^>]*>', "", s)
+    s = s.replace(' aria-current="page"', "")
+    rows = _prov_rows(reg, names)
     table = ('<div class="tblwrap"><table class="tbl"><thead><tr><th>Provinsi</th><th>KAP</th><th>KJA</th><th>KJPP</th><th>Kota terbanyak (link ke halaman kota)</th></tr></thead><tbody>'
              + "".join(rows) + "</tbody></table></div>")
     faq = [("Apakah data ini resmi?", "Ya. Seluruh daftar diambil dari registri publik Pusat Pembinaan Profesi Keuangan (PPPK) Kementerian Keuangan dan diperbarui otomatis tiap awal bulan. Untuk keputusan penting, buka link \"Registri Kemenkeu\" pada tiap baris untuk melihat kondisi terkini, termasuk KMK izin, rekan, dan cabang."),
@@ -311,7 +358,7 @@ def link_home(site_root):
         open(p, "w", encoding="utf-8").write(s2); n += 1
     return n
 
-def apply(out_dir):
+def apply(out_dir, fresh=True):
     reg = load()
     if not reg:
         print("izin: registry.json belum ada, dilewati"); return 0
@@ -324,11 +371,12 @@ def apply(out_dir):
             d = os.path.join(kota, sl)
             if not os.path.isdir(d): continue
             city = names.get(sl) or " ".join(w.capitalize() for w in sl.split("-"))
-            if os.path.exists(os.path.join(d, "index.html")) and inject(os.path.join(d, "index.html"), block(reg, idx, city, None, "ca"), "ca-scr"): n += 1
+            if os.path.exists(os.path.join(d, "index.html")) and inject(os.path.join(d, "index.html"), block(reg, idx, city, None, "ca"), "ca-scr", fresh): n += 1
             for sub, pre in PRE.items():
                 p = os.path.join(d, sub, "index.html")
-                if os.path.exists(p) and inject(p, block(reg, idx, city, pre, "ca"), "ca-scr"): n += 1
-        hub_page(ca, reg, idx, names); link_home(ca)
+                if os.path.exists(p) and inject(p, block(reg, idx, city, pre, "ca"), "ca-scr", fresh): n += 1
+        hub_page(ca, reg, idx, names, fresh)
+        if fresh: link_home(ca)
     fa = os.path.join(out_dir, "faindonesia")
     if os.path.isdir(fa):
         ensure_assets(fa, reg)
@@ -337,9 +385,10 @@ def apply(out_dir):
             p = os.path.join(wil, sl, "index.html")
             if not os.path.exists(p): continue
             city = names.get(sl) or " ".join(w.capitalize() for w in sl.split("-"))
-            if inject(p, block(reg, idx, city, None, "fa"), "fa-cari"): n += 1
+            if inject(p, block(reg, idx, city, None, "fa"), "fa-cari", fresh): n += 1
     print("izin: blok cek izin di", n, "halaman; registri", reg.get("updated"))
     return n
 
 if __name__ == "__main__":
-    apply(sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, "out"))
+    _a = [x for x in sys.argv[1:] if not x.startswith("--")]
+    apply(_a[0] if _a else os.path.join(ROOT, "out"), fresh="--refresh-only" not in sys.argv)
