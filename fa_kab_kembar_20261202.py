@@ -208,7 +208,7 @@ def rebuild_audit(t, new, rows, nk, nd, prov):
     return t
 
 
-def rebuild_lk(t, new, rows, nk, nd, prov):
+def rebuild_lk(t, new, rows, nk, nd, prov, twin_html=""):
     lab = new["label"]
     t = re.sub(re.escape(E(lab)) + r", [^,<]+, yang terdiri dari \d+ kecamatan dan \d+ desa/kelurahan\.",
                f"{E(lab)}, {E(prov)}, yang terdiri dari {nk} kecamatan dan {nd} desa/kelurahan.", t, count=1)
@@ -219,6 +219,10 @@ def rebuild_lk(t, new, rows, nk, nd, prov):
     blk = re.sub(r"<p>Kami melayani .*?</p>", f"<p>Kami melayani penyusunan laporan keuangan, pembukuan bulanan, dan tutup buku tahunan di seluruh {E(lab)}, termasuk kecamatan dan desa/kelurahan berikut. Pertemuan bisa di lokasi Anda atau daring.</p>", blk, count=1, flags=re.S)
     blk = blk.replace("<details open>", "<details>").replace(' id="area-layanan"', "")
     blk = blk.replace("<!--area-layanan-->", "<!--fanas-area-->").replace("<!--/area-layanan-->", "<!--/fanas-area-->")
+    # kota kembar sudah memuat desa kabupaten ini: cukup kecamatan + jumlah desa supaya tidak bertabrakan
+    if twin_html and sum(1 for r in rows if f"Kecamatan {r['kec']}:" in twin_html) >= len(rows) / 2:
+        comp = "<p>" + E(", ".join(f"{r['kec']} ({len(r['desa'])} desa/kelurahan)" for r in rows)) + ".</p>"
+        blk = re.sub(r"(<details[^>]*><summary>.*?</summary>).*?(</details>)", lambda m_: m_.group(1) + comp + m_.group(2), blk, count=1, flags=re.S)
     h2 = re.search(r"<h2>(.*?)</h2>", blk).group(1)
     nid = hid(h2)
     blk = blk.replace("<h2>", f'<h2 id="{nid}">', 1)
@@ -255,6 +259,12 @@ def put_kab(t, fam, block):
         k = t.find('<nav aria-label="Peta Isi"')
         assert k != -1, "peta isi"
     return t[:k] + block + t[k:]
+
+
+def hero_button(t, label):
+    """Label tombol WA utama di hero disesuaikan layanan + daerah (Bos 2 Des: label boleh beda, WA tetap satu)."""
+    m_ = re.search(r'(<a class="btn solid" href="https://wa\.me/[^"]*"[^>]*>)([^<]*)(</a>)', t)
+    return t if not m_ else t[:m_.start(2)] + E(label) + t[m_.end(2):]
 
 
 def check_page(t, path):
@@ -305,9 +315,14 @@ for slug, k in K.items():
         t = re.sub(r'href="/([a-z0-9-]+)/' + re.escape(sbare) + r'/"', bare, t)
         t = swap_names(t, sibd, new)
         t = fix_links(t, fam, slug, k["kota"])
-        t = (rebuild_audit if fam == AUD else rebuild_lk)(t, new, rows, nk, nd, prov)
+        if fam == AUD:
+            t = rebuild_audit(t, new, rows, nk, nd, prov)
+        else:
+            tw = rd(P_(fam, k["kota"])) if os.path.exists(P_(fam, k["kota"])) else ""
+            t = rebuild_lk(t, new, rows, nk, nd, prov, tw)
         t = put_uq(t, uq_block(loc, fam, f"{fam}/{slug}", t, twin_city=k["nama"]))
         t = put_kab(t, fam, kab_block(fam, slug, k, new["label"]))
+        t = hero_button(t, ("Tanya Audit LK " if fam == AUD else "Tanya Laporan Keuangan ") + new["short"])
         ti, ds = titles(fam, new["short"], k["ibu"], new["label"])
         t = set_head(t, ti, ds)
         lo = [x for x in leftover(t, sn) if sn not in new["label"]]
@@ -356,6 +371,7 @@ for pslug, k in P.items():
                    f"{k['nama']} terdiri dari {n} kabupaten dengan {L.rp(f['n_kec'])} kecamatan dan {L.rp(f['n_desa'])} desa/kelurahan.", t)
         t = put_uq(t, uq_block(loc, fam, f"{fam}/{pslug}", t))
         t = put_kab(t, fam, kab_block(fam, pslug, k, loc["label"], is_prov=True))
+        t = hero_button(t, ("Tanya Audit LK " if fam == AUD else "Tanya Laporan Keuangan ") + k["nama"])
         ti, ds = titles(fam, k["nama"], k["ibu"], loc["label"], is_prov=True)
         t = set_head(t, ti, ds)
         lo = leftover(t, tloc["name"])
