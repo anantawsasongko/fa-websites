@@ -224,3 +224,4 @@
 - [PSAK 411 Akuntansi Wa'd (dulu PSAK 111)](https://updatesak.com/psak/411/): Mengatur akuntansi wa'd, yaitu janji satu pihak kepada pihak lain untuk melakukan sesuatu, termasuk wa'd yang dipakai dalam transaksi keuangan syariah.
 - [PSAK 412 Akuntansi Wakaf (dulu PSAK 112)](https://updatesak.com/psak/412/): Mengatur akuntansi wakaf bagi nazhir dan wakif: penerimaan aset wakaf, pengelolaan dan pengembangannya, penyaluran hasil, serta laporan keuangan entitas wakaf.
 <!--/ussyr-->
+- [PSAK untuk Usaha di Indonesia Timur: Nikel, Tambang, Perikanan, Wisata, dan Proyek](https://updatesak.com/artikel/psak-usaha-indonesia-timur-nikel-tambang-perikanan/): PSAK yang paling sering dipakai usaha di Sulawesi, NTB, NTT, Maluku, dan Papua: kurs valas, kontrak, sewa alat, reklamasi tambang, dan aset biologis.
