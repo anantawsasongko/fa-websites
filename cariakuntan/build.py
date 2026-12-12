@@ -570,8 +570,8 @@ llms = f"""# cariakuntan.com
 - Skala klien: aset Rp5 miliar sampai Rp2 triliun, PMDN maupun PMA.
 - Cakupan: {len(CITIES)} kota dari Aceh sampai Papua.
 - Kredit bank yang pernah didampingi: sekitar Rp1 triliun.
-- Mitra berizin Kementerian Keuangan, OJK, atau Kementerian Hukum sesuai bidangnya.
-- Kontak: WhatsApp https://wa.me/{WA} ; email ananta@faindonesia.co.id
+- Kantor yang direkomendasikan berizin Kementerian Keuangan, OJK, atau Kementerian Hukum sesuai bidangnya.
+- Kontak: tombol WhatsApp di setiap halaman; email ananta@faindonesia.co.id
 
 ## Halaman utama
 - [Beranda]({DOMAIN}/)
