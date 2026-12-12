@@ -18,6 +18,11 @@ dari CA_JASA dan index lagi dengan sudut "Susun Laporan Keuangan di <Kota> oleh 
 di GSC 23 Okt sampai 27 Nov 2026 -> noindex,follow (daftar yang DAPAT impresi: fa_content/kw20261130/gsc_kota_impresi.txt, 162 URL;
 hub /kota/<kota>/ tetap index); (b) /cek-wajib-audit/ noindex,follow karena kueri "wajib audit" milik artikel FA
 /artikel/kapan-perusahaan-wajib-diaudit/ (hindari kanibalisasi; kuis tetap bisa dipakai dari kalender).
+12 Des 2026 (Bos: "Ya pangkas", "turutin aturan Google"): FA jatuh seluruh situs 8-9 Des (GSC: 3.367 impresi/930 halaman pada 7 Des
+jadi 240/37 pada 9 Des) bersamaan December 2026 spam update. FA sekarang noindex,follow untuk SEMUA halaman daerah turunan
+keluarga layanan (FA_FAM: <keluarga>/<kota|kabupaten|provinsi>/...). Yang tetap index: beranda, pilar tiap keluarga, artikel,
+profil, halaman satuan, dan satu halaman per kota /wilayah/<kota>/. Semua sitemap*.xml FA ikut dibersihkan.
+JANGAN dibuka lagi tanpa keputusan Bos dan data GSC yang pulih.
 Idempoten. Dipanggil dari prep.py setelah semua build. Mode lokal: python3 shared/thin_noindex.py out cariakuntan [--dry]
 """
 import os, re
@@ -32,13 +37,20 @@ _GSC = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
 CA_GSC_KEEP = set(open(_GSC, encoding="utf-8").read().split()) if os.path.exists(_GSC) else None
 CA_SVC = re.compile(r"^kota/([^/]+/(?:kap|kja|kjpp|jasa-laporan-keuangan))/index\.html$")
 CA_REG = re.compile(r"^kota/[^/]+/(kap|kja|kjpp)/index\.html$")
+# 12 Des 2026: keluarga layanan FA yang punya turunan per daerah (pilar <keluarga>/ tetap index, turunannya noindex)
+FA_FAM = ("pendanaan-rumah-sakit|konsultan-unit-cost-rumah-sakit|konsultan-simrs|konsultan-rumah-sakit|konsultan-klinik|"
+          "konsultan-klinik-bpjs|konsultan-farmasi-rumah-sakit|konsultan-bpjs-rumah-sakit|konsultan-akreditasi-rumah-sakit|"
+          "jasa-penyusunan-laporan-keuangan|jasa-audit-laporan-keuangan|akuntan-forensik|menjual-rumah-sakit|laporan-tahunan-pt|"
+          "konsultan-penerapan-psak|jasa-pendampingan-audit|jasa-buku-besar|direktur-rumah-sakit|fractional-cfo|"
+          "laporan-keuangan-[a-z0-9-]+|audit-laporan-keuangan-[a-z0-9-]+|jasa-penyusunan-laporan-keuangan-bpr|jasa-audit-laporan-keuangan-bpr")
 RULES = {
     "cariakuntan": [re.compile(r"^kdmp/(?:[^/]+/)*index\.html$"),
                     re.compile(r"^kota/[^/]+/kecamatan/(?:[^/]+/)?index\.html$"),
                     re.compile(r"^kota/[^/]+/(?:%s)/index\.html$" % CA_JASA),
                     re.compile(r"^(?:%s)/index\.html$" % CA_PILAR),
                     re.compile(r"^cek-wajib-audit/index\.html$")],
-    "faindonesia": [re.compile(r"^wilayah/[^/]+/kecamatan/[^/]+/index\.html$")],
+    "faindonesia": [re.compile(r"^wilayah/[^/]+/.+/index\.html$"),
+                    re.compile(r"^(?:%s)/.+/index\.html$" % FA_FAM)],
 }
 DOMAIN = {"cariakuntan": "https://cariakuntan.com", "faindonesia": "https://faindonesia.co.id"}
 
@@ -109,7 +121,7 @@ def run(out_root, sites=None, dry=False):
                 n += 1
         # sitemap utama: buang URL yang noindex
         removed = 0
-        for sm in ("sitemap.xml",):
+        for sm in sorted(f for f in os.listdir(root) if re.match(r"sitemap[\w-]*\.xml$", f) and f != "sitemap-kecamatan.xml"):
             sp = os.path.join(root, sm)
             if os.path.exists(sp):
                 s = open(sp, encoding="utf-8").read()

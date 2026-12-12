@@ -1,10 +1,8 @@
 name: Berita Terkini harian
 on:
-  schedule:
-    - cron: "13 23 * * *"   # 06.13 WIB setiap hari
+  # 12 Des 2026: jadwal harian DIHENTIKAN (Bos setuju) selama spam update dan core update Desember 2026.
+  # Nyalakan lagi hanya atas keputusan Bos: kembalikan blok schedule (cron "13 23 * * *") dan push paths.
   workflow_dispatch: {}
-  push:
-    paths: ["shared/update_feed.py", ".github/workflows/berita.yml"]
 permissions:
   contents: write
 concurrency: { group: berita, cancel-in-progress: false }
