@@ -43,6 +43,10 @@ FA_FAM = ("pendanaan-rumah-sakit|konsultan-unit-cost-rumah-sakit|konsultan-simrs
           "jasa-penyusunan-laporan-keuangan|jasa-audit-laporan-keuangan|akuntan-forensik|menjual-rumah-sakit|laporan-tahunan-pt|"
           "konsultan-penerapan-psak|jasa-pendampingan-audit|jasa-buku-besar|direktur-rumah-sakit|fractional-cfo|"
           "laporan-keuangan-[a-z0-9-]+|audit-laporan-keuangan-[a-z0-9-]+|jasa-penyusunan-laporan-keuangan-bpr|jasa-audit-laporan-keuangan-bpr")
+# 12 Des 2026 (Bos: "Fokus ke Indonesia tengah dan Indonesia timur"): halaman audit kota WITA/WIT yang punya isi lokal unik
+# (blok fa-lok26 / fa-tim02a) TETAP index. Kota lain cukup diwakili /wilayah/<kota>/.
+FA_KEEP_AUDIT = set("ambon balikpapan baubau biak bima bitung denpasar fakfak gorontalo jayapura kendari kolaka kupang labuan-bajo luwuk makassar mamuju manado manokwari mataram maumere merauke morowali nabire palopo palu parepare samarinda sorong sumbawa-besar ternate timika tual weda".split())
+FA_KEEP = re.compile(r"^jasa-audit-laporan-keuangan/([^/]+)/index\.html$")
 RULES = {
     "cariakuntan": [re.compile(r"^kdmp/(?:[^/]+/)*index\.html$"),
                     re.compile(r"^kota/[^/]+/kecamatan/(?:[^/]+/)?index\.html$"),
@@ -102,6 +106,10 @@ def run(out_root, sites=None, dry=False):
             p = os.path.join(d, "index.html")
             rel = os.path.relpath(p, root).replace(os.sep, "/")
             hit = any(r.match(rel) for r in pats) or (kaw and any(rel.startswith(k) for k in kaw))
+            if hit and site == "faindonesia":
+                mk = FA_KEEP.match(rel)
+                if mk and mk.group(1) in FA_KEEP_AUDIT:
+                    hit = False
             if not hit and site == "cariakuntan":
                 mr = CA_REG.match(rel)
                 hit = bool(mr) and _reg_kosong(p, mr.group(1))
@@ -112,7 +120,9 @@ def run(out_root, sites=None, dry=False):
                 continue
             urls.add(_url(site, rel))
             h = open(p, encoding="utf-8").read()
-            h2 = re.sub(r'<meta name="robots"[^>]*>', META, h)
+            # 12 Des 2026: buang SEMUA meta robots (urutan atribut apa pun, mis. <meta content="index,follow" name="robots"/>)
+            # supaya tidak ada dua tag yang bertentangan, lalu pasang satu META.
+            h2 = re.sub(r'<meta\b(?=[^>]*\bname="robots")[^>]*>\s*', "", h)
             if META not in h2:
                 h2 = h2.replace("<head>", "<head>" + META, 1) if "<head>" in h2 else re.sub(r"(<head[^>]*>)", r"\1" + META, h2, 1)
             if h2 != h:
