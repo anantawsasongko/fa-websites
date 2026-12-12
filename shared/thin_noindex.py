@@ -45,7 +45,12 @@ FA_FAM = ("pendanaan-rumah-sakit|konsultan-unit-cost-rumah-sakit|konsultan-simrs
           "laporan-keuangan-[a-z0-9-]+|audit-laporan-keuangan-[a-z0-9-]+|jasa-penyusunan-laporan-keuangan-bpr|jasa-audit-laporan-keuangan-bpr")
 # 12 Des 2026 (Bos: "Fokus ke Indonesia tengah dan Indonesia timur"): halaman audit kota WITA/WIT yang punya isi lokal unik
 # (blok fa-lok26 / fa-tim02a) TETAP index. Kota lain cukup diwakili /wilayah/<kota>/.
-FA_KEEP_AUDIT = set("ambon balikpapan baubau biak bima bitung denpasar fakfak gorontalo jayapura kendari kolaka kupang labuan-bajo luwuk makassar mamuju manado manokwari mataram maumere merauke morowali nabire palopo palu parepare samarinda sorong sumbawa-besar ternate timika tual weda".split())
+FA_KEEP_AUDIT = set("ambon balikpapan baubau biak bima bitung denpasar fakfak gorontalo jayapura kendari kolaka kupang labuan-bajo luwuk makassar mamuju manado manokwari mataram maumere merauke morowali palu parepare samarinda sorong sumbawa-besar ternate timika weda".split())
+# 12 Des 2026 (Bos: "deteksi wilayah yang tidak berpotensi menghadirkan lead, hapus aja"): /wilayah/<kota>/ tanpa potensi
+# di GSC 8 Sep sampai 7 Des 2026 -> noindex,follow + keluar sitemap. Ambang: kota WIB < 2 klik DAN < 100 impresi;
+# kota WITA/WIT (fokus Bos) 0 klik DAN < 10 impresi. Halaman tidak dihapus fisik supaya link internal tidak putus.
+FA_DROP_WILAYAH = set("bandar-lampung banjarnegara batam batu bogor brebes cilacap cilegon dumai jambi jepara kediri lhokseumawe lumajang mojokerto nabire palopo pematangsiantar probolinggo purbalingga purworejo salatiga serang tangerang-selatan tanjungpinang tasikmalaya tual tuban".split())
+FA_DROPW = re.compile(r"^wilayah/([^/]+)/index\.html$")
 FA_KEEP = re.compile(r"^jasa-audit-laporan-keuangan/([^/]+)/index\.html$")
 RULES = {
     "cariakuntan": [re.compile(r"^kdmp/(?:[^/]+/)*index\.html$"),
@@ -106,6 +111,9 @@ def run(out_root, sites=None, dry=False):
             p = os.path.join(d, "index.html")
             rel = os.path.relpath(p, root).replace(os.sep, "/")
             hit = any(r.match(rel) for r in pats) or (kaw and any(rel.startswith(k) for k in kaw))
+            if not hit and site == "faindonesia":
+                md = FA_DROPW.match(rel)
+                hit = bool(md) and md.group(1) in FA_DROP_WILAYAH
             if hit and site == "faindonesia":
                 mk = FA_KEEP.match(rel)
                 if mk and mk.group(1) in FA_KEEP_AUDIT:
