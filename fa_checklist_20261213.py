@@ -57,3 +57,15 @@ dst = os.path.join(OUT, "faindonesia", PDF.lstrip("/"))
 if not DRY:
     os.makedirs(os.path.dirname(dst), exist_ok=True); shutil.copy2(SRC, dst)
 print("halaman berubah:", n, "dari", len(TARGET), "| pdf:", dst)
+
+# og:image /jasa-pendampingan-audit/ masih gambar "Jasa Penyusunan LK untuk UKM" (catatan 12 Des): ganti poster khusus.
+sys.path.insert(0, os.path.join(ROOT, "shared"))
+import share_all
+OG = share_all._poster("fa", "Pendampingan Audit", "Checklist Dokumen Audit dan Pendampingan sampai Siap Diaudit",
+                       "jasa-pendampingan-audit", os.path.join(OUT, "faindonesia")) if not DRY else "/img/og-page/jasa-pendampingan-audit.jpg"
+pp = os.path.join(OUT, "faindonesia/jasa-pendampingan-audit/index.html")
+h = open(pp, encoding="utf-8").read()
+h2 = h.replace("https://faindonesia.co.id/img/og-page/jasa-penyusunan-laporan-keuangan.jpg", "https://faindonesia.co.id" + OG)
+if h2 != h and not DRY:
+    open(pp, "w", encoding="utf-8").write(h2)
+print("og pendampingan:", "diganti" if h2 != h else "sudah")
