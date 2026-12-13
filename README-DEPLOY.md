@@ -1017,3 +1017,10 @@ shared/dhn/dhn.py (dipanggil prep.py sebelum zip): kartu KAP DHN (logo, izin KMK
 - Pagar tetap: audit dan opini milik KAP DHN & Rekan; FA mendampingi sisi perusahaan. Status Bos di KAP DHN tidak ditulis.
 - Cek: rerun --dry 0; Playwright 1280/375 di 4 halaman tanpa scroll horizontal, tanpa error JS, blok sejajar kolom.
 - Tambahan 13 Des 13.54 (Bos: "Yang ditangani melalui FA Indonesia"): di tiga halaman FA, di bawah tabel ada H3 "Yang Ditangani melalui FA Indonesia" berisi 7 butir klien FA sendiri (anonim; sumber Database Klien FA status Klien + baris klien anonim /layanan/ 29 Nov). Calon klien tidak dimasukkan.
+
+## 13 Des 2026 (3): Quick Win Lead Tanpa Menunggu SEO (Checklist PDF + Bing)
+- Bos 13 Des: "Yang hasilnya cukup cepat tanpa memulihkan SEO ... at least ada quick wins."
+- `shared/checklist/build_checklist.py` membuat PDF 2 halaman "Checklist Dokumen Audit Laporan Keuangan PT" (atas nama Tim FA Indonesia, tanpa harga, tanpa nomor HP; link ke /jasa-pendampingan-audit/?utm_source=checklist).
+- `fa_checklist_20261213.py` (idempoten, --dry, penanda `<!--cl13-->`; JALANKAN PALING AKHIR sesudah fa_portofolio_20261213.py): salin PDF ke out/faindonesia/unduh/ (bukan /files/, karena /files/* 302 ke project apps) dan pasang kotak "Checklist Dokumen Audit (PDF, gratis)" + tombol Download dan tombol WA "Kirim Hasil Checklist" di FA /jasa-pendampingan-audit/, /jasa-audit-laporan-keuangan/, /laporan-keuangan-sabh/ dan US /menghadapi-auditor/ (link absolut ke PDF FA).
+- Bing Webmaster Tools: akun ananta.w.sasongko@gmail.com sudah memuat cariakuntan.com dan faindonesia.co.id. updatesak.com ditambahkan; verifikasi lewat updatesak/site/BingSiteAuth.xml (ikut tersalin ke out/updatesak oleh prep.py).
+- Cek: rerun --dry 0; Playwright 1280/375 FA dan US tanpa scroll horizontal, tanpa error JS.
