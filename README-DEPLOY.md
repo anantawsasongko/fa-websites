@@ -1009,3 +1009,10 @@ shared/dhn/dhn.py (dipanggil prep.py sebelum zip): kartu KAP DHN (logo, izin KMK
 - Cek: rerun --dry 0; node --check worker; layout_check 30 LAYOUT OK; Playwright 1280/375 /wilayah/makassar/ dan pilar audit tanpa scroll horizontal, tanpa error JS.
 - GSC 13 Des: sitemap-audit.xml di-submit ulang (terbaca 135 URL, sebelumnya 813). Page indexing masih angka lama (noindex 316), Google belum memproses.
 - Belum: link dari CA dan US ke URL beku FA tidak diubah (ikut redirect); daftar nama provinsi/kabupaten tanpa link di pilar masih tampil sebagai teks.
+
+## 13 Des 2026 (2): Pengalaman Audit Anonim (jenis usaha, jumlah, wilayah) di FA, CA, US
+- Bos 13 Des: "Pengalaman audit FA CA US tuliskan juga ratusan klien DHN anonim dan semua klien saya anonim, industri dan lokasi kota aja." Ko Dwi menyuruh promosi (telepon 13 Des).
+- `fa_portofolio_20261213.py` (idempoten, --dry, penanda `<!--pf13-->`; JALANKAN PALING AKHIR sesudah fa_lebur_20261213.py): blok "Sebagian Klien Audit KAP DHN & Rekan Sepanjang 2026" sebelum H2 Pertanyaan Umum di FA /jasa-audit-laporan-keuangan/, /jasa-pendampingan-audit/, /kap-dhn/ (tabel); lipatan baru di beranda CA; sebelum Bacaan Terkait di US /menghadapi-auditor/ (daftar).
+- Sumber angka: Daftar Penugasan Pelita Bos (21 penugasan 2026) dan daftar antrean per tim KAP DHN dari WA Ko Dwi 20 Nov 2026. Yang ditulis hanya yang jenis usahanya jelas (49 klien dalam 14 jenis usaha) + "lebih dari 15 perusahaan lain" = "lebih dari 60 klien". Wilayah hanya bila tercatat di sumber. BUKAN "ratusan": angka itu tidak ada sumbernya. Nama klien tidak pernah ditulis, termasuk di repo.
+- Pagar tetap: audit dan opini milik KAP DHN & Rekan; FA mendampingi sisi perusahaan. Status Bos di KAP DHN tidak ditulis.
+- Cek: rerun --dry 0; Playwright 1280/375 di 4 halaman tanpa scroll horizontal, tanpa error JS, blok sejajar kolom.
