@@ -47,9 +47,21 @@ def daftar():
     return "<ul>" + "".join("<li>%s: %s%s</li>" % (a, b, (", " + c) if c else "") for a, b, c in ROWS) + "</ul>"
 
 
-FA_BLOK = ('<!--pf13--><h2 id="klien-audit-2026">Sebagian Klien Audit KAP DHN &amp; Rekan Sepanjang 2026</h2><p>%s</p>%s<p>%s '
-           'Klien yang didampingi tim FA Indonesia sendiri ada di <a href="/layanan/#klien">halaman layanan</a>.</p><!--/pf13-->'
-           % (INTRO, tabel(), PAGAR))
+# 13 Des 2026 (Bos: "Yang ditangani melalui FA Indonesia"): klien FA sendiri, anonim. Sumber: Database Klien FA (status Klien)
+# dan baris "Klien dan konsultasi lainnya" yang sudah tayang di /layanan/ sejak 29 Nov. Calon klien TIDAK dimasukkan.
+FA_SENDIRI = [
+    "Peternakan ayam terintegrasi di Sukabumi: pendampingan audit laporan keuangan untuk pelaporan SABH",
+    "Perusahaan di Bekasi: pendampingan kredit bank",
+    "Perusahaan di Jakarta Selatan: penyiapan pendanaan investor",
+    "Rumah sakit di Jawa Tengah: pendampingan penjualan saham dari sisi pemilik",
+    "Lima BPR di Jawa Tengah dan investor akuisisi BPR dan BPRS",
+    "Rumah sakit swasta di Jawa Barat dan Banten, RSUD dan RSIA di Sumatera, Banten, dan Nusa Tenggara Timur",
+    "PT PMA di Bali, vendor BUMN dan migas, kontraktor dan developer, kargo dan logistik, UMKM kuliner",
+]
+FA_BLOK = ('<!--pf13--><h2 id="klien-audit-2026">Sebagian Klien Audit KAP DHN &amp; Rekan Sepanjang 2026</h2><p>%s</p>%s<p>%s</p>'
+           '<h3 id="melalui-fa-indonesia">Yang Ditangani melalui FA Indonesia</h3>'
+           '<p>Klien dan konsultasi yang masuk dan didampingi lewat tim FA Indonesia, juga anonim:</p><ul>%s</ul><!--/pf13-->'
+           % (INTRO, tabel(), PAGAR, "".join("<li>%s</li>" % x for x in FA_SENDIRI)))
 CA_BLOK = ('<!--pf13--><details><summary><h2>Pengalaman Audit: Sebagian Klien KAP DHN &amp; Rekan 2026</h2><small>Anonim, per jenis usaha</small></summary>'
            '<div><p>%s</p>%s<p>%s</p></div></details><!--/pf13-->' % (INTRO, daftar(), PAGAR.replace("FA Indonesia", "Tim FA Indonesia")))
 US_BLOK = ('<!--pf13--><h2>Pengalaman Audit: Sebagian Klien KAP DHN &amp; Rekan 2026</h2><p>%s</p>%s<p>%s</p><!--/pf13-->\n'
