@@ -296,3 +296,24 @@ BERANDA.update({
               ("/img/p16/apps.jpg", "FA Apps", "/apps/", "Jupiter, Saturn, Venus, Galaxy")],
     "prinsip_ic": ["search", "shield", "chart"],
 })
+
+# 16 Des 19.37 Bos: pendanaan perlu foto bersama bank/pejabat; audit perlu foto Ananta, Farhani, Dwi.
+PENDANAAN["galeri"] = [
+    ("rekomendasi-pra-pendanaan", "Pembahasan rekomendasi pra-pendanaan bersama manajemen klien kontraktor"),
+    ("pendanaan-bank-syariah", "Pertemuan dengan manajemen bank syariah untuk fasilitas pembiayaan klien"),
+    ("commercial-banking-center", "Kunjungan ke Commercial Banking Center bank BUMN"),
+    ("kunjungan-tim-bank", "Kunjungan tim bank ke kantor pusat grup rumah sakit klien"),
+    ("penutupan-due-diligence", "Bersama tim bank seusai sesi due diligence di grup rumah sakit klien"),
+    ("bank-mandiri", "Kunjungan due diligence bank di fasilitas rumah sakit klien"),
+    ("mandiri-capital", "Pertemuan dengan manajemen perusahaan modal ventura BUMN"),
+    ("audiensi-bupati", "Audiensi dengan pemerintah daerah terkait rencana ekspansi rumah sakit klien"),
+    ("bpjs", "Audiensi dengan pimpinan lembaga jaminan kesehatan nasional"),
+    ("biofarma", "Jamuan bersama mitra industri farmasi BUMN"),
+    ("bersama-tim-bank-mitra-1", "Bersama tim bank seusai pertemuan"),
+    ("bersama-tim-bank-mitra-2", "Diskusi bersama tim bank"),
+]
+AUDIT["tim"] = [
+    ("/img/ananta-w-sasongko-cpa.jpg", "Dr. (C) Ananta W. Sasongko, CPA", "FA Indonesia · Konsultasi, Business Wrapping, dan Valuasi", "/ananta-w-sasongko/"),
+    ("/img/farhani-k-nugraha-fa-indonesia.jpg", "Farhani Kautsar Nugraha, S.E., M.S.A., Ak., CA", "KJA Farhani · Pembukuan dan Penyusunan Laporan Keuangan", "/kja-farhani/"),
+    ("/img/dwi-haryadi-nugraha-kap-dhn-v2.jpg", "Dr. (C) Dwi Haryadi Nugraha, SST, MSi, Ak, CA, BKP, ASEAN CPA, CPA, CFI", "KAP DHN & Rekan · Pemimpin Rekan, Audit Laporan Keuangan", "/kap-dhn/"),
+]

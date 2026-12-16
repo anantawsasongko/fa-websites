@@ -974,6 +974,7 @@ h3{font-weight:400}
 .p16-tim{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
 .p16-tim a{display:block;text-decoration:none;border:1px solid var(--line)}.p16-tim img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 15%;filter:grayscale(1)}
 .p16-tim div{padding:12px 14px}.p16-tim b{display:block;font-size:15px}.p16-tim span{font-size:13px;color:var(--muted)}
+.p16-gal{display:grid;grid-auto-flow:dense;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:200px;gap:10px}.p16-gal figure{position:relative;margin:0;overflow:hidden;background:#111}.p16-gal figure.w{grid-column:span 2;grid-row:span 2}.p16-gal img{width:100%;height:100%;object-fit:cover;transition:transform .6s}.p16-gal figure:hover img{transform:scale(1.04)}.p16-gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px 12px 10px;font-size:12.5px;line-height:1.35;background:linear-gradient(0deg,rgba(0,0,0,.85),rgba(0,0,0,0))}
 .rv{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s}.rv.on{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}.p16-poster>img{animation:none}.p16-flow4:before{transform:none}.p16-bars .tr i{transition:none}}
 @media(max-width:900px){.p16-ics,.p16-nums,.p16-tools,.p16-pairs{grid-template-columns:repeat(2,minmax(0,1fr))}.p16-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -981,6 +982,7 @@ h3{font-weight:400}
 .p16-flow4{grid-template-columns:minmax(0,1fr);gap:18px}.p16-flow4:before{left:34px;right:auto;top:10px;bottom:10px;width:1px;height:auto;transform:scaleY(0);transform-origin:top}.p16-flow4.on:before{transform:scaleY(1)}
 .p16-flow4>div{display:grid;grid-template-columns:68px minmax(0,1fr);gap:14px;text-align:left;align-items:center;padding:0}.p16-flow4 i{margin:0}
 .p16-bars>div{grid-template-columns:80px minmax(0,1fr) 44px}.p16-t th{white-space:normal;letter-spacing:.04em}.p16-t td.c,.p16-t th.c{padding-right:6px}.p16-poster h1{max-width:none}}
+@media(max-width:900px){.p16-gal{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:150px}}
 @media(max-width:520px){.p16-ics,.p16-tools{grid-template-columns:minmax(0,1fr)}.p16-pairs{grid-template-columns:minmax(0,1fr)}.p16-pairs a{aspect-ratio:16/10}}
 </style><!--p16-hero--><section class="hero">
 <img alt="Pegunungan di atas lautan awan saat matahari terbit" class="bg" height="672" src="img/fa/landscape.jpg" width="1600"/>

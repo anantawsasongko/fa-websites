@@ -1057,3 +1057,4 @@ shared/dhn/dhn.py (dipanggil prep.py sebelum zip): kartu KAP DHN (logo, izin KMK
 - Foto: `img/p16/` (pendanaan dan manajemen dari galeri asli, audit dan apps dari shared/unsplash).
 - Cek: --dry kedua 0; Playwright 1280/375 tanpa scroll horizontal dan error JS; layout_check 30 LAYOUT OK; JSON-LD valid; 1 H1; tanpa em dash.
 - CA dan US menyusul bersama perombakan masing-masing (status-todo).
+- Tambahan 16 Des 19.37 (Bos: "Di pendanaan, foto saya sama banyak pejabat kok gak muncul. Di audit, foto ananta farhani dwi gak ada"): /pendampingan-pendanaan/ dapat galeri "Di Balik Proses Pendanaan" (12 foto asli dari /layanan/, grid bento dengan caption); /jasa-pendampingan-audit/ dapat blok "Tim Kami" tiga foto (Ananta, Farhani, Dwi) tepat di bawah hero, nama dan peran sama seperti /mitra-kap-kja/.

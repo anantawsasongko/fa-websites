@@ -210,6 +210,7 @@ CSS = """<style id="p16-css">
 .p16-tim{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
 .p16-tim a{display:block;text-decoration:none;border:1px solid var(--line)}.p16-tim img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 15%;filter:grayscale(1)}
 .p16-tim div{padding:12px 14px}.p16-tim b{display:block;font-size:15px}.p16-tim span{font-size:13px;color:var(--muted)}
+.p16-gal{display:grid;grid-auto-flow:dense;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:200px;gap:10px}.p16-gal figure{position:relative;margin:0;overflow:hidden;background:#111}.p16-gal figure.w{grid-column:span 2;grid-row:span 2}.p16-gal img{width:100%;height:100%;object-fit:cover;transition:transform .6s}.p16-gal figure:hover img{transform:scale(1.04)}.p16-gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px 12px 10px;font-size:12.5px;line-height:1.35;background:linear-gradient(0deg,rgba(0,0,0,.85),rgba(0,0,0,0))}
 .rv{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s}.rv.on{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}.p16-poster>img{animation:none}.p16-flow4:before{transform:none}.p16-bars .tr i{transition:none}}
 @media(max-width:900px){.p16-ics,.p16-nums,.p16-tools,.p16-pairs{grid-template-columns:repeat(2,minmax(0,1fr))}.p16-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -217,6 +218,7 @@ CSS = """<style id="p16-css">
 .p16-flow4{grid-template-columns:minmax(0,1fr);gap:18px}.p16-flow4:before{left:34px;right:auto;top:10px;bottom:10px;width:1px;height:auto;transform:scaleY(0);transform-origin:top}.p16-flow4.on:before{transform:scaleY(1)}
 .p16-flow4>div{display:grid;grid-template-columns:68px minmax(0,1fr);gap:14px;text-align:left;align-items:center;padding:0}.p16-flow4 i{margin:0}
 .p16-bars>div{grid-template-columns:80px minmax(0,1fr) 44px}.p16-t th{white-space:normal;letter-spacing:.04em}.p16-t td.c,.p16-t th.c{padding-right:6px}.p16-poster h1{max-width:none}}
+@media(max-width:900px){.p16-gal{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:150px}}
 @media(max-width:520px){.p16-ics,.p16-tools{grid-template-columns:minmax(0,1fr)}.p16-pairs{grid-template-columns:minmax(0,1fr)}.p16-pairs a{aspect-ratio:16/10}}
 </style>"""
 
@@ -291,6 +293,18 @@ def lede_more(d):
     return more("Tentang layanan ini", "<p>%s</p>" % E(d["lede"])) if rest else ""
 
 
+def galeri(lst):
+    return '<div class="p16-gal">%s</div><p class="note">Sebagian dokumentasi penugasan. Identitas klien tidak dicantumkan.</p>' % "".join(
+        '<figure class="rv%s"><img src="/img/galeri/%s.jpg" alt="FA Indonesia: %s" loading="lazy" decoding="async"/><figcaption>%s</figcaption></figure>'
+        % (" w" if i in (0, 4) else "", k, E(c), E(c)) for i, (k, c) in enumerate(lst))
+
+
+def tim3(lst, note=""):
+    return '<div class="p16-tim">%s</div>%s' % ("".join(
+        '<a class="rv" href="%s"><img src="%s" alt="%s" loading="lazy"/><div><b>%s</b><span>%s</span></div></a>' % (u, s, E(n), E(n), E(r)) for s, n, r, u in lst),
+        '<p class="note">%s</p>' % E(note) if note else "")
+
+
 def main_pendanaan(d):
     j = '<div class="p16-ics">%s</div>' % "".join('<div class="rv">%s<b>%s</b><span>%s</span></div>' % (ic(i), E(a), E(b)) for i, a, b in d["jalur_ic"])
     j += more("Penjelasan tiap jalur", "".join("<p><b>%s.</b> %s</p>" % (E(a), E(b)) for a, b in d["jalur"]))
@@ -298,7 +312,8 @@ def main_pendanaan(d):
           % ("".join("<tr><td><b>%s</b></td><td>%s</td><td>%s</td></tr>" % (E(a), E(b), E(c)) for a, b, c in d["rasio"]), E(d["rasio_note"])))
     cs = nums(d["nums"]) + more("Cerita singkat tiap penugasan", "".join("<p><b>%s.</b> %s</p>" % (E(a), E(b)) for a, b in d["cases"]) + "<p>%s</p>" % E(d["cases_note"]))
     return "".join([poster(d), sec(d["jalur_h"], j + lede_more(d), "jalur"), sec("Empat Langkah", flow(d["steps"]), "alur"),
-                    sec(d["rasio_h"], rt, "rasio"), sec("Rekam Jejak", cs, "contoh"), sec("Yang Anda Terima", terima(d), "terima"),
+                    sec(d["rasio_h"], rt, "rasio"), sec("Rekam Jejak", cs, "contoh"), sec("Di Balik Proses Pendanaan", galeri(d["galeri"]), "galeri"),
+                    sec("Yang Anda Terima", terima(d), "terima"),
                     sec("Batas yang Kami Jaga", batas(d["batas"]), "batas"), sec(d["tools_h"], tools(d["tools"]), "alat"),
                     sec("Pertanyaan Umum", faq(d["faq"]), "faq"), end(d)])
 
@@ -322,7 +337,8 @@ def main_audit(d):
     pf = nums(d["nums"]) + (more("Rincian klien audit per jenis usaha (anonim)",
                                  '<p>Penugasan audit laporan keuangan KAP DHN &amp; Rekan sepanjang 2026, anonim. Ditambah lebih dari 15 perusahaan swasta lain. '
                                  'Audit dan opini sepenuhnya milik KAP; FA Indonesia mendampingi sisi perusahaan.</p><div class="p16-tw">%s</div>' % tbl.replace("<table", '<table class="p16-t"', 1)) if tbl else "")
-    return "".join([poster(d, d.get("sabh")), sec(d["matrix_h"], mx + lede_more(d), "peran"), sec("Empat Langkah", flow(d["steps"]), "alur"),
+    return "".join([poster(d, d.get("sabh")), sec("Tim Kami", tim3(d["tim"], "Tiga kantor, tiga peran: FA Indonesia mendampingi, KJA Farhani menyusun laporan keuangan, KAP DHN & Rekan mengaudit secara independen."), "tim"),
+                    sec(d["matrix_h"], mx + lede_more(d), "peran"), sec("Empat Langkah", flow(d["steps"]), "alur"),
                     sec(d["wajib_h"], wj, "wajib-audit"), sec("Pengalaman Audit 2026", pf, "pengalaman"),
                     sec("Yang Anda Terima", terima(d), "terima"), sec(d["sektor_h"], sk, "sektor"),
                     sec("Batas yang Kami Jaga", batas(d["batas"]), "batas"), sec("Pertanyaan Umum", faq(d["faq"]), "faq"), end(d)])
