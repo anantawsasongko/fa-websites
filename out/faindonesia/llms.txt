@@ -559,5 +559,6 @@
 - Venus by FA Indonesia (Alat Bantu Keputusan): https://faindonesia.co.id/apps/venus/
 - Galaxy by FA Indonesia (Tutorial dan Metodologi): https://faindonesia.co.id/galaxy/
 - Modul ITGC (Saturn): https://faindonesia.co.id/saturn/itgc/
+- Template KAP PMPJ, Jam Audit, Budget, Opini (Saturn): https://faindonesia.co.id/saturn/template/
 - Generator SOP dan Sistem Informasi (Jupiter): https://faindonesia.co.id/audit-ready/sop/
 <!--/pa16-->

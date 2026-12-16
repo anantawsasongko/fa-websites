@@ -63,8 +63,9 @@ APPS = [
  dict(k="saturn", n="Saturn", c="#4f8cff", hub="/apps/saturn/", app="/saturn/",
       peran="Audit dan KAP", tag="Audit dari penerimaan perikatan sampai opini, dalam satu jejak.",
       sim=["Penerimaan perikatan", "Materialitas", "Walkthrough SCOT", "ITGC (baru)", "Penilaian risiko berwarna", "Uji pengendalian",
-           "Prosedur substantif per akun", "Uji jurnal X-2", "Review note", "Sign-off 5 tingkat", "Opini dan LAI", "Pustaka kertas kerja Excel"],
-      ecer=[("Modul ITGC", "/saturn/itgc/", "FA"), ("Aplikasi Audit untuk KAP", "/aplikasi-audit-kap/", "FA"),
+           "Prosedur substantif per akun", "Uji jurnal X-2", "Review note", "Sign-off 5 tingkat", "Opini dan LAI", "Pustaka kertas kerja Excel",
+           "PMPJ (baru)", "Jam audit Pelita (baru)", "Budget audit (baru)", "Template opini WTM, WDP, TW, TMP (baru)"],
+      ecer=[("Modul ITGC", "/saturn/itgc/", "FA"), ("Template KAP: PMPJ, Jam, Budget, Opini", "/saturn/template/", "FA"), ("Aplikasi Audit untuk KAP", "/aplikasi-audit-kap/", "FA"),
             ("Cek Wajib Audit", CAU + "/cek-wajib-audit/", "CA"), ("Kertas Kerja PSAK", USU + "/kertas-kerja/", "US")]),
  dict(k="jupiter", n="Jupiter", c="#f2994a", hub="/apps/jupiter/", app="/audit-ready/",
       peran="Penyusunan LK dan Sistem Informasi", tag="Dari buku besar ke laporan keuangan siap audit, SOP, dan sistem informasi.",
@@ -287,8 +288,17 @@ def hub_saturn():
              '<div style="margin-top:44px"><p class="ey">Modul baru · B-6I</p><h2>ITGC: Empat Domain Pengendalian TI</h2>%s'
              '<p class="nt">Hasil ITGC langsung menentukan risiko pengendalian di B-8: Tinggi berarti pendekatan substantif penuh dan uji langsung laporan sistem (IPE).</p>'
              '<div class="pa16-act"><a class="p" href="/saturn/itgc/">Buka Modul ITGC</a><a href="/galaxy/#metodologi">Metodologi ITGC</a></div></div>'
-             '<div style="margin-top:44px" class="pa16-rv"><h2>SIM Lengkap atau Eceran</h2>%s</div>' % (rail, risk, it, app_panel_short(a)))
+             '<div style="margin-top:44px"><p class="ey">Template KAP · baru</p><h2>PMPJ, Jam Audit, Budget, Opini</h2>%s'
+             '<div class="pa16-act"><a class="p" href="/saturn/template/">Buka Template KAP</a></div></div>'
+             '<div style="margin-top:44px" class="pa16-rv"><h2>SIM Lengkap atau Eceran</h2>%s</div>' % (rail, risk, it, tpl_tiles(), app_panel_short(a)))
     return hub_block(a, inner)
+
+
+def tpl_tiles():
+    return tiles([("shield", "PMPJ", "Pemetaan risiko pengguna jasa, PMPJ standar atau mendalam, formulir dan surat pernyataan.", "/saturn/template/#pmpj"),
+                  ("grid", "Jam Audit (Pelita)", "Jam per penugasan dari kategori klien, progres syarat izin Akuntan Publik.", "/saturn/template/#jam"),
+                  ("pulse", "Budget Audit", "Anggaran jam per fase dan peran, realisasi, biaya tim, jadwal 3 minggu.", "/saturn/template/#bud"),
+                  ("book", "Opini (LAI)", "Naskah WTM, WDP, TW, TMP, penekanan suatu hal, kelangsungan usaha, hal lain.", "/saturn/template/#op")])
 
 
 def app_panel_short(a):
@@ -332,6 +342,7 @@ def hub_galaxy():
     a = AP["galaxy"]
     tut = [("saturn", "Tutorial Saturn", ["Buat engagement", "Upload neraca saldo", "Materialitas dan risiko", "Sign-off dan opini"], "/saturn/"),
            ("saturn", "Tutorial ITGC", ["Daftar sistem", "Nilai 4 domain", "Uji laporan sistem", "Baca kesimpulan"], "/saturn/itgc/"),
+           ("saturn", "Tutorial Template KAP", ["Isi kop KAP dan klien", "PMPJ", "Jam dan budget", "Pilih opini"], "/saturn/template/"),
            ("jupiter", "Tutorial Jupiter", ["Upload buku besar", "Mapping akun", "Cek tie-out", "Unduh paket"], "/audit-ready/"),
            ("jupiter", "Tutorial Generator SOP", ["Pilih industri", "Pilih proses", "Baca SOP dan bagan alir", "Minta file Word"], "/audit-ready/sop/"),
            ("venus", "Tutorial Venus", ["Pilih pertanyaan", "Isi angka", "Baca hasil", "Diskusikan"], "/apps/venus/")]
@@ -484,6 +495,59 @@ def page(tpl, title, desc, path, ld, main):
     return h[:i] + main + "\n" + h[j:]
 
 
+TPL_CSS = """<style id="pa16-tpl">
+.saas mark{background:#fff3b0;color:#5a4500;padding:0 3px;border-radius:3px}
+.saas .rk{font-style:normal;font-size:11.5px;font-weight:600;color:#111;padding:3px 9px;border-radius:999px;display:inline-block;margin-top:6px}
+.saas .mx{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:6px 0 10px}
+.saas .mx>div,.saas .mx>button{all:unset;box-sizing:border-box;border:1px solid var(--ln);border-radius:10px;padding:12px;cursor:default}
+.saas .mx b{display:block;font-size:13px}.saas .mx span{display:block;color:var(--mu);font-size:12.5px;margin-top:2px}
+.saas .mx .sum{border-left:4px solid var(--c)}.saas .mx .sum em{display:block;font-style:normal;font-weight:600;margin-top:6px;color:var(--c)}
+.saas .o4 button{cursor:pointer}.saas .o4 button.on{border-color:var(--c);background:color-mix(in srgb,var(--c) 18%,transparent)}
+.saas .mxt td.hl{background:color-mix(in srgb,var(--c) 30%,transparent);font-weight:700}
+.saas article.doc{background:#f7f7f5;color:#1a1a1a;border-radius:10px;padding:clamp(16px,3vw,34px);font-size:14px;line-height:1.65;margin-top:14px}
+.saas article.doc h3{text-align:center;font-size:15px;letter-spacing:.04em;margin:0 0 14px}.saas article.doc h4{color:#111;margin:16px 0 6px;font-size:13px}
+.saas article.doc h5{margin:16px 0 4px;font-size:14px;font-style:italic}.saas article.doc p,.saas article.doc li{color:#222}
+.saas article.doc table.kv td{padding:2px 10px 2px 0;border:0;color:#222}.saas article.doc .st th{color:#555;border-bottom:1px solid #888}.saas article.doc .st td{border-bottom:1px solid #ddd;color:#222}
+.saas article.doc table.sg{width:100%;border-collapse:collapse;margin-top:22px}.saas article.doc table.sg td{width:50%;vertical-align:top;padding:8px;font-size:13px;color:#222}
+.saas article.doc .r{text-align:right}.saas article.doc .sgn{margin-top:22px}
+.saas .kp4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:14px 0}.saas .kp4 div{border:1px solid var(--ln);border-radius:10px;padding:12px}.saas .kp4 b{display:block;font-size:22px;font-weight:500;color:var(--c)}.saas .kp4 span{font-size:12px;color:var(--mu)}
+.saas .bars{display:grid;gap:8px;margin:6px 0 16px}.saas .br{display:grid;grid-template-columns:150px minmax(0,1fr) 110px;gap:10px;align-items:center;font-size:13px}
+.saas .br>div{height:10px;background:#1c1e24;border-radius:6px;overflow:hidden}.saas .br i{display:block;height:100%;transition:width .8s}.saas .br em{font-style:normal;color:var(--mu);text-align:right}
+.saas td.n{text-align:right;font-variant-numeric:tabular-nums}.saas .ct td input[type=number]{min-width:90px}
+.saas #tpl-out .ct td input{min-width:110px}.saas #tpl-out .ct td select{min-width:80px}
+.saas .gw{display:grid;gap:8px}.saas .gt,.saas .gh{display:grid;grid-template-columns:140px minmax(0,1fr);gap:10px;align-items:center;font-size:13px}
+.saas .gt>div{position:relative;height:18px;background:#16181d;border-radius:5px}.saas .gt i{position:absolute;top:0;bottom:0;background:var(--c);border-radius:5px;animation:pa16in .7s both}
+.saas .gh>div{display:grid;grid-template-columns:repeat(3,1fr)}.saas .gh em{font-style:normal;font-size:11px;color:var(--mu);border-left:1px dashed var(--ln);padding-left:6px}
+@media(max-width:900px){.saas .mx,.saas .kp4{grid-template-columns:repeat(2,minmax(0,1fr))}.saas .br{grid-template-columns:110px minmax(0,1fr) 90px}.saas .gt,.saas .gh{grid-template-columns:100px minmax(0,1fr)}}
+</style>"""
+
+TPL_FAQ = [
+    ("Apa isi Template KAP di Saturn?", "Empat template kerja KAP: PMPJ (pemetaan risiko pengguna jasa, formulir dan surat pernyataan), Jam Audit per penugasan untuk dipantau terhadap syarat izin Akuntan Publik, Budget Audit (jam per fase dan peran, realisasi, biaya tim), dan naskah Laporan Auditor Independen untuk opini WTM, WDP, TW, dan TMP."),
+    ("Kapan PMPJ mendalam dipakai?", "Bila profil pengguna jasa, bidang usaha, dan domisili mayoritas berisiko tinggi, atau ada pemilik manfaat pada korporasi berisiko tinggi. Template memberi pemetaan awal; penilaian akhir tetap pertimbangan profesional Akuntan Publik berdasarkan penilaian risiko KAP."),
+    ("Apakah jam audit di template menggantikan Pelita?", "Tidak. Jam resmi mengikuti keluaran Pelita. Template dipakai untuk memantau progres penugasan, peran ketua, jam, dan bidang industri."),
+    ("Kapan opini WDP, TW, atau TMP?", "Salah saji material yang tidak pervasif atau tidak dapat memperoleh bukti yang tidak pervasif: WDP. Salah saji material dan pervasif: TW. Tidak dapat memperoleh bukti dan dampaknya bisa pervasif: TMP (SA 705)."),
+    ("Apakah data klien terkirim?", "Tidak. Isian tersimpan di browser Anda. File Word atau Excel lengkap disiapkan tim FA Indonesia lewat permintaan WhatsApp."),
+]
+
+
+def tpl_main():
+    a = AP["saturn"]
+    return ('<main id="top" class="saas" data-pa16="1" style="--c:%s">%s%s'
+            '<div id="tpl"><div class="bar"><div class="in"><span class="nm"><i></i>Saturn by FA Indonesia <small>Template KAP</small></span>'
+            '<span class="sp"></span><span class="sv" id="tpl-saved">Tersimpan di browser ini</span>'
+            '<button type="button" class="sb" id="tpl-demo">Isi data contoh</button><a class="sb p" href="/saturn/">Kembali ke Workspace</a></div></div>'
+            '<div class="lay"><nav class="side" aria-label="Template"><a href="#tpl-k1"><b>1</b>Kop KAP dan Klien</a><a href="#tpl-k2"><b>2</b>Template</a>'
+            '<a href="/saturn/itgc/"><b>+</b>Modul ITGC</a><div class="tip">Semua contoh memakai data dummy. Nomor LAI dan nomor surat selalu dari admin KAP, jangan dikarang.</div></nav><div>'
+            '<h1 style="font-family:var(--fa-serif,Georgia,serif);font-weight:400;font-size:clamp(30px,4vw,46px);line-height:1.08;margin:0 0 8px">Template KAP: PMPJ, Jam Audit, Budget, Opini</h1>'
+            '<p style="color:var(--mu);margin:0 0 22px;max-width:62ch">Isi kop sekali, empat dokumen kerja KAP tersusun otomatis.</p>'
+            '<section class="pn" id="tpl-k1"><h2>1. Kop KAP dan Klien</h2><div id="tpl-kop"></div></section>'
+            '<section class="pn" id="tpl-k2"><h2>2. Template</h2><div class="tabs" id="tpl-tabs" role="tablist"></div><div id="tpl-out"></div>'
+            '<div class="noprint" style="display:flex;flex-wrap:wrap;gap:10px;margin-top:16px"><a class="sb p" id="tpl-wa" href="#" rel="noopener" target="_blank">Minta file Word/Excel lengkap</a></div></section>'
+            '<section class="pn"><h2>Tanya Jawab</h2>%s<p class="nt">Rujukan: PP 43/2015 tentang pihak pelapor TPPU, ketentuan PMPJ bagi Akuntan Publik, SA 700, SA 705, SA 706, SA 570 (IAPI).</p></section>'
+            '</div></div></div><script>(function(){var h=location.hash.slice(1);if(["pmpj","jam","bud","op"].indexOf(h)>=0)document.addEventListener("DOMContentLoaded",function(){setTimeout(function(){var b=document.querySelector(\'[data-tab="\'+h+\'"]\');if(b)b.click();var k=document.getElementById("tpl-k2");if(k)k.scrollIntoView()},50)})})();</script>'
+            '<script src="/js/saturn-template.js" defer></script></main>' % (a["c"], TOOL_CSS, TPL_CSS, faq_html(TPL_FAQ)))
+
+
 def itgc_main():
     a = AP["saturn"]
     return ('<main id="top" class="saas" data-pa16="1" style="--c:%s">%s'
@@ -609,7 +673,7 @@ def sweep_txt(p):
 # ---------------------------------------------------------------- jalankan
 def main():
     # 1) aset: JS tool + video ke 3 situs
-    for f in ("saturn-itgc.js", "jupiter-sop.js"):
+    for f in ("saturn-itgc.js", "jupiter-sop.js", "saturn-template.js"):
         cp(os.path.join(SRC, f), os.path.join(FA, "js", f))
     for a in APPS:
         for ext in ("mp4", "jpg"):
@@ -632,6 +696,13 @@ def main():
                                      "Generator SOP dan sistem informasi akuntansi: prosedur, bagan alir swimlane, RACI, titik kontrol, struktur akun.", ("Jupiter by FA Indonesia", "/apps/jupiter/"), SOP_FAQ),
         sop_main()))
 
+    wr(os.path.join(FA, "saturn", "template", "index.html"), page(
+        tpl, "Template KAP: PMPJ, Jam Audit Pelita, Budget Audit, Opini WTM WDP TW TMP | Saturn by FA Indonesia",
+        "Template kerja KAP gratis dicoba: formulir PMPJ dan surat pernyataan, jam audit per penugasan, budget audit per fase, dan naskah LAI opini WTM, WDP, TW, TMP.",
+        "/saturn/template/", tool_ld("Template KAP Saturn by FA Indonesia", SITE + "/saturn/template/",
+                                     "PMPJ, jam audit Pelita, budget audit, dan naskah opini auditor (SA 700, 705, 706, 570).", ("Saturn by FA Indonesia", "/apps/saturn/"), TPL_FAQ),
+        tpl_main()))
+
     # 3) blok peta di FA /apps/ (setelah poster), hub, galaxy
     p = os.path.join(FA, "apps", "index.html")
     h = rd(p)
@@ -653,7 +724,7 @@ def main():
     p = os.path.join(FA, "saturn", "index.html")
     h = rd(p)
     h = h.replace('<b>FA Saturn</b><small>by FA Consult</small>', '<b>Saturn</b><small>by FA Indonesia</small>')
-    h = put(h, "pa16bar", bar % ("Saturn", "/saturn/itgc/", "Modul ITGC (B-6I) untuk lingkungan TI klien"), lambda s: s.find('<div class="demo" id="demobar"></div>'))
+    h = put(h, "pa16bar", (bar % ("Saturn", "/saturn/itgc/", "Modul ITGC (B-6I)")).replace("</a></div>", '</a> · <a href="/saturn/template/" style="color:#fff;font-weight:600">Template KAP: PMPJ, Jam Audit, Budget, Opini</a></div>'), lambda s: s.find('<div class="demo" id="demobar"></div>'))
     wr(p, h)
     p = os.path.join(FA, "audit-ready", "index.html")
     h = rd(p)
@@ -693,7 +764,7 @@ def main():
     # 7) sitemap + llms FA
     sm = os.path.join(FA, "sitemap.xml")
     h = rd(sm)
-    for u in ("/saturn/itgc/", "/audit-ready/sop/"):
+    for u in ("/saturn/itgc/", "/audit-ready/sop/", "/saturn/template/"):
         if SITE + u not in h:
             h = h.replace("</urlset>", "<url><loc>%s%s</loc><lastmod>2026-12-16</lastmod></url>\n</urlset>" % (SITE, u))
     wr(sm, h)
@@ -701,7 +772,7 @@ def main():
     h = rd(ll)
     blk = ("<!--pa16-->\n## Apps by FA Indonesia\n"
            + "".join("- %s (%s): %s%s\n" % (nm(a), a["peran"], SITE, a["hub"]) for a in APPS)
-           + "- Modul ITGC (Saturn): %s/saturn/itgc/\n- Generator SOP dan Sistem Informasi (Jupiter): %s/audit-ready/sop/\n<!--/pa16-->\n" % (SITE, SITE))
+           + "- Modul ITGC (Saturn): %s/saturn/itgc/\n- Template KAP PMPJ, Jam Audit, Budget, Opini (Saturn): %s/saturn/template/\n- Generator SOP dan Sistem Informasi (Jupiter): %s/audit-ready/sop/\n<!--/pa16-->\n" % (SITE, SITE, SITE))
     if "<!--pa16-->" in h:
         h = re.sub(r"<!--pa16-->.*?<!--/pa16-->\n", lambda m: blk, h, flags=re.S)
     else:
