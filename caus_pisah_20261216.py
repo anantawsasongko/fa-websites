@@ -178,8 +178,20 @@ def proses_fa(h, pat=None):
     return h, n[0]
 
 
+WIL = [("FA per Kota: FA Jakarta, FA Surabaya, FA Malang dan 90+ Kota", "FA per Kota: Jakarta, Makassar, Denpasar dan Indonesia Timur"),
+       ("Konsultan keuangan FA Indonesia di 113 kota dan 91 kawasan bisnis:", "Konsultan keuangan FA Indonesia di 16 kota, fokus Indonesia tengah dan timur:"),
+       ("FA per Kota: Financial Advisor di 113 Kota dan 91 Kawasan Bisnis Indonesia", "FA per Kota: Kota yang Kami Layani Langsung")]
+
+
 def main():
     tot = {}
+    wp = os.path.join(OUT, "faindonesia", "wilayah", "index.html")
+    w = open(wp, encoding="utf-8").read()
+    w2 = w
+    for a, b in WIL:
+        w2 = w2.replace(a, b)
+    if w2 != w and not DRY:
+        open(wp, "w", encoding="utf-8").write(w2)
     nf = nl = 0
     for d, _, fs in os.walk(os.path.join(OUT, "faindonesia")):
         for f in fs:
