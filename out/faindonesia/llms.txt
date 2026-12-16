@@ -562,3 +562,10 @@
 - Template KAP PMPJ, Jam Audit, Budget, Opini (Saturn): https://faindonesia.co.id/saturn/template/
 - Generator SOP dan Sistem Informasi (Jupiter): https://faindonesia.co.id/audit-ready/sop/
 <!--/pa16-->
+
+<!--kf16-->
+## Keluarga FA Indonesia
+- CariAkuntan (penyusunan LK dan kewajiban lapor): https://faindonesia.co.id/cariakuntan-dan-updatesak/ , https://cariakuntan.com/
+- Update SAK (belajar standar akuntansi dan audit): https://updatesak.com/
+- Penerbit FA (buku referensi, ISBN): https://faindonesia.co.id/penerbit-fa/ , https://penerbitfa.com/
+<!--/kf16-->
