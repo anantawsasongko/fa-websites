@@ -569,3 +569,8 @@
 - Update SAK (belajar standar akuntansi dan audit): https://updatesak.com/
 - Penerbit FA (buku referensi, ISBN): https://faindonesia.co.id/penerbit-fa/ , https://penerbitfa.com/
 <!--/kf16-->
+
+<!--jf17-->
+## Jurnal
+- Frontiers in Accounting and Assurance (FAA), jurnal open access akuntansi, audit, asurans; penerbit FA Indonesia; edisi pertama Juni 2027; ISSN belum ada: https://faindonesia.co.id/frontiers-in-accounting-and-assurance/
+<!--/jf17-->
