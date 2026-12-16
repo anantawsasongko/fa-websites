@@ -72,7 +72,21 @@
     "/laporan-keuangan-yayasan-sekolah/*",
     "/laporan-tahunan-pt/*",
     "/menjual-rumah-sakit/*",
-    "/pendanaan-rumah-sakit/*"
+    "/pendanaan-rumah-sakit/*",
+    "/akuntan-terdekat/*",
+    "/audit-dana-kampanye/*",
+    "/audit-koperasi-desa-merah-putih/*",
+    "/audit-laporan-keuangan-per-industri/*",
+    "/bpr-dijual/*",
+    "/cfo-paruh-waktu/*",
+    "/jasa-valuasi-usaha/*",
+    "/konsultan-keuangan/*",
+    "/konsultan-kredit-bank/*",
+    "/konsultan-kredit-distributor-importir/*",
+    "/konsultan-persiapan-ipo/*",
+    "/laporan-keuangan-audit-sppg/*",
+    "/pendampingan-gcg/*",
+    "/rumah-sakit-dijual/*"
   ],
   "exclude": []
 }
