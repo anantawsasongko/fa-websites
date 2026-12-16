@@ -238,3 +238,61 @@ BERANDA = {
     "end_p": "Ceritakan kondisi usaha dan tujuan Anda. Kami arahkan ke layanan yang tepat, atau bilang terus terang kalau belum perlu.",
     "end_cta": ("Chat Ananta, CPA", wa("Halo, saya ingin konsultasi soal usaha saya.")),
 }
+
+# ================================================================ VISUAL (16 Des 19.19)
+# Bos: tulisan untuk Google tetap ada, tapi yang tampil poster, gambar, animasi, tabel. Teks panjang dilipat.
+PENDANAAN.update({
+    "bg": "/img/p16/pendanaan.jpg",
+    "jalur_ic": [("bank", "Kredit Bank", "Investasi, modal kerja, take over, top up"),
+                 ("layers", "Kredit Sindikasi", "Antar-bank atau antar-BPR"),
+                 ("trend", "Investor dan IPO", "PE, VC, investor strategis"),
+                 ("hand", "Jual atau Beli Usaha", "Valuasi, uji tuntas, transaksi")],
+    "rasio_h": "Yang Dilihat Analis Kredit",
+    "rasio": [("DSCR", "Arus kas operasi dibagi cicilan pokok dan bunga", "minimal 1,25x"),
+              ("Utang / EBITDA", "Berapa tahun laba operasi melunasi utang", "maksimal 3,5x"),
+              ("DER", "Utang dibanding modal sendiri", "maksimal 2,5x"),
+              ("LTV agunan", "Plafon dibanding nilai agunan", "sekitar 70%")],
+    "rasio_note": "Patokan yang lazim dipakai analis, bukan peraturan. Tiap bank punya kebijakan sendiri.",
+    "nums": [("Rp300 M", "fasilitas kredit grup rumah sakit, 2025-26"), ("US$3 jt", "pendanaan investor grup rumah sakit"),
+             ("Rp5-15 M", "kredit sindikasi antar-BPR, 2026"), ("3 RS", "akuisisi dari sisi pembeli, Jawa Tengah")],
+    "terima_ic": ["doc", "chart", "file", "list", "users"],
+})
+AUDIT.update({
+    "bg": "/img/p16/audit.jpg",
+    "matrix_h": "Siapa Mengerjakan Apa",
+    "matrix_cols": ["Anda", "Penyusun", "KAP", "FA"],
+    "matrix": [("Menyerahkan data dan bukti transaksi", [1, 0, 0, 0]),
+               ("Merapikan pembukuan dan rekonsiliasi", [0, 1, 0, 1]),
+               ("Menyusun laporan keuangan", [0, 1, 0, 0]),
+               ("Menyiapkan dokumen permintaan auditor", [1, 0, 0, 1]),
+               ("Memeriksa dan menerbitkan opini", [0, 0, 1, 0]),
+               ("Membahas koreksi audit", [1, 0, 1, 1])],
+    "wajib_t": [("PT dengan aset atau peredaran usaha minimal Rp50 miliar", "UU PT Pasal 68"),
+                ("PT yang menghimpun dana masyarakat, perusahaan terbuka", "UU PT Pasal 68"),
+                ("Yayasan dengan bantuan atau kekayaan di atas batas", "UU Yayasan Pasal 52"),
+                ("Kontraktor SBU Menengah atau Besar", "Permen PU 6/2025"),
+                ("Kredit plafon besar, investor, calon pembeli", "permintaan pihak terkait")],
+    "nums": [("60+", "klien audit KAP DHN & Rekan sepanjang 2026"), ("18", "BPR, antara lain di Bali dan Papua"),
+             ("14", "jenis usaha, dari rumah sakit sampai dana pensiun"), ("1", "pintu kontak di sisi perusahaan")],
+    "terima_ic": ["list", "doc", "file", "users", "shield"],
+})
+MANAJEMEN.update({
+    "bg": "/img/p16/manajemen.jpg",
+    "sektor_t": [("hospital", "Rumah Sakit dan Klinik", "Tarif INA-CBG tidak menutup biaya layanan tertentu", "Unit cost per layanan (ABC), obat ABC-VEN", "Tarif, layanan unggulan, efisiensi obat"),
+                 ("factory", "Manufaktur", "Harga pokok dirata-rata, produk laris belum tentu untung", "Biaya per produk dan per lini, kapasitas menganggur", "Harga jual, lini yang dipertahankan"),
+                 ("crane", "Kontraktor dan Developer", "Laba proyek baru ketahuan setelah selesai", "Anggaran dan realisasi biaya per proyek, arus kas proyek", "Ikut tender atau tidak, harga penawaran"),
+                 ("truck", "Dagang dan Distribusi", "Kas terkunci di piutang dan persediaan", "Siklus kas, margin per pelanggan dan produk", "Syarat kredit pelanggan, tingkat stok")],
+    "ilus_h": "Contoh: Tarif Sama, Biaya Tidak Sama",
+    "ilus": [("Layanan A", 72, 100), ("Layanan B", 118, 100), ("Layanan C", 91, 100), ("Layanan D", 134, 100)],
+    "ilus_note": "Ilustrasi dengan angka contoh, bukan data klien. Batang putih = biaya per kasus, garis = tarif. Di atas garis berarti rugi per kasus.",
+    "nums": [("7 tahun", "pendampingan berkelanjutan, laboratorium swasta di Jakarta"), ("Mandiri", "fungsi keuangan akhirnya berjalan sendiri, perusahaan swasta nasional"),
+             ("Per proyek", "biaya dan pendapatan dipisah, perusahaan jasa konstruksi")],
+})
+APPS.update({"bg": "/img/p16/apps.jpg"})
+BERANDA.update({
+    "kartu": [("/img/p16/pendanaan.jpg", "Pendampingan Pendanaan", "/pendampingan-pendanaan/", "Kredit bank, sindikasi, investor"),
+              ("/img/p16/audit.jpg", "Pendampingan Audit", "/jasa-pendampingan-audit/", "Siap diperiksa KAP terdaftar OJK"),
+              ("/img/p16/manajemen.jpg", "Konsultan Manajemen", "/konsultan-manajemen/", "Unit cost RS, manufaktur, kontraktor"),
+              ("/img/p16/apps.jpg", "FA Apps", "/apps/", "Jupiter, Saturn, Venus, Galaxy")],
+    "prinsip_ic": ["search", "shield", "chart"],
+})

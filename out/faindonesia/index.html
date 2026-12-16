@@ -905,72 +905,83 @@ h3{font-weight:400}
 </div>
 </header>
 <main id="top" class="p16" data-p16="1"><style id="p16-css">
-.p16{--pl:#2c2c2c}.p16 h1,.p16 h2{font-family:var(--fa-serif);font-weight:400;letter-spacing:-.01em}
-.p16 h1{font-size:clamp(34px,4.6vw,56px);line-height:1.08;margin:.25em 0 .35em}.p16 h1 em{font-style:italic;color:var(--muted)}
-.p16 h2{font-size:clamp(26px,3vw,36px);line-height:1.15;margin:0 0 18px}
-.p16 h3{font-size:18px;font-weight:600;margin:0 0 6px;font-family:var(--body);letter-spacing:0}
-.p16 .lede{font-size:18px;line-height:1.6;color:var(--muted);max-width:60ch}
-.p16 .actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.p16 h1,.p16 h2{font-family:var(--fa-serif);font-weight:400;letter-spacing:-.01em}
+.p16 h2{font-size:clamp(26px,3vw,38px);line-height:1.12;margin:0 0 22px}
+.p16 h3{font-size:17px;font-weight:600;margin:0 0 4px;font-family:var(--body)}
+.p16 .actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
 .p16 .btn.solid{background:#fff;color:#111}.p16 .btn.line{color:#fff}
-.p16-hero{padding-block:clamp(44px,7vw,88px) clamp(28px,4vw,48px)}
-.p16-hero .g{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(24px,4vw,56px);align-items:center}
-.p16-hero figure{margin:0}.p16-hero figure img{width:100%;aspect-ratio:4/3;object-fit:cover;border:1px solid var(--line);filter:grayscale(.25) contrast(1.05)}
-.p16-hero figcaption{font-size:13px;color:var(--muted);margin-top:8px}
-.p16 section.s{padding-block:clamp(32px,5vw,56px);border-top:1px solid var(--line)}
-.p16 .note{font-size:14px;color:var(--muted);margin-top:14px}
-.p16-sabh{border:1px solid #5a4a1a;background:linear-gradient(120deg,#231d0c,#171717 70%);padding:16px 18px;font-size:15px;line-height:1.55;margin-top:28px;max-width:860px}
-.p16-sabh b{color:#E9B949}
-.p16-g4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
-.p16-g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-.p16-g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
-.p16-c{border:1px solid var(--line);padding:20px;background:linear-gradient(160deg,#1e1e1e,#171717)}
-.p16-c p{color:var(--muted);font-size:15px;line-height:1.6;margin:0}.p16-c p+p{margin-top:10px}
-.p16-c .k{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
-.p16-steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;counter-reset:s}
-.p16-steps li{position:relative;padding:22px 20px 20px;border-top:2px solid #fff;counter-increment:s}
-.p16-steps li+li{border-left:1px solid var(--line)}
-.p16-steps li:before{content:"0" counter(s);font-family:var(--fa-serif);font-size:34px;line-height:1;display:block;margin-bottom:12px}
-.p16-steps .t{display:inline-block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);border:1px solid var(--line);padding:2px 8px;margin-bottom:10px}
-.p16-steps p{color:var(--muted);font-size:15px;line-height:1.6;margin:0}
-.p16-ul{list-style:none;margin:0;padding:0}.p16-ul li{padding:10px 0 10px 26px;border-bottom:1px solid var(--line);position:relative;line-height:1.5}
-.p16-ul li:before{content:"";position:absolute;left:2px;top:18px;width:12px;height:1px;background:#fff}
-.p16-ul.x li:before{width:8px;height:8px;border:1px solid var(--muted);background:none;top:16px}
-.p16-case{border-left:2px solid #fff;padding:4px 0 4px 18px}.p16-case b{display:block;margin-bottom:6px}.p16-case p{color:var(--muted);margin:0;line-height:1.6;font-size:15px}
+.p16 svg.ic{width:30px;height:30px;fill:none;stroke:currentColor;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
+.p16 section.s{padding-block:clamp(36px,5vw,64px);border-top:1px solid var(--line)}
+.p16 .note{font-size:13px;color:var(--muted);margin-top:14px}
+.p16-poster{position:relative;min-height:clamp(460px,72vh,640px);display:flex;align-items:flex-end;overflow:hidden;background:#0d0d0d}
+.p16-poster>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.15) brightness(.8);transform:scale(1.06);animation:p16zoom 14s ease-out forwards}
+.p16-poster:after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(10,10,10,.96) 0%,rgba(10,10,10,.82) 38%,rgba(10,10,10,.25) 75%,rgba(10,10,10,.5) 100%),linear-gradient(0deg,#171717 0%,rgba(23,23,23,0) 35%)}
+.p16-poster .wrap{position:relative;z-index:1;padding-block:clamp(48px,8vw,96px);width:100%}
+.p16-poster .eyebrow{color:#cfcfcf}.p16-poster h1{font-size:clamp(36px,5.4vw,68px);line-height:1.04;margin:.2em 0 .3em;max-width:16ch}
+.p16-poster .lede{font-size:clamp(17px,1.6vw,20px);color:#d8d8d8;max-width:46ch;line-height:1.5}
+.p16-poster .p16-dl{display:inline-block;margin-top:22px;border:1px solid #6a5a24;background:rgba(40,32,10,.7);color:#E9B949;padding:8px 14px;font-size:14px;max-width:62ch;line-height:1.5}
+@keyframes p16zoom{to{transform:scale(1)}}
+.p16-ics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.p16-ics>div{border:1px solid var(--line);padding:22px 18px;background:linear-gradient(160deg,#1f1f1f,#151515)}
+.p16-ics b{display:block;font-family:var(--fa-serif);font-weight:400;font-size:22px;margin:14px 0 4px;line-height:1.15}.p16-ics span{color:var(--muted);font-size:14px;line-height:1.45}
+.p16-flow4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));position:relative;counter-reset:f}
+.p16-flow4:before{content:"";position:absolute;left:12%;right:12%;top:34px;height:1px;background:#fff;transform-origin:left;transform:scaleX(0);transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}
+.p16-flow4.on:before{transform:scaleX(1)}
+.p16-flow4>div{text-align:center;padding:0 10px;position:relative;counter-increment:f}
+.p16-flow4 i{display:flex;align-items:center;justify-content:center;width:68px;height:68px;margin:0 auto 14px;border:1px solid #fff;border-radius:50%;background:#171717;font-style:normal;font-family:var(--fa-serif);font-size:26px;position:relative}
+.p16-flow4 i:before{content:counter(f,decimal-leading-zero)}
+.p16-flow4 b{display:block;font-size:16px}.p16-flow4 span{display:inline-block;margin-top:6px;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);border:1px solid var(--line);padding:2px 8px}
+.p16-more{margin-top:20px}.p16-more>summary{cursor:pointer;display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:999px;padding:7px 15px;font-size:13px;color:var(--muted);list-style:none}
+.p16-more>summary::-webkit-details-marker{display:none}.p16-more>summary:after{content:"+";font-size:16px}.p16-more[open]>summary:after{content:"\2212"}
+.p16-more>summary:hover{border-color:#fff;color:#fff}
+.p16-more .in{margin-top:16px;color:var(--muted);font-size:15px;line-height:1.65;max-width:80ch}.p16-more .in p{margin:0 0 10px}.p16-more .in b{color:#fff}
+.p16-nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.p16-nums.n3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.p16-nums>div{border-top:2px solid #fff;padding-top:14px}
+.p16-nums b{display:block;font-family:var(--fa-serif);font-weight:400;font-size:clamp(34px,4vw,52px);line-height:1}.p16-nums span{display:block;color:var(--muted);font-size:14px;margin-top:8px;line-height:1.4}
+.p16-t{width:100%;border-collapse:collapse;font-size:15px}.p16-tw{overflow-x:auto}
+.p16-t th{text-align:left;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:600;padding:12px 14px 12px 0;border-bottom:1px solid rgba(255,255,255,.55);white-space:nowrap}
+.p16-t td{padding:14px 14px 14px 0;border-bottom:1px solid var(--line);vertical-align:middle;line-height:1.45}
+.p16-t td.c,.p16-t th.c{text-align:center}.p16-t .y{display:inline-flex;width:24px;height:24px;border-radius:50%;background:#fff;color:#111;align-items:center;justify-content:center}
+.p16-t .y svg{width:14px;height:14px;fill:none;stroke:#111;stroke-width:3}.p16-t .n{color:#444}
+.p16-t tr.fa td{background:rgba(255,255,255,.04)}.p16-t td b{font-weight:600}.p16-t td .ic{width:22px;height:22px;vertical-align:-5px;margin-right:8px}
+.p16-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.p16-grid>div{border:1px solid var(--line);padding:18px 14px;text-align:center;font-size:14px;line-height:1.4}.p16-grid .ic{display:block;margin:0 auto 10px}
+.p16-badge{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.p16-badge>div{display:grid;grid-template-columns:34px minmax(0,1fr);gap:12px;align-items:start;padding:16px;border:1px dashed #444;font-size:15px;line-height:1.5}
 .p16-tools{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
-.p16-tools a{display:block;padding:16px;border:1px solid var(--line);text-decoration:none}.p16-tools a:hover{border-color:#fff}
-.p16-tools b{display:block;margin-bottom:4px}.p16-tools span{font-size:14px;color:var(--muted);line-height:1.5}
-.p16-faq details{border-bottom:1px solid var(--line)}.p16-faq summary{cursor:pointer;padding:16px 28px 16px 0;font-weight:600;list-style:none;position:relative}
-.p16-faq summary::-webkit-details-marker{display:none}.p16-faq summary:after{content:"+";position:absolute;right:4px;top:14px;font-size:20px;color:var(--muted)}
+.p16-tools a{display:block;padding:18px;border:1px solid var(--line);text-decoration:none}.p16-tools a:hover{border-color:#fff}.p16-tools b{display:block;margin:10px 0 2px}.p16-tools span{font-size:13px;color:var(--muted)}
+.p16-faq details{border-bottom:1px solid var(--line)}.p16-faq summary{cursor:pointer;padding:15px 28px 15px 0;font-weight:600;list-style:none;position:relative}
+.p16-faq summary::-webkit-details-marker{display:none}.p16-faq summary:after{content:"+";position:absolute;right:4px;top:13px;font-size:20px;color:var(--muted)}
 .p16-faq details[open] summary:after{content:"\2212"}.p16-faq details p{color:var(--muted);margin:0 0 18px;line-height:1.65;max-width:75ch}
-.p16-end{margin-block:clamp(36px,5vw,64px);padding:clamp(28px,4vw,44px);border:1px solid var(--line);background:linear-gradient(135deg,#232323,#141414)}
-.p16-end p{color:var(--muted);max-width:60ch;margin:0 0 20px;line-height:1.6}
-.p16-pihak{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border:1px solid var(--line)}
-.p16-pihak div{padding:20px}.p16-pihak div+div{border-left:1px solid var(--line)}.p16-pihak div.fa{background:#222}
-.p16-pihak p{color:var(--muted);font-size:15px;line-height:1.55;margin:0}
-.p16-tag{display:flex;flex-wrap:wrap;gap:8px}.p16-tag a{border:1px solid var(--line);padding:8px 14px;text-decoration:none;font-size:14px;border-radius:999px}.p16-tag a:hover{border-color:#fff}
-.p16-tim{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-.p16-tim a{display:grid;grid-template-columns:64px minmax(0,1fr);gap:14px;align-items:center;text-decoration:none;border:1px solid var(--line);padding:14px}
-.p16-tim img{width:64px;height:80px;object-fit:cover;object-position:center 20%}.p16-tim b{display:block;font-size:15px}.p16-tim span{font-size:14px;color:var(--muted);line-height:1.45}
-.p16-app{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(18px,3vw,36px);align-items:center;padding-block:28px;border-top:1px solid var(--line)}
-.p16-app img{width:100%;height:auto;border:1px solid var(--line)}.p16-app .k{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
-.p16-app h3{font-family:var(--fa-serif);font-weight:400;font-size:30px;margin:4px 0 10px}.p16-app p{color:var(--muted);line-height:1.6;margin:0 0 10px}
-.p16-flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;align-items:stretch}
-.p16-flow div{padding:18px;border:1px solid var(--line);position:relative}.p16-flow div+div{border-left:0}
-.p16-flow div+div:before{content:"";position:absolute;left:-7px;top:50%;width:12px;height:12px;border-top:1px solid #fff;border-right:1px solid #fff;transform:translateY(-50%) rotate(45deg);background:#171717}
-.p16-flow b{display:block}.p16-flow span{font-size:14px;color:var(--muted)}
-.p16-prod{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
-.p16-prod a{display:block;text-decoration:none;border:1px solid var(--line);padding:clamp(20px,3vw,30px);background:linear-gradient(160deg,#1f1f1f,#151515);transition:border-color .2s}
-.p16-prod a:hover{border-color:#fff}.p16-prod .n{font-family:var(--fa-serif);font-size:15px;color:var(--muted)}
-.p16-prod h3{font-family:var(--fa-serif);font-weight:400;font-size:clamp(24px,2.6vw,32px);margin:6px 0 8px}
-.p16-prod p{color:var(--muted);margin:0 0 14px;line-height:1.55}.p16-prod ul{margin:0 0 16px;padding:0;list-style:none}
-.p16-prod li{font-size:15px;padding:6px 0;border-top:1px solid var(--line)}.p16-prod .go{font-size:14px;font-weight:600}
-.p16-fakta{margin-top:40px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.p16-fakta b{font-family:var(--fa-serif);font-weight:400;font-size:clamp(28px,3vw,40px);display:block}.p16-fakta span{color:var(--muted);font-size:14px}
-.p16-more summary{cursor:pointer;display:inline-block;border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:14px;margin-bottom:14px}.p16-more summary:hover{border-color:#fff}.p16-tbl{overflow-x:auto}.p16-tbl table{width:100%;border-collapse:collapse;font-size:15px;min-width:520px}.p16-tbl th{text-align:left;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:600;padding:10px 12px 10px 0;border-bottom:1px solid rgba(255,255,255,.5)}.p16-tbl td{padding:10px 12px 10px 0;border-bottom:1px solid var(--line);vertical-align:top}
-@media(max-width:900px){.p16-hero .g,.p16-g4,.p16-g3,.p16-pihak,.p16-steps,.p16-tools,.p16-tim,.p16-app,.p16-prod,.p16-flow{grid-template-columns:minmax(0,1fr)}
-.p16-steps li+li,.p16-pihak div+div{border-left:0;border-top:1px solid var(--line)}.p16-steps li+li{border-top:2px solid #fff}
-.p16-flow div+div{border-left:1px solid var(--line);border-top:0}.p16-flow div+div:before{left:50%;top:-7px;transform:translateX(-50%) rotate(135deg)}
-.p16-fakta,.p16-g2{grid-template-columns:repeat(2,minmax(0,1fr))}.p16-hero figure img{aspect-ratio:16/10}}
-@media(max-width:520px){.p16-g2{grid-template-columns:minmax(0,1fr)}}
+.p16-end{position:relative;overflow:hidden;margin-block:clamp(36px,5vw,64px);padding:clamp(32px,5vw,56px);border:1px solid var(--line);background:#111}
+.p16-end>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(1) brightness(.45);opacity:.55}
+.p16-end>div{position:relative}.p16-end h2{max-width:20ch}.p16-end p{color:#d0d0d0;max-width:52ch;margin:0 0 20px;line-height:1.55}
+.p16-pairs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.p16-pairs a{position:relative;display:block;aspect-ratio:3/4;overflow:hidden;text-decoration:none;border:1px solid var(--line);background:#111}
+.p16-pairs img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.1) brightness(.7);transition:transform .6s,filter .6s}
+.p16-pairs a:hover img{transform:scale(1.05);filter:grayscale(.2) brightness(.75)}
+.p16-pairs a:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(8,8,8,.95) 0%,rgba(8,8,8,.2) 60%)}
+.p16-pairs div{position:absolute;left:18px;right:18px;bottom:18px;z-index:1}.p16-pairs small{font-family:var(--fa-serif);color:#bbb;font-size:15px}
+.p16-pairs b{display:block;font-family:var(--fa-serif);font-weight:400;font-size:clamp(22px,2.2vw,28px);line-height:1.1;margin:4px 0 6px}.p16-pairs span{font-size:13px;color:#ccc}
+.p16-bars{display:grid;gap:14px;max-width:760px}.p16-bars>div{display:grid;grid-template-columns:110px minmax(0,1fr) 60px;gap:12px;align-items:center;font-size:14px}
+.p16-bars .tr{position:relative;height:26px;background:#202020}.p16-bars .tr i{position:absolute;left:0;top:0;bottom:0;background:#fff;width:0;transition:width 1.2s cubic-bezier(.2,.7,.2,1)}
+.p16-bars .tr i.r{background:#c9c9c9}.p16-bars .tr u{position:absolute;top:-6px;bottom:-6px;width:2px;background:#E9B949}
+.p16-bars.on .tr i{width:var(--w)}.p16-bars em{font-style:normal;color:var(--muted)}
+.p16-app{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(18px,3vw,40px);align-items:center;padding-block:26px;border-top:1px solid var(--line)}
+.p16-app img{width:100%;height:auto;border:1px solid var(--line);box-shadow:0 20px 50px rgba(0,0,0,.5)}.p16-app .k{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.p16-app h3{font-family:var(--fa-serif);font-weight:400;font-size:32px;margin:4px 0 8px}.p16-app p{color:var(--muted);margin:0 0 10px;font-size:15px}
+.p16-tag{display:flex;flex-wrap:wrap;gap:8px}.p16-tag a{border:1px solid var(--line);padding:7px 13px;text-decoration:none;font-size:13px;border-radius:999px}.p16-tag a:hover{border-color:#fff}
+.p16-tim{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.p16-tim a{display:block;text-decoration:none;border:1px solid var(--line)}.p16-tim img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 15%;filter:grayscale(1)}
+.p16-tim div{padding:12px 14px}.p16-tim b{display:block;font-size:15px}.p16-tim span{font-size:13px;color:var(--muted)}
+.rv{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s}.rv.on{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}.p16-poster>img{animation:none}.p16-flow4:before{transform:none}.p16-bars .tr i{transition:none}}
+@media(max-width:900px){.p16-ics,.p16-nums,.p16-tools,.p16-pairs{grid-template-columns:repeat(2,minmax(0,1fr))}.p16-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.p16-badge,.p16-tim,.p16-app,.p16-nums.n3{grid-template-columns:minmax(0,1fr)}
+.p16-flow4{grid-template-columns:minmax(0,1fr);gap:18px}.p16-flow4:before{left:34px;right:auto;top:10px;bottom:10px;width:1px;height:auto;transform:scaleY(0);transform-origin:top}.p16-flow4.on:before{transform:scaleY(1)}
+.p16-flow4>div{display:grid;grid-template-columns:68px minmax(0,1fr);gap:14px;text-align:left;align-items:center;padding:0}.p16-flow4 i{margin:0}
+.p16-bars>div{grid-template-columns:80px minmax(0,1fr) 44px}.p16-t th{white-space:normal;letter-spacing:.04em}.p16-t td.c,.p16-t th.c{padding-right:6px}.p16-poster h1{max-width:none}}
+@media(max-width:520px){.p16-ics,.p16-tools{grid-template-columns:minmax(0,1fr)}.p16-pairs{grid-template-columns:minmax(0,1fr)}.p16-pairs a{aspect-ratio:16/10}}
 </style><!--p16-hero--><section class="hero">
 <img alt="Pegunungan di atas lautan awan saat matahari terbit" class="bg" height="672" src="img/fa/landscape.jpg" width="1600"/>
 <div aria-hidden="true" class="hmark"><img alt="FA Indonesia-Spirit &amp; Hope" height="797" src="img/brand/mark-hero.png" width="600"/></div>
@@ -981,7 +992,8 @@ h3{font-weight:400}
 <div class="actions"><a class="btn red" href="https://wa.me/6282245260121?text=Halo%2C%20saya%20ingin%20konsultasi%20soal%20usaha%20saya." rel="noopener" target="_blank">Chat Ananta, CPA</a><a class="btn line" href="#produk">Lihat Layanan</a></div>
 <p class="tagline">Spirit &amp; Hope.</p>
 </div>
-</section><!--/p16-hero--><section class="s" id="produk"><div class="wrap"><h2>Yang Kami Kerjakan</h2><div class="p16-prod"><a href="/pendampingan-pendanaan/"><span class="n">01</span><h3>Pendampingan Pendanaan</h3><p>Kredit bank, sindikasi, investor, sampai jual atau beli usaha.</p><ul><li>Diagnosis kesiapan dan plafon realistis</li><li>Model keuangan dan memo pengajuan</li><li>Didampingi sampai keputusan</li></ul><span class="go">Pelajari Pendampingan Pendanaan</span></a><a href="/jasa-pendampingan-audit/"><span class="n">02</span><h3>Pendampingan Audit</h3><p>Dari data berantakan sampai siap diperiksa KAP terdaftar OJK.</p><ul><li>Penyusun dan auditor pihak berbeda</li><li>Dokumen auditor disiapkan</li><li>Untuk SABH, bank, tender, SBU</li></ul><span class="go">Pelajari Pendampingan Audit</span></a><a href="/konsultan-manajemen/"><span class="n">03</span><h3>Konsultan Manajemen</h3><p>Unit cost rumah sakit, harga pokok manufaktur, biaya proyek kontraktor.</p><ul><li>Biaya sebenarnya per layanan atau produk</li><li>Rekomendasi dengan angka</li><li>Didampingi sampai berjalan</li></ul><span class="go">Pelajari Konsultan Manajemen</span></a><a href="/apps/"><span class="n">04</span><h3>FA Apps</h3><p>Empat aplikasi buatan sendiri: Jupiter, Saturn, Venus, Galaxy.</p><ul><li>Laporan keuangan siap audit</li><li>Audit KAP berbasis risiko</li><li>Valuasi, kredit, dan unit cost</li></ul><span class="go">Pelajari FA Apps</span></a></div></div></section><section class="s" id="cara-kerja"><div class="wrap"><h2>Cara Kami Bekerja</h2><div class="p16-g3"><div class="p16-c"><h3>Mulai dari data, bukan janji</h3><p>Setiap penugasan dimulai dengan membaca angka Anda. Tidak ada janji dana cair atau opini tertentu.</p></div><div class="p16-c"><h3>Peran tidak dicampur</h3><p>Penyusun laporan keuangan dan auditor selalu pihak berbeda. FA Indonesia mendampingi sisi perusahaan.</p></div><div class="p16-c"><h3>Angka bisa ditelusuri</h3><p>Perhitungan dikerjakan dengan aplikasi buatan sendiri, sehingga setiap angka bisa ditelusuri asalnya.</p></div></div><div class="p16-fakta"><div><b>2016</b><span>tahun berdiri</span></div><div><b>10+</b><span>mandat divestasi rumah sakit dan BPR</span></div><div><b>4</b><span>aplikasi buatan sendiri</span></div><div><b>Jarak jauh</b><span>seluruh Indonesia lewat Drive dan WhatsApp</span></div></div><p class="note"><a href="/layanan/">Rekam jejak dan galeri penugasan</a> · <a href="/mitra-kap-kja/">Tim dan izin praktik</a></p></div></section><div class="wrap"><div class="p16-end"><h2>Tidak Yakin Mulai dari Mana?</h2><p>Ceritakan kondisi usaha dan tujuan Anda. Kami arahkan ke layanan yang tepat, atau bilang terus terang kalau belum perlu.</p><a class="btn solid" href="https://wa.me/6282245260121?text=Halo%2C%20saya%20ingin%20konsultasi%20soal%20usaha%20saya." rel="noopener" target="_blank">Chat Ananta, CPA</a></div></div></main>
+</section><!--/p16-hero--><section class="s" id="produk"><div class="wrap"><h2>Yang Kami Kerjakan</h2><div class="p16-pairs"><a class="rv" href="/pendampingan-pendanaan/"><img src="/img/p16/pendanaan.jpg" alt="" loading="lazy"/><div><small>01</small><b>Pendampingan Pendanaan</b><span>Kredit bank, sindikasi, investor</span></div></a><a class="rv" href="/jasa-pendampingan-audit/"><img src="/img/p16/audit.jpg" alt="" loading="lazy"/><div><small>02</small><b>Pendampingan Audit</b><span>Siap diperiksa KAP terdaftar OJK</span></div></a><a class="rv" href="/konsultan-manajemen/"><img src="/img/p16/manajemen.jpg" alt="" loading="lazy"/><div><small>03</small><b>Konsultan Manajemen</b><span>Unit cost RS, manufaktur, kontraktor</span></div></a><a class="rv" href="/apps/"><img src="/img/p16/apps.jpg" alt="" loading="lazy"/><div><small>04</small><b>FA Apps</b><span>Jupiter, Saturn, Venus, Galaxy</span></div></a></div><details class="p16-more"><summary>Tentang FA Indonesia</summary><div class="in"><p><b>Pendampingan Pendanaan.</b> Kredit bank, sindikasi, investor, sampai jual atau beli usaha. Diagnosis kesiapan dan plafon realistis; Model keuangan dan memo pengajuan; Didampingi sampai keputusan.</p><p><b>Pendampingan Audit.</b> Dari data berantakan sampai siap diperiksa KAP terdaftar OJK. Penyusun dan auditor pihak berbeda; Dokumen auditor disiapkan; Untuk SABH, bank, tender, SBU.</p><p><b>Konsultan Manajemen.</b> Unit cost rumah sakit, harga pokok manufaktur, biaya proyek kontraktor. Biaya sebenarnya per layanan atau produk; Rekomendasi dengan angka; Didampingi sampai berjalan.</p><p><b>FA Apps.</b> Empat aplikasi buatan sendiri: Jupiter, Saturn, Venus, Galaxy. Laporan keuangan siap audit; Audit KAP berbasis risiko; Valuasi, kredit, dan unit cost.</p></div></details></div></section><section class="s" id="cara-kerja"><div class="wrap"><h2>Cara Kami Bekerja</h2><div class="p16-ics" style="grid-template-columns:repeat(3,minmax(0,1fr))"><div class="rv"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/></svg><b>Mulai dari data, bukan janji</b><span>Setiap penugasan dimulai dengan membaca angka Anda. Tidak ada janji dana cair atau opini tertentu.</span></div><div class="rv"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><b>Peran tidak dicampur</b><span>Penyusun laporan keuangan dan auditor selalu pihak berbeda. FA Indonesia mendampingi sisi perusahaan.</span></div><div class="rv"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><b>Angka bisa ditelusuri</b><span>Perhitungan dikerjakan dengan aplikasi buatan sendiri, sehingga setiap angka bisa ditelusuri asalnya.</span></div></div><div style="margin-top:40px"><div class="p16-nums"><div class="rv"><b>2016</b><span>tahun berdiri</span></div><div class="rv"><b>10+</b><span>mandat divestasi rumah sakit dan BPR</span></div><div class="rv"><b>4</b><span>aplikasi buatan sendiri</span></div><div class="rv"><b>Jarak jauh</b><span>seluruh Indonesia lewat Drive dan WhatsApp</span></div></div></div><p class="note"><a href="/layanan/">Rekam jejak dan galeri penugasan</a> · <a href="/mitra-kap-kja/">Tim dan izin praktik</a></p></div></section><div class="wrap"><div class="p16-end"><img src="/img/fa/landscape.jpg" alt="" loading="lazy" width="1400" height="934"/><div><h2>Tidak Yakin Mulai dari Mana?</h2><p>Ceritakan kondisi usaha dan tujuan Anda. Kami arahkan ke layanan yang tepat, atau bilang terus terang kalau belum perlu.</p><a class="btn solid" href="https://wa.me/6282245260121?text=Halo%2C%20saya%20ingin%20konsultasi%20soal%20usaha%20saya." rel="noopener" target="_blank">Chat Ananta, CPA</a></div></div></div><script id="p16-js">(function(){var io='IntersectionObserver'in window?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{threshold:.2}):null;
+document.querySelectorAll('.rv,.p16-flow4,.p16-bars').forEach(function(el){if(io)io.observe(el);else el.classList.add('on')});})();</script></main>
 <footer>
 <div class="wrap ft">
 <a aria-label="FA Indonesia, ke atas" class="brand" href="#top">

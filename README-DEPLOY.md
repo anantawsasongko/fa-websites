@@ -1049,3 +1049,11 @@ shared/dhn/dhn.py (dipanggil prep.py sebelum zip): kartu KAP DHN (logo, izin KMK
 - Tidak disentuh: halaman penyusunan LK (/jasa-penyusunan-laporan-keuangan/, /laporan-keuangan-<industri>/, PSAK, SABH) menunggu keputusan CA (penyusunan LK pindah ke CA, chat berikutnya); halaman EN, artikel, kalkulator, profil, mitra.
 - Cek: --dry kedua 0; node --check worker; uji fungsi prod16() di node (20 path); Playwright 1280/375 di 7 halaman tanpa scroll horizontal, tanpa error JS; layout_check 30 LAYOUT OK; JSON-LD valid; 1 H1; tanpa em dash; 0 link mati dari 5 halaman produk.
 - Batal: git revert commit ini (blok PROD16 ikut hilang dari worker).
+
+## 16 Des 2026 (3): FA Visual Dulu, Teks Dilipat (Beranda + 4 Produk)
+- Bos 16 Des 19.17: "Masih terlalu banyak tulisan yang tampil di halaman. Tulisan untuk keyword orang nyari di google bagus. Tapi kalau tampil, jelek. Saya lebih suka banyak poster, gambar, animasi, tabel." Bos setuju rancangan (19.19 "Ya").
+- `fa_produk_20261216.py` (render diganti) + data visual di `fa_content/produk16.py` (blok VISUAL): hero poster gaya FA (foto grayscale bergradasi, zoom pelan, Newsreader), ikon garis SVG, alur 4 langkah jadi infografik bulatan bernomor dengan garis yang tergambar saat discroll, rekam jejak jadi angka besar, tabel (rasio analis kredit, siapa mengerjakan apa, kapan wajib audit, sektor x masalah x keputusan, gratis vs lengkap vs dikerjakan tim), grafik batang beranimasi "Tarif Sama, Biaya Tidak Sama" (ilustrasi, bukan data klien), kartu foto produk di beranda, batas sebagai lencana. Animasi ringan lewat IntersectionObserver (`#p16-js`), hormat prefers-reduced-motion.
+- Teks penjelasan TIDAK disembunyikan dengan CSS (hidden text = spam Google); dipindah ke `<details class="p16-more">` yang bisa dibuka. Kata tampil: beranda 188, pendanaan 311, audit 385, manajemen 402, apps 244 (total di HTML 286 sampai 887).
+- Foto: `img/p16/` (pendanaan dan manajemen dari galeri asli, audit dan apps dari shared/unsplash).
+- Cek: --dry kedua 0; Playwright 1280/375 tanpa scroll horizontal dan error JS; layout_check 30 LAYOUT OK; JSON-LD valid; 1 H1; tanpa em dash.
+- CA dan US menyusul bersama perombakan masing-masing (status-todo).
