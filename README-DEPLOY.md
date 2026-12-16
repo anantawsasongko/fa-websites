@@ -1025,3 +1025,15 @@ shared/dhn/dhn.py (dipanggil prep.py sebelum zip): kartu KAP DHN (logo, izin KMK
 - Bing Webmaster Tools: akun ananta.w.sasongko@gmail.com sudah memuat cariakuntan.com dan faindonesia.co.id. updatesak.com ditambahkan; verifikasi lewat updatesak/site/BingSiteAuth.xml (ikut tersalin ke out/updatesak oleh prep.py).
 - Cek: rerun --dry 0; Playwright 1280/375 FA dan US tanpa scroll horizontal, tanpa error JS.
 - og:image /jasa-pendampingan-audit/ diganti poster khusus /img/og-page/jasa-pendampingan-audit.jpg (sebelumnya gambar "Jasa Penyusunan LK untuk UKM"), dibuat di fa_checklist_20261213.py lewat share_all._poster.
+
+## 16 Des 2026: CA dan US Pisah Total dari FA + FA Tinggal Kota Nyata
+- Bos 16 Des: "Kerjakan SEO lagi untuk 3 situs, tidak ada yang menghasilkan lead lebih dari 2 minggu." Pilihan Bos: CA dan US "Pisah total"; kota FA "Pangkas ke kota nyata".
+- GSC (data s.d. 13 Des): FA 1 sampai 4 klik/hari sejak 9 Des (9-15 Des 11 klik, 1.012 dari 1.270 impresi = beranda); CA 0 sejak 9 Nov; US 0 sejak 3 Des (56 indexed, 143 Crawled not indexed). Pola yang tersisa: tiga domain bermuara ke satu WA (doorway lintas domain).
+- `caus_pisah_20261216.py` (idempoten, --dry; JALANKAN PALING AKHIR untuk CA, US, dan FA, sesudah fa_lebur/fa_portofolio/fa_checklist):
+  - CA dan US: semua link/tombol WhatsApp dibuang; blok corong dibuang (penanda rx17b, rx28s, rx28, us-ck27, fxrel, dhn, pag, pf13, cl13, us-kk, rx13f, kk-paket, pb-box; section mulai-chat, dibantu, rekanan, pesan-jasa, hasil/untuk-siapa CA; section Bantuan Tim fa-cta2; us-tanya/ca-tanya; FAQ jualan jasa); menu Dibantu Tim dan Toko dicabut; link ke FA maks 1 kontekstual per halaman (link /bayar/ kertas kerja tetap, rel nofollow); CA dan US tidak saling menautkan; kolom "Rekanan FA Indonesia" di Peta Profesi CA dibuang; hero/title beranda CA jadi "Cek Izin KAP, KJA, KJPP dan Deadline Lapor 2027"; email ananta@faindonesia.co.id di footer CA dibuang; /ananta-w-sasongko/ di CA dan US noindex dan keluar sitemap. Elemen yang dipakai JS (swa, f_send, askf) diganti dummy supaya tanpa error.
+  - FA: semua link ke cariakuntan.com dan updatesak.com dibuang/dilepas (6.079 link).
+- `shared/thin_noindex.py`: FA_KOTA_NYATA (16 kota: jakarta bekasi sukabumi denpasar mataram kupang labuan-bajo makassar kendari banjarmasin banjarbaru samarinda balikpapan manado palu jayapura); /wilayah/<kota lain>/ noindex, audit kota tinggal 11 (irisan FA_KEEP_AUDIT). CA: semua /kota/<kota>/ noindex (182 halaman keluar sitemap). Lalu fa_lebur_20261213.py dijalankan ulang: redirect 301 ikut menyesuaikan (kota index 16, wilayah dibuang 97), link internal diarahkan langsung.
+- Sitemap: FA 247 + sitemap-audit 46 URL; CA 177; US 171.
+- Cek: --dry kedua 0; layout_check OK; Playwright 1280/375 di 12 halaman tanpa scroll horizontal dan tanpa error JS.
+- Batal: git revert commit ini (redirect ikut lewat blok LEBUR13 di worker).
+- Belum: email kontak sendiri untuk CA/US (ImprovMX belum dipasang di domain itu); kertas kerja US masih dibayar lewat /bayar/ FA.

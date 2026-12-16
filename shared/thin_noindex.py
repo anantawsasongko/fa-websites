@@ -50,10 +50,17 @@ FA_KEEP_AUDIT = set("ambon balikpapan baubau biak bima bitung denpasar fakfak go
 # di GSC 8 Sep sampai 7 Des 2026 -> noindex,follow + keluar sitemap. Ambang: kota WIB < 2 klik DAN < 100 impresi;
 # kota WITA/WIT (fokus Bos) 0 klik DAN < 10 impresi. Halaman tidak dihapus fisik supaya link internal tidak putus.
 FA_DROP_WILAYAH = set("bandar-lampung banjarnegara batam batu bogor brebes cilacap cilegon dumai jambi jepara kediri lhokseumawe lumajang mojokerto nabire palopo pematangsiantar probolinggo purbalingga purworejo salatiga serang tangerang-selatan tanjungpinang tasikmalaya tual tuban".split())
+# 16 Des 2026 (Bos: "Pangkas ke kota nyata"): FA tinggal kota yang ada klien atau bukti kerja nyata.
+# Klien FA: Jakarta, Bekasi, Sukabumi. Indonesia tengah dan timur: klien KAP DHN (Bali, NTB, NTT, Papua),
+# lead (Mataram, Kalimantan Selatan), dan kota yang pernah menghasilkan klik di GSC 8 Sep sampai 7 Des.
+# Kota lain: /wilayah/<kota>/ dan /jasa-audit-laporan-keuangan/<kota>/ noindex lalu 301 lewat fa_lebur_20261213.py.
+FA_KOTA_NYATA = set("jakarta bekasi sukabumi denpasar mataram kupang labuan-bajo makassar kendari banjarmasin banjarbaru samarinda balikpapan manado palu jayapura".split())
+FA_KEEP_AUDIT &= FA_KOTA_NYATA
 FA_DROPW = re.compile(r"^wilayah/([^/]+)/index\.html$")
 FA_KEEP = re.compile(r"^jasa-audit-laporan-keuangan/([^/]+)/index\.html$")
 RULES = {
     "cariakuntan": [re.compile(r"^kdmp/(?:[^/]+/)*index\.html$"),
+                    re.compile(r"^kota/[^/]+/(?:.+/)?index\.html$"),  # 16 Des 2026: semua halaman kota CA noindex
                     re.compile(r"^kota/[^/]+/kecamatan/(?:[^/]+/)?index\.html$"),
                     re.compile(r"^kota/[^/]+/(?:%s)/index\.html$" % CA_JASA),
                     re.compile(r"^(?:%s)/index\.html$" % CA_PILAR),
@@ -113,7 +120,7 @@ def run(out_root, sites=None, dry=False):
             hit = any(r.match(rel) for r in pats) or (kaw and any(rel.startswith(k) for k in kaw))
             if not hit and site == "faindonesia":
                 md = FA_DROPW.match(rel)
-                hit = bool(md) and md.group(1) in FA_DROP_WILAYAH
+                hit = bool(md) and (md.group(1) in FA_DROP_WILAYAH or md.group(1) not in FA_KOTA_NYATA)
             if hit and site == "faindonesia":
                 mk = FA_KEEP.match(rel)
                 if mk and mk.group(1) in FA_KEEP_AUDIT:
