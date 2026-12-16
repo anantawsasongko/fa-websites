@@ -5,7 +5,7 @@
 - Pendampingan Pendanaan: https://faindonesia.co.id/pendampingan-pendanaan/ (kredit bank, sindikasi, investor, jual atau beli usaha)
 - Pendampingan Audit: https://faindonesia.co.id/jasa-pendampingan-audit/ (data dirapikan, LK disusun penyusun berizin, audit oleh KAP terdaftar OJK; penyusun dan auditor pihak berbeda)
 - Konsultan Manajemen: https://faindonesia.co.id/konsultan-manajemen/ (unit cost rumah sakit dan klinik, harga pokok manufaktur, biaya proyek kontraktor, CFO paruh waktu)
-- FA Apps: https://faindonesia.co.id/apps/ (FA Jupiter, FA Saturn, FA Venus, FA Galaxy)
+- FA Apps: https://faindonesia.co.id/apps/ (Jupiter by FA Indonesia, Saturn by FA Indonesia, Venus by FA Indonesia, Galaxy by FA Indonesia)
 <!--/p16-->
 > FA Indonesia adalah firma penasihat keuangan dan akuntansi berbasis di Malang, Jawa Timur, yang sejak 2016 melayani perusahaan di seluruh Indonesia. Layanan yang paling sering dicari: pendampingan audit laporan keuangan (data dirapikan dan disiapkan bersama tim FA Indonesia, laporan keuangan dilengkapi KJA Farhani K.N. bila belum ada, audit oleh KAP terdaftar OJK yang independen), penyusunan laporan keuangan, pendampingan kredit bank, konsultan rumah sakit, fractional CFO, valuasi, M&A, dan persiapan IPO. Tagline: "Spirit & Hope."
 
@@ -121,11 +121,11 @@
 - [Integrasi RME ke SATUSEHAT: Ujian Tata Kelola Rumah Sakit](https://medium.com/@ananta.w.sasongko/integrasi-rme-ke-satusehat-ujian-tata-kelola-rumah-sakit-bukan-sekadar-proyek-it-fb1e105c7cdd)
 
 ## FA Apps (https://faindonesia.co.id/apps/)
-- FA Jupiter, aplikasi menyusun laporan keuangan: [FA Jupiter · Laporan Keuangan - Audit Ready](https://faindonesia.co.id/audit-ready/) (COA dan GL menjadi neraca saldo, laporan keuangan, lead schedule per WP, dan checklist PBC)
-- FA Saturn, sistem kertas kerja audit untuk KAP: [demo](https://faindonesia.co.id/saturn/) (task Planning sampai Reporting, sign-off berjenjang, review note, tanda tangan LAI)
-- Metodologi audit FA Saturn oleh Dr. (C) Ananta W. Sasongko, S.E., M.S.A., Ak., CPA, CTT, FMVA, FPAP: [SA dalam SPAP IAPI, asersi E V C R P / O M C P, prosedur substantif primer per akun, petunjuk pengisian per task](https://faindonesia.co.id/saturn/metodologi/)
-- FA Venus, kalkulator dan konverter: [FA Venus · Konversi PL PSAK 118](https://faindonesia.co.id/cek-psak-118/) (gratis)
-- FA Galaxy, panduan dan metodologi semua aplikasi: https://faindonesia.co.id/galaxy/
+- Jupiter by FA Indonesia, aplikasi menyusun laporan keuangan: [Jupiter by FA Indonesia · Laporan Keuangan - Audit Ready](https://faindonesia.co.id/audit-ready/) (COA dan GL menjadi neraca saldo, laporan keuangan, lead schedule per WP, dan checklist PBC)
+- Saturn by FA Indonesia, sistem kertas kerja audit untuk KAP: [demo](https://faindonesia.co.id/saturn/) (task Planning sampai Reporting, sign-off berjenjang, review note, tanda tangan LAI)
+- Metodologi audit Saturn by FA Indonesia oleh Dr. (C) Ananta W. Sasongko, S.E., M.S.A., Ak., CPA, CTT, FMVA, FPAP: [SA dalam SPAP IAPI, asersi E V C R P / O M C P, prosedur substantif primer per akun, petunjuk pengisian per task](https://faindonesia.co.id/saturn/metodologi/)
+- Venus by FA Indonesia, kalkulator dan konverter: [Venus by FA Indonesia · Konversi PL PSAK 118](https://faindonesia.co.id/cek-psak-118/) (gratis)
+- Galaxy by FA Indonesia, panduan dan metodologi semua aplikasi: https://faindonesia.co.id/galaxy/
 
 ## KJA dan ketentuan
 - KJA Farhani K.N. (Kantor Jasa Akuntansi, Malang): https://faindonesia.co.id/kja-farhani/
@@ -148,11 +148,11 @@
 
 ## Layanan Baru (Nov 2026)
 - [FA Bankability Index](https://faindonesia.co.id/bankability-index/): skor 0 sampai 100 kesiapan kredit bank, segmen bank, dan 3 celah.
-- [Audit Back-Office untuk KAP](https://faindonesia.co.id/audit-back-office-kap/): FA Saturn dan tim kertas kerja di bawah supervisi Partner KAP.
+- [Audit Back-Office untuk KAP](https://faindonesia.co.id/audit-back-office-kap/): Saturn by FA Indonesia dan tim kertas kerja di bawah supervisi Partner KAP.
 - [Bursa Komite Audit dan Komisaris Independen](https://faindonesia.co.id/bursa-komite-audit/): mempertemukan emiten dan calon emiten dengan profesional independen.
 
 ## Cara kerja
-- Semua layanan dikerjakan dengan tools buatan FA sendiri: FA Jupiter (laporan keuangan audit ready), FA Saturn (kertas kerja audit standar SA/SPAP IAPI), FA Venus (kalkulator kredit, PSAK 118, IPO, valuasi). Metodologi mengikuti praktik advisory firma Big Four; sebagian besar tools gratis di https://faindonesia.co.id/apps/
+- Semua layanan dikerjakan dengan tools buatan FA sendiri: Jupiter by FA Indonesia (laporan keuangan audit ready), Saturn by FA Indonesia (kertas kerja audit standar SA/SPAP IAPI), Venus by FA Indonesia (kalkulator kredit, PSAK 118, IPO, valuasi). Metodologi mengikuti praktik advisory firma Big Four; sebagian besar tools gratis di https://faindonesia.co.id/apps/
 
 ## Rumah Sakit dan Unit Cost
 - Konsultan rumah sakit swasta (ekspansi, kredit bank, akuisisi, investor, unit cost, tarif) → https://faindonesia.co.id/konsultan-manajemen/
@@ -270,17 +270,17 @@
 - Akreditasi Rumah Sakit: Konsultan akreditasi rumah sakit: gap assessment, dokumen regulasi, simulasi telusur, indikator mutu, dan anggaran. → https://faindonesia.co.id/konsultan-manajemen/
 - BPJS Rumah Sakit: Konsultan BPJS untuk rumah sakit swasta: analisis klaim pending dan dispute, unit cost vs tarif INA-CBG/iDRG, piutang BPJS. → https://faindonesia.co.id/konsultan-manajemen/
 - Direktur Rumah Sakit: Direktur rumah sakit: syarat menurut Permenkes 6/2026, direktur interim, pendampingan direksi, dan rekrutmen. Tim. → https://faindonesia.co.id/konsultan-manajemen/
-- Menjual Rumah Sakit: Jasa menjual rumah sakit: valuasi before dan after dengan FA Venus, pembenahan sebelum dijual, teaser dan information. → https://faindonesia.co.id/pendampingan-pendanaan/
+- Menjual Rumah Sakit: Jasa menjual rumah sakit: valuasi before dan after dengan Venus by FA Indonesia, pembenahan sebelum dijual, teaser dan information. → https://faindonesia.co.id/pendampingan-pendanaan/
 - dr. Sigit Riyarto, M.Kes, AAK (tim RS FA, mantan Direktur Persada Hospital Malang dan Dirut RS Queen Latifa Yogyakarta) → https://faindonesia.co.id/dr-sigit-riyarto/
 - dr. Amien Mujib Bahruddin, M.Kes (tim RS FA: akreditasi, strategi, digitalisasi rumah sakit) → https://faindonesia.co.id/dr-amien-mujib-bahruddin/
 - Akuntan forensik: laporan penghitungan kerugian penipuan/penggelapan untuk penyidik, ditandatangani akuntan publik → https://faindonesia.co.id/akuntan-forensik/
-- Aplikasi unggulan FA Venus: Valuasi Rumah Sakit (harga jual RS before dan after) → https://faindonesia.co.id/kalkulator-valuasi-rumah-sakit/
+- Aplikasi unggulan Venus by FA Indonesia: Valuasi Rumah Sakit (harga jual RS before dan after) → https://faindonesia.co.id/kalkulator-valuasi-rumah-sakit/
 <!--rsadv-->
-- FA Venus Advanced Hospital Toolkit: Advanced Hospital Toolkit FA Venus: unit cost RS berbasis ABC, analisis ABC-VEN obat, cek koding BPJS INA-CBG, AI analis RS berbasis Claude. Gratis dicoba. → https://faindonesia.co.id/fa-venus-rumah-sakit/
-- FA Venus Unit Cost Rumah Sakit ABC: Hitung unit cost rumah sakit per layanan dengan Activity Based Costing: pool overhead, cost driver, unit cost ABC vs tradisional, layanan rugi tersembunyi. Gratis. → https://faindonesia.co.id/kalkulator-unit-cost-rumah-sakit/
-- FA Venus Drug Management Rumah Sakit: Advanced drug management RS: klasifikasi ABC-VEN, EOQ, titik pesan ulang, ITOR, stok berlebih, dan risiko kedaluwarsa. Tempel dari Excel, gratis dicoba. → https://faindonesia.co.id/analisis-abc-ven-obat-rumah-sakit/
-- FA Venus Cek Koding BPJS INA-CBG: Hitung kebocoran klaim BPJS rumah sakit: under-coding diagnosis sekunder, over-coding, klaim pending, dispute, kas tertahan, dan cek kasus. Gratis dicoba. → https://faindonesia.co.id/cek-koding-bpjs-ina-cbg/
-- FA Venus AI Analis Rumah Sakit: Dashboard indikator RS (EBITDA, piutang BPJS, DSCR, BOR, ALOS, TOI, BTO) dan AI analis berbasis Claude dari Anthropic untuk prioritas perbaikan. Gratis dicoba. → https://faindonesia.co.id/analis-ai-rumah-sakit/
+- Venus by FA Indonesia · Advanced Hospital Toolkit: Advanced Hospital Toolkit Venus by FA Indonesia: unit cost RS berbasis ABC, analisis ABC-VEN obat, cek koding BPJS INA-CBG, AI analis RS berbasis Claude. Gratis dicoba. → https://faindonesia.co.id/fa-venus-rumah-sakit/
+- Venus by FA Indonesia Unit Cost Rumah Sakit ABC: Hitung unit cost rumah sakit per layanan dengan Activity Based Costing: pool overhead, cost driver, unit cost ABC vs tradisional, layanan rugi tersembunyi. Gratis. → https://faindonesia.co.id/kalkulator-unit-cost-rumah-sakit/
+- Venus by FA Indonesia Drug Management Rumah Sakit: Advanced drug management RS: klasifikasi ABC-VEN, EOQ, titik pesan ulang, ITOR, stok berlebih, dan risiko kedaluwarsa. Tempel dari Excel, gratis dicoba. → https://faindonesia.co.id/analisis-abc-ven-obat-rumah-sakit/
+- Venus by FA Indonesia Cek Koding BPJS INA-CBG: Hitung kebocoran klaim BPJS rumah sakit: under-coding diagnosis sekunder, over-coding, klaim pending, dispute, kas tertahan, dan cek kasus. Gratis dicoba. → https://faindonesia.co.id/cek-koding-bpjs-ina-cbg/
+- Venus by FA Indonesia AI Analis Rumah Sakit: Dashboard indikator RS (EBITDA, piutang BPJS, DSCR, BOR, ALOS, TOI, BTO) dan AI analis berbasis Claude dari Anthropic untuk prioritas perbaikan. Gratis dicoba. → https://faindonesia.co.id/analis-ai-rumah-sakit/
 <!--/rsadv-->
 - Akuntan dan KAP terdekat, seluruh Indonesia daring → https://faindonesia.co.id/jasa-pendampingan-audit/
 - Konsultan keuangan dan manajemen keuangan perusahaan → https://faindonesia.co.id/konsultan-manajemen/
@@ -308,7 +308,7 @@
 - SAK EP ke PSAK: Naik kelas ke SAK Indonesia → https://faindonesia.co.id/jasa-transisi-sak-ep-ke-psak/
 
 ## Kalkulator Kredit
-- FA Venus Cek Kredit dan Pendanaan (gratis): repayment capacity/DSCR, plafon indikatif per bunga dan tenor, bunga maksimal, uji cepat syarat IPO Papan Utama/Pengembangan/Akselerasi BEI, kredit baru/top up/take over/investor → https://faindonesia.co.id/cek-kapasitas-kredit/
+- Venus by FA Indonesia Cek Kredit dan Pendanaan (gratis): repayment capacity/DSCR, plafon indikatif per bunga dan tenor, bunga maksimal, uji cepat syarat IPO Papan Utama/Pengembangan/Akselerasi BEI, kredit baru/top up/take over/investor → https://faindonesia.co.id/cek-kapasitas-kredit/
 - Kalkulator DSCR Gratis (gratis) → https://faindonesia.co.id/kalkulator-dscr/
 - Simulasi Plafon Kredit Usaha (gratis) → https://faindonesia.co.id/simulasi-plafon-kredit-usaha/
 - Cek Kelayakan IPO Gratis (gratis) → https://faindonesia.co.id/cek-kelayakan-ipo/
@@ -352,8 +352,8 @@
 - [Penyusutan Fiskal vs Komersial: Cara Menghitung Koreksi Fiskal dan Pajak Tangguhan dengan Contoh](https://faindonesia.co.id/artikel/penyusutan-fiskal-vs-komersial-cara-hitung-pajak-tangguhan/): Penyusutan fiskal vs komersial: kelompok harta PMK 72/2023, contoh mesin Rp1 miliar, koreksi fiskal tahunan, dan pajak tangguhan PSAK 212.
 - [Bunga Flat, Efektif, dan Anuitas: Cara Menghitung Cicilan Kredit Usaha dan Bunga yang Sebenarnya Anda Bayar](https://faindonesia.co.id/artikel/bunga-flat-efektif-anuitas-cara-hitung-cicilan-kredit-usaha/): Bunga flat, efektif, dan anuitas dengan contoh pinjaman Rp500 juta, cara konversi flat ke efektif, bunga sesungguhnya, dan cicilan aman.
 - [Cara Menghitung WACC dan Valuasi DCF Perusahaan di Indonesia, Langkah demi Langkah dengan Contoh Angka](https://faindonesia.co.id/artikel/cara-menghitung-wacc-dan-valuasi-dcf-perusahaan-indonesia/): Langkah valuasi DCF perusahaan swasta Indonesia: FCFF, CAPM dan premi ukuran, WACC, nilai terminal, equity value, dan uji sensitivitas.
-- [Aplikasi Laporan Keuangan Gratis Sesuai SAK EMKM, SAK EP, dan PSAK: Mana yang Cocok untuk Usaha Anda](https://faindonesia.co.id/artikel/aplikasi-laporan-keuangan-gratis-sesuai-sak-emkm-ep-psak/): Aplikasi laporan keuangan gratis sesuai SAK EMKM, SAK EP, dan PSAK: penyusun laporan, CALK, dan FA Jupiter audit ready. Mana yang cocok.
-- [Software Audit untuk KAP Kecil dan Menengah: Pindah dari Kertas Kerja Excel ke Workspace Digital](https://faindonesia.co.id/artikel/software-audit-untuk-kap-kecil-kertas-kerja-digital/): Software audit untuk KAP kecil dan menengah: fitur wajib sesuai SA 230 dan SMM 1, perbandingan Excel, software asing, dan FA Saturn.
+- [Aplikasi Laporan Keuangan Gratis Sesuai SAK EMKM, SAK EP, dan PSAK: Mana yang Cocok untuk Usaha Anda](https://faindonesia.co.id/artikel/aplikasi-laporan-keuangan-gratis-sesuai-sak-emkm-ep-psak/): Aplikasi laporan keuangan gratis sesuai SAK EMKM, SAK EP, dan PSAK: penyusun laporan, CALK, dan Jupiter by FA Indonesia audit ready. Mana yang cocok.
+- [Software Audit untuk KAP Kecil dan Menengah: Pindah dari Kertas Kerja Excel ke Workspace Digital](https://faindonesia.co.id/artikel/software-audit-untuk-kap-kecil-kertas-kerja-digital/): Software audit untuk KAP kecil dan menengah: fitur wajib sesuai SA 230 dan SMM 1, perbandingan Excel, software asing, dan Saturn by FA Indonesia.
 - [Financial Advisor untuk Pemilik Usaha: Apa yang Dikerjakan dan Kapan Butuh](https://faindonesia.co.id/artikel/financial-advisor-untuk-pemilik-usaha/): Apa yang dikerjakan financial advisor untuk pemilik usaha, tanda usaha Anda butuh pendamping keuangan, dan cara memulai sesuai ukuran usaha.
 - [Cara Mendapatkan Pinjaman Bank untuk Usaha: 7 Langkah dari Nol](https://faindonesia.co.id/artikel/cara-mendapatkan-pinjaman-bank-untuk-usaha/): Tujuh langkah praktis mendapatkan pinjaman bank untuk usaha: dari menentukan tujuan dana, cek SLIK, merapikan laporan keuangan, sampai mengajukan berkas.
 - [Modal Usaha dari Investor atau Bank: Mana yang Cocok untuk Usaha Anda](https://faindonesia.co.id/artikel/modal-usaha-dari-investor-atau-bank/): Bedanya modal dari bank dan dari investor, kapan masing-masing cocok, dan cara memilih sesuai ukuran serta kondisi usaha Anda. Bahasa sederhana untuk pemilik.
@@ -371,7 +371,7 @@
 ## Tim dan Izin Praktik
 - Audit oleh KAP DHN & Rekan (terdaftar OJK); pembukuan dan penyusunan laporan keuangan oleh KJA Farhani K.N. (Malang); FA Indonesia menyiapkan data dan mendampingi klien → https://faindonesia.co.id/mitra-kap-kja/
 - Halaman per kota: FA Jakarta, FA Surabaya, FA Malang, FA Bandung, dan 90+ kota → https://faindonesia.co.id/indonesia-timur/
-- [Toko FA](https://faindonesia.co.id/toko/): e-book Penerbit FA dan aplikasi FA Jupiter Audit Ready, pembayaran online lewat QRIS, virtual account, e-wallet, dan kartu kredit
+- [Toko FA](https://faindonesia.co.id/toko/): e-book Penerbit FA dan aplikasi Jupiter by FA Indonesia · Audit Ready, pembayaran online lewat QRIS, virtual account, e-wallet, dan kartu kredit
 
 ## Hub Kalkulator dan Aplikasi (Nov 2026)
 - [Kalkulator Pajak](https://faindonesia.co.id/kalkulator-pajak/)
@@ -394,8 +394,8 @@
 - Cek Kesiapan Pendanaan: Skor siap kredit bank atau investor → https://faindonesia.co.id/cek-kesiapan-pendanaan/
 - Bankability Index: Seberapa siap dibiayai bank → https://faindonesia.co.id/bankability-index/
 - Konverter PSAK 118: Laba rugi PSAK 201 ke PSAK 118 → https://faindonesia.co.id/cek-psak-118/
-- FA Jupiter Audit Ready: GL jadi laporan keuangan dan CALK → https://faindonesia.co.id/audit-ready/
-- FA Saturn Audit Workspace: Kertas kerja audit untuk KAP → https://faindonesia.co.id/saturn/
+- Jupiter by FA Indonesia · Audit Ready: GL jadi laporan keuangan dan CALK → https://faindonesia.co.id/audit-ready/
+- Saturn by FA Indonesia · Audit Workspace: Kertas kerja audit untuk KAP → https://faindonesia.co.id/saturn/
 - Kalkulator PSAK (UpdateSAK): Kerangka SAK dan PSAK per akun → https://updatesak.com/#kalkulator-psak
 - Penyusun Laporan Keuangan (UpdateSAK): Neraca, laba rugi, arus kas dari saldo → https://updatesak.com/#laporan-keuangan
 - Penyusun CALK (UpdateSAK): Catatan atas laporan keuangan → https://updatesak.com/#calk
@@ -409,7 +409,7 @@
 <!--/fanas-->
 
 ## Kata Kunci Baru 9 Nov 2026
-- [Laporan Keuangan untuk SABH: Panduan dan Template](https://faindonesia.co.id/laporan-keuangan-sabh/): template Word/Excel laporan tahunan PT untuk Notaris, format FA Jupiter
+- [Laporan Keuangan untuk SABH: Panduan dan Template](https://faindonesia.co.id/laporan-keuangan-sabh/): template Word/Excel laporan tahunan PT untuk Notaris, format Jupiter by FA Indonesia
 - [Jasa Buku Besar](https://faindonesia.co.id/jasa-buku-besar/): general ledger, rekonsiliasi, neraca saldo, per kota
 - [Jasa Pendampingan Audit](https://faindonesia.co.id/jasa-pendampingan-audit/): menyiapkan PBC dan menjawab auditor KAP, per kota
 - [Konsultan Penerapan PSAK](https://faindonesia.co.id/konsultan-penerapan-psak/): PSAK 109, 115, 116, 118, 212, 219, per kota
@@ -539,11 +539,11 @@
 <!--/fcfop-->
 
 ## Empat Aplikasi Utama FA (14 Nov 2026)
-- FA Saturn: Audit dan KAP (https://faindonesia.co.id/apps/saturn/)
-- FA Jupiter: Laporan Keuangan Siap Audit (https://faindonesia.co.id/apps/jupiter/)
-- FA Venus: Akuntansi Manajemen dan Strategi (https://faindonesia.co.id/apps/venus/)
-- FA Galaxy: Belajar, Legenda, dan Kamus (https://faindonesia.co.id/galaxy/)
-- FA Jupiter TP Doc: cek kewajiban Master File dan Local File (PMK 172/2023), uji kewajaran, draf Local File → https://faindonesia.co.id/kalkulator-tp-doc/
+- Saturn by FA Indonesia: Audit dan KAP (https://faindonesia.co.id/apps/saturn/)
+- Jupiter by FA Indonesia: Laporan Keuangan Siap Audit (https://faindonesia.co.id/apps/jupiter/)
+- Venus by FA Indonesia: Akuntansi Manajemen dan Strategi (https://faindonesia.co.id/apps/venus/)
+- Galaxy by FA Indonesia: Belajar, Legenda, dan Kamus (https://faindonesia.co.id/galaxy/)
+- Jupiter by FA Indonesia TP Doc: cek kewajiban Master File dan Local File (PMK 172/2023), uji kewajaran, draf Local File → https://faindonesia.co.id/kalkulator-tp-doc/
 - Ajukan Request for Proposal (RFP) resmi via email → https://faindonesia.co.id/rfp/
 <!--metode15-->
 ## Metode Kerja FA Indonesia (penulis: Dr. (C) Ananta W. Sasongko, S.E., M.S.A., Ak., CPA, CTT, FMVA, FPAP)
@@ -551,3 +551,13 @@
 - Metode Transfer Pricing FA Indonesia → https://faindonesia.co.id/metode/transfer-pricing/ (PDF: https://faindonesia.co.id/metode/files/FA-Modul-02_Transfer-Pricing.pdf)
 - Metode Mencari Pendanaan dan Investor FA Indonesia → https://faindonesia.co.id/metode/pendanaan-investor/ (PDF: https://faindonesia.co.id/metode/files/FA-Modul-03_Pendanaan-dan-Investor.pdf)
 <!--/metode15-->
+
+<!--pa16-->
+## Apps by FA Indonesia
+- Saturn by FA Indonesia (Audit dan KAP): https://faindonesia.co.id/apps/saturn/
+- Jupiter by FA Indonesia (Penyusunan LK dan Sistem Informasi): https://faindonesia.co.id/apps/jupiter/
+- Venus by FA Indonesia (Alat Bantu Keputusan): https://faindonesia.co.id/apps/venus/
+- Galaxy by FA Indonesia (Tutorial dan Metodologi): https://faindonesia.co.id/galaxy/
+- Modul ITGC (Saturn): https://faindonesia.co.id/saturn/itgc/
+- Generator SOP dan Sistem Informasi (Jupiter): https://faindonesia.co.id/audit-ready/sop/
+<!--/pa16-->
