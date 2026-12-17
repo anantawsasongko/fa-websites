@@ -1092,3 +1092,4 @@ shared/dhn/dhn.py (dipanggil prep.py sebelum zip): kartu KAP DHN (logo, izin KMK
 - 17 Des 07.30 (Bos): bahasa jurnal Accurance = English dan Bahasa Indonesia (naskah Indonesia wajib judul, abstrak, keywords English). Artikel di issues.json boleh isi "lang": "id".
 - 17 Des 07.35 (Bos): jabatan redaksi dibuat setara: Farhani Editor-in-Chief, Ananta dan Dwi Co-Editor-in-Chief (tidak ada Associate/Section Editor).
 - 17 Des 07.39 (Bos): gelar Ko Dwi + "Dr. (C)", Ananta + ASEAN CPA.
+- 17 Des 07.46 (Bos): edisi pertama Accurance Januari 2027; terbit Januari dan Juli (batas naskah 31 Des 2026 dan 30 Apr 2027).

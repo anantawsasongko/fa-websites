@@ -55,13 +55,13 @@ def hero(us=False):
     return ('<div class="kpw"><div class="khero"><div><p class="key">%s</p><h1>Accurance</h1><p class="key" style="letter-spacing:.08em;font-size:14px;text-transform:none">Frontiers in Accounting and Assurance</p>'
             '<p class="jtag">Where accounting is questioned, and assurance is earned.</p>'
             '<p class="kld">An open-access, double-blind peer-reviewed journal on accounting, auditing and assurance, in English and Bahasa Indonesia. Published by FA Indonesia.</p>'
-            '<div class="kact">%s</div><p style="margin-top:16px"><span class="jst">First issue: June 2027</span><span class="jst">ISSN: to be applied for after the first issue</span></p></div>%s</div></div>'
+            '<div class="kact">%s</div><p style="margin-top:16px"><span class="jst">First issue: January 2027</span><span class="jst">ISSN: to be applied for after the first issue</span></p></div>%s</div></div>'
             % ("Call for papers" if us else "Accurance · A journal by FA Indonesia", acts, hub))
 
 
 def facts():
     return ('<div class="kpw" style="padding-top:0">%s</div>' % K.table(["", "Journal at a glance"], [
-        ["Short title", "Accurance"], ["Publisher", "FA Indonesia"], ["Language", "English and Indonesian (Bahasa Indonesia)"], ["Frequency", "Two issues a year: June and December"],
+        ["Short title", "Accurance"], ["Publisher", "FA Indonesia"], ["Language", "English and Indonesian (Bahasa Indonesia)"], ["Frequency", "Two issues a year: January and July"],
         ["Access", "Open access, CC BY 4.0, authors keep copyright"], ["Article processing charge", "None for Volumes 1 and 2"],
         ["Peer review", "Double-blind, at least two reviewers"], ["Indexing", "Not yet indexed. Targets: Sinta, DOAJ, Scopus"]]))
 
@@ -111,7 +111,7 @@ COVER = ('<svg viewBox="0 0 300 420" role="img" aria-label="Cover: Frontiers in 
          '<circle cx="150" cy="250" r="34" fill="none" stroke="#fff" stroke-width=".8" opacity=".6"/>'
          '<text x="30" y="62" fill="#c9a227" font-size="11" letter-spacing="3" font-family="Poppins,sans-serif">ACCURANCE</text>'
          '<text x="30" y="112" fill="#fff" font-size="40" font-family="Georgia,serif">Accurance</text><text x="30" y="140" fill="#c9a227" font-size="12.5" font-family="Georgia,serif" font-style="italic">Frontiers in Accounting and Assurance</text>'
-         '<text x="30" y="362" fill="#ddd" font-size="11" font-family="Poppins,sans-serif">Volume 1 · Number 1 · June 2027</text><text x="30" y="382" fill="#c9a227" font-size="10" letter-spacing="2" font-family="Poppins,sans-serif">FA INDONESIA</text></svg>')
+         '<text x="30" y="362" fill="#ddd" font-size="11" font-family="Poppins,sans-serif">Volume 1 · Number 1 · January 2027</text><text x="30" y="382" fill="#c9a227" font-size="10" letter-spacing="2" font-family="Poppins,sans-serif">FA INDONESIA</text></svg>')
 NAVCSS = """<style id="jf17-nav">.kf .jn{display:flex;gap:6px;overflow-x:auto;border-bottom:1px solid var(--ln);padding-bottom:10px}
 .kf .jn a{white-space:nowrap;padding:8px 14px;border-radius:999px;text-decoration:none;color:#ddd;font-size:14px;border:1px solid transparent}
 .kf .jn a:hover{border-color:var(--ln)}.kf .jn a[aria-current]{background:#c9a227;color:#111;font-weight:600}
@@ -134,9 +134,9 @@ def sub_main(cur, h1, lead, body):
 def archives_body():
     L = issues()
     if not L:
-        return ('<div class="kpw" style="padding-top:10px"><div class="jiss"><div>%s</div><div><h2>Vol. 1 No. 1 (June 2027)</h2><p class="kld">In preparation. Submissions for the inaugural issue are open.</p>'
+        return ('<div class="kpw" style="padding-top:10px"><div class="jiss"><div>%s</div><div><h2>Vol. 1 No. 1 (January 2027)</h2><p class="kld">In preparation. Submissions for the inaugural issue are open.</p>'
                 '<div class="kact"><a class="p" style="--c:%s" href="%s">Submit a manuscript</a><a href="%ssubmissions/">Author guidelines</a></div>%s</div></div></div>'
-                % (COVER, C, MAILTO, SLUG, K.table(["Issue", "Submission deadline", "Publication"], [["Vol. 1 No. 1", "28 February 2027", "June 2027"], ["Vol. 1 No. 2", "31 August 2027", "December 2027"]])))
+                % (COVER, C, MAILTO, SLUG, K.table(["Issue", "Submission deadline", "Publication"], [["Vol. 1 No. 1", "31 December 2026", "January 2027"], ["Vol. 1 No. 2", "30 April 2027", "July 2027"]])))
     out = []
     for it in L:
         arts = "".join('<div class="jart"><a href="%sarticle/%s/"><b>%s</b></a><span>%s</span><span>pp. %s · <a href="%s">PDF</a></span></div>'
@@ -234,12 +234,12 @@ def main():
     title = "Accurance: Frontiers in Accounting and Assurance | Journal of Accounting, Auditing and Assurance"
     P.wr(os.path.join(FA, SLUG.strip("/"), "index.html"), P.page(
         P.rd(os.path.join(FA, "metode", "index.html")), title,
-        "Accurance is an open-access, double-blind peer-reviewed journal on accounting, auditing and assurance, in English and Bahasa Indonesia, published by FA Indonesia. Call for papers for the first issue, June 2027.",
+        "Accurance is an open-access, double-blind peer-reviewed journal on accounting, auditing and assurance, in English and Bahasa Indonesia, published by FA Indonesia. Call for papers for the first issue, January 2027.",
         SLUG, ld(SITE + SLUG, SITE), fa_main()))
     extra_urls = subpages(P.rd(os.path.join(FA, "metode", "index.html")))
     P.wr(os.path.join(US, SLUG.strip("/"), "index.html"), us_page(
         P.rd(os.path.join(US, "dosen", "index.html")), "Call for Papers: Accurance, Frontiers in Accounting and Assurance",
-        "Call for papers and author guidelines for Frontiers in Accounting and Assurance, an open-access journal on accounting, auditing and assurance. First issue June 2027.",
+        "Call for papers and author guidelines for Frontiers in Accounting and Assurance, an open-access journal on accounting, auditing and assurance. First issue January 2027.",
         USU + SLUG, us_main()))
     # link masuk (tanpa tab): halaman keluarga FA, Ruang Dosen US
     btn = '<a href="%s">Jurnal Accurance</a>' % SLUG
@@ -254,7 +254,7 @@ def main():
     p = os.path.join(US, "dosen", "index.html")
     h = P.rd(p)
     blk = ('<div style="margin:22px 0;padding:18px 20px;border:1px solid #c9a227;border-radius:10px;background:#fffbea"><b>Call for Papers: Accurance, Frontiers in Accounting and Assurance</b>'
-           '<p style="margin:6px 0 10px">Jurnal open access berbahasa Inggris tentang akuntansi, audit, dan asurans. Edisi pertama Juni 2027, tanpa biaya publikasi untuk Volume 1 dan 2.</p>'
+           '<p style="margin:6px 0 10px">Jurnal open access berbahasa Inggris dan Indonesia tentang akuntansi, audit, dan asurans. Edisi pertama Januari 2027, tanpa biaya publikasi untuk Volume 1 dan 2.</p>'
            '<a href="%s" style="font-weight:600">Lihat panduan penulis</a></div>' % SLUG)
     h = link_block(h, "jf17", blk, "</main>")
     P.wr(p, h)
@@ -267,7 +267,7 @@ def main():
         P.wr(sm, h)
     ll = os.path.join(FA, "llms.txt")
     h = P.rd(ll)
-    blk = "<!--jf17-->\n## Jurnal\n- Accurance: Frontiers in Accounting and Assurance, jurnal open access akuntansi, audit, asurans; penerbit FA Indonesia; edisi pertama Juni 2027; ISSN belum ada: %s%s\n<!--/jf17-->\n" % (SITE, SLUG)
+    blk = "<!--jf17-->\n## Jurnal\n- Accurance: Frontiers in Accounting and Assurance, jurnal open access akuntansi, audit, asurans; penerbit FA Indonesia; edisi pertama Januari 2027; ISSN belum ada: %s%s\n<!--/jf17-->\n" % (SITE, SLUG)
     h = re.sub(r"<!--jf17-->.*?<!--/jf17-->\n", lambda m: blk, h, flags=re.S) if "<!--jf17-->" in h else h.rstrip("\n") + "\n\n" + blk
     P.wr(ll, h)
     print("file berubah:", len(P.CHANGED), "| dry" if DRY else "")
