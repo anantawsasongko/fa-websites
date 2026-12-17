@@ -87,7 +87,7 @@ TABS = [
 ]
 
 CSS = ('<style id="fx17-css">nav.fx5{display:flex!important;gap:clamp(18px,2.6vw,34px);align-items:center;position:relative}'
-       '.fx17{position:static;display:inline-block}.fx17>summary{list-style:none;cursor:pointer;color:var(--muted,#9aa0a6);white-space:nowrap;font-size:14px}'
+       'nav.fx5 .fx17{position:static!important;display:inline-block}.fx17>summary{list-style:none;cursor:pointer;color:var(--muted,#9aa0a6);white-space:nowrap;font-size:14px}'
        '.fx17>summary:hover,.fx17>summary.on{color:#fff}.fx17>summary::-webkit-details-marker{display:none}'
        '.fx17>summary::after{content:"";display:inline-block;width:6px;height:6px;margin-left:6px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:translateY(-3px) rotate(45deg);transition:transform .2s}'
        '.fx17[open]>summary{color:#fff}.fx17[open]>summary::after{transform:translateY(0) rotate(-135deg)}'
