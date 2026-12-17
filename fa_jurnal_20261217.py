@@ -54,14 +54,14 @@ def hero(us=False):
         '<a href="%s%s" rel="noopener">Journal home</a>' % (SITE, SLUG) if us else '<a href="#policies">Policies</a><a href="#editors">Editorial team</a>')
     return ('<div class="kpw"><div class="khero"><div><p class="key">%s</p><h1>Accurance</h1><p class="key" style="letter-spacing:.08em;font-size:14px;text-transform:none">Frontiers in Accounting and Assurance</p>'
             '<p class="jtag">Where accounting is questioned, and assurance is earned.</p>'
-            '<p class="kld">An open-access, double-blind peer-reviewed journal on accounting, auditing and assurance. Published by FA Indonesia.</p>'
+            '<p class="kld">An open-access, double-blind peer-reviewed journal on accounting, auditing and assurance, in English and Bahasa Indonesia. Published by FA Indonesia.</p>'
             '<div class="kact">%s</div><p style="margin-top:16px"><span class="jst">First issue: June 2027</span><span class="jst">ISSN: to be applied for after the first issue</span></p></div>%s</div></div>'
             % ("Call for papers" if us else "Accurance · A journal by FA Indonesia", acts, hub))
 
 
 def facts():
     return ('<div class="kpw" style="padding-top:0">%s</div>' % K.table(["", "Journal at a glance"], [
-        ["Short title", "Accurance"], ["Publisher", "FA Indonesia"], ["Language", "English"], ["Frequency", "Two issues a year: June and December"],
+        ["Short title", "Accurance"], ["Publisher", "FA Indonesia"], ["Language", "English and Indonesian (Bahasa Indonesia)"], ["Frequency", "Two issues a year: June and December"],
         ["Access", "Open access, CC BY 4.0, authors keep copyright"], ["Article processing charge", "None for Volumes 1 and 2"],
         ["Peer review", "Double-blind, at least two reviewers"], ["Indexing", "Not yet indexed. Targets: Sinta, DOAJ, Scopus"]]))
 
@@ -86,7 +86,7 @@ def editors():
 def guide():
     return ('<div class="kpw" style="padding-top:0"><h2 class="krv">Author Guidelines</h2>%s%s%s</div>' % (
         K.table(["Article type", "Length", "Structure"], TYPES),
-        K.fold("Manuscript structure and format", "<ol><li>Title, 15 words at most.</li><li>Structured abstract, 200 to 250 words: Purpose; Design/methodology/approach; Findings; Originality; Implications.</li><li>Four to six keywords.</li><li>Introduction; literature and theory; method; results; discussion; conclusion with implications and limitations.</li><li>Declarations: CRediT contributions, funding, conflicts of interest, data availability, generative AI use.</li><li>References in APA 7th edition with DOIs.</li></ol><p>English, 12-point serif font, 1.5 spacing, anonymised file plus a separate title page. Critical essays state a thesis and argue it in titled sections of the author's choosing.</p>"),
+        K.fold("Manuscript structure and format", "<ol><li>Title, 15 words at most.</li><li>Structured abstract, 200 to 250 words: Purpose; Design/methodology/approach; Findings; Originality; Implications.</li><li>Four to six keywords.</li><li>Introduction; literature and theory; method; results; discussion; conclusion with implications and limitations.</li><li>Declarations: CRediT contributions, funding, conflicts of interest, data availability, generative AI use.</li><li>References in APA 7th edition with DOIs.</li></ol><p>English or Indonesian (Bahasa Indonesia); Indonesian manuscripts carry an English title, abstract and keywords. 12-point serif font, 1.5 spacing, anonymised file plus a separate title page. Critical essays state a thesis and argue it in titled sections of the author's choosing.</p>"),
         K.fold("How to submit", '<p>Until the online submission system opens, send the anonymised manuscript and title page to <a href="mailto:%s">%s</a>.</p>' % (MAIL, MAIL))))
 
 
@@ -151,7 +151,7 @@ def article_pages(tpl):
             meta = "".join('<meta name="%s" content="%s"/>' % (k, E(str(v))) for k, v in (
                 [("citation_journal_title", "Accurance: Frontiers in Accounting and Assurance"), ("citation_journal_abbrev", "Accurance"), ("citation_publisher", "FA Indonesia"),
                  ("citation_title", a["title"]), ("citation_publication_date", a["date"]), ("citation_volume", it["vol"]), ("citation_issue", it["no"]),
-                 ("citation_pdf_url", SITE + a["pdf"]), ("citation_language", "en")]
+                 ("citation_pdf_url", SITE + a["pdf"]), ("citation_language", a.get("lang", "en"))]
                 + [("citation_author", x["name"]) for x in a["authors"]]))
             body = ('<div class="kpw" style="padding-top:10px"><p class="kld">%s</p><p style="margin:14px 0"><span class="jst">Vol. %s No. %s (%s %s)</span><span class="jst">pp. %s</span></p>'
                     '<h2>Abstract</h2><p style="line-height:1.7;max-width:75ch">%s</p><p class="kld" style="font-size:14px">Keywords: %s</p><div class="kact"><a class="p" style="--c:%s" href="%s">Download PDF</a></div></div>'
@@ -197,11 +197,11 @@ def us_main():
 
 
 def ld(url, pub_url):
-    g = [{"@type": "Periodical", "@id": SITE + SLUG + "#journal", "name": "Accurance: Frontiers in Accounting and Assurance", "alternateName": ["Accurance", "Frontiers in Accounting and Assurance"], "url": SITE + SLUG, "inLanguage": "en",
+    g = [{"@type": "Periodical", "@id": SITE + SLUG + "#journal", "name": "Accurance: Frontiers in Accounting and Assurance", "alternateName": ["Accurance", "Frontiers in Accounting and Assurance"], "url": SITE + SLUG, "inLanguage": ["en", "id"],
           "publisher": {"@type": "Organization", "name": "FA Indonesia", "url": SITE + "/"},
           "editor": {"@type": "Person", "name": "Farhani Kautsar Nugraha", "affiliation": {"@type": "CollegeOrUniversity", "name": "Institut Teknologi dan Bisnis Tuban"}},
           "about": ["Accounting", "Auditing", "Assurance"], "isAccessibleForFree": True, "license": "https://creativecommons.org/licenses/by/4.0/"},
-         {"@type": "WebPage", "@id": url, "url": url, "name": "Accurance: Frontiers in Accounting and Assurance", "inLanguage": "en", "about": {"@id": SITE + SLUG + "#journal"}}]
+         {"@type": "WebPage", "@id": url, "url": url, "name": "Accurance: Frontiers in Accounting and Assurance", "inLanguage": ["en", "id"], "about": {"@id": SITE + SLUG + "#journal"}}]
     return json.dumps({"@context": "https://schema.org", "@graph": g}, ensure_ascii=False)
 
 
@@ -234,7 +234,7 @@ def main():
     title = "Accurance: Frontiers in Accounting and Assurance | Journal of Accounting, Auditing and Assurance"
     P.wr(os.path.join(FA, SLUG.strip("/"), "index.html"), P.page(
         P.rd(os.path.join(FA, "metode", "index.html")), title,
-        "Accurance is an open-access, double-blind peer-reviewed journal on accounting, auditing and assurance, published by FA Indonesia. Call for papers for the first issue, June 2027.",
+        "Accurance is an open-access, double-blind peer-reviewed journal on accounting, auditing and assurance, in English and Bahasa Indonesia, published by FA Indonesia. Call for papers for the first issue, June 2027.",
         SLUG, ld(SITE + SLUG, SITE), fa_main()))
     extra_urls = subpages(P.rd(os.path.join(FA, "metode", "index.html")))
     P.wr(os.path.join(US, SLUG.strip("/"), "index.html"), us_page(
