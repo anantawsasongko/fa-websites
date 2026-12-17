@@ -39,8 +39,8 @@ TOPICS = ["Critical perspectives on accounting", "Financial reporting and standa
           "Risk-based audit and IT general controls", "Sustainability and climate assurance", "Audit technology and AI",
           "Governance and audit committees", "Small audit practices and ISQM", "Fraud and forensic accounting", "Public sector, healthcare, Islamic and non-profit"]
 EDS = [("FN", "Editor-in-Chief", "Farhani Kautsar Nugraha, S.E., M.S.A., Ak., CA", "Institut Teknologi dan Bisnis Tuban, Indonesia"),
-       ("AS", "Associate Editor", "Dr. (C) Ananta Wahyu Sasongko, S.E., M.S.A., Ak., CPA, CTT, FMVA, FPAP", "Universitas Merdeka Malang, Indonesia"),
-       ("DN", "Section Editor, Auditing and Assurance", "Dwi Haryadi Nugraha, S.S.T., M.Si., Ak., CA, BKP, ASEAN CPA, CPA, CFI", "Institut Teknologi dan Bisnis STIKOM Bali, Indonesia")]
+       ("AS", "Co-Editor-in-Chief", "Dr. (C) Ananta Wahyu Sasongko, S.E., M.S.A., Ak., CPA, CTT, FMVA, FPAP", "Universitas Merdeka Malang, Indonesia"),
+       ("DN", "Co-Editor-in-Chief", "Dwi Haryadi Nugraha, S.S.T., M.Si., Ak., CA, BKP, ASEAN CPA, CPA, CFI", "Institut Teknologi dan Bisnis STIKOM Bali, Indonesia")]
 TYPES = [["Research article", "6,000 to 10,000 words", "IMRAD"], ["Critical essay", "5,000 to 8,000 words", "Argument-led"],
          ["Systematic review", "7,000 to 12,000 words", "PRISMA or equivalent"], ["Research note or replication", "3,000 to 5,000 words", "IMRAD, condensed"]]
 TL = [("10 d", "Desk decision", "working days"), ("2+", "Double-blind review", "independent reviewers"), ("8 wk", "First decision", "from submission"),
@@ -174,7 +174,7 @@ def subpages(tpl):
     S = [("about/", "About the Journal", "Aims, scope and key facts.", facts() + scope(), "About Accurance: Aims and Scope | Frontiers in Accounting and Assurance",
           "Aims, scope, frequency, licence and publisher of Accurance: Frontiers in Accounting and Assurance."),
          ("editorial-team/", "Editorial Team", "Founding editors and the criteria for joining the board.", editors() + '<div class="kpw" style="padding-top:0">%s</div>' % K.fold("Criteria for editors and reviewers", CRIT),
-          "Editorial Team | Frontiers in Accounting and Assurance", "Editor-in-Chief, Associate Editor, Section Editor and board criteria of Accurance."),
+          "Editorial Team | Frontiers in Accounting and Assurance", "Editors-in-Chief and board criteria of Accurance."),
          ("submissions/", "Submissions", "What to send, how long, and in what form.", guide() + '<div class="kpw" style="padding-top:0">%s</div>' % K.fold("Submission checklist", CHECK),
           "Submissions and Author Guidelines | Frontiers in Accounting and Assurance", "Article types, word limits, structure, APA 7th style and submission checklist for Accurance."),
          ("policies/", "Editorial Policies", "Peer review, ethics, plagiarism, generative AI, open access.", timeline() + policies(),
