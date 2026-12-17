@@ -1110,7 +1110,13 @@ shared/dhn/dhn.py (dipanggil prep.py sebelum zip): kartu KAP DHN (logo, izin KMK
 - Sumber lead: tag lead.js jadi "ca"/"us" (split hostname), pesan WA "saya dari CariAkuntan/UpdateSAK".
 - Selama domain lama masih aktif (sampai habis 2027) JANGAN hapus custom domain lama di Pages maupun rule redirect.
 
-## 17 Des 2026 (4): Tab terlipat "Lainnya" di menu atas FA
-- Bos 11.52: tab yang sesuai di FA, terlipat, supaya tidak campur aduk; semua (CA, US, jurnal, penerbit) bisa dibuka dari FA.
-- `fa_tab_lainnya_20261217.py` (idempoten, --dry, JALANKAN PALING AKHIR, sesudah caus_subdomain_20261217.py): menambah <details class="fx17"> "Lainnya" di nav utama (nav.links dan nav.main) 12.549 halaman FA: CariAkuntan (ca.faindonesia.co.id), UpdateSAK (us.faindonesia.co.id), Jurnal Accurance, Penerbit FA, Keluarga FA Indonesia. CSS #fx17-css, JS #fx17-js (tutup saat klik di luar/Escape, label ikut tombol bahasa ID/EN/中文). HP: sel ke-6 di grid nav4, panel selebar layar. Folder toko/bayar/kkx/api dilewati; menu lain tidak diubah.
-- 17 Des 12.05 (Bos): tab Kontak (link WA) dibuang dari menu atas FA ("gak usah ada, penuh-penuhin"); WA tetap lewat tombol di halaman. Grid menu HP otomatis mengikuti jumlah tab (5). Halaman toko/ tidak disentuh.
+## 17 Des 2026 (4): Menu atas FA jadi 5 tab terlipat
+- Bos 11.52 dan 12.07: menu FA terlipat dan tidak campur aduk; Kontak (WA) tidak di menu (12.05), WA tetap lewat tombol di halaman.
+- `fa_tab_lainnya_20261217.py` (idempoten, --dry, JALANKAN PALING AKHIR, sesudah caus_subdomain_20261217.py) MENGGANTI seluruh isi nav utama (nav.links/nav.main, class tambahan fx5) di 12.549 halaman FA dengan 5 <details class="fx17">:
+  Asurans (audit, pendampingan audit, audit per industri, BPR, forensik, dana kampanye, KDMP, SPPG, komite audit, back-office KAP),
+  Advisory (konsultan manajemen, penyusunan LK, LK bulanan, buku besar, LK BPR, laporan tahunan PT, PSAK, konsolidasi, transisi SAK EP, fractional CFO, GCG, konsultan RS/klinik, direktur RS),
+  Pendanaan (pendampingan pendanaan, kredit bank, distributor/importir, pendanaan RS, IPO, valuasi, KJPP, seller side RS, peluang investasi, RS/BPR dijual, RM bank, sekuritas),
+  Digital (apps, Jupiter, Saturn, Venus, Venus RS, Galaxy, PSAK 118 Studio, kalkulator keuangan/pajak, Bankability, aplikasi akuntansi, AI analis RS),
+  Lainnya (CariAkuntan, UpdateSAK, Jurnal Accurance, Penerbit FA, artikel, layanan, RFP, keluarga FA).
+  Daftar link di TABS (script cek semua path ada). Tab halaman aktif diberi class on. CSS #fx17-css, JS #fx17-js (satu terbuka, klik luar/Escape menutup, label tab ikut tombol bahasa). HP: grid 5 kolom, panel selebar layar, bisa di-scroll.
+- Belum ada halaman sustainability report; tambahkan ke TABS Advisory bila halamannya dibuat. Folder toko/bayar/kkx/api tidak disentuh.
