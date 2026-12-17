@@ -83,7 +83,7 @@ def editors():
             % (C, "".join("<div><i>%s</i><small>%s</small><b>%s</b><span>%s</span></div>" % (i, E(r), E(n), E(a)) for i, r, n, a in EDS)))
 
 
-TPLU = "%s/files/accurance/" % SITE
+TPLU = SITE + SLUG + "templates/"  # file Word di fa_content/jurnal/templates, disalin ke out oleh main()
 TPL = ('<div class="kact" style="margin:0 0 16px"><a class="p" style="--c:%s" href="%saccurance-manuscript-template.docx" download>Manuscript template (Word)</a>'
        '<a href="%saccurance-title-page-template.docx" download>Title page template (Word)</a></div>' % (C, TPLU, TPLU))
 
@@ -241,6 +241,14 @@ def main():
         P.rd(os.path.join(FA, "metode", "index.html")), title,
         "Accurance is an open-access, double-blind peer-reviewed journal on accounting, auditing and assurance, in English and Bahasa Indonesia, published by FA Indonesia. Call for papers for the first issue, January 2027.",
         SLUG, ld(SITE + SLUG, SITE), fa_main()))
+    import shutil
+    td = os.path.join(FA, SLUG.strip("/"), "templates")
+    os.makedirs(td, exist_ok=True)
+    for f in ("accurance-manuscript-template.docx", "accurance-title-page-template.docx"):
+        src, dst = os.path.join(P.ROOT, "fa_content", "jurnal", "templates", f), os.path.join(td, f)
+        if not os.path.exists(dst) or open(src, "rb").read() != open(dst, "rb").read():
+            if not DRY: shutil.copyfile(src, dst)
+            P.CHANGED.append(dst)
     extra_urls = subpages(P.rd(os.path.join(FA, "metode", "index.html")))
     P.wr(os.path.join(US, SLUG.strip("/"), "index.html"), us_page(
         P.rd(os.path.join(US, "dosen", "index.html")), "Call for Papers: Accurance, Frontiers in Accounting and Assurance",
