@@ -27,7 +27,7 @@ CSS = ('<style id="fx17-css">.fx17{position:relative;display:inline-block}.fx17>
        'nav .fx17p a,nav.links .fx17p a,nav.main .fx17p a{display:block!important;padding:10px 12px!important;border-radius:8px;color:#eee!important;text-decoration:none;white-space:normal!important;text-align:left!important;font-size:14px!important;letter-spacing:0!important}'
        'nav .fx17p a::after{display:none!important}nav .fx17p a:hover{background:rgba(255,255,255,.07)}.fx17p b{display:block;font-weight:500}.fx17p small{display:block;color:#9aa0a6;font-size:12px;margin-top:2px;line-height:1.35}'
        '.fx17p a.fx17s{border-top:1px solid rgba(255,255,255,.1);border-radius:0 0 8px 8px}'
-       '@media(max-width:820px){nav.links,nav.main{position:relative}.fx17{position:static;display:block;text-align:center}.fx17>summary{padding:8px 0;font-size:12.5px}'
+       '@media(max-width:820px){nav.links{grid-template-columns:none!important;grid-auto-flow:column!important;grid-auto-columns:1fr!important}nav.links,nav.main{position:relative}.fx17{position:static;display:block;text-align:center}.fx17>summary{padding:8px 0;font-size:12.5px}'
        '.fx17p{left:8px;right:8px;width:auto;top:100%}}@media(max-width:390px){.fx17>summary{font-size:11.5px}}</style>')
 import json as _j
 _L = {k: [v[0]] + [x for it in v[1] for x in it] for k, v in LBL.items()}
@@ -37,6 +37,8 @@ JS = ('<script id="fx17-js">(function(){var L=' + _j.dumps(_L, ensure_ascii=Fals
 JS += ('document.addEventListener("click",function(e){document.querySelectorAll("details.fx17[open]").forEach(function(d){if(!d.contains(e.target))d.removeAttribute("open")})});'
       'document.addEventListener("keydown",function(e){if(e.key==="Escape")document.querySelectorAll("details.fx17[open]").forEach(function(d){d.removeAttribute("open")})});</script>')
 NAV = re.compile(r'(<nav\b[^>]*(?:aria-label="(?:Navigasi utama|Menu utama|Main navigation)"|class="(?:links|main)")[^>]*>)(.*?)(</nav>)', re.S)
+# Bos 12.05: tab Kontak (link WA) dibuang dari menu atas; WA tetap lewat tombol di halaman.
+KONTAK = re.compile(r'\s*<a\b[^>]*href="https://wa\.me/[^"]*"[^>]*>\s*(?:Kontak|Contact|联系)\s*</a>')
 OLD = re.compile(r'<details class="fx17".*?</details>', re.S)
 
 
@@ -71,7 +73,8 @@ def main():
             m = NAV.search(h)
             if not m:
                 continue
-            new_nav = m.group(1) + OLD.sub("", m.group(2)).rstrip() + " " + block(lang_of(h, rel)) + " " + m.group(3)
+            inner = KONTAK.sub("", OLD.sub("", m.group(2))).rstrip()
+            new_nav = m.group(1) + inner + " " + block(lang_of(h, rel)) + " " + m.group(3)
             o = h[:m.start()] + new_nav + h[m.end():]
             o = re.sub(r'<style id="fx17-css">.*?</style>', "", o, flags=re.S)
             o = re.sub(r'<script id="fx17-js">.*?</script>', "", o, flags=re.S)
