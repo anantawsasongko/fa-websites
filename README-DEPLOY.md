@@ -1124,3 +1124,10 @@ shared/dhn/dhn.py (dipanggil prep.py sebelum zip): kartu KAP DHN (logo, izin KMK
   /frontiers-in-accounting-and-assurance/ = alur double-blind review (svg.vu-rev); /penerbit-fa/ = rak buku 8 kategori (svg.vu-shelf).
   23 halaman audit-laporan-keuangan-<industri>/: langkah Perikatan dan Pekerjaan lapangan khas per industri (tabel IND). CATATAN: halaman ini sekarang 301 ke /jasa-pendampingan-audit/ (lebur 13 Des), jadi tidak tampil.
 - Sisa kemiripan yang disengaja: 510 halaman kota akuntan forensik memakai alur yang sama (layanan sama per kota); komponen p16 di 4 halaman produk memakai kerangka sama tetapi isi berbeda.
+
+## 17 Des 2026 (6): Lead dari jalur di luar Google (Bing, ChatGPT, IG)
+- Bos 15.09: SEO Google hancur; dulu minimal 2 WA untuk FA; optimalkan yang tidak dihancurkan Google.
+- GA4 FA 9 sampai 17 Des: 24 key event; bing 6, id.search.yahoo.com 3, chatgpt.com 6, ig 4, direct 4, google 0. Sesi: bing 127, yahoo 66, google 35, chatgpt 19. 90 hari: chatgpt.com 129 sesi, 37 key event (12,4%, tertinggi), bing 311 sesi.
+- Bing Webmaster FA (3 bulan): 313 klik, 6,8rb impresi. Halaman teratas: /artikel/daftar-psak-isak-2026-2027/ (1,8rb impresi, 120 klik), /artikel/panduan-implementasi-psak-118/ (787/54), PPh 21 TER (218/10), /kalkulator-potput-ppn/ (162/7), DSCR (125/3), /kalkulator-pajak/ (119/0), laporan tahunan PT Permenkum 49 (60/2), contoh LK UMKM (59/4).
+- `fa_lead_artikel_20261127.py` ditambah 5 entri (kunci berawalan "/" = path non-artikel): kotak fa-lead27 (WA + email) sebelum Peta Isi di PPh 21 TER, DSCR (pendampingan kredit), laporan tahunan PT, contoh LK UMKM, /kalkulator-pajak/. Rerun --dry 0; Playwright 1280/375 tanpa scroll horizontal, 1 H1, tanpa error JS.
+- IndexNow 17 Des (Bing, sumber ChatGPT/Copilot): faindonesia.co.id 309 URL (200), ca.faindonesia.co.id 189 (202), us.faindonesia.co.id 193 (202, kunci US e295b84ec4f9b55ad5f6d9cbff3d870f, BUKAN kunci CA). Ping ulang setiap perubahan besar, lewat tab www.bing.com/indexnow + fetch POST /indexnow.

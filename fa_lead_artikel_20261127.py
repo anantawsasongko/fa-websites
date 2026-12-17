@@ -43,6 +43,22 @@ A = {
     "menghitung-tarif-layanan-klinik-dan-rumah-sakit": (
         "Ingin unit cost dan tarif dihitung dari data klinik atau rumah sakit Anda sendiri? Tim rumah sakit FA Indonesia menghitungnya dari data SIMRS dan laporan keuangan Anda.",
         "perhitungan unit cost dan tarif", RS),
+    # 17 Des 2026: halaman pemenang di Bing Webmaster (90 hari) yang belum punya kotak.
+    "cara-menghitung-pph-21-ter-2026-contoh": (
+        "Hitungan PPh 21 sudah beres, tetapi laporan keuangan perusahaan belum rapi untuk SPT Tahunan, bank, atau audit? Tim FA Indonesia merapikan pembukuan dan menyusun laporan keuangannya sampai siap diperiksa.",
+        "pembukuan dan laporan keuangan untuk SPT dan audit", AN),
+    "dscr-adalah-cara-menghitung-kredit-bank": (
+        "Sedang mengajukan kredit baru atau tambahan plafon? Kirim laporan keuangan terakhir, tim FA Indonesia menghitung kapasitas kredit dan DSCR-nya, lalu mendampingi penyiapan berkas untuk bank.",
+        "pendampingan pengajuan kredit bank", AN),
+    "laporan-tahunan-pt-permenkum-49-2025": (
+        "Laporan tahunan PT butuh laporan keuangan yang rapi, dan sebagian PT wajib audited? Tim FA Indonesia menyiapkan datanya; laporan keuangan disusun KJA berizin dan auditnya oleh KAP terdaftar OJK.",
+        "laporan keuangan untuk laporan tahunan PT", AN),
+    "contoh-laporan-keuangan-umkm": (
+        "Ingin laporan keuangan usaha Anda disusun sesuai SAK EMKM untuk bank atau SPT? Cukup kirim rekening koran dan nota; laporan keuangannya disusun KJA Farhani K.N. melalui FA Indonesia.",
+        "penyusunan laporan keuangan UMKM", AN),
+    "/kalkulator-pajak": (
+        "Angka pajaknya sudah ketemu, tetapi pembukuan di baliknya belum rapi untuk SPT Tahunan, bank, atau audit? Tim FA Indonesia merapikan dan menyusun laporan keuangannya.",
+        "pembukuan dan laporan keuangan perusahaan", AN),
 }
 CSS = ('<style id="fa-lead27-css">.fa-lead27{margin:18px 0 22px;padding:16px 18px;border:1px solid rgba(233,185,73,.55);border-radius:10px;background:rgba(233,185,73,.07)}'
        ".fa-lead27 p{margin:0 0 12px;font-size:.98em;line-height:1.55}.fa-lead27 .r{display:flex;flex-wrap:wrap;gap:10px}</style>")
@@ -61,7 +77,8 @@ def blok(slug):
 
 n = 0
 for slug in A:
-    f = os.path.join(ROOT, "out", "faindonesia", "artikel", slug, "index.html")
+    rel = slug.lstrip("/") if slug.startswith("/") else os.path.join("artikel", slug)
+    f = os.path.join(ROOT, "out", "faindonesia", rel, "index.html")
     s = open(f, encoding="utf-8").read()
     s2 = re.sub(r"<!--fa-lead27-->.*?<!--/fa-lead27-->", "", s, flags=re.S)
     assert s2.count('<nav aria-label="Peta Isi"') == 1, slug
