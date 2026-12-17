@@ -1109,3 +1109,7 @@ shared/dhn/dhn.py (dipanggil prep.py sebelum zip): kartu KAP DHN (logo, izin KMK
 - Dicek live: canonical, robots.txt Sitemap, sitemap.xml, AI asisten (CORS) dan link /bayar/ kertas kerja US, link FA /cariakuntan-dan-updatesak/ (0 link domain lama).
 - Sumber lead: tag lead.js jadi "ca"/"us" (split hostname), pesan WA "saya dari CariAkuntan/UpdateSAK".
 - Selama domain lama masih aktif (sampai habis 2027) JANGAN hapus custom domain lama di Pages maupun rule redirect.
+
+## 17 Des 2026 (4): Tab terlipat "Lainnya" di menu atas FA
+- Bos 11.52: tab yang sesuai di FA, terlipat, supaya tidak campur aduk; semua (CA, US, jurnal, penerbit) bisa dibuka dari FA.
+- `fa_tab_lainnya_20261217.py` (idempoten, --dry, JALANKAN PALING AKHIR, sesudah caus_subdomain_20261217.py): menambah <details class="fx17"> "Lainnya" di nav utama (nav.links dan nav.main) 12.549 halaman FA: CariAkuntan (ca.faindonesia.co.id), UpdateSAK (us.faindonesia.co.id), Jurnal Accurance, Penerbit FA, Keluarga FA Indonesia. CSS #fx17-css, JS #fx17-js (tutup saat klik di luar/Escape, label ikut tombol bahasa ID/EN/中文). HP: sel ke-6 di grid nav4, panel selebar layar. Folder toko/bayar/kkx/api dilewati; menu lain tidak diubah.
