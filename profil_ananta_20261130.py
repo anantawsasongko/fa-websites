@@ -95,7 +95,7 @@ def build(key, img, draft=False):
     faq = FAQ_BASE + [FAQ_SITE[key]]
     sameas = ["https://www.linkedin.com/in/anantawsasongko/", "https://scholar.google.com/citations?user=duZVuXUAAAAJ",
               "https://www.researchgate.net/profile/Ananta-Wahyu-Sasongko", "https://medium.com/@ananta.w.sasongko",
-              "https://cariakuntan.com/ananta-w-sasongko/", "https://updatesak.com/ananta-w-sasongko/"]
+              "https://ca.faindonesia.co.id/ananta-w-sasongko/", "https://us.faindonesia.co.id/ananta-w-sasongko/"]
     person = {"@type": "Person", "@id": PERSON_ID, "name": "Ananta W. Sasongko", "honorificPrefix": "Dr. (C)",
       "honorificSuffix": "S.E., M.S.A., Ak., CPA, CTT, FMVA, FPAP",
       "alternateName": ["Ananta Wahyu Sasongko", "Dr. (C) Ananta W. Sasongko, CPA", FULL, "Ananta Sasongko"],
@@ -141,9 +141,9 @@ def build(key, img, draft=False):
         return '<div class="cert"><div class="cb" style="background:%s">%s</div><div><b>%s</b><p>%s</p>%s</div></div>' % (c, esc(a), esc(n), esc(o), meta)
     certs = "".join(cert(*c) for c in CERTS)
     fq = "".join('<details><summary>%s</summary><p>%s</p></details>' % (esc(q), esc(a)) for q, a in faq)
-    other = {"fa": [("CariAkuntan", "https://cariakuntan.com/ananta-w-sasongko/"), ("UpdateSAK", "https://updatesak.com/ananta-w-sasongko/")],
-             "ca": [("FA Indonesia", FA + "/ananta-w-sasongko/"), ("UpdateSAK", "https://updatesak.com/ananta-w-sasongko/")],
-             "us": [("FA Indonesia", FA + "/ananta-w-sasongko/"), ("CariAkuntan", "https://cariakuntan.com/ananta-w-sasongko/")]}[key]
+    other = {"fa": [("CariAkuntan", "https://ca.faindonesia.co.id/ananta-w-sasongko/"), ("UpdateSAK", "https://us.faindonesia.co.id/ananta-w-sasongko/")],
+             "ca": [("FA Indonesia", FA + "/ananta-w-sasongko/"), ("UpdateSAK", "https://us.faindonesia.co.id/ananta-w-sasongko/")],
+             "us": [("FA Indonesia", FA + "/ananta-w-sasongko/"), ("CariAkuntan", "https://ca.faindonesia.co.id/ananta-w-sasongko/")]}[key]
     other_html = " · ".join('<a href="%s">Profil di %s</a>' % (u, n) for n, u in other)
     return TEMPLATE.format(**dict(S, url=url, ld=ld, brand=brand, img=img, chips=chip_html, badges=badges, marquee=marquee,
         funders=funders, checks=checks, cases=cases, works=works, tl=tl, certs=certs, fq=fq, other=other_html, full=FULL,

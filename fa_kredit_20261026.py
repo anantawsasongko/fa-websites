@@ -349,7 +349,7 @@ for k in KW:
     mainx = (f'<section class="block">\n<div class="wrap art">\n<p class="eyebrow">{k["eyebrow"]}</p>\n'
              f'<h1 style="margin:.2em 0 .5em;font-size:clamp(30px,4.2vw,50px);line-height:1.12">{E(k["h1"])}</h1>\n'
              f'<p class="t" style="max-width:62em">{k["lead"]}</p>\n{FORM}\n{k["body"]}\n<h2>Pertanyaan Umum</h2>{faq_html(k["faq"] + FAQ[:2])}\n'
-             f'<p class="t">Alat lain: <a href="{PATH}">Cek Kredit dan Pendanaan</a> · <a href="/kalkulator-dscr/">Kalkulator DSCR</a> · <a href="/simulasi-plafon-kredit-usaha/">Simulasi Plafon Kredit</a> · <a href="/cek-kelayakan-ipo/">Cek Kelayakan IPO</a> · <a href="https://cariakuntan.com/screening/">Screening Laporan Keuangan 3 Tahun (cariakuntan.com)</a></p>\n'
+             f'<p class="t">Alat lain: <a href="{PATH}">Cek Kredit dan Pendanaan</a> · <a href="/kalkulator-dscr/">Kalkulator DSCR</a> · <a href="/simulasi-plafon-kredit-usaha/">Simulasi Plafon Kredit</a> · <a href="/cek-kelayakan-ipo/">Cek Kelayakan IPO</a> · <a href="https://ca.faindonesia.co.id/screening/">Screening Laporan Keuangan 3 Tahun (cariakuntan.com)</a></p>\n'
              f'{AUTHOR_BOX}\n</div>\n</section>')
     pg = set_main(set_head(TPL_SVC, k["title"], k["desc"], url, ld), mainx).replace("</head>", CSS + "</head>", 1).replace("</body>", JS + "</body>", 1)
     q = P(*k["path"].strip("/").split("/"), "index.html"); os.makedirs(os.path.dirname(q), exist_ok=True); wtxt(q, pg)

@@ -286,7 +286,7 @@ fam("jasa-penyusunan-laporan-keuangan", label="Jasa Penyusunan Laporan Keuangan"
     faq=lambda n, p: [(f"Ada jasa penyusunan laporan keuangan di {n}?", f"Ada. Tim FA Indonesia bersama KJA mitra melayani usaha di {n}, {p}. Dokumen bisa dikirim lewat Google Drive, pertemuan daring atau kunjungan."),
                       ("Usaha apa saja yang dilayani?", "PT dan CV, UMKM, cafe dan restoran, klinik dan apotek, kontraktor, koperasi, BUMDes, yayasan, dan sekolah."),
                       ("Apakah penyusun laporan keuangan juga mengaudit?", "Tidak. Untuk satu entitas, penyusun dan auditornya selalu pihak yang berbeda. Audit dilakukan KAP mitra yang terdaftar OJK.")],
-    see='<a href="/jasa-penyusunan-laporan-keuangan/">Penyusunan Laporan Keuangan</a> · <a href="/laporan-keuangan-umkm/">Laporan Keuangan UMKM</a> · <a href="https://cariakuntan.com/jasa-pembukuan/">Jasa Pembukuan Terima Beres</a> · <a href="/audit-ready/">FA Jupiter</a>',
+    see='<a href="/jasa-penyusunan-laporan-keuangan/">Penyusunan Laporan Keuangan</a> · <a href="/laporan-keuangan-umkm/">Laporan Keuangan UMKM</a> · <a href="https://ca.faindonesia.co.id/jasa-pembukuan/">Jasa Pembukuan Terima Beres</a> · <a href="/audit-ready/">FA Jupiter</a>',
     og=None, pillar_exists=True)
 
 # layanan lama (sudah ada di 113 kota / 506 wilayah) -> halaman provinsi + blok silang
@@ -488,7 +488,7 @@ for sk, sn, swho, srows in SECTOR:
              f"Jasa laporan keuangan dan pembukuan untuk {swho} di seluruh Indonesia: pajak, siap audit, siap kredit bank. Diskusi awal lewat WhatsApp.",
              f"Jasa Laporan Keuangan {sn}", "Bookkeeping and financial statement preparation",
              [("FA Indonesia", "/"), ("Penyusunan Laporan Keuangan", "/jasa-penyusunan-laporan-keuangan/"), (sn, pillar)], OG["jasa-penyusunan-laporan-keuangan"],
-             team=WAJAH, extra=TOOLS + '<p class="t">Lihat juga: <a href="https://cariakuntan.com/jasa-pembukuan/">Jasa Pembukuan Terima Beres</a> · <a href="/jasa-audit-laporan-keuangan/">Audit Laporan Keuangan</a> · <a href="/konsultan-kredit-bank/">Kredit Bank</a></p>')
+             team=WAJAH, extra=TOOLS + '<p class="t">Lihat juga: <a href="https://ca.faindonesia.co.id/jasa-pembukuan/">Jasa Pembukuan Terima Beres</a> · <a href="/jasa-audit-laporan-keuangan/">Audit Laporan Keuangan</a> · <a href="/konsultan-kredit-bank/">Kredit Bank</a></p>')
         URLS.append(pillar)
     for pv in PROVS:
         rs = sorted(BYPROV[pv], key=lambda x: x["name"])

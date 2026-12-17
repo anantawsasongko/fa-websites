@@ -288,7 +288,7 @@ def ca():
             continue
         if re.match(r"^kota/[^/]+/jasa-laporan-keuangan/index\.html$", rel):
             s = ca_lk_page(rel, s)
-            lk_urls.append("https://cariakuntan.com/" + rel[:-len("index.html")])
+            lk_urls.append("https://ca.faindonesia.co.id/" + rel[:-len("index.html")])
         lokasi = ca_lokasi(rel, s) if is_kota else None
         where = lokasi or h1_text(s) or "cariakuntan.com"
         s, ok = after_rxh(s, STRIP + table("cariakuntan.com", where, lokasi))

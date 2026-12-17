@@ -34,18 +34,18 @@ NAV_NEW = NAVH + '<a href="/lk-siap-bank/">LK Siap Bank</a>'
 # ---------- 1. halaman alat ----------
 T_TITLE = 'LK Siap Bank: Buat Laporan Keuangan dari Mutasi Rekening'
 T_DESC = 'Upload mutasi rekening usaha (CSV atau Excel), langsung jadi laba rugi, posisi keuangan, dan skor kesiapan kredit bank. Gratis dicoba, tanpa daftar.'
-U = 'https://cariakuntan.com/lk-siap-bank/'
+U = 'https://ca.faindonesia.co.id/lk-siap-bank/'
 assert len(T_TITLE) <= 65 and len(T_DESC) <= 158, (len(T_TITLE), len(T_DESC))
 app = src('app.html')
 faq = re.findall(r'<details><summary>(.*?)</summary><p>(.*?)</p></details>', app, flags=re.S)
 ld = {"@context": "https://schema.org", "@graph": [
     {"@type": "WebApplication", "name": "LK Siap Bank", "url": U, "applicationCategory": "FinanceApplication", "operatingSystem": "Web", "inLanguage": "id",
-     "description": T_DESC, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "IDR"}, "publisher": {"@type": "Organization", "name": "CariAkuntan", "url": "https://cariakuntan.com/"}},
-    {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Beranda", "item": "https://cariakuntan.com/"}, {"@type": "ListItem", "position": 2, "name": "LK Siap Bank", "item": U}]},
+     "description": T_DESC, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "IDR"}, "publisher": {"@type": "Organization", "name": "CariAkuntan", "url": "https://ca.faindonesia.co.id/"}},
+    {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Beranda", "item": "https://ca.faindonesia.co.id/"}, {"@type": "ListItem", "position": 2, "name": "LK Siap Bank", "item": U}]},
     {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": re.sub(r'<[^>]+>', '', a)}} for q, a in faq]}]}
 t = rd(os.path.join(OUT, 'cek-kebutuhan', 'index.html'))
 OT = re.search(r'<title>(.*?)</title>', t).group(1); OD = re.search(r'<meta content="([^"]*)" name="description"/>', t).group(1)
-t = t.replace(OT, T_TITLE).replace(OD, T_DESC).replace('https://cariakuntan.com/cek-kebutuhan/', U)
+t = t.replace(OT, T_TITLE).replace(OD, T_DESC).replace('https://ca.faindonesia.co.id/cek-kebutuhan/', U)
 t = sub1(r'<style id="kb-css">.*?</style>', '', t)
 t = sub1(r'<script type="application/ld\+json">.*?</script>', '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + '</script>', t)
 t = sub1(r'<script id="kb-js">.*?</script>', '', t)
@@ -58,7 +58,7 @@ t = re.sub(r'%28Cek%20Izin%20KAP%2C%20KJA%2C%20KJPP%2C%20Konsultan%20Pajak%2C%20
 t = t.replace('</head>', LINK + '</head>', 1) if 'id="lsb-css"' not in t else t
 t = t.replace('</body>', '<script defer src="/js/lsb.js?v=%s"></script></body>' % vj, 1)
 OG = '/img/og-page/lk-siap-bank.jpg'
-if os.path.exists(os.path.join(OUT, OG.lstrip('/'))): t = t.replace('https://cariakuntan.com/img/og-page/screening.jpg', 'https://cariakuntan.com' + OG)
+if os.path.exists(os.path.join(OUT, OG.lstrip('/'))): t = t.replace('https://ca.faindonesia.co.id/img/og-page/screening.jpg', 'https://ca.faindonesia.co.id' + OG)
 if 'property="og:image"' not in t: t = t.replace('<meta property="og:image:width"', '<meta property="og:image" content="%s"/><meta property="og:image:width"' % re.search(r'name="twitter:image" content="([^"]+)"', t).group(1), 1)
 assert t.count('<h1') == 1 and '—' not in app
 wr(os.path.join(OUT, 'lk-siap-bank', 'index.html'), t)

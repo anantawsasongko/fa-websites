@@ -48,4 +48,4 @@ Allow: /
 User-agent: cohere-ai
 Allow: /
 
-Sitemap: https://updatesak.com/sitemap.xml
+Sitemap: https://us.faindonesia.co.id/sitemap.xml

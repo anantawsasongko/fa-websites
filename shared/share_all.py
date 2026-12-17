@@ -9,7 +9,7 @@ import os, re, html, hashlib, shutil, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 SKIP = re.compile(r"^((en|zh|ja|ko|hokkien|bayar|ai-admin|toko/uji|404|js|img|files|css)(/|$)|kebijakan-|syarat-)")
 TOOL = re.compile(r"^(kalkulator-|cek-|simulasi-|bankability-index|screening)")
-BASE = {"faindonesia": ("fa", "https://faindonesia.co.id"), "cariakuntan": ("ca", "https://cariakuntan.com"), "updatesak": ("us", "https://updatesak.com")}
+BASE = {"faindonesia": ("fa", "https://faindonesia.co.id"), "cariakuntan": ("ca", "https://ca.faindonesia.co.id"), "updatesak": ("us", "https://us.faindonesia.co.id")}
 # bagian massal: satu poster per bagian (kicker, judul)
 SECTION = {
     "fa": {"wilayah": ("FA Indonesia per Kota", "Laporan Keuangan, Audit, dan Kredit Bank di Kota Anda"),

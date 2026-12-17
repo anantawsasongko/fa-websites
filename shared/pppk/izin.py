@@ -296,10 +296,10 @@ def hub_page(site_root, reg, idx, names, fresh=True):
             "Status aktif atau non-aktif, link ke halaman registri, diperbarui tiap bulan.")
     s = re.sub(r"<title>.*?</title>", "<title>" + E(title) + "</title>", s, count=1, flags=re.S)
     s = re.sub(r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{E(desc)}">', s, count=1)
-    s = re.sub(r'<link rel="canonical" href="[^"]*">', '<link rel="canonical" href="https://cariakuntan.com/cek-izin/">', s, count=1)
+    s = re.sub(r'<link rel="canonical" href="[^"]*">', '<link rel="canonical" href="https://ca.faindonesia.co.id/cek-izin/">', s, count=1)
     s = re.sub(r'<meta property="og:title" content="[^"]*">', f'<meta property="og:title" content="{E(title)}">', s, count=1)
     s = re.sub(r'<meta property="og:description" content="[^"]*">', f'<meta property="og:description" content="{E(desc)}">', s, count=1)
-    s = re.sub(r'<meta property="og:url" content="[^"]*">', '<meta property="og:url" content="https://cariakuntan.com/cek-izin/">', s, count=1)
+    s = re.sub(r'<meta property="og:url" content="[^"]*">', '<meta property="og:url" content="https://ca.faindonesia.co.id/cek-izin/">', s, count=1)
     s = re.sub(r'<meta property="og:image"[^>]*>', "", s)
     s = s.replace(' aria-current="page"', "")
     rows = _prov_rows(reg, names)
@@ -311,7 +311,7 @@ def hub_page(site_root, reg, idx, names, fresh=True):
            ("Bagaimana dengan notaris?", "Notaris bukan profesi keuangan, jadi tidak ada di registri PPPK. Pencarian profil notaris di AHU Kemenkumham saat ini belum tersedia untuk publik. Kami bisa merekomendasikan notaris rekanan di kota Anda, terutama untuk akta RUPS laporan tahunan PT.")]
     faqh = "".join(f"<details><summary>{E(q)}</summary><p>{E(a)}</p></details>" for q, a in faq)
     ld = {"@context": "https://schema.org", "@graph": [
-        {"@type": "WebApplication", "name": "Cek Izin Profesi Keuangan", "url": "https://cariakuntan.com/cek-izin/", "applicationCategory": "FinanceApplication", "operatingSystem": "Web",
+        {"@type": "WebApplication", "name": "Cek Izin Profesi Keuangan", "url": "https://ca.faindonesia.co.id/cek-izin/", "applicationCategory": "FinanceApplication", "operatingSystem": "Web",
          "offers": {"@type": "Offer", "price": "0", "priceCurrency": "IDR"}, "inLanguage": "id", "isBasedOn": BASE},
         {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}]}
     main = ('<main class="wrap art"><p class="crumb"><a href="/">Beranda</a> / Cek Izin</p><p class="label">Registri Resmi</p>'
@@ -329,14 +329,14 @@ def hub_page(site_root, reg, idx, names, fresh=True):
     if os.path.exists(sm):
         t = open(sm, encoding="utf-8").read()
         if "/cek-izin/" not in t:
-            t = t.replace("</urlset>", "<url><loc>https://cariakuntan.com/cek-izin/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>\n</urlset>")
+            t = t.replace("</urlset>", "<url><loc>https://ca.faindonesia.co.id/cek-izin/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>\n</urlset>")
             open(sm, "w", encoding="utf-8").write(t)
     for fn in ("llms.txt", "llms-full.txt"):
         lp = os.path.join(site_root, fn)
         if os.path.exists(lp):
             t = open(lp, encoding="utf-8").read()
             if "/cek-izin/" not in t:
-                t = t.rstrip("\n") + "\n\n## Cek izin profesi keuangan\n- [Cek Izin KAP, KJA, KJPP, Konsultan Pajak, Penilai Publik](https://cariakuntan.com/cek-izin/): pencarian nama dan nomor izin dari registri PPPK Kemenkeu, diperbarui tiap bulan; daftar per kota ada di tiap halaman /kota/<kota>/.\n"
+                t = t.rstrip("\n") + "\n\n## Cek izin profesi keuangan\n- [Cek Izin KAP, KJA, KJPP, Konsultan Pajak, Penilai Publik](https://ca.faindonesia.co.id/cek-izin/): pencarian nama dan nomor izin dari registri PPPK Kemenkeu, diperbarui tiap bulan; daftar per kota ada di tiap halaman /kota/<kota>/.\n"
                 open(lp, "w", encoding="utf-8").write(t)
     return True
 

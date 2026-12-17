@@ -21,7 +21,7 @@ def ld_fix(m):
     return '<script type="application/ld+json">' + json.dumps(d, ensure_ascii=False) + "</script>"
 t = re.sub(r'<script type="application/ld\+json">(.*?)</script>', ld_fix, t, count=1, flags=re.S)
 t = re.sub(r"<!--fa-kja-->.*?<!--/fa-kja-->", "", t, flags=re.S)
-CA = "https://cariakuntan.com"
+CA = "https://ca.faindonesia.co.id"
 blk = ('<!--fa-kja--><h2>Paket Jasa Pembukuan Terima Beres</h2>'
  '<p>Klien cukup upload foto bon, nota, dan catatan kas ke Google Drive. Tim KJA menginput, merekonsiliasi, dan mengirim laporan keuangan 5 sampai 10 hari kerja setelah bukti lengkap.</p>'
  '<div class="tblwrap"><table><tr><th>Paket</th><th>Mulai</th></tr>'

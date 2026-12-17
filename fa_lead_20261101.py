@@ -35,7 +35,7 @@ pv_body = (
    ("Valuasi", "Dua sampai tiga pendekatan, hasilnya rentang nilai beserta asumsi yang bisa dijelaskan."),
    ("Bahan investor", "Ringkasan usaha, proyeksi, dan usulan struktur porsi saham atau bagi hasil.")])
  + "<h2>Valuasi Indikatif dan Laporan Penilai Resmi</h2>"
- "<p>Valuasi dari kami bersifat indikatif untuk negosiasi dan perencanaan. Bila Anda butuh laporan penilaian bisnis yang resmi, misalnya untuk keperluan hukum, pajak, atau transaksi yang mensyaratkan penilai berizin, penilaian dilakukan oleh KJPP. Kami menyiapkan datanya dan menghubungkan dengan KJPP yang sesuai lewat <a href=\"https://cariakuntan.com/\">CariAkuntan</a>.</p>"
+ "<p>Valuasi dari kami bersifat indikatif untuk negosiasi dan perencanaan. Bila Anda butuh laporan penilaian bisnis yang resmi, misalnya untuk keperluan hukum, pajak, atau transaksi yang mensyaratkan penilai berizin, penilaian dilakukan oleh KJPP. Kami menyiapkan datanya dan menghubungkan dengan KJPP yang sesuai lewat <a href=\"https://ca.faindonesia.co.id/\">CariAkuntan</a>.</p>"
  "<h2>Data yang Perlu Disiapkan</h2><ul>"
  "<li>Mutasi rekening usaha (dan rekening pribadi yang dipakai untuk usaha) 12 sampai 24 bulan terakhir.</li>"
  "<li>Catatan penjualan dan pembelian, bisa dari aplikasi kasir, Excel, atau buku.</li>"

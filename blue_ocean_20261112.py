@@ -101,7 +101,7 @@ wt(p, t)
 # ---------- halaman /cek-kebutuhan/ ----------
 T = rd(os.path.join(CA, "cek-izin", "index.html"))
 head, tail = T[:T.index("<main")], T[T.index("</main>"):]
-URL = "https://cariakuntan.com/cek-kebutuhan/"
+URL = "https://ca.faindonesia.co.id/cek-kebutuhan/"
 TITLE = "Cek Kebutuhan Jasa Akuntan: Audit, Review, atau Pembukuan?"
 DESC = "Jawab 5 pertanyaan, lihat jasa akuntan yang pas: audit KAP, review, kompilasi, atau pembukuan, plus dokumen yang disiapkan. Gratis, tanpa daftar."
 assert len(TITLE) <= 65 and len(DESC) <= 158
@@ -119,7 +119,7 @@ ld = {"@context": "https://schema.org", "@graph": [
     {"@type": "WebApplication", "name": "Cek Kebutuhan Jasa Akuntan", "url": URL, "applicationCategory": "BusinessApplication", "operatingSystem": "Web",
      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "IDR"}, "inLanguage": "id"},
     {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in FAQ]},
-    {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Beranda", "item": "https://cariakuntan.com/"},
+    {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Beranda", "item": "https://ca.faindonesia.co.id/"},
                                                     {"@type": "ListItem", "position": 2, "name": "Cek Kebutuhan", "item": URL}]}]}
 head = re.sub(r'<script type="application/ld\+json">.*?</script>', "", head, flags=re.S)
 CSS = ('<style id="kb-css">.kb{border:1px solid #dde3ee;border-radius:14px;padding:20px;background:#fff;margin:22px 0}.kb fieldset{border:0;padding:0;margin:0 0 18px}'
@@ -194,7 +194,7 @@ main = ('<main class="wrap art"><p class="crumb"><a href="/">Beranda</a> / Cek K
         '<h2>Ringkasnya: Kebutuhan dan Jasanya</h2>' + tbl +
         '<p>Sudah tahu jasanya? Lanjut <a href="/cek-izin/">cek izin praktik</a> kantor yang akan Anda tunjuk, atau lihat <a href="/kota/">daftar per kota</a>. '
         'Untuk akun yang khas di tiap industri, lihat <a href="https://faindonesia.co.id/audit-laporan-keuangan-per-industri/?dari=cariakuntan">audit dan laporan keuangan per industri</a> di FA Indonesia. '
-        'Ingin menyusun sendiri dulu? Ada <a href="https://updatesak.com/kertas-kerja/?dari=cariakuntan">kertas kerja PSAK gratis</a> di UpdateSAK.</p>'
+        'Ingin menyusun sendiri dulu? Ada <a href="https://us.faindonesia.co.id/kertas-kerja/?dari=cariakuntan">kertas kerja PSAK gratis</a> di UpdateSAK.</p>'
         '<h2>Pertanyaan Umum</h2>' + "".join(f"<details><summary>{E(q)}</summary><p>{E(a)}</p></details>" for q, a in FAQ)
         + f'<p style="margin-top:20px"><a class="btn btn-wa arrow" href="{wa("Halo Pak Ananta, saya ingin tanya jasa akuntan apa yang pas untuk usaha saya.")}" rel="noopener" target="_blank">Tanya Ananta, CPA</a></p>')
 tail2 = tail.replace('data-tool="Screening Instan Kebutuhan Akuntan"', 'data-tool="Cek Kebutuhan Jasa Akuntan"')

@@ -44,7 +44,7 @@ for sub in ("wilayah", "artikel"):
                f'<p style="margin:0 0 6px;font-weight:600">Cek Kredit dan Pendanaan Gratis untuk Perusahaan{where}</p>'
                '<p style="margin:0 0 12px">Hitung DSCR, plafon kredit per suku bunga dan tenor, serta jalur IPO BEI dalam 3 menit.</p>'
                '<a class="btn solid" href="/cek-kapasitas-kredit/">Mulai Hitung</a>'
-               + (f' <a class="btn line" href="https://cariakuntan.com/kota/{rel[0]}/kap-murah/">Cari KAP Murah di {nice(rel[0])}</a>' if sub == "wilayah" else ' <a class="btn line" href="/artikel/kap-murah-apakah-bijak/">KAP Murah, Apakah Bijak?</a>')
+               + (f' <a class="btn line" href="https://ca.faindonesia.co.id/kota/{rel[0]}/kap-murah/">Cari KAP Murah di {nice(rel[0])}</a>' if sub == "wilayah" else ' <a class="btn line" href="/artikel/kap-murah-apakah-bijak/">KAP Murah, Apakah Bijak?</a>')
                + '</div><!--/fa-kk-all-->')
         k = s.find('<div style="margin:44px 0 0;padding:22px 24px;border:1px solid #333')
         if k < 0: k = s.rfind("</main>")
@@ -67,8 +67,8 @@ body = ("<h2>Murah karena Efisien, atau karena Prosedur Dipangkas?</h2><p>Mencar
         "<li>Masuk daftar rekanan bank atau pihak yang meminta laporan.</li><li>Auditor tidak sekaligus menyusun laporan keuangan yang diauditnya.</li>"
         "<li>Fee masuk akal. Kode Etik Profesi Akuntan Publik memandang imbalan jasa yang terlalu rendah sebagai ancaman terhadap kompetensi dan kecermatan profesional.</li>"
         "<li>Tidak sedang dikenai sanksi dan berpengalaman di industri Anda.</li></ul>"
-        "<h2>Diskusikan Dulu Kebutuhannya</h2><p>Untuk memilih KAP yang sesuai kebutuhan dan anggaran, diskusikan dulu di <a href=\"https://cariakuntan.com/kap-murah/\">cariakuntan.com</a>. Kebutuhan audit dipetakan dulu: untuk bank mana, plafon berapa, wajib audit, tender, atau investor. Setelah itu baru dibandingkan beberapa KAP berizin.</p>"
-        "<h2>KAP Murah per Kota</h2><p>" + " · ".join(f'<a href="https://cariakuntan.com/kota/{_sl(c)}/kap-murah/">KAP Murah {c}</a>' for c in TOP if c in CITIES) + " · <a href=\"https://cariakuntan.com/kap-murah/\">Semua Kota</a></p>"
+        "<h2>Diskusikan Dulu Kebutuhannya</h2><p>Untuk memilih KAP yang sesuai kebutuhan dan anggaran, diskusikan dulu di <a href=\"https://ca.faindonesia.co.id/kap-murah/\">cariakuntan.com</a>. Kebutuhan audit dipetakan dulu: untuk bank mana, plafon berapa, wajib audit, tender, atau investor. Setelah itu baru dibandingkan beberapa KAP berizin.</p>"
+        "<h2>KAP Murah per Kota</h2><p>" + " · ".join(f'<a href="https://ca.faindonesia.co.id/kota/{_sl(c)}/kap-murah/">KAP Murah {c}</a>' for c in TOP if c in CITIES) + " · <a href=\"https://ca.faindonesia.co.id/kap-murah/\">Semua Kota</a></p>"
         "<h2>Supaya Biaya Audit Lebih Ringan</h2><p>Rapikan dulu laporan keuangan lewat <a href=\"/jasa-penyusunan-laporan-keuangan/\">jasa penyusunan laporan keuangan</a>, lalu cek posisi rasio Anda di <a href=\"/cek-kapasitas-kredit/\">Cek Kredit dan Pendanaan</a>.</p>")
 FAQX = [("Apakah bijak memilih KAP murah?", "Bijak bila murahnya karena efisien: data rapi, lingkup tepat, kelas KAP sesuai kebutuhan. Tidak bijak bila murahnya karena prosedur dipangkas, karena laporan bisa ditolak dan harus diaudit ulang."),
         ("Bagaimana memastikan KAP independen?", "Pastikan auditor tidak menyusun laporan keuangan yang diauditnya, tidak punya kepentingan keuangan atau hubungan keluarga dengan perusahaan, dan menerapkan Kode Etik Profesi Akuntan Publik."),
@@ -77,7 +77,7 @@ svc_page(AP, "Eksplor · Audit", "KAP Murah: Apakah Bijak, Independen, dan Dapat
  "Cara menilai kantor akuntan publik yang biayanya hemat tetapi tetap independen dan diterima bank, investor, atau regulator.",
  body, FAQX, "KAP Murah: Apakah Bijak, Independen, dan Dipercaya Bank? | FA Indonesia",
  "Mencari KAP murah? Cara menilai independensi dan kredibilitas kantor akuntan publik, kapan hemat masih bijak, dan diskusi kebutuhan audit di cariakuntan.com.",
- "Panduan Memilih Kantor Akuntan Publik", "Auditor selection guidance", "https://cariakuntan.com/kap-murah/", "KAP Murah per Kota", "Halo FA Indonesia, kami ingin diskusi memilih KAP yang biayanya wajar.", "KAP Murah")
+ "Panduan Memilih Kantor Akuntan Publik", "Auditor selection guidance", "https://ca.faindonesia.co.id/kap-murah/", "KAP Murah per Kota", "Halo FA Indonesia, kami ingin diskusi memilih KAP yang biayanya wajar.", "KAP Murah")
 sm = re.sub(r"<!--fa-kapm-->.*?<!--/fa-kapm-->\n?", "", rd(P("sitemap.xml")), flags=re.S)
 sm = sm.replace("</urlset>", f"<!--fa-kapm-->\n<url><loc>{D}{AP}</loc><lastmod>{TODAY}</lastmod><priority>0.7</priority></url>\n<!--/fa-kapm-->\n</urlset>")
 wtxt(P("sitemap.xml"), sm)

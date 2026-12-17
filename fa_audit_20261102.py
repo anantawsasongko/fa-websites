@@ -35,7 +35,7 @@ pa_body = (
    ("Kerja lapangan", "Dokumen disiapkan, observasi persediaan dan aset, konfirmasi saldo."),
    ("Laporan terbit", "Pembahasan koreksi, surat representasi, laporan auditor independen siap dibawa ke notaris atau bank.")])
  + "<h2>KAP Mitra dan Pilihan Lain</h2>"
- "<p>Audit dilaksanakan oleh <a href=\"/kap-dhn/\">KAP mitra FA yang terdaftar OJK</a>, sehingga dapat dipakai untuk kebutuhan bank dan sektor jasa keuangan. Bila bank Anda mensyaratkan KAP dari daftar tertentu, kami bantu mencarikan kantor yang sesuai lewat <a href=\"https://cariakuntan.com/artikel/jasa-audit-laporan-keuangan-cara-memilih-kap/\">CariAkuntan</a>. Bila pembaca laporan tidak mensyaratkan audit, kami sarankan jasa yang lebih ringan: <a href=\"/jasa-penyusunan-laporan-keuangan/\">penyusunan laporan keuangan</a>, kompilasi, atau prosedur yang disepakati.</p>"
+ "<p>Audit dilaksanakan oleh <a href=\"/kap-dhn/\">KAP mitra FA yang terdaftar OJK</a>, sehingga dapat dipakai untuk kebutuhan bank dan sektor jasa keuangan. Bila bank Anda mensyaratkan KAP dari daftar tertentu, kami bantu mencarikan kantor yang sesuai lewat <a href=\"https://ca.faindonesia.co.id/artikel/jasa-audit-laporan-keuangan-cara-memilih-kap/\">CariAkuntan</a>. Bila pembaca laporan tidak mensyaratkan audit, kami sarankan jasa yang lebih ringan: <a href=\"/jasa-penyusunan-laporan-keuangan/\">penyusunan laporan keuangan</a>, kompilasi, atau prosedur yang disepakati.</p>"
  "<h2>Industri yang Sering Kami Dampingi</h2>"
  "<p>Peternakan dan agribisnis (aset biologis, kemitraan plasma, observasi kandang), konstruksi, distribusi dan importir, rumah sakit dan klinik, hotel, manufaktur, yayasan, serta perusahaan PMA dengan pelaporan ke induk.</p>"
  "<h2>Data Awal untuk Perkiraan Biaya</h2><ul>"

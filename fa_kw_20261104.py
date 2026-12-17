@@ -17,7 +17,7 @@ _src = _src[:_src.index("# ================= 1. JASA IMPLEMENTASI PSAK 118")]
 _src = _src.replace('TODAY = "2026-10-26"', 'TODAY = "2026-11-04"')
 exec(compile(_src, "fa_lead_helpers", "exec"))
 URLS = []
-CA = "https://cariakuntan.com"
+CA = "https://ca.faindonesia.co.id"
 
 # ---------- daftar kota ----------
 CITIES = []

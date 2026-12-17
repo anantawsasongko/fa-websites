@@ -81,7 +81,7 @@ def page(c):
       f'<div class="box">\n<h2>Konsultasi gratis untuk usaha di {n}</h2>\n<p>Diskusi awal 30 menit tanpa biaya, lewat Zoom atau tatap muka. Hubungi salah satu partner kami.</p>\n'
       f'<a class="btn btn-primary" href="{wa("6282245260121", n)}" target="_blank" rel="noopener">Chat Ananta, CPA</a>\n'
       f'<a class="btn btn-line" href="{wa("6287872558626", n)}" target="_blank" rel="noopener">Chat Farhani, Ak., CA</a>\n</div>\n'
-      f'<p>Wilayah lain: <a href="/kantor-jasa-akuntan-malang/">KJA Malang</a>, <a href="/kantor-jasa-akuntan-surabaya/">KJA Surabaya</a>, dan <a href="/kantor-jasa-akuntan-tuban/">KJA Tuban</a>. Cari KAP atau KJPP di {n}: <a href="https://cariakuntan.com/kota/{c["slug"]}/">Cari Akuntan {n}</a>. Baca juga <a href="/artikel/beda-kja-dan-kap/">beda KJA dan KAP</a> dan <a href="/artikel/laporan-keuangan-untuk-kredit-bank-kur/">laporan keuangan untuk kredit bank</a>.</p>\n</main>')
+      f'<p>Wilayah lain: <a href="/kantor-jasa-akuntan-malang/">KJA Malang</a>, <a href="/kantor-jasa-akuntan-surabaya/">KJA Surabaya</a>, dan <a href="/kantor-jasa-akuntan-tuban/">KJA Tuban</a>. Cari KAP atau KJPP di {n}: <a href="https://ca.faindonesia.co.id/kota/{c["slug"]}/">Cari Akuntan {n}</a>. Baca juga <a href="/artikel/beda-kja-dan-kap/">beda KJA dan KAP</a> dan <a href="/artikel/laporan-keuangan-untuk-kredit-bank-kur/">laporan keuangan untuk kredit bank</a>.</p>\n</main>')
     s = re.sub(r'<main class="article">.*?</main>', lambda m: main, s, 1, re.S)
     d = os.path.join(K, f"kantor-jasa-akuntan-{c['slug']}"); os.makedirs(d, exist_ok=True)
     wt(os.path.join(d, "index.html"), s)

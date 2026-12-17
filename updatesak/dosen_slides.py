@@ -193,7 +193,7 @@ def lr118(c, top):
 
 D118 = dict(slug="psak-118-penyajian-laporan-keuangan", short="PSAK 118", kick="Akuntansi Keuangan · Standar Baru 2027",
             judul="PSAK 118 Penyajian dan Pengungkapan dalam Laporan Keuangan", cover=["PSAK 118: Penyajian dan", "Pengungkapan Laporan Keuangan"],
-            sub="Struktur laba rugi baru yang berlaku 1 Januari 2027", url="https://updatesak.com/psak/118/", psak=118,
+            sub="Struktur laba rugi baru yang berlaku 1 Januari 2027", url="https://us.faindonesia.co.id/psak/118/", psak=118,
             desk="Kategori laba rugi, subtotal wajib, ukuran kinerja manajemen (MPM), dan contoh angka.",
             slides=[
     dict(t="Latar Belakang dan Tanggal Berlaku", k="Konteks", draw=two(
@@ -246,7 +246,7 @@ MAP1 = [m for m in MAP if 100 <= m[0] < 200]; MAP2 = [m for m in MAP if 200 <= m
 half = (len(MAP2) + 1) // 2
 D_NUM = dict(slug="penomoran-psak-baru", short="Penomoran PSAK", kick="Akuntansi Keuangan · Dasar Standar",
              judul="Penomoran PSAK Baru: Seri 100 sampai 400 dan Tabel Konversi", cover=["Penomoran PSAK Baru:", "Seri 100 sampai 400"],
-             sub="Membaca nomor PSAK 3 digit dan padanan nomor lamanya", url="https://updatesak.com/penomoran-psak-baru/", psak=None,
+             sub="Membaca nomor PSAK 3 digit dan padanan nomor lamanya", url="https://us.faindonesia.co.id/penomoran-psak-baru/", psak=None,
              desk="Logika seri 1xx, 2xx, 3xx, 4xx dan tabel konversi nomor lama ke nomor baru.",
              slides=[
     dict(t="Mengapa Nomor PSAK Berubah", k="Konteks", b=[
@@ -291,7 +291,7 @@ def sewa_tab(c, top):
 
 D116 = dict(slug="psak-116-sewa-penyewa", short="PSAK 116", kick="Akuntansi Keuangan · Sewa",
             judul="PSAK 116 Sewa: Akuntansi Penyewa", cover=["PSAK 116 Sewa:", "Akuntansi Penyewa"],
-            sub="Aset hak guna, liabilitas sewa, dan tabel amortisasi", url="https://updatesak.com/psak/116/", psak=116,
+            sub="Aset hak guna, liabilitas sewa, dan tabel amortisasi", url="https://us.faindonesia.co.id/psak/116/", psak=116,
             desk="Pengakuan aset hak guna dan liabilitas sewa, pengecualian, dan contoh perhitungan 5 tahun.",
             slides=[
     dict(t="Tujuan Pembelajaran", k="Pertemuan ini", b=[
@@ -340,7 +340,7 @@ def alloc_tab(c, top):
 
 D115 = dict(slug="psak-115-pendapatan-lima-langkah", short="PSAK 115", kick="Akuntansi Keuangan · Pendapatan",
             judul="PSAK 115 Pendapatan dari Kontrak dengan Pelanggan", cover=["PSAK 115: Pendapatan dari", "Kontrak dengan Pelanggan"],
-            sub="Model lima langkah dan alokasi harga transaksi", url="https://updatesak.com/psak/115/", psak=115,
+            sub="Model lima langkah dan alokasi harga transaksi", url="https://us.faindonesia.co.id/psak/115/", psak=115,
             desk="Model lima langkah, pengakuan pada titik waktu atau sepanjang waktu, dan contoh alokasi harga.",
             slides=[
     dict(t="Tujuan Pembelajaran", k="Pertemuan ini", b=[
@@ -391,7 +391,7 @@ def ecl_tab(c, top):
 
 D109 = dict(slug="psak-109-ecl-matriks-provisi", short="PSAK 109", kick="Akuntansi Keuangan · Instrumen Keuangan",
             judul="PSAK 109 Kerugian Kredit Ekspektasian dan Matriks Provisi", cover=["PSAK 109: Kerugian Kredit", "Ekspektasian (ECL)"],
-            sub="Tiga tahap ECL dan matriks provisi piutang usaha", url="https://updatesak.com/psak/109/", psak=109,
+            sub="Tiga tahap ECL dan matriks provisi piutang usaha", url="https://us.faindonesia.co.id/psak/109/", psak=109,
             desk="Konsep ECL tiga tahap, pendekatan sederhana untuk piutang usaha, dan contoh matriks provisi.",
             slides=[
     dict(t="Tujuan Pembelajaran", k="Pertemuan ini", b=[
@@ -447,7 +447,7 @@ def cf_tab(c, top):
 
 DCF = dict(slug="laporan-arus-kas-metode-tidak-langsung", short="PSAK 207", kick="Akuntansi Keuangan · Laporan Arus Kas",
            judul="Laporan Arus Kas Metode Tidak Langsung (PSAK 207)", cover=["Laporan Arus Kas Metode", "Tidak Langsung"],
-           sub="Rekonsiliasi laba ke kas operasi dan perubahan karena PSAK 118", url="https://updatesak.com/psak/207/", psak=207,
+           sub="Rekonsiliasi laba ke kas operasi dan perubahan karena PSAK 118", url="https://us.faindonesia.co.id/psak/207/", psak=207,
            desk="Tiga aktivitas arus kas, penyesuaian nonkas dan modal kerja, contoh lengkap, dan dampak PSAK 118.",
            slides=[
     dict(t="Tujuan Pembelajaran", k="Pertemuan ini", b=[

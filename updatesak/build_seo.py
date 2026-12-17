@@ -7,7 +7,7 @@ sys.path.insert(0, HERE)
 from seo_psak import P, LAMA
 from seo_artikel import A
 SITE = os.path.join(HERE, "site")
-BASE = "https://updatesak.com"
+BASE = "https://us.faindonesia.co.id"
 TODAY = "2026-10-27"
 TGL = "27 Oktober 2026"
 WA = "https://wa.me/6282245260121?text="
@@ -49,7 +49,7 @@ HEAD = """<!doctype html>
 """
 FOOT = """</main>
 <footer><div class="wrap">
-  <span>© 2026 UpdateSAK · <a href="https://faindonesia.co.id/">FA Indonesia</a> · <a href="https://cariakuntan.com/">CariAkuntan</a></span>
+  <span>© 2026 UpdateSAK · <a href="https://faindonesia.co.id/">FA Indonesia</a> · <a href="https://ca.faindonesia.co.id/">CariAkuntan</a></span>
   <span><a href="/eksplor/">Eksplor</a> · <a href="/materi/">Materi</a> · <a href="/eksplor/#standar">Daftar PSAK</a> · <a href="mailto:ananta@faindonesia.co.id">Email</a></span>
 </div></footer>
 <div class="bar-m"><a class="btn" href="https://wa.me/6282245260121?text=Halo%20Pak%20Ananta%2C%20saya%20ingin%20diskusi%20penerapan%20SAK%20di%20perusahaan%20kami." target="_blank" rel="noopener">Tanya Ananta, CPA</a></div>

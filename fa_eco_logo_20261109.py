@@ -26,10 +26,10 @@ US = logo_svg("updatesak")
 
 CARDS = (
     '<!--fa-eco5-->'
-    '<a class="eco-ca" href="https://cariakuntan.com/" rel="noopener" target="_blank">'
+    '<a class="eco-ca" href="https://ca.faindonesia.co.id/" rel="noopener" target="_blank">'
     f'<span aria-label="CariAkuntan" class="lgbox eco-wmbox" role="img">{CA}</span>'
     '<span data-i18n="hs53">Pendampingan Cari KAP, KJPP, dan Profesi Penunjang</span></a>'
-    '<a class="eco-ca" href="https://updatesak.com/" rel="noopener" target="_blank">'
+    '<a class="eco-ca" href="https://us.faindonesia.co.id/" rel="noopener" target="_blank">'
     f'<span aria-label="UpdateSAK" class="lgbox eco-wmbox" role="img">{US}</span>'
     '<span data-i18n="kus5">Update PSAK, Kalkulator SAK, dan CALK</span></a>'
     '<!--/fa-eco5-->'

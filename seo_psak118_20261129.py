@@ -192,7 +192,7 @@ def run():
             if p == "psak/118":
                 s = set_title(s, US118_T)
             return insert_before(strip_box(s), keys + ["</article>", "</main>"], xbox("us"))
-        edit(os.path.join(ROOT, US, p, "index.html"), fn, "updatesak.com", f"https://updatesak.com/{p}/")
+        edit(os.path.join(ROOT, US, p, "index.html"), fn, "updatesak.com", f"https://us.faindonesia.co.id/{p}/")
     print("## CA")
     for p, keys in CA_PAGES:
         def fn(s, keys=keys, p=p):
@@ -201,7 +201,7 @@ def run():
                 s = s.replace('data-tool="Konsultan PSAK: Standar Mana yang Berlaku untuk Usaha Anda"', f'data-tool="{CAK_T}"')
                 s = set_h1(s, CAK_T)
             return insert_before(strip_box(s), keys + ["</article>", "</main>"], xbox("ca"))
-        edit(os.path.join(ROOT, CA, p, "index.html"), fn, "cariakuntan.com", f"https://cariakuntan.com/{p}/")
+        edit(os.path.join(ROOT, CA, p, "index.html"), fn, "cariakuntan.com", f"https://ca.faindonesia.co.id/{p}/")
     sitemap_bump(os.path.join(ROOT, "out/faindonesia/sitemap.xml"), CHANGED["faindonesia.co.id"] | {"https://faindonesia.co.id/psak-118-studio/"})
     sitemap_bump(os.path.join(ROOT, US, "sitemap.xml"), CHANGED["updatesak.com"])
     sitemap_bump(os.path.join(ROOT, CA, "sitemap.xml"), CHANGED["cariakuntan.com"])

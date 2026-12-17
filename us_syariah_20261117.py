@@ -79,14 +79,14 @@ def main_html(d, prev, nxt):
     code = f"PSAK {no}"
     newold = h1_of(f"psak/{old}/index.html")
     newold_nm = re.sub(r"^PSAK \d+\s*", "", newold) if newold else None
-    share_u = q(f"https://updatesak.com/psak/{no}/")
+    share_u = q(f"https://us.faindonesia.co.id/psak/{no}/")
     o = []
     o.append(f'<header class="rxh"><nav class="crumb"><a href="/">Beranda</a> / <a href="/eksplor/">Eksplor</a> / <a href="/eksplor/#standar">Daftar PSAK</a> / {code}</nav>\n')
     o.append(f'<p class="label">Seri 400 · SAK Syariah · Dulu PSAK {old}</p>\n<h1>{code} {E(nama)}</h1>\n<p class="lede">{E(d["lede"])}</p>\n')
     o.append('<p class="upd">Penomoran sesuai SAK Online IAI · Diperbarui 17 November 2026 · Ditinjau Ananta W. Sasongko, CPA</p>\n')
     o.append(f'<div class="share"><span>Bagikan</span>\n<a href="https://www.linkedin.com/sharing/share-offsite/?url={share_u}" rel="noopener" target="_blank">LinkedIn</a>\n'
-             f'<a href="https://wa.me/?text={q(code + " " + nama + " https://updatesak.com/psak/" + no + "/")}" rel="noopener" target="_blank">WhatsApp</a>\n'
-             f'<button data-copy="https://updatesak.com/psak/{no}/" type="button">Salin Link</button></div>')
+             f'<a href="https://wa.me/?text={q(code + " " + nama + " https://us.faindonesia.co.id/psak/" + no + "/")}" rel="noopener" target="_blank">WhatsApp</a>\n'
+             f'<button data-copy="https://us.faindonesia.co.id/psak/{no}/" type="button">Salin Link</button></div>')
     o.append(f'<!--rx17b--><div class="rxb"><a class="btn" href="{WA}{q("Halo Pak Ananta, saya baca " + code + " di updatesak.com. Mau tanya: ")}" rel="noopener" target="_blank" data-us-q="hero">Chat Ananta, CPA</a>'
              '<a class="btn rxg" href="/#dibantu">Dikerjakan Tim FA</a></div><!--/rx17b--></header>\n')
     note = f'Sebelum 1 Januari 2024 standar ini bernomor <strong>PSAK {old}</strong>. Skripsi dan buku lama masih memakai nomor itu.'
@@ -150,12 +150,12 @@ def build_pages():
         h = re.sub(r'<meta content="[^"]*psak-401-og\.jpg" property="og:image"/>\n?', "", h)
         h = h.replace('<meta content="summary_large_image" name="twitter:card"/>', '<meta content="summary" name="twitter:card"/>')
         ld = {"@context": "https://schema.org", "@graph": [
-            {"@type": "Article", "headline": f"{code} {d['nama']}", "description": desc, "inLanguage": "id", "url": f"https://updatesak.com/psak/{no}/",
-             "datePublished": TODAY, "dateModified": TODAY, "author": {"@type": "Organization", "name": "Tim UpdateSAK", "url": "https://updatesak.com/"},
+            {"@type": "Article", "headline": f"{code} {d['nama']}", "description": desc, "inLanguage": "id", "url": f"https://us.faindonesia.co.id/psak/{no}/",
+             "datePublished": TODAY, "dateModified": TODAY, "author": {"@type": "Organization", "name": "Tim UpdateSAK", "url": "https://us.faindonesia.co.id/"},
              "publisher": {"@type": "Organization", "name": "FA Indonesia", "url": "https://faindonesia.co.id/"}},
-            {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "UpdateSAK", "item": "https://updatesak.com/"},
-                {"@type": "ListItem", "position": 2, "name": "Eksplor", "item": "https://updatesak.com/eksplor/"},
-                {"@type": "ListItem", "position": 3, "name": code, "item": f"https://updatesak.com/psak/{no}/"}]},
+            {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "UpdateSAK", "item": "https://us.faindonesia.co.id/"},
+                {"@type": "ListItem", "position": 2, "name": "Eksplor", "item": "https://us.faindonesia.co.id/eksplor/"},
+                {"@type": "ListItem", "position": 3, "name": code, "item": f"https://us.faindonesia.co.id/psak/{no}/"}]},
             {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": x, "acceptedAnswer": {"@type": "Answer", "text": y}} for x, y in d["faq"]]}]}
         h = re.sub(r'<script type="application/ld\+json">.*?</script>', lambda m: '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + "</script>", h, count=1, flags=re.S)
         h = re.sub(r'<style id="us-syr">.*?</style>', "", h)
@@ -225,12 +225,12 @@ def hubs():
     # sitemap + llms
     sm = read("sitemap.xml")
     sm = re.sub(r"<!--ussyr-->.*?<!--/ussyr-->", "", sm, flags=re.S)
-    urls = "".join(f"<url><loc>https://updatesak.com/psak/{d['no']}/</loc><lastmod>{TODAY}</lastmod></url>" for d in S)
+    urls = "".join(f"<url><loc>https://us.faindonesia.co.id/psak/{d['no']}/</loc><lastmod>{TODAY}</lastmod></url>" for d in S)
     sm = sm.replace("</urlset>", "<!--ussyr-->" + urls + "<!--/ussyr--></urlset>", 1)
     write(os.path.join(US, "sitemap.xml"), sm)
     ll = read("llms.txt")
     ll = re.sub(r"\n?<!--ussyr-->.*?<!--/ussyr-->", "", ll, flags=re.S)
-    lines = "\n".join(f"- [PSAK {d['no']} {d['nama']} (dulu PSAK {d['old']})](https://updatesak.com/psak/{d['no']}/): {d['lede']}" for d in S)
+    lines = "\n".join(f"- [PSAK {d['no']} {d['nama']} (dulu PSAK {d['old']})](https://us.faindonesia.co.id/psak/{d['no']}/): {d['lede']}" for d in S)
     ll = ll.rstrip("\n") + "\n<!--ussyr-->\n## PSAK Syariah (nomor baru, dulu PSAK 1xx)\n" + lines + "\n<!--/ussyr-->\n"
     write(os.path.join(US, "llms.txt"), ll)
 

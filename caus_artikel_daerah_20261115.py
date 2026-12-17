@@ -23,7 +23,7 @@ import _k, ca, us
 import poster_daerah as poster
 _k.check()
 CA_A = [a for a in _k.ARTS if a['site'] == 'ca']; US_A = [a for a in _k.ARTS if a['site'] == 'us']
-CAD, USD = 'https://cariakuntan.com', 'https://updatesak.com'
+CAD, USD = 'https://ca.faindonesia.co.id', 'https://us.faindonesia.co.id'
 DATE = '2026-11-15'; DATE_ID = '15 November 2026'
 WA = '6282245260121'
 import importlib.util as _ilu

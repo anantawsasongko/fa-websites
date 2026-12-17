@@ -7,8 +7,8 @@
 (function () {
   if (window.__faShare) return; window.__faShare = 1;
   var H = location.hostname.replace(/^www\./, '');
-  var B = /cariakuntan/.test(H) ? { l: 'C', n: 'cariakuntan.com', c1: '#0B1F33', c2: '#0E7C66', ac: '#7EE0C3', tint: 'rgba(14,124,102,.28)', bg: 22, tag: 'KAP, KJPP, Pajak, Laporan Keuangan' }
-        : /updatesak/.test(H) ? { l: 'U', n: 'updatesak.com', c1: '#0B1F33', c2: '#0E7C66', ac: '#7EE0C3', tint: 'rgba(14,124,102,.30)', bg: 22, tag: 'Kalkulator PSAK dan CALK' }
+  var B = /cariakuntan|^ca\./.test(H) ? { l: 'C', n: 'CariAkuntan', c1: '#0B1F33', c2: '#0E7C66', ac: '#7EE0C3', tint: 'rgba(14,124,102,.28)', bg: 22, tag: 'KAP, KJPP, Pajak, Laporan Keuangan' }
+        : /updatesak|^us\./.test(H) ? { l: 'U', n: 'UpdateSAK', c1: '#0B1F33', c2: '#0E7C66', ac: '#7EE0C3', tint: 'rgba(14,124,102,.30)', bg: 22, tag: 'Kalkulator PSAK dan CALK' }
         : { l: 'F', n: 'faindonesia.co.id', c1: '#0a0a0a', c2: '#7f1d1d', ac: '#fca5a5', tint: 'rgba(127,29,29,.32)', bg: 22, tag: 'Kredit Bank, Investor, IPO' };
   var canon = (document.querySelector('link[rel=canonical]') || {}).href || location.href.split('#')[0];
   var h1 = document.querySelector('main h1, h1');

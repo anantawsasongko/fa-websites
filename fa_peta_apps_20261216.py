@@ -18,7 +18,7 @@ US = os.path.join(OUT, "updatesak")
 SRC = os.path.join(ROOT, "fa_content", "pa16")
 DRY = "--dry" in sys.argv
 SITE = "https://faindonesia.co.id"
-CAU, USU = "https://cariakuntan.com", "https://updatesak.com"
+CAU, USU = "https://ca.faindonesia.co.id", "https://us.faindonesia.co.id"
 E = H.escape
 CHANGED = []
 

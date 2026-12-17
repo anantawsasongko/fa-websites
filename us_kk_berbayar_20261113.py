@@ -151,8 +151,8 @@ for n in PSAK:
     assert "updatesak.xlsx" not in t, n
     wt(p, t)
 p = os.path.join(US, "llms.txt"); t = rd(p)
-t = t.replace("- [Kertas Kerja PSAK Gratis](https://updatesak.com/kertas-kerja/): template Excel PSAK 118, 116, 109, 115 berisi contoh, checklist, rumus, dan jurnal",
-              "- [Kertas Kerja PSAK](https://updatesak.com/kertas-kerja/): template Excel PSAK 118, 116, 109, 115 berisi contoh, checklist, rumus, dan jurnal, termasuk konsultasi WhatsApp")
+t = t.replace("- [Kertas Kerja PSAK Gratis](https://us.faindonesia.co.id/kertas-kerja/): template Excel PSAK 118, 116, 109, 115 berisi contoh, checklist, rumus, dan jurnal",
+              "- [Kertas Kerja PSAK](https://us.faindonesia.co.id/kertas-kerja/): template Excel PSAK 118, 116, 109, 115 berisi contoh, checklist, rumus, dan jurnal, termasuk konsultasi WhatsApp")
 wt(p, t)
 for d, _, fs in os.walk(US):
     for f in fs:

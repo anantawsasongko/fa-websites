@@ -190,7 +190,7 @@ $('fp_go').addEventListener('click',function(){
  $('fp_g').textContent='Grade '+gr[0]+(bank?' · Kredit Bank':' · Investor');$('fp_t').textContent=gr[1];
  $('fp_p').innerHTML='<span>'+jalur+'</span><span class="m">Estimasi Siap: '+gr[2]+'</span>';
  var note='';
- if(bank&&as<=1)note='<div class="fp-note"><b>Aset di bawah Rp25 M: rapikan laporan dulu.</b> Paket pembukuan terima beres, Anda cukup upload bon ke Drive.<br><a class="btn line" href="https://cariakuntan.com/jasa-pembukuan/" target="_blank" rel="noopener">Lihat Paket Pembukuan</a></div>';
+ if(bank&&as<=1)note='<div class="fp-note"><b>Aset di bawah Rp25 M: rapikan laporan dulu.</b> Paket pembukuan terima beres, Anda cukup upload bon ke Drive.<br><a class="btn line" href="https://ca.faindonesia.co.id/jasa-pembukuan/" target="_blank" rel="noopener">Lihat Paket Pembukuan</a></div>';
  if(!bank&&A.i_tahap===0)note='<div class="fp-note"><b>Belum ada omzet:</b> investor tahap ini menilai tim dan bukti pasar. Mulai dari pembukuan sederhana dan metrik pelanggan.</div>';
  $('fp_note').innerHTML=note;
  var biz='';try{var L=JSON.parse(localStorage.getItem('fa_lead')||'{}');biz=L.nama||L.usaha||''}catch(e){}

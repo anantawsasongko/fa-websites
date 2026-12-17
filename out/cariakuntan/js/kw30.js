@@ -1,4 +1,4 @@
-/* kw30: countdown deadline, form Pesan Jasa, kuis Cek Wajib Audit (cariakuntan.com, 30 Nov 2026) */
+/* kw30: countdown deadline, form Pesan Jasa, kuis Cek Wajib Audit (CariAkuntan, 30 Nov 2026) */
 (function(){
   var WA='https://wa.me/6282245260121?text=';
   function lead(k){try{if(window.gtag)gtag('event','generate_lead',{method:'whatsapp',kw30:k})}catch(e){}}
@@ -17,7 +17,7 @@
       e.preventDefault();
       var g=function(k){var x=f.querySelector('[data-k="'+k+'"]');return x?(x.value||'').trim():''};
       var jasa=g('jasa'),kota=g('kota'),kep=g('kep');
-      var m='Halo, saya dari cariakuntan.com ('+(f.getAttribute('data-src')||'beranda')+'). Mau pesan jasa: '+(jasa||'belum tahu, tolong arahkan');
+      var m='Halo, saya dari CariAkuntan ('+(f.getAttribute('data-src')||'beranda')+'). Mau pesan jasa: '+(jasa||'belum tahu, tolong arahkan');
       if(kota)m+=', di '+kota;
       if(kep)m+='. Keperluan: '+kep;
       m+='.';
@@ -43,7 +43,7 @@
   var DASAR={p1:'huruf a: menghimpun atau mengelola dana masyarakat',p2:'huruf b: menerbitkan surat pengakuan utang kepada masyarakat',p3:'huruf c dan d: Perseroan Terbuka atau Persero',p4:'huruf e: aset atau peredaran usaha paling sedikit Rp50 miliar',p5:'huruf f: diwajibkan peraturan perundang-undangan'};
   function btn(txt,msg,cls){return '<a class="btn '+(cls||'btn-wa')+' arrow" data-kw30="kuis" href="'+WA+encodeURIComponent(msg)+'" rel="noopener" target="_blank">'+txt+'</a>'}
   function show(){
-    var b=ans.bentuk,h='',m='Halo, saya dari cariakuntan.com (Cek Wajib Audit). Hasil kuis: ',luar=ans.x1==='ya',w=null;
+    var b=ans.bentuk,h='',m='Halo, saya dari CariAkuntan (Cek Wajib Audit). Hasil kuis: ',luar=ans.x1==='ya',w=null;
     if(b==='pt'){['p1','p2','p3','p4','p5'].forEach(function(k){if(!w&&ans[k]==='ya')w=k});
       if(w){h='<h3>PT Anda Wajib Diaudit Akuntan Publik</h3><p>Dasar: Pasal 68 ayat (1) UU 40/2007 tentang Perseroan Terbatas, '+DASAR[w]+'. Bila tidak diaudit, laporan keuangan tidak disahkan RUPS, sehingga laporan tahunan, akta RUPS, dan penyampaian ke SABH ikut tertahan.</p><p>Untuk tahun buku 2026, laporan audited harus siap sebelum RUPS tahunan, paling lambat <b>30 Juni 2027</b>. Auditor sebaiknya sudah ditunjuk sebelum tutup buku 31 Desember supaya bisa hadir saat stock opname dan kas opname.</p>';m+='PT wajib audit ('+DASAR[w]+'). Mau pesan jasa audit untuk tahun buku 2026.'}
       else if(luar){h='<h3>Secara UU PT Belum Wajib, tetapi Tetap Perlu Audit</h3><p>Kriteria Pasal 68 UU PT tidak terpenuhi, tetapi bank, panitia tender, atau investor meminta laporan audited. Untuk keperluan itu audit oleh KAP tetap dibutuhkan, dan biasanya KAP-nya harus memenuhi syarat pihak yang meminta (misalnya kelas rekanan bank).</p>';m+='PT belum wajib audit menurut UU PT, tetapi diminta pihak luar. Mau pesan jasa audit.'}

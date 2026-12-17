@@ -34,7 +34,7 @@ import poster_daerah as poster
 _k.check()
 ARTS = [a for a in _k.ARTS if a['site'] == 'fa']
 OTHER = [a for a in _k.ARTS if a['site'] in ('ca', 'us')]
-SITE = {'fa': DOMAIN, 'ca': 'https://cariakuntan.com', 'us': 'https://updatesak.com'}
+SITE = {'fa': DOMAIN, 'ca': 'https://ca.faindonesia.co.id', 'us': 'https://us.faindonesia.co.id'}
 import importlib.util as _ilu
 _sp = _ilu.spec_from_file_location('teksrapi', os.path.join(HERE, 'teks_rapi_20261113.py'))
 TR = _ilu.module_from_spec(_sp); _sp.loader.exec_module(TR)      # fix_table: kelas tabel untuk HP (kartu bertumpuk / geser)

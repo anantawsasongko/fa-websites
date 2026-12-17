@@ -163,7 +163,7 @@ def ca_page(rel, s):
 
 
 # ------------------------------------------------------------------ UpdateSAK
-US_PUB = '"publisher": {"@type": "Organization", "name": "UpdateSAK", "url": "https://updatesak.com/"}'
+US_PUB = '"publisher": {"@type": "Organization", "name": "UpdateSAK", "url": "https://us.faindonesia.co.id/"}'
 US_UL = ("<ul><li>Jurnal penyesuaian dan perhitungan untuk penerapan standar</li>"
          "<li>Kebijakan akuntansi dan catatan atas laporan keuangan (CALK)</li>"
          "<li>Jawaban atas pertanyaan auditor tentang standar ini</li></ul>")

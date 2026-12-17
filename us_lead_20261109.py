@@ -194,7 +194,7 @@ for dp, dn, fn in os.walk(OUT):
 # 6. sitemap lastmod
 smp = os.path.join(OUT, 'sitemap.xml'); sm = open(smp, encoding='utf-8').read(); sm0 = sm
 for rel in changed:
-    u = 'https://updatesak.com/' + rel[:-len('index.html')]
+    u = 'https://us.faindonesia.co.id/' + rel[:-len('index.html')]
     sm = re.sub(r'(<loc>' + re.escape(u) + r'</loc><lastmod>)[^<]+', r'\g<1>' + TODAY, sm)
 if sm != sm0 and not DRY: open(smp, 'w', encoding='utf-8').write(sm)
 print('changed', len(changed), 'dry' if DRY else '')

@@ -9,7 +9,7 @@ import os, re, sys, json
 import fa_keluarga_20261216 as K
 P = K.P
 FA, US, SITE, E = P.FA, P.US, P.SITE, P.E
-USU = "https://updatesak.com"
+USU = "https://us.faindonesia.co.id"
 SLUG = "/frontiers-in-accounting-and-assurance/"
 DRY = "--dry" in sys.argv
 P.DRY = DRY

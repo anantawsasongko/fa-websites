@@ -218,7 +218,7 @@ async function notify(req, env, ctx) {
      POST /api/ai/ask               -> {answer, credits|free}
      POST /api/ai/admin/new         -> {code}     (header x-admin: AI_ADMIN_KEY)
    Kuota gratis: 3 pertanyaan per perangkat dan 10 per IP per hari. Setelah itu wajib kode kredit (Paket AI). */
-const AI_ORIGINS = ["https://faindonesia.co.id", "https://cariakuntan.com", "https://updatesak.com", "https://www.faindonesia.co.id", "https://www.cariakuntan.com", "https://www.updatesak.com", "https://faindonesia-jupiter.pages.dev", "https://faindonesia-web.pages.dev"];
+const AI_ORIGINS = ["https://ca.faindonesia.co.id", "https://us.faindonesia.co.id", "https://faindonesia.co.id", "https://cariakuntan.com", "https://updatesak.com", "https://www.faindonesia.co.id", "https://www.cariakuntan.com", "https://www.updatesak.com", "https://faindonesia-jupiter.pages.dev", "https://faindonesia-web.pages.dev"];
 
 /* ---------- Lisensi FA Jupiter via Mayar (4 Nov 2026) ----------
    Toko Mayar (fa-indonesia-14404.myr.id) menjual produk "Lisensi Software"; Mayar membuat kode lisensi otomatis

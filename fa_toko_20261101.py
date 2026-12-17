@@ -145,10 +145,10 @@ FREE_APPS = [
  ("venus-cicilan", "FA Venus", "Cicilan Kredit", "Kalkulator · Pendanaan", "Anuitas, efektif, flat, provisi dan admin, bunga efektif sesungguhnya, dan plafon maksimal dari DSCR.", "/kalkulator-cicilan-pinjaman/", 8, ("#f3e8ff", "#5b21b6"), "ca"),
  ("venus-dcf", "FA Venus", "Valuasi DCF", "Kalkulator · Pendanaan", "WACC CAPM, proyeksi FCFF 5 tahun, nilai terminal, nilai ekuitas, dan tabel sensitivitas.", "/kalkulator-valuasi-dcf/", 9, ("#f3e8ff", "#5b21b6"), "ca"),
  ("venus-rasio", "FA Venus", "Rasio Keuangan", "Kalkulator · Analisis", "Likuiditas, DER, DSCR, margin, ROE, cash conversion cycle, dan Altman Z'' dengan indikator warna.", "/kalkulator-rasio-keuangan/", 4, ("#f3e8ff", "#5b21b6"), "ca us"),
- ("us-psak", "UpdateSAK", "Kalkulator PSAK", "Aplikasi · Standar Akuntansi", "Tentukan kerangka SAK yang tepat, daftar PSAK per akun, dan kewajiban audit untuk entitas Anda.", "https://updatesak.com/#kalkulator-psak", 2, ("#d1fae5", "#065f46"), "us"),
- ("us-lk", "UpdateSAK", "Laporan Keuangan", "Aplikasi · Laporan Keuangan", "Susun neraca, laba rugi, arus kas, dan perubahan ekuitas dari saldo akun, format sesuai SAK.", "https://updatesak.com/#laporan-keuangan", 5, ("#d1fae5", "#065f46"), "us"),
- ("us-calk", "UpdateSAK", "Penyusun CALK", "Aplikasi · Laporan Keuangan", "Catatan atas laporan keuangan format auditor: kebijakan akuntansi, rincian akun, dan pengungkapan wajib.", "https://updatesak.com/#calk", 3, ("#d1fae5", "#065f46"), "us"),
- ("ca-screening", "CariAkuntan", "Screening Instan", "Aplikasi · Kelayakan", "Isi angka ringkas 3 tahun, lihat langsung rasio kredit bank dan jalur IPO BEI sebelum memilih KAP.", "https://cariakuntan.com/screening/", 1, ("#dbeafe", "#1e3a8a"), "ca"),
+ ("us-psak", "UpdateSAK", "Kalkulator PSAK", "Aplikasi · Standar Akuntansi", "Tentukan kerangka SAK yang tepat, daftar PSAK per akun, dan kewajiban audit untuk entitas Anda.", "https://us.faindonesia.co.id/#kalkulator-psak", 2, ("#d1fae5", "#065f46"), "us"),
+ ("us-lk", "UpdateSAK", "Laporan Keuangan", "Aplikasi · Laporan Keuangan", "Susun neraca, laba rugi, arus kas, dan perubahan ekuitas dari saldo akun, format sesuai SAK.", "https://us.faindonesia.co.id/#laporan-keuangan", 5, ("#d1fae5", "#065f46"), "us"),
+ ("us-calk", "UpdateSAK", "Penyusun CALK", "Aplikasi · Laporan Keuangan", "Catatan atas laporan keuangan format auditor: kebijakan akuntansi, rincian akun, dan pengungkapan wajib.", "https://us.faindonesia.co.id/#calk", 3, ("#d1fae5", "#065f46"), "us"),
+ ("ca-screening", "CariAkuntan", "Screening Instan", "Aplikasi · Kelayakan", "Isi angka ringkas 3 tahun, lihat langsung rasio kredit bank dan jalur IPO BEI sebelum memilih KAP.", "https://ca.faindonesia.co.id/screening/", 1, ("#dbeafe", "#1e3a8a"), "ca"),
  ("galaxy", "FA Galaxy", "Panduan Apps", "Panduan", "Panduan pemakaian semua FA Apps, metodologi perhitungan, dan artikel pendukung.", "/galaxy/", 6, ("#e5e7eb", "#1f2937"), "ca us"),
 ]
 for pid, nm, kick, tag, desc, href, ph, (c1, c2), forr in FREE_APPS:
@@ -203,7 +203,7 @@ inner = f"""{CSS}
 <div class="free">
 <a href="/buku/#unduhan"><b>Materi dan Template Gratis</b><span>Unduh materi pelatihan, template, dan sampel e-book Penerbit FA.</span></a>
 <a href="/apps/"><b>Kalkulator dan Aplikasi Gratis</b><span>Cek kapasitas kredit, DSCR, kelayakan IPO, dan konverter PSAK.</span></a>
-<a href="https://updatesak.com/materi/" target="_blank" rel="noopener"><b>Materi PSAK di UpdateSAK</b><span>Ringkasan standar, studi kasus, dan cheat sheet PDF.</span></a>
+<a href="https://us.faindonesia.co.id/materi/" target="_blank" rel="noopener"><b>Materi PSAK di UpdateSAK</b><span>Ringkasan standar, studi kasus, dan cheat sheet PDF.</span></a>
 </div></div>
 <div class="flow"><div><b>Pilih</b><span>Klik Beli pada produk. Halaman bayar terbuka dengan produk sudah terpilih.</span></div>
 <div><b>Bayar</b><span>QRIS, virtual account, e-wallet, atau kartu kredit.</span></div>

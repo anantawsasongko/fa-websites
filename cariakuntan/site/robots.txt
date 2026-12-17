@@ -47,4 +47,4 @@ Allow: /
 User-agent: cohere-ai
 Allow: /
 
-Sitemap: https://cariakuntan.com/sitemap.xml
+Sitemap: https://ca.faindonesia.co.id/sitemap.xml

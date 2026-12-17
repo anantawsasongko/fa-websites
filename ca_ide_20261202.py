@@ -117,7 +117,7 @@ JS = '''<script id="ide02-js">(function(){var f=document.getElementById("ide-for
 
 def ld():
     return json.dumps({"@context": "https://schema.org", "@graph": [
-        {"@type": "WebPage", "name": TITLE.split(" | ")[0], "url": "https://cariakuntan.com/magang/", "description": DESC, "inLanguage": "id"},
+        {"@type": "WebPage", "name": TITLE.split(" | ")[0], "url": "https://ca.faindonesia.co.id/magang/", "description": DESC, "inLanguage": "id"},
         {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in FAQ]}]},
         ensure_ascii=False)
 
@@ -152,8 +152,8 @@ def main():
     # llms.txt
     if os.path.exists(LLMS):
         t = open(LLMS, encoding="utf-8").read()
-        t2 = t.replace("- [Program magang akuntansi remote](https://cariakuntan.com/magang/)",
-                       "- [Kirim proposal ide akuntansi](https://cariakuntan.com/magang/)")
+        t2 = t.replace("- [Program magang akuntansi remote](https://ca.faindonesia.co.id/magang/)",
+                       "- [Kirim proposal ide akuntansi](https://ca.faindonesia.co.id/magang/)")
         if t2 != t:
             open(LLMS, "w", encoding="utf-8").write(t2)
     print("magang -> kirim ide:", "berubah" if s != o else "sudah")

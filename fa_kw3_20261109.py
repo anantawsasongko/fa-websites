@@ -108,7 +108,7 @@ PSAKS = [("PSAK 109", "Instrumen keuangan: klasifikasi aset keuangan dan cadanga
          ("PSAK 219", "Imbalan kerja: liabilitas pesangon UU Cipta Kerja dan aktuaria", "/jasa-implementasi-psak-219/", "219"),
          ("PSAK 110", "Laporan keuangan konsolidasian untuk grup usaha", "/jasa-konsolidasi-laporan-keuangan-psak-110/", "110"),
          ("SAK EP", "Transisi dari SAK ETAP ke SAK EP atau dari SAK EP ke PSAK penuh", "/jasa-transisi-sak-ep-ke-psak/", None)]
-US = "https://updatesak.com"
+US = "https://us.faindonesia.co.id"
 FAM = {}
 FAM["jasa-buku-besar"] = dict(
     kind="lk", eyebrow="Jasa Buku Besar", short="Buku Besar",
@@ -138,7 +138,7 @@ FAM["jasa-buku-besar"] = dict(
                    ("Apa beda jasa buku besar dan jasa pembukuan?", "Pembukuan biasanya berhenti di pencatatan transaksi. Jasa buku besar memastikan semua akun seimbang, saldo cocok dengan bank dan buku pembantu, dan siap diolah menjadi laporan keuangan yang dipakai bank dan auditor."),
                    ("Bisa merapikan buku besar beberapa tahun yang sudah berantakan?", "Bisa. Kami mulai dari saldo awal yang bisa dibuktikan, lalu menyusun ulang per tahun sampai tahun berjalan."),
                    ("Aplikasi akuntansi apa yang dipakai?", "Bisa memakai aplikasi yang sudah Anda pakai (Accurate, Jurnal, Zahir, dan lainnya) atau Excel. Hasil akhirnya tetap bisa diekspor ke format FA Jupiter.")],
-    see='<a href="/jasa-penyusunan-laporan-keuangan/">Penyusunan Laporan Keuangan</a> · <a href="/jasa-laporan-keuangan-bulanan/">Laporan Keuangan Bulanan</a> · <a href="https://cariakuntan.com/jasa-pembukuan/">Jasa Pembukuan Terima Beres</a> · <a href="/audit-ready/">FA Jupiter</a> · <a href="https://updatesak.com/buku-besar/">Panduan Buku Besar (UpdateSAK)</a>')
+    see='<a href="/jasa-penyusunan-laporan-keuangan/">Penyusunan Laporan Keuangan</a> · <a href="/jasa-laporan-keuangan-bulanan/">Laporan Keuangan Bulanan</a> · <a href="https://ca.faindonesia.co.id/jasa-pembukuan/">Jasa Pembukuan Terima Beres</a> · <a href="/audit-ready/">FA Jupiter</a> · <a href="https://us.faindonesia.co.id/buku-besar/">Panduan Buku Besar (UpdateSAK)</a>')
 
 FAM["jasa-pendampingan-audit"] = dict(
     kind="tim", eyebrow="Pendampingan Audit", short="Pendampingan Menghadapi Auditor",
@@ -168,7 +168,7 @@ FAM["jasa-pendampingan-audit"] = dict(
                    ("Apakah pendampingan ini menjamin opini WTP?", "Tidak. Opini adalah keputusan independen auditor. Yang kami bantu adalah kesiapan data, kelengkapan bukti, dan jawaban yang tepat, sehingga auditor punya dasar yang cukup."),
                    ("Kapan sebaiknya mulai didampingi?", "Idealnya sebelum auditor datang, saat neraca saldo final disusun. Tetapi pendampingan juga bisa dimulai di tengah audit yang sudah berjalan."),
                    ("Bisa membantu bila auditnya dari KAP lain?", "Bisa. Pendampingan diberikan kepada perusahaan, siapa pun KAP yang mengaudit.")],
-    see='<a href="/jasa-audit-laporan-keuangan/">Audit Laporan Keuangan</a> · <a href="/artikel/laporan-audit-lama-keluar/">Laporan Audit Lama Keluar</a> · <a href="/artikel/dari-opini-wdp-ke-wtp/">Dari Opini WDP ke WTP</a> · <a href="/saturn/">FA Saturn</a> · <a href="https://updatesak.com/menghadapi-auditor/">Panduan Menghadapi Auditor (UpdateSAK)</a>')
+    see='<a href="/jasa-audit-laporan-keuangan/">Audit Laporan Keuangan</a> · <a href="/artikel/laporan-audit-lama-keluar/">Laporan Audit Lama Keluar</a> · <a href="/artikel/dari-opini-wdp-ke-wtp/">Dari Opini WDP ke WTP</a> · <a href="/saturn/">FA Saturn</a> · <a href="https://us.faindonesia.co.id/menghadapi-auditor/">Panduan Menghadapi Auditor (UpdateSAK)</a>')
 
 FAM["konsultan-penerapan-psak"] = dict(
     kind="tim", eyebrow="Penerapan PSAK", short="Penerapan PSAK",
@@ -197,7 +197,7 @@ FAM["konsultan-penerapan-psak"] = dict(
                    ("PSAK mana yang wajib untuk perusahaan saya?", "Tergantung standar yang dipakai. Entitas dengan akuntabilitas publik (misalnya emiten dan lembaga keuangan) memakai PSAK penuh; perusahaan lain umumnya SAK EP, dan UMKM SAK EMKM. Kami cek dulu dari laporan keuangan terakhir Anda."),
                    ("Apakah bisa hanya satu PSAK?", "Bisa. Banyak klien datang untuk satu standar, misalnya PSAK 116 sewa atau PSAK 219 imbalan kerja, karena diminta auditor."),
                    ("Apakah hasilnya diterima auditor?", "Kebijakan dan perhitungan disusun dengan dasar standar dan dokumentasi yang auditor butuhkan. Penilaian akhir tetap di tangan auditor.")],
-    see='<a href="/jasa-implementasi-psak/">Jasa Implementasi PSAK</a> · <a href="/cek-psak-118/">Cek PSAK 118</a> · <a href="https://updatesak.com/penerapan-psak/">Langkah Penerapan PSAK (UpdateSAK)</a> · <a href="https://updatesak.com/update-psak-2026/">Update PSAK 2026</a>')
+    see='<a href="/jasa-implementasi-psak/">Jasa Implementasi PSAK</a> · <a href="/cek-psak-118/">Cek PSAK 118</a> · <a href="https://us.faindonesia.co.id/penerapan-psak/">Langkah Penerapan PSAK (UpdateSAK)</a> · <a href="https://us.faindonesia.co.id/update-psak-2026/">Update PSAK 2026</a>')
 
 FAM["laporan-tahunan-pt"] = dict(
     kind="lk", eyebrow="Laporan Tahunan PT · SABH", short="Laporan Tahunan PT (SABH)",
@@ -227,7 +227,7 @@ FAM["laporan-tahunan-pt"] = dict(
                    ("Apakah semua PT harus lewat notaris?", "Kewajiban Pasal 16 Permenkum 49/2025 berlaku untuk PT persekutuan modal. PT perorangan memakai mekanisme pelaporan yang berbeda."),
                    ("Apa risikonya bila belum lapor?", "Teguran tertulis lewat SABH, lalu pemblokiran akses bila 30 hari setelah teguran belum dipenuhi. Selama diblokir, perubahan pengurus dan peralihan saham tertahan."),
                    ("Siapa yang menandatangani laporan keuangannya?", "Direksi bertanggung jawab atas laporan keuangan. Lembar Penyusun ditandatangani Akuntan Berpraktik atau Kantor Jasa Akuntansi yang menyusun; bila wajib audit, diganti Laporan Auditor Independen dari KAP.")],
-    see='<a href="/laporan-keuangan-sabh/">Panduan SABH dan Template</a> · <a href="/laporan-tahunan-pt/">Laporan Tahunan PT</a> · <a href="/mitra-notaris/">Untuk Notaris</a> · <a href="/jasa-audit-laporan-keuangan/">Audit Laporan Keuangan</a> · <a href="https://cariakuntan.com/laporan-keuangan-sabh/">Cek Kebutuhan SABH (CariAkuntan)</a>')
+    see='<a href="/laporan-keuangan-sabh/">Panduan SABH dan Template</a> · <a href="/laporan-tahunan-pt/">Laporan Tahunan PT</a> · <a href="/mitra-notaris/">Untuk Notaris</a> · <a href="/jasa-audit-laporan-keuangan/">Audit Laporan Keuangan</a> · <a href="https://ca.faindonesia.co.id/laporan-keuangan-sabh/">Cek Kebutuhan SABH (CariAkuntan)</a>')
 
 
 def build_main(base, f, k, path, back):
@@ -334,9 +334,9 @@ S.update(eyebrow="Panduan SABH · Template Gratis", short="Laporan Keuangan untu
                  ("4. Akta notaris", "Notaris", "Persetujuan RUPS dituangkan dalam akta"),
                  ("5. Penyampaian SABH", "Notaris", "Paling lama 30 hari sejak akta, dengan lampiran laporan tahunan")])),
              ("Nyambung dengan FA Jupiter", '<p>Template Excel memakai format impor <a href="/audit-ready/">FA Jupiter</a> (sheet COA dan GL). Isi buku besar, upload ke FA Jupiter, lalu salin Neraca, Laba Rugi, Perubahan Ekuitas, Arus Kas, dan CALK yang keluar ke bagian B template Word. Data contoh di FA Jupiter bebas dicoba dan diunduh.</p>'),
-             ("Siapa yang Menandatangani", '<p>Direksi menandatangani Surat Pernyataan dan bertanggung jawab atas laporan keuangan. Bila laporan keuangan disusun pihak luar, Lembar Penyusun ditandatangani Akuntan Berpraktik atau Kantor Jasa Akuntansi yang menyusun, dengan nama dan nomor izinnya sendiri, dalam perikatan kompilasi (tanpa opini). Bila PT wajib audit, lembar itu diganti Laporan Auditor Independen dari Kantor Akuntan Publik. Ringkasan standar kompilasi ada di <a href="https://updatesak.com/standar-audit/sjt-4410/">UpdateSAK: SJT 4410</a>.</p>'),
+             ("Siapa yang Menandatangani", '<p>Direksi menandatangani Surat Pernyataan dan bertanggung jawab atas laporan keuangan. Bila laporan keuangan disusun pihak luar, Lembar Penyusun ditandatangani Akuntan Berpraktik atau Kantor Jasa Akuntansi yang menyusun, dengan nama dan nomor izinnya sendiri, dalam perikatan kompilasi (tanpa opini). Bila PT wajib audit, lembar itu diganti Laporan Auditor Independen dari Kantor Akuntan Publik. Ringkasan standar kompilasi ada di <a href="https://us.faindonesia.co.id/standar-audit/sjt-4410/">UpdateSAK: SJT 4410</a>.</p>'),
              ("Untuk Notaris", '<p>Notaris yang menerima klien dengan laporan keuangan belum siap bisa membagikan template ini, atau merujuk klien lewat <a href="/mitra-notaris/">program Untuk Notaris</a>. Laporan keuangan disusun KJA Farhani K.N.; audit, bila wajib, oleh KAP DHN &amp; Rekan yang terdaftar OJK. Honorarium notaris dibayar langsung oleh perusahaan.</p>')],
-         see='<a href="/laporan-tahunan-pt/">Jasa Laporan Tahunan PT</a> · <a href="/mitra-notaris/">Untuk Notaris</a> · <a href="https://updatesak.com/laporan-keuangan-sabh/">Edukasi SABH (UpdateSAK)</a> · <a href="https://cariakuntan.com/laporan-keuangan-sabh/">Cek Kebutuhan SABH (CariAkuntan)</a>')
+         see='<a href="/laporan-tahunan-pt/">Jasa Laporan Tahunan PT</a> · <a href="/mitra-notaris/">Untuk Notaris</a> · <a href="https://us.faindonesia.co.id/laporan-keuangan-sabh/">Edukasi SABH (UpdateSAK)</a> · <a href="https://ca.faindonesia.co.id/laporan-keuangan-sabh/">Cek Kebutuhan SABH (CariAkuntan)</a>')
 NEW.insert(0, page(S, None))
 
 # ---------------- sisipan ----------------

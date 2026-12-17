@@ -38,7 +38,7 @@ GLOBAL = [
     (" UMKM mulai Rp900 ribu, PT/CV mulai Rp2 juta.", ""),
     ('<th>Untuk</th><th>Mulai</th>', '<th>Untuk</th>'),
     ('<td data-l="Mulai">Rp900 ribu per bulan</td>', ""), ('<td data-l="Mulai">Rp2 juta per bulan</td>', ""), ('<td data-l="Mulai">Rp3 juta</td>', ""),
-    ('href="https://cariakuntan.com/jasa-pembukuan/">Lihat Paket dan Harga</a>', 'href="https://cariakuntan.com/jasa-pembukuan/">Lihat Paket</a>'),
+    ('href="https://ca.faindonesia.co.id/jasa-pembukuan/">Lihat Paket dan Harga</a>', 'href="https://ca.faindonesia.co.id/jasa-pembukuan/">Lihat Paket</a>'),
 ]
 # ---- per halaman (urutan penting: kalimat panjang dulu)
 B_LK = f"Biaya mengikuti volume transaksi dan kondisi pembukuan, dan {TAWAR}."

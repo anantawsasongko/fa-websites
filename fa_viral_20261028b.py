@@ -52,7 +52,7 @@ body = (
  + "<h2>Contoh Hitungan Sederhana</h2>"
  "<p>Sisa pokok Rp10 miliar, sisa tenor 4 tahun. Penalti 2% sama dengan Rp200 juta, provisi 1% Rp100 juta, ditambah biaya notaris, penilaian, dan administrasi. Kalau bunga baru 1,5 poin persen lebih rendah, penghematan bunga tahun pertama sekitar Rp150 juta dan terus mengecil seiring pokok turun. "
  "Dalam contoh ini take over baru menguntungkan bila tenor cukup panjang atau ada tambahan plafon yang memang dibutuhkan. Hitungan versi Anda bisa dimulai dari <a href=\"/cek-kapasitas-kredit/\">Cek Kapasitas Kredit</a>.</p>"
- "<p>Bila agunan perlu dinilai ulang, ringkasan perannya ada di artikel CariAkuntan tentang <a href=\"https://cariakuntan.com/artikel/penilaian-agunan-kjpp-untuk-kredit/\">penilaian agunan oleh KJPP untuk kredit</a>.</p>"
+ "<p>Bila agunan perlu dinilai ulang, ringkasan perannya ada di artikel CariAkuntan tentang <a href=\"https://ca.faindonesia.co.id/artikel/penilaian-agunan-kjpp-untuk-kredit/\">penilaian agunan oleh KJPP untuk kredit</a>.</p>"
 )
 faq = [
  ("Berapa biaya take over kredit usaha?", "Komponen utamanya penalti pelunasan dipercepat di bank lama (umumnya sekitar 2% sampai 3% dari sisa pokok), provisi bank baru (sekitar 1% dari plafon), administrasi, penilaian agunan, notaris, dan asuransi. Angka pasti mengikuti perjanjian kredit dan penawaran bank."),

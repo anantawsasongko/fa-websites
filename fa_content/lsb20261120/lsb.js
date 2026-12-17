@@ -428,10 +428,10 @@
   /* ---------- langkah 3: hasil ---------- */
   var CUR = null;
   function waLink(D, R) {
-    var L = ['Halo Pak Ananta, saya sudah mencoba LK Siap Bank di cariakuntan.com dan ingin minta laporan keuangan lengkapnya.', '', 'Usaha: ' + (D.nama || '(belum diisi)'), 'Sumber data: ' + (D.src === 'manual' ? 'isian sendiri' : D.src === 'contoh' ? 'data contoh' : 'mutasi rekening ' + D.months.length + ' bulan'), 'Omzet setahun: ' + rp(R.pendTh, true), 'Skor Siap Bank: ' + R.skor + ' (' + R.label + ')'];
+    var L = ['Halo Pak Ananta, saya sudah mencoba LK Siap Bank di CariAkuntan dan ingin minta laporan keuangan lengkapnya.', '', 'Usaha: ' + (D.nama || '(belum diisi)'), 'Sumber data: ' + (D.src === 'manual' ? 'isian sendiri' : D.src === 'contoh' ? 'data contoh' : 'mutasi rekening ' + D.months.length + ' bulan'), 'Omzet setahun: ' + rp(R.pendTh, true), 'Skor Siap Bank: ' + R.skor + ' (' + R.label + ')'];
     if (D.f.ajukan) L.push('Rencana pinjaman: ' + rp(D.f.ajukan, true) + ', ' + D.f.tenor + ' bulan');
     if (D.ref) L.push('Dirujuk oleh: ' + D.ref);
-    L.push('', 'Data ringkas: https://cariakuntan.com/lk-siap-bank/#lap=' + pack(D));
+    L.push('', 'Data ringkas: https://ca.faindonesia.co.id/lk-siap-bank/#lap=' + pack(D));
     return 'https://wa.me/' + WA + '?text=' + encodeURIComponent(L.join('\n'));
   }
   function hasil(pre) {
@@ -481,7 +481,7 @@
     h += '<section class="brk"><h2>Lampiran: Analisis Kesiapan Kredit</h2><p class="cap">Skor Siap Bank ' + R.skor + ' dari 100 (' + R.label + ')' + (f.ajukan ? ' · rencana pinjaman ' + rp(f.ajukan) + ', ' + f.tenor + ' bulan, bunga ' + String(f.rate).replace('.', ',') + '% per tahun' : '') + '</p><table class="lsb-t ind"><tbody><tr class="hd"><td>Indikator</td><td>Hasil</td><td>Nilai</td></tr>' + R.ind.map(function (i) { return '<tr><td><b>' + i.k + '</b><br>' + i.n + '</td><td>' + i.v + '</td><td>' + i.p + '/' + i.max + '</td></tr>'; }).join('') + '</tbody></table>'
       + '<table class="lsb-t"><tbody>' + row('Omzet setahun (disetahunkan)', R.pendTh) + row('Laba bersih setahun (disetahunkan)', R.labaTh) + row('Arus kas tersedia untuk angsuran per bulan', R.kasBln) + row('Angsuran berjalan per bulan', R.angsLama) + row('Angsuran pinjaman baru per bulan', R.angsBaru) + row('Plafon yang masih aman', R.plafon, 'tot') + '</tbody></table>'
       + (D.src !== 'manual' ? '<div class="lsb-card">' + chart(D) + '</div>' : '') + '</section>';
-    h += '<footer><p>Disiapkan melalui LK Siap Bank, cariakuntan.com' + (D.ref ? ' · rujukan: ' + esc(D.ref) : '') + '</p></footer></article>';
+    h += '<footer><p>Disiapkan melalui LK Siap Bank, CariAkuntan' + (D.ref ? ' · rujukan: ' + esc(D.ref) : '') + '</p></footer></article>';
     doc.innerHTML = h;
     var main = root.closest('main') || document.body; main.innerHTML = ''; main.appendChild(doc); document.body.classList.add('lsb-lapmode');
     doc.querySelector('#lsb-print').addEventListener('click', function () { window.print(); });
@@ -517,7 +517,7 @@
   /* pembuat link untuk RM bank */
   var rn = document.getElementById('lsb-rmname'), ro = document.getElementById('lsb-rmlink'), rc = document.getElementById('lsb-rmcopy');
   if (rn && ro) {
-    var mk = function () { var v = rn.value.replace(/[^\w .&-]/g, '').trim().slice(0, 40); ro.value = 'https://cariakuntan.com/lk-siap-bank/' + (v ? '?ref=' + encodeURIComponent(v).replace(/%20/g, '+') : ''); };
+    var mk = function () { var v = rn.value.replace(/[^\w .&-]/g, '').trim().slice(0, 40); ro.value = 'https://ca.faindonesia.co.id/lk-siap-bank/' + (v ? '?ref=' + encodeURIComponent(v).replace(/%20/g, '+') : ''); };
     rn.addEventListener('input', mk); mk();
     rc.addEventListener('click', function () { ro.select(); try { navigator.clipboard.writeText(ro.value); } catch (e) { try { document.execCommand('copy'); } catch (e2) {} } rc.textContent = 'Tersalin'; setTimeout(function () { rc.textContent = 'Salin Link'; }, 1600); ev('lsb_rm_link'); });
   }

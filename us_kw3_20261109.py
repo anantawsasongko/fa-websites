@@ -11,7 +11,7 @@ sys.path.insert(0, os.path.join(HERE, "cariakuntan"))
 from cities import CITIES as CC
 
 E = html.escape
-D = "https://updatesak.com"; FA = "https://faindonesia.co.id"; CA = "https://cariakuntan.com"
+D = "https://us.faindonesia.co.id"; FA = "https://faindonesia.co.id"; CA = "https://ca.faindonesia.co.id"
 WA = "https://wa.me/6282245260121?text="
 UPD = "9 November 2026"; TODAY = "2026-11-09"
 def sl(s): return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")

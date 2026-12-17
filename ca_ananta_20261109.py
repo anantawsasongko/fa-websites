@@ -235,8 +235,8 @@ for dp, dn, fn in os.walk(OUT):
                 s = s.replace(dm.group(0), f'<meta content="{e}" name="description"/>', 1)
                 s = re.sub(r'<meta content="[^"]*" property="og:description"\s*/?>', f'<meta content="{e}" property="og:description"/>', s, count=1)
         if rel == 'cek-izin':
-            s = s.replace('<link href="https://cariakuntan.com/screening/" rel="canonical"/>', '<link href="https://cariakuntan.com/cek-izin/" rel="canonical"/>')
-            s = s.replace('<meta content="https://cariakuntan.com/screening/" property="og:url"/>', '<meta content="https://cariakuntan.com/cek-izin/" property="og:url"/>')
+            s = s.replace('<link href="https://ca.faindonesia.co.id/screening/" rel="canonical"/>', '<link href="https://ca.faindonesia.co.id/cek-izin/" rel="canonical"/>')
+            s = s.replace('<meta content="https://ca.faindonesia.co.id/screening/" property="og:url"/>', '<meta content="https://ca.faindonesia.co.id/cek-izin/" property="og:url"/>')
 
     if s != s0:
         changed.append((rel, noidx))
@@ -245,7 +245,7 @@ for dp, dn, fn in os.walk(OUT):
 smp = os.path.join(OUT, 'sitemap.xml'); sm = open(smp, encoding='utf-8').read(); sm0 = sm
 for rel, noidx in changed:
     if noidx: continue
-    u = 'https://cariakuntan.com/' + (rel + '/' if rel else '')
+    u = 'https://ca.faindonesia.co.id/' + (rel + '/' if rel else '')
     sm = re.sub(r'(<loc>' + re.escape(u) + r'</loc>\s*<lastmod>)[^<]+', r'\g<1>' + TODAY, sm)
 if sm != sm0 and not DRY: open(smp, 'w', encoding='utf-8').write(sm)
 print('changed', len(changed), 'indexable', sum(1 for r in changed if not r[1]), 'dry' if DRY else '')

@@ -93,23 +93,23 @@ def caus_main():
     CAc, USc = "#2f9e8f", "#4f6bff"
     hero = ('<div class="kpw"><div class="khero"><div><p class="key">Keluarga FA Indonesia</p><h1>CariAkuntan dan Update SAK</h1>'
             '<p class="kld">Dua situs, satu tim. CariAkuntan untuk menyusun laporan keuangan dan menepati kewajiban lapor. Update SAK untuk belajar standar akuntansi dan audit.</p>'
-            '<div class="kact"><a class="p" style="--c:%s" href="https://cariakuntan.com/" rel="noopener">Buka CariAkuntan</a><a href="https://updatesak.com/" rel="noopener">Buka Update SAK</a></div></div>%s</div></div>'
+            '<div class="kact"><a class="p" style="--c:%s" href="https://ca.faindonesia.co.id/" rel="noopener">Buka CariAkuntan</a><a href="https://us.faindonesia.co.id/" rel="noopener">Buka Update SAK</a></div></div>%s</div></div>'
             % (CAc, hub_svg([("CariAkuntan", "Laporan Keuangan", CAc, 90, 90), ("Update SAK", "Belajar Standar", USc, 430, 90), ("Apps", "Saturn · Jupiter", "#f2994a", 90, 330), ("Penerbit FA", "Buku", "#b07cf5", 430, 330)])))
     cards = ('<div class="kpw" style="padding-top:0"><div class="kcards" style="--n:2">'
              '<div class="kcd" style="--c:%s"><div class="klg"><img src="/img/brand/ca-mark.svg" alt="" width="44" height="44"/><div><small>cariakuntan.com</small><b>CariAkuntan</b></div></div>'
              '<p>Penyusunan laporan keuangan per jenjang dan pengingat kewajiban lapor tahunan.</p>'
-             '<div class="kch"><span>SAK EMKM</span><span>SAK EP</span><span>PSAK</span><span>Konsolidasi</span><a href="https://cariakuntan.com/kalender-kewajiban/" rel="noopener">Kalender Kewajiban</a><a href="https://cariakuntan.com/cek-izin/" rel="noopener">Cek Izin KAP, KJA, KJPP</a><a href="https://cariakuntan.com/lk-siap-bank/" rel="noopener">LK Siap Bank</a></div></div>'
+             '<div class="kch"><span>SAK EMKM</span><span>SAK EP</span><span>PSAK</span><span>Konsolidasi</span><a href="https://ca.faindonesia.co.id/kalender-kewajiban/" rel="noopener">Kalender Kewajiban</a><a href="https://ca.faindonesia.co.id/cek-izin/" rel="noopener">Cek Izin KAP, KJA, KJPP</a><a href="https://ca.faindonesia.co.id/lk-siap-bank/" rel="noopener">LK Siap Bank</a></div></div>'
              '<div class="kcd" style="--c:%s;transition-delay:.15s"><div class="klg"><img src="/img/brand/us-mark.svg" alt="" width="44" height="44"/><div><small>updatesak.com</small><b>Update SAK</b></div></div>'
              '<p>Belajar standar akuntansi dan audit, dari pemula sampai mahir, dalam bahasa yang mudah.</p>'
-             '<div class="kch"><a href="https://updatesak.com/update-psak-terbaru/" rel="noopener">PSAK Terbaru</a><a href="https://updatesak.com/standar-audit/" rel="noopener">Standar Audit</a><a href="https://updatesak.com/eksplor/" rel="noopener">Linimasa SAK</a><a href="https://updatesak.com/kertas-kerja/" rel="noopener">Kertas Kerja PSAK</a><a href="https://updatesak.com/jadwal-ujian/" rel="noopener">Jadwal Ujian Profesi</a></div></div>'
+             '<div class="kch"><a href="https://us.faindonesia.co.id/update-psak-terbaru/" rel="noopener">PSAK Terbaru</a><a href="https://us.faindonesia.co.id/standar-audit/" rel="noopener">Standar Audit</a><a href="https://us.faindonesia.co.id/eksplor/" rel="noopener">Linimasa SAK</a><a href="https://us.faindonesia.co.id/kertas-kerja/" rel="noopener">Kertas Kerja PSAK</a><a href="https://us.faindonesia.co.id/jadwal-ujian/" rel="noopener">Jadwal Ujian Profesi</a></div></div>'
              '</div></div>' % (CAc, USc))
     tb = ('<div class="kpw" style="padding-top:0"><h2 class="krv">Mana yang Anda Butuhkan</h2>%s</div>'
           % table(["Kebutuhan", "Situs", "Mulai dari"], [
-              ["Laporan keuangan usaha belum rapi", "CariAkuntan", '<a href="https://cariakuntan.com/" rel="noopener">Beranda CariAkuntan</a>'],
-              ["Takut lewat tenggat lapor (SPT, LKPM, SABH)", "CariAkuntan", '<a href="https://cariakuntan.com/kalender-kewajiban/" rel="noopener">Kalender Kewajiban</a>'],
-              ["Cek izin kantor akuntan atau penilai", "CariAkuntan", '<a href="https://cariakuntan.com/cek-izin/" rel="noopener">Cek Izin</a>'],
-              ["Memahami PSAK baru dan dampaknya", "Update SAK", '<a href="https://updatesak.com/update-psak-terbaru/" rel="noopener">PSAK Terbaru</a>'],
-              ["Belajar standar audit atau siap ujian", "Update SAK", '<a href="https://updatesak.com/standar-audit/" rel="noopener">Standar Audit</a>'],
+              ["Laporan keuangan usaha belum rapi", "CariAkuntan", '<a href="https://ca.faindonesia.co.id/" rel="noopener">Beranda CariAkuntan</a>'],
+              ["Takut lewat tenggat lapor (SPT, LKPM, SABH)", "CariAkuntan", '<a href="https://ca.faindonesia.co.id/kalender-kewajiban/" rel="noopener">Kalender Kewajiban</a>'],
+              ["Cek izin kantor akuntan atau penilai", "CariAkuntan", '<a href="https://ca.faindonesia.co.id/cek-izin/" rel="noopener">Cek Izin</a>'],
+              ["Memahami PSAK baru dan dampaknya", "Update SAK", '<a href="https://us.faindonesia.co.id/update-psak-terbaru/" rel="noopener">PSAK Terbaru</a>'],
+              ["Belajar standar audit atau siap ujian", "Update SAK", '<a href="https://us.faindonesia.co.id/standar-audit/" rel="noopener">Standar Audit</a>'],
               ["Pendanaan, pendampingan audit, aplikasi", "FA Indonesia", '<a href="/pendampingan-pendanaan/">Pendanaan</a> · <a href="/apps/">Apps</a>']]))
     flow = ('<div class="kpw" style="padding-top:0"><h2 class="krv">Satu Alur</h2><div class="ksteps">'
             '<div><b>Belajar</b><span>Update SAK: standar dan contoh.</span></div><div><b>Susun</b><span>CariAkuntan: laporan keuangan per jenjang.</span></div>'
@@ -168,8 +168,8 @@ def main():
         "CariAkuntan untuk menyusun laporan keuangan dan menepati kewajiban lapor. Update SAK untuk belajar standar akuntansi dan audit. Satu tim dengan FA Indonesia.",
         "/cariakuntan-dan-updatesak/", ld("CariAkuntan dan Update SAK", u1, "Pengenalan CariAkuntan dan Update SAK, bagian dari FA Indonesia.",
                                           {"@type": "Organization", "name": "FA Indonesia", "url": SITE + "/", "subOrganization": [
-                                              {"@type": "Organization", "name": "CariAkuntan", "url": "https://cariakuntan.com/"},
-                                              {"@type": "Organization", "name": "Update SAK", "url": "https://updatesak.com/"},
+                                              {"@type": "Organization", "name": "CariAkuntan", "url": "https://ca.faindonesia.co.id/"},
+                                              {"@type": "Organization", "name": "Update SAK", "url": "https://us.faindonesia.co.id/"},
                                               {"@type": "Organization", "name": "Penerbit FA", "url": "https://penerbitfa.com/"}]}),
         caus_main()))
     P.wr(os.path.join(FA, "penerbit-fa", "index.html"), P.page(
@@ -209,8 +209,8 @@ def main():
     P.wr(sm, h)
     ll = os.path.join(FA, "llms.txt")
     h = P.rd(ll)
-    blk = ("<!--kf16-->\n## Keluarga FA Indonesia\n- CariAkuntan (penyusunan LK dan kewajiban lapor): %s/cariakuntan-dan-updatesak/ , https://cariakuntan.com/\n"
-           "- Update SAK (belajar standar akuntansi dan audit): https://updatesak.com/\n- Penerbit FA (buku referensi, ISBN): %s/penerbit-fa/ , https://penerbitfa.com/\n<!--/kf16-->\n" % (SITE, SITE))
+    blk = ("<!--kf16-->\n## Keluarga FA Indonesia\n- CariAkuntan (penyusunan LK dan kewajiban lapor): %s/cariakuntan-dan-updatesak/ , https://ca.faindonesia.co.id/\n"
+           "- Update SAK (belajar standar akuntansi dan audit): https://us.faindonesia.co.id/\n- Penerbit FA (buku referensi, ISBN): %s/penerbit-fa/ , https://penerbitfa.com/\n<!--/kf16-->\n" % (SITE, SITE))
     h = re.sub(r"<!--kf16-->.*?<!--/kf16-->\n", lambda m: blk, h, flags=re.S) if "<!--kf16-->" in h else h.rstrip("\n") + "\n\n" + blk
     P.wr(ll, h)
     print("file berubah:", len(CH), "| footer:", n, "| dry" if DRY else "")

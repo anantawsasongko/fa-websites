@@ -4,7 +4,7 @@ Isi standar resmi IAI/IAPI (daftar PSAK, ringkasan standar) diarahkan ke updates
 Mengubah sumber FA-Indonesia_Website_SIAP-UPLOAD-v58 (apps/ dan galaxy/). Idempoten."""
 import os, re
 B = os.path.join(os.path.dirname(os.path.abspath(__file__)), "FA-Indonesia_Website_SIAP-UPLOAD-v58")
-U = "https://updatesak.com"
+U = "https://us.faindonesia.co.id"
 
 def sub1(t, old, new, label):
     if new in t: return t

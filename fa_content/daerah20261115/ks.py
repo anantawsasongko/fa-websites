@@ -4,8 +4,8 @@ Tidak menyebut gelar, tidak menyebut nama perusahaan tempat bekerja, tidak ada a
 from _k import A
 
 FA = 'https://faindonesia.co.id'
-US = 'https://updatesak.com'
-CA = 'https://cariakuntan.com'
+US = 'https://us.faindonesia.co.id'
+CA = 'https://ca.faindonesia.co.id'
 TAG_ABC = ['rumah sakit', 'unit cost', 'activity based costing', 'manajemen biaya', 'akuntansi manajemen']
 TAG_PE = ['rumah sakit', 'private equity', 'venture capital', 'investasi', 'pendanaan']
 TAG_CFO = ['fractional cfo', 'cfo', 'keuangan perusahaan', 'umkm', 'manajemen keuangan']

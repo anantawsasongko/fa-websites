@@ -22,7 +22,7 @@ from industri20261112 import IND
 from cities import CITIES
 E = html.escape
 OUT = os.path.join(HERE, "out")
-US, CA, FA = "https://updatesak.com", "https://cariakuntan.com", "https://faindonesia.co.id"
+US, CA, FA = "https://us.faindonesia.co.id", "https://ca.faindonesia.co.id", "https://faindonesia.co.id"
 TODAY = "2026-11-13"; UPD = "13 November 2026"
 IX = {i["slug"]: i for i in IND}
 def sl(s): return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")

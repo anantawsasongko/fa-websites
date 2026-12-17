@@ -11,7 +11,7 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 FA = os.path.join(ROOT, "out", "faindonesia")
 DRY = "--dry" in sys.argv
 B = "https://faindonesia.co.id"
-U = "https://updatesak.com"
+U = "https://us.faindonesia.co.id"
 
 APPS = {
  "saturn": dict(n="FA Saturn", c="#4f8cff", hub="/apps/saturn/", k="Audit dan KAP",

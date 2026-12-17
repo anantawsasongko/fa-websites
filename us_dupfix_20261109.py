@@ -9,7 +9,7 @@ Catatan: www -> apex 301 hanya bisa lewat Redirect Rule di zone updatesak.com (d
 import os, re
 R = os.path.dirname(os.path.abspath(__file__))
 U = os.path.join(R, "out", "updatesak")
-SITE = "https://updatesak.com"
+SITE = "https://us.faindonesia.co.id"
 M1, M2 = "# us-pdfcanon-start", "# us-pdfcanon-end"
 
 lines = [M1]

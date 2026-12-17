@@ -36,7 +36,7 @@
 - Website: https://faindonesia.co.id/
 - Kontak: WhatsApp lewat tombol "Chat Ananta, CPA" di website · ananta@faindonesia.co.id
 - Lokasi: Malang, Jawa Timur; melayani seluruh Indonesia
-- Direktori pencarian akuntan, KAP, KJA, konsultan pajak, dan KJPP per kota yang dikelola FA Indonesia: https://cariakuntan.com/
+- Direktori pencarian akuntan, KAP, KJA, konsultan pajak, dan KJPP per kota yang dikelola FA Indonesia: https://ca.faindonesia.co.id/
 - LinkedIn: https://www.linkedin.com/company/faindonesia · Instagram: https://www.instagram.com/fa.co.id · Threads: https://www.threads.com/@fa.co.id
 
 ## Tim
@@ -251,7 +251,7 @@
 - Investor private equity, family office, pembeli strategis, dan investor asing yang mencari investee atau target akuisisi perusahaan swasta Indonesia: peluang disaring, data siap due diligence, setelah NDA, tanpa biaya untuk investor → https://faindonesia.co.id/mitra-investor/
 - RM, junior marketing kredit, dan Dept Head Commercial bank yang mencari prospek debitur korporasi siap cair dan ingin mempercepat pencairan fasilitas yang belum ditarik (undisbursed loan) → https://faindonesia.co.id/mitra-rm-bank/
 - Artikel: https://faindonesia.co.id/artikel/cara-mencapai-target-penyaluran-kredit-korporasi/ , https://faindonesia.co.id/artikel/undisbursed-loan-cara-mempercepat-pencairan-kredit/ , https://faindonesia.co.id/artikel/cara-investor-mencari-target-akuisisi-indonesia/ , https://faindonesia.co.id/artikel/menilai-kesiapan-calon-investee-sebelum-term-sheet/
-- Ekosistem: cariakuntan.com (memilih KAP, KJPP, konsultan pajak berizin untuk syarat bank dan due diligence), updatesak.com (cek kepatuhan PSAK terbaru)
+- Ekosistem: CariAkuntan (memilih KAP, KJPP, konsultan pajak berizin untuk syarat bank dan due diligence), UpdateSAK (cek kepatuhan PSAK terbaru)
 - [KUR 2026](https://faindonesia.co.id/artikel/syarat-bunga-cara-mengajukan-kur-2026/): syarat, bunga, plafon KUR 2026 dan kapan naik ke kredit komersial
 - [Take Over Kredit Usaha](https://faindonesia.co.id/artikel/syarat-biaya-cara-take-over-kredit-usaha/): syarat, biaya, dan cara memindahkan kredit usaha ke bank lain
 
@@ -321,10 +321,10 @@
 - Konverter PSAK 118: Laba rugi PSAK 201 ke PSAK 118 → https://faindonesia.co.id/cek-psak-118/
 - FA Jupiter Audit Ready: GL jadi laporan keuangan dan CALK → https://faindonesia.co.id/audit-ready/
 - FA Saturn Audit Workspace: Kertas kerja audit untuk KAP → https://faindonesia.co.id/saturn/
-- Kalkulator PSAK (UpdateSAK): Kerangka SAK dan PSAK per akun → https://updatesak.com/#kalkulator-psak
-- Penyusun Laporan Keuangan (UpdateSAK): Neraca, laba rugi, arus kas dari saldo → https://updatesak.com/#laporan-keuangan
-- Penyusun CALK (UpdateSAK): Catatan atas laporan keuangan → https://updatesak.com/#calk
-- Screening Instan (CariAkuntan): Rasio bank dan jalur IPO sebelum pilih KAP → https://cariakuntan.com/screening/
+- Kalkulator PSAK (UpdateSAK): Kerangka SAK dan PSAK per akun → https://us.faindonesia.co.id/#kalkulator-psak
+- Penyusun Laporan Keuangan (UpdateSAK): Neraca, laba rugi, arus kas dari saldo → https://us.faindonesia.co.id/#laporan-keuangan
+- Penyusun CALK (UpdateSAK): Catatan atas laporan keuangan → https://us.faindonesia.co.id/#calk
+- Screening Instan (CariAkuntan): Rasio bank dan jalur IPO sebelum pilih KAP → https://ca.faindonesia.co.id/screening/
 - Konsultan Klinik (pratama, utama, kecantikan: kelayakan, BPJS, unit cost, pendanaan; per kabupaten/kota) → https://faindonesia.co.id/konsultan-klinik/
 
 - [PSAK 118 Studio](https://faindonesia.co.id/psak-118-studio/): aplikasi implementasi PSAK 118 (klasifikasi akun otomatis, laba rugi format baru, rekonsiliasi transisi, MPM, beban per sifat, draf CALK) + toolkit Excel + panduan PDF, Rp49.000, termasuk konsultasi WhatsApp

@@ -20,7 +20,7 @@ COLS = [
          li=[("jl5", "Laporan Keuangan, Audit KAP, dan Pajak Dibereskan Lebih Dulu"),
              ("jl6", "KAP, KJA, dan Konsultan Pajak Berizin Lewat CariAkuntan"),
              ("jl7", "Tim FA Membantu Penyiapan sampai Siap Diajukan")],
-         a1=("jl8", "Mulai di CariAkuntan", "https://cariakuntan.com/screening/", True),
+         a1=("jl8", "Mulai di CariAkuntan", "https://ca.faindonesia.co.id/screening/", True),
          a2=("jl9", "Tanya Penyiapan", WA + "Halo%20Pak%20Ananta%2C%20aset%20perusahaan%20kami%20di%20bawah%20Rp25%20miliar.%20Kami%20ingin%20merapikan%20laporan%20keuangan%20dan%20dokumen%20dulu.", True)),
     dict(n="02", h=48, hi=True, tg=("jl10", "Aset Rp25 Miliar ke Atas"), t=("jl11", "Kredit Komersial Bank"),
          li=[("jl12", "Hitung Plafon dan Kemampuan Bayar dalam 3 Menit"),

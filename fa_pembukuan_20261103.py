@@ -2,7 +2,7 @@
 """3 Nov 2026: kotak tautan dari halaman FA terkait ke halaman andalan cariakuntan.com/jasa-pembukuan/. Idempoten (penanda fa-pb)."""
 import os, re
 FA = os.path.join(os.path.dirname(os.path.abspath(__file__)), "FA-Indonesia_Website_SIAP-UPLOAD-v58")
-CA = "https://cariakuntan.com/jasa-pembukuan/"
+CA = "https://ca.faindonesia.co.id/jasa-pembukuan/"
 B = ('<!--fa-pb--><div style="margin:26px 0;padding:20px 22px;border:1px solid #444;border-radius:12px;background:#1e1e1e">'
      '<p style="margin:0 0 6px;font-weight:600">Jasa Pembukuan Terima Beres</p>'
      '<p style="margin:0 0 12px">Upload bon dan nota ke Google Drive, tim KJA Farhani yang menyusun laporan keuangan setiap bulan. UMKM mulai Rp900 ribu, PT dan CV mulai Rp2 juta per bulan.</p>'

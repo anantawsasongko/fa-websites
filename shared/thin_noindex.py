@@ -68,7 +68,7 @@ RULES = {
     "faindonesia": [re.compile(r"^wilayah/[^/]+/.+/index\.html$"),
                     re.compile(r"^(?:%s)/.+/index\.html$" % FA_FAM)],
 }
-DOMAIN = {"cariakuntan": "https://cariakuntan.com", "faindonesia": "https://faindonesia.co.id"}
+DOMAIN = {"cariakuntan": "https://ca.faindonesia.co.id", "faindonesia": "https://faindonesia.co.id"}
 
 
 def _url(site, rel):

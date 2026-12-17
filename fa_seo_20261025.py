@@ -201,7 +201,7 @@ def near(c):
 for c in CITIES:
     name, prov, reg, secs, note = c
     cs = slug(name); rname, rline = REGIONS[reg]
-    ca = f"https://cariakuntan.com/kota/{cs}/"
+    ca = f"https://ca.faindonesia.co.id/kota/{cs}/"
     nb = near(c)
     # --- konsultan rumah sakit per kota ---
     for kind in ["rs", "uc"]:
@@ -251,7 +251,7 @@ for c in CITIES:
             + (f'<h2>Kawasan Bisnis di {E(name)}</h2><p class="t">' + " · ".join(f'<a href="/wilayah/{cs}/{slug(k[0])}/">{E(k[0])}</a>' for k in kws) + "</p>" if kws else "")
             + f'<h2>Cari KAP, KJPP, dan Konsultan Pajak di {E(name)}</h2><p>Untuk memilih kantor akuntan publik, jasa penilai (KJPP), atau konsultan pajak berizin di {E(name)}, gunakan <a href="{ca}">cariakuntan.com/kota/{cs}</a>: <a href="{ca}kap/">KAP {E(name)}</a> · <a href="{ca}kjpp/">KJPP {E(name)}</a> · <a href="{ca}konsultan-pajak/">Konsultan Pajak {E(name)}</a> · <a href="{ca}jasa-laporan-keuangan/">Jasa Laporan Keuangan {E(name)}</a>.</p>'
             + f'<h2>KAP, KJA, dan Konsultan Pajak Mitra FA untuk {E(name)}</h2><p>FA {E(name)} bekerja dengan jaringan mitra lengkap: <a href="/kap-dhn/">KAP DHN &amp; Rekan</a> untuk audit, <b>KJA DHN</b> dan <a href="https://kja-farhani.pages.dev/" rel="noopener" target="_blank">KJA Farhani</a> untuk pembukuan dan penyusunan laporan keuangan, serta <b>KKP DHN</b> untuk konsultan pajak. Satu pintu dari pembukuan, audit, pajak, sampai kredit cair. <a href="/mitra-kap-kja/">Lihat mitra KAP dan KJA FA</a>.</p>'
-            + f'<p>Ingin membandingkan kantor lain? Gunakan <a href="{ca}">Cari Akuntan {E(name)}</a> untuk KAP, KJA, KJPP, dan konsultan pajak berizin di {E(name)}. Untuk cek standar akuntansi terbaru (PSAK, SAK EP, SAK EMKM), buka <a href="https://updatesak.com/">Update SAK</a>.</p>'
+            + f'<p>Ingin membandingkan kantor lain? Gunakan <a href="{ca}">Cari Akuntan {E(name)}</a> untuk KAP, KJA, KJPP, dan konsultan pajak berizin di {E(name)}. Untuk cek standar akuntansi terbaru (PSAK, SAK EP, SAK EMKM), buka <a href="https://us.faindonesia.co.id/">Update SAK</a>.</p>'
             + f'<h2>Kota Sekitar</h2><p class="t">' + " · ".join(f'<a href="/wilayah/{slug(x[0])}/">FA {E(x[0])}</a>' for x in nb) + "</p>")
     faq = [(f"Apa itu FA {name}?", f"FA {name} adalah layanan FA Indonesia (financial advisor) untuk perusahaan di {name}: kredit bank sampai cair, investor dan IPO, laporan keuangan, serta audit dan pajak bersama KAP, KJA, dan KKP mitra."),
            (f"Apakah FA Indonesia melayani perusahaan di {name}?", f"Ya. Perusahaan di {name}, {prov} kami layani secara daring dan dengan kunjungan lapangan terjadwal, untuk laporan keuangan, persiapan audit, kredit bank, investor, IPO, dan rumah sakit."),

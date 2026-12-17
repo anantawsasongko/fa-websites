@@ -13,7 +13,7 @@ from openpyxl.styles import Font, PatternFill, Alignment, Border, Side
 from openpyxl.utils import get_column_letter
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "out", "updatesak")
-D = "https://updatesak.com"
+D = "https://us.faindonesia.co.id"
 TODAY = "2026-11-12"
 E = html.escape
 def rd(p): return open(p, encoding="utf-8").read()
@@ -372,7 +372,7 @@ def run():
             '<h2 id="cara-pakai">Cara Pakai</h2><ol class="us-steps"><li>Download file Excel PSAK yang Anda perlukan.</li><li>Baca sheet Petunjuk, lalu isi sel berwarna kuning dengan angka perusahaan.</li><li>Tandai sheet Checklist, salin jurnal dari sheet Contoh Jurnal, dan simpan sebagai kertas kerja pendukung untuk auditor.</li></ol>'
             '<p class="note">Kertas kerja ini alat bantu yang disusun tim UpdateSAK, bukan kutipan teks standar dan bukan pengganti pertimbangan profesional. PSAK lain menyusul.</p>'
             '<h2 id="lanjut">Setelah Kertas Kerja</h2><p>Laporan keuangan lengkap dan CALK: <a href="https://faindonesia.co.id/audit-ready/?dari=updatesak">FA Jupiter</a>. Cek dampak PSAK 118 ke laba rugi: <a href="https://faindonesia.co.id/cek-psak-118/?dari=updatesak">Cek PSAK 118</a>. '
-            'Perlu penyusun atau auditor: <a href="https://faindonesia.co.id/audit-laporan-keuangan-per-industri/?dari=updatesak">audit dan laporan keuangan per industri</a> di FA Indonesia, atau <a href="https://cariakuntan.com/cek-kebutuhan/?dari=updatesak">cek kebutuhan jasa</a> di CariAkuntan.</p>'
+            'Perlu penyusun atau auditor: <a href="https://faindonesia.co.id/audit-laporan-keuangan-per-industri/?dari=updatesak">audit dan laporan keuangan per industri</a> di FA Indonesia, atau <a href="https://ca.faindonesia.co.id/cek-kebutuhan/?dari=updatesak">cek kebutuhan jasa</a> di CariAkuntan.</p>'
             f'<section class="us-tanya" aria-label="Tanya Ananta, CPA"><b class="t">Tanya Ananta, CPA</b><p>Kasus perusahaan Anda tidak pas dengan contoh di kertas kerja? Tanyakan langsung. Gratis, dijawab lewat WhatsApp.</p><div class="q"><a class="w" href="{wa(watxt)}" target="_blank" rel="noopener" data-us-q="kk">Tanya kasus perusahaan saya</a></div></section>\n'
             '</div></article>\n')
     n += wt(os.path.join(OUT, "kertas-kerja", "index.html"), headp + main + tail)

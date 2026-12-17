@@ -96,25 +96,25 @@ def faq_html(faq):
 TPL = rd(os.path.join(CA, 'artikel', 'beda-kap-kja-kkp-kjpp', 'index.html'))
 T_OT = 'Beda KAP, KJA, KKP, dan KJPP: Siapa Mengerjakan Apa'
 T_OD = 'Penjelasan singkat perbedaan Kantor Akuntan Publik, Kantor Jasa Akuntansi, Kantor Konsultan Pajak, dan Kantor Jasa Penilai Publik.'
-T_OU = 'https://cariakuntan.com/artikel/beda-kap-kja-kkp-kjpp/'
-OGIMG = 'https://cariakuntan.com/img/og-page/beranda.jpg'
+T_OU = 'https://ca.faindonesia.co.id/artikel/beda-kap-kja-kkp-kjpp/'
+OGIMG = 'https://ca.faindonesia.co.id/img/og-page/beranda.jpg'
 NAV_W = '<a aria-current="page" href="/artikel/">Wawasan</a>'
 
 def build(slug, title, desc, h1, label, sub, inner, ldtype, faq, crumb2=None, is_article=False, waq=None):
     assert len(title) <= 65, (slug, len(title)); assert len(desc) <= 158, (slug, len(desc))
-    url = 'https://cariakuntan.com/%s/' % slug
+    url = 'https://ca.faindonesia.co.id/%s/' % slug
     t = TPL
     t = sub1(r'<title>.*?</title>', '<title>%s</title>' % esc(title), t)
     t = t.replace(T_OD, esc(desc)).replace(T_OU, url).replace(esc(T_OT), esc(title)).replace(T_OT, esc(title))
-    t = t.replace('https://cariakuntan.com/img/og-art/beda-kap-kja-kkp-kjpp.jpg', OGIMG)
+    t = t.replace('https://ca.faindonesia.co.id/img/og-art/beda-kap-kja-kkp-kjpp.jpg', OGIMG)
     if not is_article: t = t.replace('<meta content="article" property="og:type"/>', '<meta content="website" property="og:type"/>').replace(NAV_W, '<a href="/artikel/">Wawasan</a>')
     old_q = q('Beda KAP, KJA, KKP, dan KJPP')
     t = t.replace(old_q, q(waq or h1))
-    crumbs = [{"@type": "ListItem", "position": 1, "name": "Beranda", "item": "https://cariakuntan.com/"}]
-    if crumb2: crumbs.append({"@type": "ListItem", "position": 2, "name": crumb2[0], "item": "https://cariakuntan.com" + crumb2[1]})
+    crumbs = [{"@type": "ListItem", "position": 1, "name": "Beranda", "item": "https://ca.faindonesia.co.id/"}]
+    if crumb2: crumbs.append({"@type": "ListItem", "position": 2, "name": crumb2[0], "item": "https://ca.faindonesia.co.id" + crumb2[1]})
     crumbs.append({"@type": "ListItem", "position": len(crumbs) + 1, "name": h1, "item": url})
     node = {"@type": ldtype, "name" if ldtype != 'Article' else "headline": h1, "description": desc, "url": url, "inLanguage": "id-ID",
-            "publisher": {"@type": "Organization", "name": "cariakuntan.com", "url": "https://cariakuntan.com/"}}
+            "publisher": {"@type": "Organization", "name": "cariakuntan.com", "url": "https://ca.faindonesia.co.id/"}}
     if ldtype == 'Article': node.update({"datePublished": TODAY, "dateModified": TODAY, "author": {"@type": "Organization", "name": "cariakuntan.com"}, "image": OGIMG})
     if ldtype == 'WebApplication': node.update({"applicationCategory": "BusinessApplication", "operatingSystem": "Web", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "IDR"}})
     graph = [node, {"@type": "BreadcrumbList", "itemListElement": crumbs}]

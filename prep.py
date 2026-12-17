@@ -83,9 +83,9 @@ for root, _, files in os.walk(fa):
         t2 = re.sub(r'<a class="btn solid sm" data-i18n="k8" href="/?#kontak">Kontak</a>', '', t)
         t2 = re.sub(r'<style id="nav4">.*?</style>', '', t2, flags=re.S)
         if '<li><a href="/buku/">Toko Buku</a></li>' in t2 and 'updatesak.com/">Update SAK</a></li>' not in t2:
-            t2 = t2.replace('<li><a href="/buku/">Toko Buku</a></li>', '<li><a href="/buku/">Toko Buku</a></li><li><a href="https://cariakuntan.com/">Cari Akuntan</a></li><li><a href="https://updatesak.com/">Update SAK</a></li>', 1)
+            t2 = t2.replace('<li><a href="/buku/">Toko Buku</a></li>', '<li><a href="/buku/">Toko Buku</a></li><li><a href="https://ca.faindonesia.co.id/">Cari Akuntan</a></li><li><a href="https://us.faindonesia.co.id/">Update SAK</a></li>', 1)
         if '<div class="chips2">' in t2 and 'chips2"><a href="/buku/">' not in t2:
-            t2 = t2.replace('<div class="chips2">', '<div class="chips2"><a href="/buku/">E-Book</a><a href="https://cariakuntan.com/" target="_blank" rel="noopener">Cari Akuntan</a><a href="https://updatesak.com/" target="_blank" rel="noopener">Update SAK</a>', 1)
+            t2 = t2.replace('<div class="chips2">', '<div class="chips2"><a href="/buku/">E-Book</a><a href="https://ca.faindonesia.co.id/" target="_blank" rel="noopener">Cari Akuntan</a><a href="https://us.faindonesia.co.id/" target="_blank" rel="noopener">Update SAK</a>', 1)
         if 'Navigasi utama' in t2 and 'id="nav4"' not in t2:
             t2 = t2.replace('</head>', NAV_CSS + '</head>', 1)
             if '"kbrd": "Home"' not in t2: t2 = t2.replace('"en": {', '"en": {"kbrd": "Home", "kapp": "Apps", "kebk": "E-Books", "kcak": "Find Accountants", "kusak": "SAK Updates", "kwws": "Explore", "ktoko": "Shop", ').replace('"zh": {', '"zh": {"kbrd": "首页", "kapp": "应用", "kebk": "电子书", "kcak": "找会计师", "kusak": "SAK 更新", "kwws": "探索", "ktoko": "商店", ')
@@ -300,7 +300,7 @@ for proj in ["cariakuntan", "faindonesia", "faindonesia-jupiter", "faindonesia-s
 # ---------- redirect-only untuk project Netlify lama (dipakai sekali, bukan deploy rutin) ----------
 NR = os.path.join(M, "netlify-redirect")
 if os.path.exists(NR): shutil.rmtree(NR)
-for name, target in [("kja-farhani", "https://kja-farhani.pages.dev"), ("faindonesia", "https://faindonesia.co.id"), ("cariakuntan", "https://cariakuntan.com")]:
+for name, target in [("kja-farhani", "https://kja-farhani.pages.dev"), ("faindonesia", "https://faindonesia.co.id"), ("cariakuntan", "https://ca.faindonesia.co.id")]:
     d = os.path.join(NR, name); os.makedirs(d)
     open(os.path.join(d, "_redirects"), "w").write(f"/*  {target}/:splat  301!\n")
     open(os.path.join(d, "index.html"), "w").write(f'<!doctype html><meta charset="utf-8"><link rel="canonical" href="{target}/"><meta http-equiv="refresh" content="0;url={target}/"><a href="{target}/">{target}</a>')
@@ -322,7 +322,7 @@ CTA = ('<section class="fa-cta" aria-label="Konsultasi"><style>'
        '<p>Kami cek dulu rasio dan laporan keuangan perusahaan Anda, supaya pengajuan tidak ditolak dan biaya audit tidak terbuang. Diskusi awal gratis.</p>'
        '<div class="b"><a class="w" href="' + WA_KREDIT + '" target="_blank" rel="noopener">Konsultasi Kredit via WhatsApp</a>'
        '<a class="l" href="/konsultan-kredit-bank/">Lihat Layanan Kredit Bank</a>'
-       '<a class="l" href="https://cariakuntan.com/screening/" target="_blank" rel="noopener">Screening Rasio Gratis</a></div></section>')
+       '<a class="l" href="https://ca.faindonesia.co.id/screening/" target="_blank" rel="noopener">Screening Rasio Gratis</a></div></section>')
 
 # (3 Nov 2026) CTA tambahan untuk pengguna aplikasi/kalkulator gratis: arahkan ke jasa LK & audit
 WA_LK = "https://wa.me/6282245260121?text=" + "Halo%20FA%20Indonesia%2C%20saya%20baru%20memakai%20aplikasi%20di%20website%20dan%20ingin%20dibantu%20menyusun%20laporan%20keuangan%20perusahaan%20kami."
@@ -406,7 +406,7 @@ US_BOX = ('<aside class="us-x" style="max-width:1080px;margin:32px auto;padding:
           '<div style="max-width:60ch"><b style="display:block;font-size:1.05rem;margin-bottom:4px">Cek PSAK Yang Berlaku dan Susun CALK Otomatis</b>'
           '<span style="font-size:.9rem;opacity:.8">Kalkulator gratis UpdateSAK: masukkan neraca dan laba rugi, ketahui kerangka SAK dan PSAK per akun, '
           'lalu salin CALK format auditor ke Word.</span></div>'
-          '<a href="https://updatesak.com/{path}" style="background:#1F5BFF;color:#fff;padding:11px 18px;font-weight:600;text-decoration:none;border-radius:4px">Buka UpdateSAK</a></aside>')
+          '<a href="https://us.faindonesia.co.id/{path}" style="background:#1F5BFF;color:#fff;padding:11px 18px;font-weight:600;text-decoration:none;border-radius:4px">Buka UpdateSAK</a></aside>')
 _n = 0
 for _d, _, _fs in os.walk(os.path.join(OUT, "faindonesia", "artikel")):
     _slug = os.path.basename(_d)
@@ -426,7 +426,7 @@ print("related ca", _rel.add_related(os.path.join(OUT, "cariakuntan"), "ca"))
 print("related us", _rel.add_related(os.path.join(OUT, "updatesak"), "us", extra_dirs=("update-psak-2026",)))
 import poster as _po
 print("og artikel fa", _po.apply(os.path.join(OUT, "faindonesia"), "fa", "https://faindonesia.co.id"))
-print("og artikel ca", _po.apply(os.path.join(OUT, "cariakuntan"), "ca", "https://cariakuntan.com"))
+print("og artikel ca", _po.apply(os.path.join(OUT, "cariakuntan"), "ca", "https://ca.faindonesia.co.id"))
 # tombol share di kalkulator dan apps (1 Nov 2026)
 import importlib.util as _ilu
 _tsp = _ilu.spec_from_file_location("tool_share", os.path.join(M, "shared", "tool_share.py")); _ts = _ilu.module_from_spec(_tsp); _tsp.loader.exec_module(_ts)
@@ -469,7 +469,7 @@ def add_magang_tab_us(root):
             p = os.path.join(d, f); t = open(p, encoding="utf-8").read()
             m = re.search(navre, t, re.S)
             if not m or "cariakuntan.com/magang/" in m.group(0): continue
-            tab = '<a href="https://cariakuntan.com/magang/?dari=updatesak">Magang</a>'
+            tab = '<a href="https://ca.faindonesia.co.id/magang/?dari=updatesak">Magang</a>'
             nav = m.group(0)
             mt = re.search(r'<a[^>]*faindonesia\.co\.id/toko/[^>]*>', nav)
             nav = nav[:mt.start()] + tab + nav[mt.start():] if mt else nav.replace("</nav>", tab + "</nav>")
@@ -509,7 +509,7 @@ for _r, _, _fs in os.walk(os.path.join(OUT, "cariakuntan")):
         if not _f.endswith(".html"): continue
         _p = os.path.join(_r, _f); _t = open(_p, encoding="utf-8").read()
         if "updatesak.com/\">Update SAK</a>" in _t or 'Kebijakan Privasi</a></span>' not in _t: continue
-        _t = _t.replace(' · <a href="https://faindonesia.co.id/kebijakan-privasi/">Kebijakan Privasi</a></span>', ' · <a href="https://updatesak.com/">Update SAK</a> · <a href="https://faindonesia.co.id/kebijakan-privasi/">Kebijakan Privasi</a></span>', 1)
+        _t = _t.replace(' · <a href="https://faindonesia.co.id/kebijakan-privasi/">Kebijakan Privasi</a></span>', ' · <a href="https://us.faindonesia.co.id/">Update SAK</a> · <a href="https://faindonesia.co.id/kebijakan-privasi/">Kebijakan Privasi</a></span>', 1)
         open(_p, "w", encoding="utf-8").write(_t)
 
 # ---------- Beranda jelas untuk pemilik usaha + bar ekosistem 3 situs (31 Okt 2026) ----------
@@ -518,7 +518,7 @@ ECO_CSS = ('<style id="ecobar-css">.ecobar{background:#0B0B0C;color:#cfcfcf;font
   '.ecobar a{color:#cfcfcf;text-decoration:none;white-space:nowrap}.ecobar a b{color:#fff;font-weight:600}.ecobar a.on{color:#fff;border-bottom:1px solid #fff}'
   '.ecobar span{opacity:.55}@media(max-width:600px){.ecobar .in{gap:4px 16px;font-size:12px;flex-wrap:nowrap}.ecobar .lbl,.ecobar a span{display:none}}</style>')
 def ECO(cur):
-    it = [("fa", "https://faindonesia.co.id/", "FA Indonesia", "Kredit, Investor, IPO"), ("ca", "https://cariakuntan.com/", "Cari Akuntan", "KAP, KJA, Pajak"), ("us", "https://updatesak.com/", "Update SAK", "Standar Akuntansi")]
+    it = [("fa", "https://faindonesia.co.id/", "FA Indonesia", "Kredit, Investor, IPO"), ("ca", "https://ca.faindonesia.co.id/", "Cari Akuntan", "KAP, KJA, Pajak"), ("us", "https://us.faindonesia.co.id/", "Update SAK", "Standar Akuntansi")]
     return ('<div class="ecobar" id="ecobar"><div class="in"><span class="lbl">Ekosistem FA:</span>' + "".join(
         f'<a href="{u}"{" class=on" if k == cur else ""}><b>{n}</b> <span>{d}</span></a>' for k, u, n, d in it) + '</div></div>')
 WANT_CSS = ('<style id="want-css">'
@@ -583,7 +583,7 @@ WANTS = {
    ("Cek Standar Akuntansi Saya", "Isi neraca dan laba rugi, dapat kerangka SAK, laporan keuangan, dan CALK.", "/#kalkulator", "Mulai Gratis", "calc"),
    ("Update SAK Terbaru", "PSAK, SAK EP, SAK EMKM, dan SAK Syariah yang berlaku 2026 sampai 2027.", "/update-psak-terbaru/", "Baca Update", "spark"),
    ("Belajar Standar Audit", "Ringkasan SA IAPI 2025 untuk auditor dan ujian CPA.", "/standar-audit/", "Mulai Belajar", "grad"),
-   ("Cari Akuntan Berizin", "KAP, KJA, dan konsultan pajak berizin di kota Anda.", "https://cariakuntan.com/", "Cari Akuntan", "search")]),
+   ("Cari Akuntan Berizin", "KAP, KJA, dan konsultan pajak berizin di kota Anda.", "https://ca.faindonesia.co.id/", "Cari Akuntan", "search")]),
 }
 _ECOK = {"faindonesia": "fa", "cariakuntan": "ca", "updatesak": "us"}
 for _proj, _k in _ECOK.items():

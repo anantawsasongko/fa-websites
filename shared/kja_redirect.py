@@ -2,7 +2,7 @@
 """3 Nov 2026: KJA Farhani tidak lagi punya website terpisah. kja-farhani.pages.dev menjadi redirect 301 ke ekosistem FA
 (halaman KJA Farhani di FA, jasa pembukuan di CariAkuntan, standar di UpdateSAK). Juga mengganti semua link pages.dev di situs lain."""
 import os, shutil, re
-FA = "https://faindonesia.co.id"; CA = "https://cariakuntan.com"; US = "https://updatesak.com"
+FA = "https://faindonesia.co.id"; CA = "https://ca.faindonesia.co.id"; US = "https://us.faindonesia.co.id"
 HOME = FA + "/kja-farhani/"
 MAP = [
  ("/kantor-jasa-akuntan-malang", CA + "/jasa-pembukuan/malang/"), ("/jasa-penyusunan-laporan-keuangan-malang", CA + "/jasa-pembukuan/malang/"),

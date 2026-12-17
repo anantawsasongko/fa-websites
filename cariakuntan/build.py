@@ -12,7 +12,7 @@ MAP = json.load(open(os.path.join(ROOT,"map.json")))
 HUBS = ["Jakarta","Surabaya","Medan","Makassar","Batam","Denpasar","Balikpapan","Jayapura","Morowali","Sorong"]
 
 SITE = os.path.join(ROOT, "site")
-DOMAIN = "https://cariakuntan.com"
+DOMAIN = "https://ca.faindonesia.co.id"
 WA = "6282245260121"
 TODAY = "2026-10-25"
 STYLE = open(os.path.join(ROOT, "base_style.html")).read()
@@ -601,7 +601,7 @@ for u in urls:
     sm += f"  <url><loc>{DOMAIN}{u}</loc><lastmod>{TODAY}</lastmod>{extra}</url>\n"
 open(os.path.join(SITE,"sitemap.xml"),"w").write(sm + "</urlset>\n")
 open(os.path.join(SITE,"robots.txt"),"w").write("".join(f"User-agent: {b}\nAllow: /\n\n" for b in ["*","Googlebot","Google-Extended","Bingbot","msnbot","GPTBot","OAI-SearchBot","ChatGPT-User","PerplexityBot","Perplexity-User","ClaudeBot","Claude-SearchBot","Claude-User","anthropic-ai","Applebot","Applebot-Extended","DuckDuckBot","DuckAssistBot","MistralAI-User","Amazonbot","CCBot","YouBot","cohere-ai"]) + f"Sitemap: {DOMAIN}/sitemap.xml\n")
-open(os.path.join(SITE,"_redirects"),"w").write("https://www.cariakuntan.com/*  https://cariakuntan.com/:splat  301!\n")
+open(os.path.join(SITE,"_redirects"),"w").write("https://ca.faindonesia.co.id/*  https://ca.faindonesia.co.id/:splat  301!\n")
 
 body = open(os.path.join(SITE,"index.html")).read()
 prev = '<title>Cari Akuntan</title>\n<meta name="claude:viewport-fit-sides" content="cover">\n' + FONTS + "\n" + STYLE + "\n" + EXTRA_CSS + "\n" + body[body.index("<body>")+6:body.index("</body>")]

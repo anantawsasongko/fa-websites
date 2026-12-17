@@ -15,8 +15,8 @@ _src = _src[:_src.index("# ================= 1. MITRA RM BANK")]
 _src = _src.replace('TODAY = "2026-10-27"', 'TODAY = "2026-10-28"').replace("27 Oktober 2026", "28 Oktober 2026")
 exec(compile(_src, "fa_mitra_helpers", "exec"))
 
-CA = "https://cariakuntan.com"
-US = "https://updatesak.com"
+CA = "https://ca.faindonesia.co.id"
+US = "https://us.faindonesia.co.id"
 ECO = ('<h2>Ekosistem yang Mendukung</h2>'
        + gain([
          ("CariAkuntan", f'Butuh KAP, KJPP, atau konsultan pajak yang diterima bank dan investor untuk audit, penilaian agunan, atau due diligence? <a href="{CA}/">cariakuntan.com</a> membantu memilihkan kantor berizin sesuai kelas rekanan.'),
@@ -184,7 +184,7 @@ a2 = (
  "<li><b>Bank dan RM</b> menetapkan syarat dan memutuskan pencairan sesuai kebijakan.</li>"
  "<li><b>Debitur</b> memenuhi syarat dan menyediakan data.</li>"
  "<li><b>Penasihat dari sisi debitur</b> membantu menyiapkan laporan keuangan, dokumen, dan koordinasi dengan KAP serta KJPP, tanpa menggantikan keputusan bank.</li></ul>"
- "<p>Untuk kebutuhan KAP atau KJPP yang diterima bank, debitur bisa memakai <a href=\"https://cariakuntan.com/\">CariAkuntan</a> untuk memilih kantor berizin sesuai kelas rekanan.</p>"
+ "<p>Untuk kebutuhan KAP atau KJPP yang diterima bank, debitur bisa memakai <a href=\"https://ca.faindonesia.co.id/\">CariAkuntan</a> untuk memilih kantor berizin sesuai kelas rekanan.</p>"
  "<h2>Bagaimana FA Indonesia Membantu</h2>"
  "<p>Tim FA Indonesia membantu debitur memenuhi syarat pencairan: laporan keuangan dan CALK, rekonsiliasi pajak, koordinasi audit dan penilaian, serta pemenuhan covenant. RM dan Commercial Head yang punya fasilitas tertahan bisa merujuk debiturnya lewat halaman <a href=\"/mitra-rm-bank/\">kerja sama untuk RM bank</a>.</p>")
 A2_FAQ = [

@@ -57,10 +57,10 @@ TOOLS = [
  ("/cek-psak-118/", "Konverter PSAK 118", "Laba rugi PSAK 201 ke PSAK 118", "akuntansi"),
  ("/audit-ready/", "FA Jupiter Audit Ready", "GL jadi laporan keuangan dan CALK", "akuntansi"),
  ("/saturn/", "FA Saturn Audit Workspace", "Kertas kerja audit untuk KAP", "audit"),
- ("https://updatesak.com/#kalkulator-psak", "Kalkulator PSAK (UpdateSAK)", "Kerangka SAK dan PSAK per akun", "akuntansi"),
- ("https://updatesak.com/#laporan-keuangan", "Penyusun Laporan Keuangan (UpdateSAK)", "Neraca, laba rugi, arus kas dari saldo", "akuntansi"),
- ("https://updatesak.com/#calk", "Penyusun CALK (UpdateSAK)", "Catatan atas laporan keuangan", "akuntansi"),
- ("https://cariakuntan.com/screening/", "Screening Instan (CariAkuntan)", "Rasio bank dan jalur IPO sebelum pilih KAP", "keuangan"),
+ ("https://us.faindonesia.co.id/#kalkulator-psak", "Kalkulator PSAK (UpdateSAK)", "Kerangka SAK dan PSAK per akun", "akuntansi"),
+ ("https://us.faindonesia.co.id/#laporan-keuangan", "Penyusun Laporan Keuangan (UpdateSAK)", "Neraca, laba rugi, arus kas dari saldo", "akuntansi"),
+ ("https://us.faindonesia.co.id/#calk", "Penyusun CALK (UpdateSAK)", "Catatan atas laporan keuangan", "akuntansi"),
+ ("https://ca.faindonesia.co.id/screening/", "Screening Instan (CariAkuntan)", "Rasio bank dan jalur IPO sebelum pilih KAP", "keuangan"),
 ]
 HUBS = [("/kalkulator-pajak/", "Kalkulator Pajak"), ("/kalkulator-keuangan/", "Kalkulator Keuangan"),
         ("/aplikasi-akuntansi-gratis/", "Aplikasi Akuntansi Gratis"), ("/aplikasi-audit-kap/", "Aplikasi Audit untuk KAP")]
@@ -375,7 +375,7 @@ hub_page("/kalkulator-pajak/", "FA Apps · Kalkulator Pajak", "Kalkulator Pajak 
    ("Pajak perusahaan setahun dan angsuran bulanan", '<a href="/kalkulator-pph-badan/">PPh Badan</a>', "PPh terutang, PPh 29, angsuran PPh 25"),
    ("Potongan di invoice vendor jasa, sewa, kontraktor, luar negeri", '<a href="/kalkulator-potput-ppn/">Potput dan PPN</a>', "PPN, PPh 23, 4(2), 26, 22, jumlah dibayar dan disetor"),
    ("Daftar aset tetap untuk SPT dan laporan keuangan", '<a href="/kalkulator-penyusutan-fiskal/">Penyusutan Fiskal</a>', "Jadwal susut fiskal dan komersial, koreksi fiskal, pajak tangguhan")])
- + '<h2>Butuh Lebih dari Kalkulator</h2><p>Rekonsiliasi SPT dengan laporan keuangan, koreksi fiskal, dan pendampingan pemeriksaan dikerjakan bersama konsultan pajak berizin mitra kami. Mulai dari <a href="https://cariakuntan.com/">cariakuntan.com</a> atau <a href="/jasa-penyusunan-laporan-keuangan/">jasa penyusunan laporan keuangan</a>. Belajar standar akuntansinya di <a href="https://updatesak.com/">UpdateSAK</a>.</p>',
+ + '<h2>Butuh Lebih dari Kalkulator</h2><p>Rekonsiliasi SPT dengan laporan keuangan, koreksi fiskal, dan pendampingan pemeriksaan dikerjakan bersama konsultan pajak berizin mitra kami. Mulai dari <a href="https://ca.faindonesia.co.id/">cariakuntan.com</a> atau <a href="/jasa-penyusunan-laporan-keuangan/">jasa penyusunan laporan keuangan</a>. Belajar standar akuntansinya di <a href="https://us.faindonesia.co.id/">UpdateSAK</a>.</p>',
  [("Apakah kalkulator pajak ini gratis dan perlu daftar?", "Gratis, tanpa daftar, tanpa kartu. Perhitungan berjalan di browser dan data tidak dikirim ke server."),
   ("Apakah hasilnya sudah aturan 2026?", "Ya. Tarif dan aturan yang dipakai dicantumkan di bagian Dasar Perhitungan tiap kalkulator dan diperbarui saat ada perubahan peraturan."),
   ("Apakah bisa dipakai untuk mengisi SPT?", "Sebagai simulasi dan pengecekan, ya. Pengisian SPT tetap mengikuti pembukuan dan bukti potong resmi di Coretax."),
@@ -401,18 +401,18 @@ hub_page("/kalkulator-keuangan/", "FA Apps · Kalkulator Keuangan", "Kalkulator 
  "Kalkulator keuangan online gratis untuk perusahaan: DSCR, kapasitas dan plafon kredit, cicilan pinjaman, rasio keuangan dan Altman Z, valuasi DCF dan WACC, valuasi rumah sakit, cek kelayakan IPO. Dihitung di browser.",
  "Kalkulator Keuangan", sel)
 
-cards, sel = tool_cards(hrefs=["/audit-ready/", "/cek-psak-118/", "https://updatesak.com/#laporan-keuangan", "https://updatesak.com/#calk", "https://updatesak.com/#kalkulator-psak", "https://cariakuntan.com/screening/"])
+cards, sel = tool_cards(hrefs=["/audit-ready/", "/cek-psak-118/", "https://us.faindonesia.co.id/#laporan-keuangan", "https://us.faindonesia.co.id/#calk", "https://us.faindonesia.co.id/#kalkulator-psak", "https://ca.faindonesia.co.id/screening/"])
 hub_page("/aplikasi-akuntansi-gratis/", "FA Apps · Aplikasi Akuntansi", "Aplikasi Akuntansi dan Laporan Keuangan Gratis Berbasis Web, Sesuai SAK",
  "Dari saldo akun atau general ledger sampai neraca, laba rugi, arus kas, dan CALK dengan format SAK EMKM, SAK EP, atau PSAK. Semua berjalan di browser, data tetap di tangan Anda.",
  "<h2>Pilih Aplikasi</h2>" + cards
  + "<h2>Mana yang Cocok untuk Anda</h2>" + tbl(["Situasi", "Aplikasi", "Catatan"], [
-   ("Punya saldo akun, ingin laporan keuangan lengkap sesuai SAK", '<a href="https://updatesak.com/#laporan-keuangan">Penyusun Laporan Keuangan UpdateSAK</a>', "Neraca, laba rugi, arus kas, perubahan ekuitas, gratis"),
-   ("Butuh CALK format auditor", '<a href="https://updatesak.com/#calk">Penyusun CALK UpdateSAK</a>', "Kebijakan akuntansi, rincian akun, pengungkapan wajib"),
+   ("Punya saldo akun, ingin laporan keuangan lengkap sesuai SAK", '<a href="https://us.faindonesia.co.id/#laporan-keuangan">Penyusun Laporan Keuangan UpdateSAK</a>', "Neraca, laba rugi, arus kas, perubahan ekuitas, gratis"),
+   ("Butuh CALK format auditor", '<a href="https://us.faindonesia.co.id/#calk">Penyusun CALK UpdateSAK</a>', "Kebijakan akuntansi, rincian akun, pengungkapan wajib"),
    ("Punya GL dari Accurate, Jurnal, Xero, akan diaudit", '<a href="/audit-ready/">FA Jupiter Audit Ready</a>', "Jurnal penyesuaian, lead schedule, checklist PBC; gratis dicoba"),
-   ("Belum tahu pakai SAK EMKM, SAK EP, atau PSAK", '<a href="https://updatesak.com/#kalkulator-psak">Kalkulator PSAK UpdateSAK</a>', "Kerangka yang tepat dan kewajiban audit"),
+   ("Belum tahu pakai SAK EMKM, SAK EP, atau PSAK", '<a href="https://us.faindonesia.co.id/#kalkulator-psak">Kalkulator PSAK UpdateSAK</a>', "Kerangka yang tepat dan kewajiban audit"),
    ("Laba rugi harus ikut PSAK 118 mulai 2027", '<a href="/cek-psak-118/">Konverter PSAK 118</a>', "Kategori, subtotal, rekonsiliasi MPM"),
-   ("Ingin tahu posisi rasio sebelum memilih KAP", '<a href="https://cariakuntan.com/screening/">Screening Instan CariAkuntan</a>', "Rasio bank dan jalur IPO dalam 3 menit")])
- + "<h2>Aplikasi Gratis vs Software Akuntansi Berlangganan</h2><p>Aplikasi di halaman ini bukan pengganti software pembukuan harian seperti Accurate atau Jurnal. Fungsinya di tahap berikutnya: mengubah saldo dan buku besar menjadi laporan keuangan yang formatnya benar, lengkap dengan CALK, dan siap diaudit atau diserahkan ke bank. Untuk pembukuan bulanan terima beres, lihat <a href=\"https://cariakuntan.com/jasa-pembukuan/\">jasa pembukuan CariAkuntan</a>.</p>",
+   ("Ingin tahu posisi rasio sebelum memilih KAP", '<a href="https://ca.faindonesia.co.id/screening/">Screening Instan CariAkuntan</a>', "Rasio bank dan jalur IPO dalam 3 menit")])
+ + "<h2>Aplikasi Gratis vs Software Akuntansi Berlangganan</h2><p>Aplikasi di halaman ini bukan pengganti software pembukuan harian seperti Accurate atau Jurnal. Fungsinya di tahap berikutnya: mengubah saldo dan buku besar menjadi laporan keuangan yang formatnya benar, lengkap dengan CALK, dan siap diaudit atau diserahkan ke bank. Untuk pembukuan bulanan terima beres, lihat <a href=\"https://ca.faindonesia.co.id/jasa-pembukuan/\">jasa pembukuan CariAkuntan</a>.</p>",
  [("Apakah aplikasi ini benar-benar gratis?", "Ya, semua bisa dipakai gratis dan hasil ringkasnya selalu gratis. Pengguna yang terbantu bisa mendukung lewat donasi QRIS."),
   ("Apakah perlu instal atau membuat akun?", "Tidak. Semua berbasis web dan berjalan di browser laptop maupun HP. Penyimpanan proyek FA Jupiter memakai Google Drive akun Anda sendiri."),
   ("Format laporannya sesuai standar apa?", "SAK EMKM, SAK EP, dan PSAK (SAK Umum) dengan penomoran SAK Indonesia yang berlaku sesuai SAK Online IAI."),
@@ -421,15 +421,15 @@ hub_page("/aplikasi-akuntansi-gratis/", "FA Apps · Aplikasi Akuntansi", "Aplika
  "Aplikasi akuntansi gratis berbasis web: penyusun laporan keuangan dan CALK sesuai SAK EMKM, SAK EP, PSAK, FA Jupiter audit ready dari general ledger, kalkulator PSAK, konverter PSAK 118. Tanpa instal, data di browser Anda.",
  "Aplikasi Akuntansi Gratis", sel)
 
-cards, sel = tool_cards(hrefs=["/saturn/", "/audit-ready/", "https://updatesak.com/#calk", "https://cariakuntan.com/screening/"])
+cards, sel = tool_cards(hrefs=["/saturn/", "/audit-ready/", "https://us.faindonesia.co.id/#calk", "https://ca.faindonesia.co.id/screening/"])
 hub_page("/aplikasi-audit-kap/", "FA Apps · Audit", "Aplikasi dan Software Audit untuk KAP: Kertas Kerja, Materialitas, Risk Assessment, Audit Ready",
  "Dua sisi meja audit dalam satu ekosistem: FA Saturn untuk kantor akuntan publik yang mengelola engagement, FA Jupiter untuk perusahaan yang menyiapkan laporan keuangan audit ready.",
  "<h2>Pilih Aplikasi</h2>" + cards
  + "<h2>Untuk Kantor Akuntan Publik</h2><p><a href=\"/saturn/\">FA Saturn</a> mengganti kumpulan file Excel dan folder yang tersebar dengan satu ruang kerja: penerimaan klien, materialitas, walkthrough dan test of control, Combined Risk Assessment, program audit per siklus, kertas kerja substantif, review notes, dan sign-off berjenjang sampai partner. Template untuk jasa, dagang, manufaktur, konstruksi, rumah sakit, dan BPR, dengan pembeda Complex dan Non-Complex Entity. File engagement disimpan di Google Drive KAP sendiri.</p>"
  "<h2>Untuk Perusahaan yang Diaudit</h2><p><a href=\"/audit-ready/\">FA Jupiter</a> mengubah general ledger menjadi trial balance, laporan keuangan, CALK, lead schedule, dan checklist PBC, sehingga auditor datang ke data yang sudah rapi dan jumlah temuan turun. Cocok untuk audit pertama kali, syarat kredit bank, laporan tahunan PT, dan persiapan IPO.</p>"
- "<h2>Standar yang Dirujuk</h2><ul><li>Standar Audit SA 200 sampai SA 810, SMM 1 dan SMM 2 edisi IAPI yang berlaku. Ringkasannya ada di <a href=\"https://updatesak.com/standar-audit/\">UpdateSAK Standar Audit</a>.</li>"
+ "<h2>Standar yang Dirujuk</h2><ul><li>Standar Audit SA 200 sampai SA 810, SMM 1 dan SMM 2 edisi IAPI yang berlaku. Ringkasannya ada di <a href=\"https://us.faindonesia.co.id/standar-audit/\">UpdateSAK Standar Audit</a>.</li>"
  "<li>SAK EMKM, SAK EP, dan PSAK dengan penomoran SAK Online IAI untuk asersi dan pengungkapan.</li><li>Metodologi lengkap di <a href=\"/saturn/metodologi/\">Metodologi FA Saturn</a> dan <a href=\"/galaxy/\">FA Galaxy</a>.</li></ul>"
- "<h2>Belum Punya KAP</h2><p>Perusahaan yang baru akan diaudit bisa memetakan kebutuhan dan kelas KAP yang sesuai di <a href=\"https://cariakuntan.com/\">cariakuntan.com</a>, atau langsung ke <a href=\"/kap-dhn/\">KAP DHN &amp; Rekan</a>, KAP mitra di jaringan FA.</p>",
+ "<h2>Belum Punya KAP</h2><p>Perusahaan yang baru akan diaudit bisa memetakan kebutuhan dan kelas KAP yang sesuai di <a href=\"https://ca.faindonesia.co.id/\">cariakuntan.com</a>, atau langsung ke <a href=\"/kap-dhn/\">KAP DHN &amp; Rekan</a>, KAP mitra di jaringan FA.</p>",
  [("Apakah FA Saturn bisa dipakai KAP kecil dengan 2 sampai 5 staf?", "Justru untuk itu dirancang. Tidak perlu server, file di Google Drive KAP, dan template sudah siap untuk enam industri."),
   ("Apakah kertas kerjanya memenuhi SA 230 tentang dokumentasi audit?", "Struktur kertas kerja, referensi silang, penanggung jawab, tanggal, dan review notes disusun mengikuti SA 230 dan SA 220. Kelengkapan isi tetap tanggung jawab tim audit."),
   ("Apa beda FA Saturn dan FA Jupiter?", "FA Saturn dipakai auditor (KAP) untuk mengelola engagement. FA Jupiter dipakai perusahaan atau KJA untuk menyiapkan laporan keuangan yang siap diaudit. Keduanya bisa saling membaca checklist PBC."),

@@ -112,7 +112,7 @@ html += header(ID, "mag") + f'''<main>
 <section id="penugasan"><div class="wrap">
   <div class="head"><p class="label">Penugasan</p><h2>Lima Penugasan Inti, Semuanya Wajib</h2><p>Dikerjakan mandiri dengan rujukan materi di updatesak.com, berjalan bersama proyek kontribusi Anda. Output berupa file kerja Excel/Word dan logbook mingguan; tim kami memberi review atas hasilnya.</p></div>
   <div class="mg-tl">{_tl}</div>
-  <p class="note">Perangkat kerja: <a href="https://faindonesia.co.id/apps/" target="_blank" rel="noopener">faindonesia.co.id/apps</a> (penyusunan LK, konversi PSAK 118, FA Saturn) dan materi teknis <a href="https://updatesak.com/" target="_blank" rel="noopener">updatesak.com</a>.</p>
+  <p class="note">Perangkat kerja: <a href="https://faindonesia.co.id/apps/" target="_blank" rel="noopener">faindonesia.co.id/apps</a> (penyusunan LK, konversi PSAK 118, FA Saturn) dan materi teknis <a href="https://us.faindonesia.co.id/" target="_blank" rel="noopener">updatesak.com</a>.</p>
 </div></section>
 <section id="daftar"><div class="wrap">
   <div class="mg-two">

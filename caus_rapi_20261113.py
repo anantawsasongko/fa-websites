@@ -342,11 +342,11 @@ def common(t, rel, site):
         if "<!--rx13n-->" not in t:
             add = ('<!--rx13n--> · <a href="/magang/">Magang</a> · <a href="https://faindonesia.co.id/toko/?dari=cariakuntan">Toko</a>'
                    ' · <a href="/cek-kebutuhan/">Cek Kebutuhan</a>')
-            k = ' · <a href="https://updatesak.com/">Update SAK</a>'
+            k = ' · <a href="https://us.faindonesia.co.id/">Update SAK</a>'
             j = t.rfind(k, t.rfind("<footer"))
             if j > 0: t = t[:j] + add + t[j:]
     else:
-        t = t.replace(' · <a href="https://cariakuntan.com/magang/?dari=updatesak">Magang</a> · <a href="https://faindonesia.co.id/toko/', ' · <a href="https://faindonesia.co.id/toko/')
+        t = t.replace(' · <a href="https://ca.faindonesia.co.id/magang/?dari=updatesak">Magang</a> · <a href="https://faindonesia.co.id/toko/', ' · <a href="https://faindonesia.co.id/toko/')
         if "<!--rx13n-->" not in t:
             add = ('<!--rx13n--><a href="/kertas-kerja/">Kertas Kerja</a> · <a href="https://faindonesia.co.id/toko/?dari=updatesak">Toko</a> · ')
             f = t.rfind("<footer")

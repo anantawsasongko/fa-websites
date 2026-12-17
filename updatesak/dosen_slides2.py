@@ -18,7 +18,7 @@ def em_lr(c, top):
 
 DEMKM = dict(slug="sak-emkm-laporan-keuangan-umkm", short="SAK EMKM", kick="Akuntansi Keuangan · Entitas Mikro, Kecil, dan Menengah",
              judul="SAK EMKM: Laporan Keuangan untuk Usaha Mikro, Kecil, dan Menengah", cover=["SAK EMKM: Laporan Keuangan", "Usaha Mikro, Kecil, Menengah"],
-             sub="Siapa yang boleh memakai, tiga laporan, dan contoh angka", url="https://updatesak.com/update-sak-emkm/", psak=None,
+             sub="Siapa yang boleh memakai, tiga laporan, dan contoh angka", url="https://us.faindonesia.co.id/update-sak-emkm/", psak=None,
              desk="Kriteria pengguna, asumsi dasar, tiga komponen laporan keuangan, dan contoh laba rugi toko roti.",
              slides=[
     dict(t="Tujuan Pembelajaran", k="Pertemuan ini", b=[
@@ -71,7 +71,7 @@ def at_tab(c, top):
 
 D216 = dict(slug="psak-216-aset-tetap-penyusutan", short="PSAK 216", kick="Akuntansi Keuangan · Aset Tetap",
             judul="PSAK 216 Aset Tetap: Pengakuan, Pengukuran, dan Penyusutan", cover=["PSAK 216: Aset Tetap", "dan Penyusutan"],
-            sub="Biaya perolehan, model biaya dan revaluasi, metode penyusutan", url="https://updatesak.com/psak/216/", psak=216,
+            sub="Biaya perolehan, model biaya dan revaluasi, metode penyusutan", url="https://us.faindonesia.co.id/psak/216/", psak=216,
             desk="Unsur biaya perolehan, model biaya dan revaluasi, perbandingan garis lurus dan saldo menurun ganda.",
             slides=[
     dict(t="Tujuan Pembelajaran", k="Pertemuan ini", b=[
@@ -123,7 +123,7 @@ def pph_tab(c, top):
 
 D212 = dict(slug="psak-212-pajak-penghasilan-tangguhan", short="PSAK 212", kick="Akuntansi Keuangan · Pajak Penghasilan",
             judul="PSAK 212 Pajak Penghasilan: Pajak Kini dan Pajak Tangguhan", cover=["PSAK 212: Pajak Kini", "dan Pajak Tangguhan"],
-            sub="Beda temporer, beda permanen, dan rekonsiliasi tarif efektif", url="https://updatesak.com/psak/212/", psak=212,
+            sub="Beda temporer, beda permanen, dan rekonsiliasi tarif efektif", url="https://us.faindonesia.co.id/psak/212/", psak=212,
             desk="Beda temporer dan permanen, aset dan liabilitas pajak tangguhan, rekonsiliasi fiskal, dan tarif efektif.",
             slides=[
     dict(t="Tujuan Pembelajaran", k="Pertemuan ini", b=[
@@ -176,7 +176,7 @@ def inv_tab(c, top):
 
 D202 = dict(slug="psak-202-persediaan-fifo-rata-rata", short="PSAK 202", kick="Akuntansi Keuangan · Persediaan",
             judul="PSAK 202 Persediaan: Rumus Biaya dan Nilai Realisasi Neto", cover=["PSAK 202: Persediaan", "FIFO, Rata-rata, dan NRV"],
-            sub="Biaya persediaan, rumus biaya, dan penurunan ke nilai realisasi neto", url="https://updatesak.com/psak/202/", psak=202,
+            sub="Biaya persediaan, rumus biaya, dan penurunan ke nilai realisasi neto", url="https://us.faindonesia.co.id/psak/202/", psak=202,
             desk="Unsur biaya persediaan, FIFO dan rata-rata tertimbang, penurunan ke nilai realisasi neto, dan contoh angka.",
             slides=[
     dict(t="Tujuan Pembelajaran", k="Pertemuan ini", b=[
@@ -213,7 +213,7 @@ D202 = dict(slug="psak-202-persediaan-fifo-rata-rata", short="PSAK 202", kick="A
 # ---------- Menulis untuk Jurnal Scopus ----------
 DSC = dict(slug="menulis-dan-submit-artikel-jurnal-scopus", short="Publikasi", kick="Ruang Dosen · Publikasi Internasional",
            judul="Menulis dan Submit Artikel Akuntansi ke Jurnal Scopus", cover=["Menulis dan Submit Artikel", "ke Jurnal Scopus"],
-           sub="Memilih jurnal, menyusun naskah, cover letter, dan membalas reviewer", url="https://updatesak.com/dosen/panduan-submit-scopus/", psak=None,
+           sub="Memilih jurnal, menyusun naskah, cover letter, dan membalas reviewer", url="https://us.faindonesia.co.id/dosen/panduan-submit-scopus/", psak=None,
            desk="Langkah dari memilih jurnal sampai membalas reviewer, cocok untuk pelatihan internal prodi atau bimbingan mahasiswa S2 dan S3.",
            slides=[
     dict(t="Memilih Jurnal yang Tepat", k="Langkah 1", b=[

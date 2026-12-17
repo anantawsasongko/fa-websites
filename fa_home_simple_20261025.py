@@ -268,7 +268,7 @@ JELAJAH = f'''<section class="block alt hs" id="jelajahi">
 <a href="/buku/">{ICON["book"]}{t("hs43","b")}{t("hs44")}</a>
 <a href="/artikel/">{ICON["ins"]}{t("hs45","b")}{t("hs46")}</a>
 </div>
-<div class="cabar"><span data-i18n="hs47">{T["hs47"][0]}</span><a href="https://cariakuntan.com/" target="_blank" rel="noopener" data-i18n="hs48">{T["hs48"][0]} &#8594;</a></div>
+<div class="cabar"><span data-i18n="hs47">{T["hs47"][0]}</span><a href="https://ca.faindonesia.co.id/" target="_blank" rel="noopener" data-i18n="hs48">{T["hs48"][0]} &#8594;</a></div>
 </div>
 </section>
 '''
@@ -299,7 +299,7 @@ def fix_links(s, here):
     return s
 
 # kotak ke-4 Lini Usaha: CariAkuntan (pendampingan)
-CA_CARD = ('<a class="eco-ca" href="https://cariakuntan.com/" target="_blank" rel="noopener">'
+CA_CARD = ('<a class="eco-ca" href="https://ca.faindonesia.co.id/" target="_blank" rel="noopener">'
            '<span class="lgbox ca-lg" aria-label="CariAkuntan"><span class="cabox">C<i>A</i></span><span class="caw">Cari<b>Akuntan</b></span></span>'
            '<span data-i18n="hs53">Pendampingan cari KAP, KJPP, dan profesi penunjang</span></a>')
 T["hs53"] = ("Pendampingan cari KAP, KJPP, dan profesi penunjang", "Guidance to find audit firms, valuers and other professionals", "协助寻找会计师事务所、评估师及其他专业服务")

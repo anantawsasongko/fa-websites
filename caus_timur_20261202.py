@@ -170,7 +170,7 @@ TPL_T = "Kovenan Bank dan Klasifikasi Utang: Menghitung DSCR dan DER serta Dampa
 TPL_D = ("Cara menghitung DSCR, DER, dan rasio lancar dalam perjanjian kredit, serta dampak pelanggaran kovenan terhadap "
          "klasifikasi utang menurut amendemen PSAK 201.")
 US_SLUG = "psak-usaha-indonesia-timur-nikel-tambang-perikanan"
-US_URL = f"https://updatesak.com/artikel/{US_SLUG}/"
+US_URL = f"https://us.faindonesia.co.id/artikel/{US_SLUG}/"
 UT = "PSAK untuk Usaha di Indonesia Timur: Nikel, Tambang, Perikanan, Wisata, dan Proyek"
 UST = "PSAK untuk Usaha Indonesia Timur: Nikel, Tambang, Perikanan"
 UD = ("PSAK yang paling sering dipakai usaha di Sulawesi, NTB, NTT, Maluku, dan Papua: kurs valas, kontrak, sewa alat, "
@@ -304,16 +304,16 @@ t = TPL
 head, rest = t.split("</head>", 1)
 head = re.sub(r"<title>.*?</title>", f"<title>{E(UST)}</title>", head, count=1, flags=re.S)
 head = head.replace(esc(TPL_D), esc(UD)).replace(TPL_D, esc(UD)).replace(esc(TPL_T), esc(UT)).replace(TPL_T, esc(UT))
-head = head.replace(f"https://updatesak.com/artikel/{TPL_SLUG}/", US_URL)
-head = head.replace(f"https://updatesak.com/img/share/art-{TPL_SLUG}-og.jpg", "https://updatesak.com/img/og-page/beranda.jpg")
+head = head.replace(f"https://us.faindonesia.co.id/artikel/{TPL_SLUG}/", US_URL)
+head = head.replace(f"https://us.faindonesia.co.id/img/share/art-{TPL_SLUG}-og.jpg", "https://us.faindonesia.co.id/img/og-page/beranda.jpg")
 graph = [{"@type": "Article", "headline": UT, "description": UD, "inLanguage": "id", "url": US_URL, "mainEntityOfPage": US_URL,
-          "image": "https://updatesak.com/img/og-page/beranda.jpg", "datePublished": TODAY, "dateModified": TODAY,
+          "image": "https://us.faindonesia.co.id/img/og-page/beranda.jpg", "datePublished": TODAY, "dateModified": TODAY,
           "keywords": "psak nikel, psak tambang, psak 241 perikanan, psak 221 kurs, provisi reklamasi, indonesia timur",
-          "articleSection": CAT, "author": {"@type": "Organization", "name": "Tim UpdateSAK", "url": "https://updatesak.com/"},
-          "publisher": {"@type": "Organization", "name": "UpdateSAK", "url": "https://updatesak.com/"}},
+          "articleSection": CAT, "author": {"@type": "Organization", "name": "Tim UpdateSAK", "url": "https://us.faindonesia.co.id/"},
+          "publisher": {"@type": "Organization", "name": "UpdateSAK", "url": "https://us.faindonesia.co.id/"}},
          {"@type": "BreadcrumbList", "itemListElement": [
-             {"@type": "ListItem", "position": 1, "name": "UpdateSAK", "item": "https://updatesak.com/"},
-             {"@type": "ListItem", "position": 2, "name": "Eksplor", "item": "https://updatesak.com/eksplor/"},
+             {"@type": "ListItem", "position": 1, "name": "UpdateSAK", "item": "https://us.faindonesia.co.id/"},
+             {"@type": "ListItem", "position": 2, "name": "Eksplor", "item": "https://us.faindonesia.co.id/eksplor/"},
              {"@type": "ListItem", "position": 3, "name": UT, "item": US_URL}]},
          {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in UFAQ]}]
 old_ld = re.search(r'<script type="application/ld\+json">(.*?)</script>', head, re.S)
