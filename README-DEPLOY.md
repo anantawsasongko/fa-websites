@@ -1120,3 +1120,11 @@ shared/dhn/dhn.py (dipanggil prep.py sebelum zip): kartu KAP DHN (logo, izin KMK
   Lainnya (CariAkuntan, UpdateSAK, Jurnal Accurance, Penerbit FA, artikel, layanan, RFP, keluarga FA).
   Daftar link di TABS (script cek semua path ada). Tab halaman aktif diberi class on. CSS #fx17-css, JS #fx17-js (satu terbuka, klik luar/Escape menutup, label tab ikut tombol bahasa). HP: grid 5 kolom, panel selebar layar, bisa di-scroll.
 - Belum ada halaman sustainability report; tambahkan ke TABS Advisory bila halamannya dibuat. Folder toko/bayar/kkx/api tidak disentuh.
+
+## 17 Des 2026 (5): Bagan kembar diganti bagan unik
+- Bos 12.37: bagan dan animasi masih copy paste. Audit out/faindonesia: bagan orbit yang sama (svg.hub dari hub_svg fa_keluarga) dipakai 3 halaman; Alur Audit (ol.flow5) identik di 23 halaman audit per industri.
+- `fa_visual_unik_20261217.py` (idempoten, --dry, JALANKAN PALING AKHIR, sesudah fa_keluarga_20261216.py dan fa_jurnal_20261217.py yang masih menulis svg.hub):
+  /cariakuntan-dan-updatesak/ = pohon ekosistem (svg.vu-eco: FA di atas, 5 cabang dengan alamat situs, garis tergambar, titik berjalan);
+  /frontiers-in-accounting-and-assurance/ = alur double-blind review (svg.vu-rev); /penerbit-fa/ = rak buku 8 kategori (svg.vu-shelf).
+  23 halaman audit-laporan-keuangan-<industri>/: langkah Perikatan dan Pekerjaan lapangan khas per industri (tabel IND).
+- Sisa kemiripan yang disengaja: 510 halaman kota akuntan forensik memakai alur yang sama (layanan sama per kota); komponen p16 di 4 halaman produk memakai kerangka sama tetapi isi berbeda.
