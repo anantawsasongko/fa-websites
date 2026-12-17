@@ -49,19 +49,19 @@ TL = [("10 d", "Desk decision", "working days"), ("2+", "Double-blind review", "
 
 def hero(us=False):
     hub = K.hub_svg([("Accounting", "Reporting", C, 90, 90), ("Auditing", "Quality", "#4f8cff", 430, 90), ("Assurance", "Sustainability", "#19b5a5", 90, 330), ("Technology", "AI · Data", "#e86fb0", 430, 330)])
-    hub = hub.replace(">FA</text>", ">FAA</text>").replace(">INDONESIA</text>", ">JOURNAL</text>").replace("FA Indonesia dan keluarga situsnya", "Frontiers in Accounting and Assurance: scope")
+    hub = hub.replace(">FA</text>", ">ACCURANCE</text>").replace('font-size="20" text-anchor="middle" font-family="Georgia,serif">ACCURANCE','font-size="13" text-anchor="middle" font-family="Georgia,serif">ACCURANCE').replace(">INDONESIA</text>", ">JOURNAL</text>").replace("FA Indonesia dan keluarga situsnya", "Frontiers in Accounting and Assurance: scope")
     acts = ('<a class="p" style="--c:%s" href="%s">Submit a manuscript</a>' % (C, MAILTO)) + (
         '<a href="%s%s" rel="noopener">Journal home</a>' % (SITE, SLUG) if us else '<a href="#policies">Policies</a><a href="#editors">Editorial team</a>')
-    return ('<div class="kpw"><div class="khero"><div><p class="key">%s</p><h1>Frontiers in Accounting and Assurance</h1>'
+    return ('<div class="kpw"><div class="khero"><div><p class="key">%s</p><h1>Accurance</h1><p class="key" style="letter-spacing:.08em;font-size:14px;text-transform:none">Frontiers in Accounting and Assurance</p>'
             '<p class="jtag">Where accounting is questioned, and assurance is earned.</p>'
             '<p class="kld">An open-access, double-blind peer-reviewed journal on accounting, auditing and assurance. Published by FA Indonesia.</p>'
             '<div class="kact">%s</div><p style="margin-top:16px"><span class="jst">First issue: June 2027</span><span class="jst">ISSN: to be applied for after the first issue</span></p></div>%s</div></div>'
-            % ("Call for papers" if us else "FAA · A journal by FA Indonesia", acts, hub))
+            % ("Call for papers" if us else "Accurance · A journal by FA Indonesia", acts, hub))
 
 
 def facts():
     return ('<div class="kpw" style="padding-top:0">%s</div>' % K.table(["", "Journal at a glance"], [
-        ["Abbreviation", "FAA"], ["Publisher", "FA Indonesia"], ["Language", "English"], ["Frequency", "Two issues a year: June and December"],
+        ["Short title", "Accurance"], ["Publisher", "FA Indonesia"], ["Language", "English"], ["Frequency", "Two issues a year: June and December"],
         ["Access", "Open access, CC BY 4.0, authors keep copyright"], ["Article processing charge", "None for Volumes 1 and 2"],
         ["Peer review", "Double-blind, at least two reviewers"], ["Indexing", "Not yet indexed. Targets: Sinta, DOAJ, Scopus"]]))
 
@@ -69,7 +69,7 @@ def facts():
 def scope():
     return ('<div class="kpw" style="padding-top:0"><h2 class="krv">Focus and Scope</h2><div class="kch krv">%s</div>%s</div>'
             % ("".join("<span>%s</span>" % E(t) for t in TOPICS),
-               K.fold("Read the full scope", "<p>FAA publishes original research on how accounting, auditing and assurance are designed, practised, regulated and contested. The journal is open to every research tradition that can defend its method: archival and experimental studies, qualitative fieldwork, critical and interpretive essays, design-science work on audit methodology, and systematic reviews. Replication studies and well-argued null results are welcome.</p><p>Priority goes to work that moves a frontier: a new assurance subject matter, a standard under revision, a technology that changes audit evidence, or a setting existing theory has not reached. Evidence from emerging and developing economies is central, and every paper states its implications for standard setters, audit firms, regulators or those charged with governance.</p>")))
+               K.fold("Read the full scope", "<p>Accurance publishes original research on how accounting, auditing and assurance are designed, practised, regulated and contested. The journal is open to every research tradition that can defend its method: archival and experimental studies, qualitative fieldwork, critical and interpretive essays, design-science work on audit methodology, and systematic reviews. Replication studies and well-argued null results are welcome.</p><p>Priority goes to work that moves a frontier: a new assurance subject matter, a standard under revision, a technology that changes audit evidence, or a setting existing theory has not reached. Evidence from emerging and developing economies is central, and every paper states its implications for standard setters, audit firms, regulators or those charged with governance.</p>")))
 
 
 def timeline():
@@ -109,8 +109,8 @@ COVER = ('<svg viewBox="0 0 300 420" role="img" aria-label="Cover: Frontiers in 
          '<rect width="300" height="420" fill="#0f1114"/><rect x="14" y="14" width="272" height="392" fill="none" stroke="#c9a227"/>'
          '<circle cx="150" cy="250" r="70" fill="none" stroke="#c9a227" stroke-width="1"/><ellipse cx="150" cy="250" rx="110" ry="26" fill="none" stroke="#c9a227" stroke-width="1" transform="rotate(-18 150 250)"/>'
          '<circle cx="150" cy="250" r="34" fill="none" stroke="#fff" stroke-width=".8" opacity=".6"/>'
-         '<text x="30" y="62" fill="#c9a227" font-size="11" letter-spacing="3" font-family="Poppins,sans-serif">FAA</text>'
-         '<text x="30" y="100" fill="#fff" font-size="25" font-family="Georgia,serif">Frontiers in</text><text x="30" y="130" fill="#fff" font-size="25" font-family="Georgia,serif">Accounting and</text><text x="30" y="160" fill="#fff" font-size="25" font-family="Georgia,serif">Assurance</text>'
+         '<text x="30" y="62" fill="#c9a227" font-size="11" letter-spacing="3" font-family="Poppins,sans-serif">ACCURANCE</text>'
+         '<text x="30" y="112" fill="#fff" font-size="40" font-family="Georgia,serif">Accurance</text><text x="30" y="140" fill="#c9a227" font-size="12.5" font-family="Georgia,serif" font-style="italic">Frontiers in Accounting and Assurance</text>'
          '<text x="30" y="362" fill="#ddd" font-size="11" font-family="Poppins,sans-serif">Volume 1 · Number 1 · June 2027</text><text x="30" y="382" fill="#c9a227" font-size="10" letter-spacing="2" font-family="Poppins,sans-serif">FA INDONESIA</text></svg>')
 NAVCSS = """<style id="jf17-nav">.kf .jn{display:flex;gap:6px;overflow-x:auto;border-bottom:1px solid var(--ln);padding-bottom:10px}
 .kf .jn a{white-space:nowrap;padding:8px 14px;border-radius:999px;text-decoration:none;color:#ddd;font-size:14px;border:1px solid transparent}
@@ -127,7 +127,7 @@ def issues():
 
 
 def sub_main(cur, h1, lead, body):
-    return ('<main id="top" class="kf" lang="en">%s%s%s%s<div class="kpw" style="padding-bottom:10px"><p class="key">Frontiers in Accounting and Assurance</p><h1>%s</h1><p class="kld">%s</p></div>%s%s</main>'
+    return ('<main id="top" class="kf" lang="en">%s%s%s%s<div class="kpw" style="padding-bottom:10px"><p class="key">Accurance · Frontiers in Accounting and Assurance</p><h1>%s</h1><p class="kld">%s</p></div>%s%s</main>'
             % (K.CSS, EXTRA, NAVCSS, jnav(cur), E(h1), E(lead), body, JS))
 
 
@@ -149,7 +149,7 @@ def article_pages(tpl):
     for it in issues():
         for a in it["articles"]:
             meta = "".join('<meta name="%s" content="%s"/>' % (k, E(str(v))) for k, v in (
-                [("citation_journal_title", "Frontiers in Accounting and Assurance"), ("citation_journal_abbrev", "FAA"), ("citation_publisher", "FA Indonesia"),
+                [("citation_journal_title", "Accurance: Frontiers in Accounting and Assurance"), ("citation_journal_abbrev", "Accurance"), ("citation_publisher", "FA Indonesia"),
                  ("citation_title", a["title"]), ("citation_publication_date", a["date"]), ("citation_volume", it["vol"]), ("citation_issue", it["no"]),
                  ("citation_pdf_url", SITE + a["pdf"]), ("citation_language", "en")]
                 + [("citation_author", x["name"]) for x in a["authors"]]))
@@ -157,7 +157,7 @@ def article_pages(tpl):
                     '<h2>Abstract</h2><p style="line-height:1.7;max-width:75ch">%s</p><p class="kld" style="font-size:14px">Keywords: %s</p><div class="kact"><a class="p" style="--c:%s" href="%s">Download PDF</a></div></div>'
                     % (E("; ".join("%s (%s)" % (x["name"], x["aff"]) for x in a["authors"])), it["vol"], it["no"], E(it["month"]), it["year"], E(a.get("pages", "")),
                        E(a["abstract"]), E(", ".join(a["keywords"])), C, E(a["pdf"])))
-            h = P.page(tpl, a["title"] + " | FAA", a["abstract"][:155], SLUG + "article/%s/" % a["slug"], ld(SITE + SLUG + "article/%s/" % a["slug"], SITE),
+            h = P.page(tpl, a["title"] + " | Accurance", a["abstract"][:155], SLUG + "article/%s/" % a["slug"], ld(SITE + SLUG + "article/%s/" % a["slug"], SITE),
                        sub_main("archives/", a["title"], "Research article", body))
             h = h.replace("</head>", meta + "\n</head>", 1)
             P.wr(os.path.join(FA, SLUG.strip("/"), "article", a["slug"], "index.html"), h)
@@ -171,16 +171,16 @@ CHECK = ("<ul><li>Original, not under review elsewhere.</li><li>Anonymised Word 
 
 
 def subpages(tpl):
-    S = [("about/", "About the Journal", "Aims, scope and key facts.", facts() + scope(), "About FAA: Aims and Scope | Frontiers in Accounting and Assurance",
-          "Aims, scope, frequency, licence and publisher of Frontiers in Accounting and Assurance (FAA)."),
+    S = [("about/", "About the Journal", "Aims, scope and key facts.", facts() + scope(), "About Accurance: Aims and Scope | Frontiers in Accounting and Assurance",
+          "Aims, scope, frequency, licence and publisher of Accurance: Frontiers in Accounting and Assurance."),
          ("editorial-team/", "Editorial Team", "Founding editors and the criteria for joining the board.", editors() + '<div class="kpw" style="padding-top:0">%s</div>' % K.fold("Criteria for editors and reviewers", CRIT),
-          "Editorial Team | Frontiers in Accounting and Assurance", "Editor-in-Chief, Associate Editor, Section Editor and board criteria of FAA."),
+          "Editorial Team | Frontiers in Accounting and Assurance", "Editor-in-Chief, Associate Editor, Section Editor and board criteria of Accurance."),
          ("submissions/", "Submissions", "What to send, how long, and in what form.", guide() + '<div class="kpw" style="padding-top:0">%s</div>' % K.fold("Submission checklist", CHECK),
-          "Submissions and Author Guidelines | Frontiers in Accounting and Assurance", "Article types, word limits, structure, APA 7th style and submission checklist for FAA."),
+          "Submissions and Author Guidelines | Frontiers in Accounting and Assurance", "Article types, word limits, structure, APA 7th style and submission checklist for Accurance."),
          ("policies/", "Editorial Policies", "Peer review, ethics, plagiarism, generative AI, open access.", timeline() + policies(),
-          "Peer Review and Publication Ethics | Frontiers in Accounting and Assurance", "Double-blind peer review, COPE-based ethics, plagiarism limits and AI policy of FAA."),
+          "Peer Review and Publication Ethics | Frontiers in Accounting and Assurance", "Double-blind peer review, COPE-based ethics, plagiarism limits and AI policy of Accurance."),
          ("archives/", "Current Issue and Archives", "All issues of the journal.", archives_body(),
-          "Archives | Frontiers in Accounting and Assurance", "Current issue and archives of Frontiers in Accounting and Assurance (FAA).")]
+          "Archives | Accurance", "Current issue and archives of Accurance: Frontiers in Accounting and Assurance.")]
     for u, h1, lead, body, title, desc in S:
         P.wr(os.path.join(FA, SLUG.strip("/"), u.strip("/"), "index.html"),
              P.page(tpl, title, desc, SLUG + u, ld(SITE + SLUG + u, SITE), sub_main(u, h1, lead, body)))
@@ -197,11 +197,11 @@ def us_main():
 
 
 def ld(url, pub_url):
-    g = [{"@type": "Periodical", "@id": SITE + SLUG + "#journal", "name": "Frontiers in Accounting and Assurance", "alternateName": "FAA", "url": SITE + SLUG, "inLanguage": "en",
+    g = [{"@type": "Periodical", "@id": SITE + SLUG + "#journal", "name": "Accurance: Frontiers in Accounting and Assurance", "alternateName": ["Accurance", "Frontiers in Accounting and Assurance"], "url": SITE + SLUG, "inLanguage": "en",
           "publisher": {"@type": "Organization", "name": "FA Indonesia", "url": SITE + "/"},
           "editor": {"@type": "Person", "name": "Farhani Kautsar Nugraha", "affiliation": {"@type": "CollegeOrUniversity", "name": "Institut Teknologi dan Bisnis Tuban"}},
           "about": ["Accounting", "Auditing", "Assurance"], "isAccessibleForFree": True, "license": "https://creativecommons.org/licenses/by/4.0/"},
-         {"@type": "WebPage", "@id": url, "url": url, "name": "Frontiers in Accounting and Assurance", "inLanguage": "en", "about": {"@id": SITE + SLUG + "#journal"}}]
+         {"@type": "WebPage", "@id": url, "url": url, "name": "Accurance: Frontiers in Accounting and Assurance", "inLanguage": "en", "about": {"@id": SITE + SLUG + "#journal"}}]
     return json.dumps({"@context": "https://schema.org", "@graph": g}, ensure_ascii=False)
 
 
@@ -231,18 +231,18 @@ def link_block(h, mark, html, anchor):
 
 
 def main():
-    title = "Frontiers in Accounting and Assurance (FAA): Journal of Accounting, Auditing and Assurance"
+    title = "Accurance: Frontiers in Accounting and Assurance | Journal of Accounting, Auditing and Assurance"
     P.wr(os.path.join(FA, SLUG.strip("/"), "index.html"), P.page(
         P.rd(os.path.join(FA, "metode", "index.html")), title,
-        "FAA is an open-access, double-blind peer-reviewed journal on accounting, auditing and assurance, published by FA Indonesia. Call for papers for the first issue, June 2027.",
+        "Accurance is an open-access, double-blind peer-reviewed journal on accounting, auditing and assurance, published by FA Indonesia. Call for papers for the first issue, June 2027.",
         SLUG, ld(SITE + SLUG, SITE), fa_main()))
     extra_urls = subpages(P.rd(os.path.join(FA, "metode", "index.html")))
     P.wr(os.path.join(US, SLUG.strip("/"), "index.html"), us_page(
-        P.rd(os.path.join(US, "dosen", "index.html")), "Call for Papers: Frontiers in Accounting and Assurance (FAA)",
+        P.rd(os.path.join(US, "dosen", "index.html")), "Call for Papers: Accurance, Frontiers in Accounting and Assurance",
         "Call for papers and author guidelines for Frontiers in Accounting and Assurance, an open-access journal on accounting, auditing and assurance. First issue June 2027.",
         USU + SLUG, us_main()))
     # link masuk (tanpa tab): halaman keluarga FA, Ruang Dosen US
-    btn = '<a href="%s">Jurnal FAA</a>' % SLUG
+    btn = '<a href="%s">Jurnal Accurance</a>' % SLUG
     for rel in ("cariakuntan-dan-updatesak", "penerbit-fa"):
         p = os.path.join(FA, rel, "index.html")
         h = P.rd(p)
@@ -253,7 +253,7 @@ def main():
             P.wr(p, h)
     p = os.path.join(US, "dosen", "index.html")
     h = P.rd(p)
-    blk = ('<div style="margin:22px 0;padding:18px 20px;border:1px solid #c9a227;border-radius:10px;background:#fffbea"><b>Call for Papers: Frontiers in Accounting and Assurance (FAA)</b>'
+    blk = ('<div style="margin:22px 0;padding:18px 20px;border:1px solid #c9a227;border-radius:10px;background:#fffbea"><b>Call for Papers: Accurance, Frontiers in Accounting and Assurance</b>'
            '<p style="margin:6px 0 10px">Jurnal open access berbahasa Inggris tentang akuntansi, audit, dan asurans. Edisi pertama Juni 2027, tanpa biaya publikasi untuk Volume 1 dan 2.</p>'
            '<a href="%s" style="font-weight:600">Lihat panduan penulis</a></div>' % SLUG)
     h = link_block(h, "jf17", blk, "</main>")
@@ -267,7 +267,7 @@ def main():
         P.wr(sm, h)
     ll = os.path.join(FA, "llms.txt")
     h = P.rd(ll)
-    blk = "<!--jf17-->\n## Jurnal\n- Frontiers in Accounting and Assurance (FAA), jurnal open access akuntansi, audit, asurans; penerbit FA Indonesia; edisi pertama Juni 2027; ISSN belum ada: %s%s\n<!--/jf17-->\n" % (SITE, SLUG)
+    blk = "<!--jf17-->\n## Jurnal\n- Accurance: Frontiers in Accounting and Assurance, jurnal open access akuntansi, audit, asurans; penerbit FA Indonesia; edisi pertama Juni 2027; ISSN belum ada: %s%s\n<!--/jf17-->\n" % (SITE, SLUG)
     h = re.sub(r"<!--jf17-->.*?<!--/jf17-->\n", lambda m: blk, h, flags=re.S) if "<!--jf17-->" in h else h.rstrip("\n") + "\n\n" + blk
     P.wr(ll, h)
     print("file berubah:", len(P.CHANGED), "| dry" if DRY else "")

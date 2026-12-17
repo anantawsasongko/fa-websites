@@ -572,5 +572,5 @@
 
 <!--jf17-->
 ## Jurnal
-- Frontiers in Accounting and Assurance (FAA), jurnal open access akuntansi, audit, asurans; penerbit FA Indonesia; edisi pertama Juni 2027; ISSN belum ada: https://faindonesia.co.id/frontiers-in-accounting-and-assurance/
+- Accurance: Frontiers in Accounting and Assurance, jurnal open access akuntansi, audit, asurans; penerbit FA Indonesia; edisi pertama Juni 2027; ISSN belum ada: https://faindonesia.co.id/frontiers-in-accounting-and-assurance/
 <!--/jf17-->
