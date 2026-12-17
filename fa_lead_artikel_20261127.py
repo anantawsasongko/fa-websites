@@ -59,6 +59,24 @@ A = {
     "/kalkulator-pajak": (
         "Angka pajaknya sudah ketemu, tetapi pembukuan di baliknya belum rapi untuk SPT Tahunan, bank, atau audit? Tim FA Indonesia merapikan dan menyusun laporan keuangannya.",
         "pembukuan dan laporan keuangan perusahaan", AN),
+    "laporan-keuangan-kontraktor-psak-115": (
+        "Laporan keuangan proyek perlu diaudit untuk SBU, tender, atau bank garansi? Tim FA Indonesia merapikan pengakuan pendapatan proyeknya sesuai PSAK 115 sampai siap diaudit KAP terdaftar OJK.",
+        "laporan keuangan dan audit kontraktor", AN),
+    "syarat-dokumen-kredit-modal-kerja-perusahaan-2026": (
+        "Berkas kredit modal kerja sedang disiapkan? Kirim laporan keuangan terakhir, tim FA Indonesia memeriksa kelengkapan dan kapasitas kreditnya, lalu mendampingi penyiapan berkas untuk bank.",
+        "pendampingan kredit modal kerja", AN),
+    "revaluasi-aset-tetap-psak-216-dan-pajak": (
+        "Berencana merevaluasi tanah, bangunan, atau mesin perusahaan? Tim FA Indonesia menyiapkan data aset dan dampak akuntansinya; penilaiannya dilakukan penilai publik di KJPP berizin.",
+        "revaluasi aset tetap dan penilaian KJPP", AN),
+    "idrg-pengganti-ina-cbg-persiapan-rumah-sakit": (
+        "Rumah sakit Anda sedang bersiap pindah ke iDRG? Tim rumah sakit FA Indonesia membantu menghitung unit cost dan dampaknya ke pendapatan dari data rumah sakit Anda sendiri.",
+        "persiapan iDRG dan unit cost rumah sakit", RS),
+    "amendemen-psak-109-107-berlaku-2026": (
+        "Perlu memastikan dampak amendemen PSAK 109 dan PSAK 107 ke laporan keuangan 2026? Kirim laporan keuangan terakhir, tim FA Indonesia memetakan akun yang terdampak dan penyesuaiannya.",
+        "dampak amendemen PSAK 109 dan 107", AN),
+    "psak-119-entitas-anak-tanpa-akuntabilitas-publik": (
+        "Entitas anak di grup Anda mungkin bisa memakai PSAK 119? Tim FA Indonesia membantu menilai syaratnya dan menyusun pengungkapan laporan keuangan yang lebih ringkas.",
+        "penerapan PSAK 119 untuk entitas anak", AN),
 }
 CSS = ('<style id="fa-lead27-css">.fa-lead27{margin:18px 0 22px;padding:16px 18px;border:1px solid rgba(233,185,73,.55);border-radius:10px;background:rgba(233,185,73,.07)}'
        ".fa-lead27 p{margin:0 0 12px;font-size:.98em;line-height:1.55}.fa-lead27 .r{display:flex;flex-wrap:wrap;gap:10px}</style>")
