@@ -1113,11 +1113,7 @@ shared/dhn/dhn.py (dipanggil prep.py sebelum zip): kartu KAP DHN (logo, izin KMK
 ## 17 Des 2026 (4): Menu atas FA jadi 5 tab terlipat
 - Bos 11.52 dan 12.07: menu FA terlipat dan tidak campur aduk; Kontak (WA) tidak di menu (12.05), WA tetap lewat tombol di halaman.
 - `fa_tab_lainnya_20261217.py` (idempoten, --dry, JALANKAN PALING AKHIR, sesudah caus_subdomain_20261217.py) MENGGANTI seluruh isi nav utama (nav.links/nav.main, class tambahan fx5) di 12.549 halaman FA dengan 5 <details class="fx17">:
-  Asurans (audit, pendampingan audit, audit per industri, BPR, forensik, dana kampanye, KDMP, SPPG, komite audit, back-office KAP),
-  Advisory (konsultan manajemen, penyusunan LK, LK bulanan, buku besar, LK BPR, laporan tahunan PT, PSAK, konsolidasi, transisi SAK EP, fractional CFO, GCG, konsultan RS/klinik, direktur RS),
-  Pendanaan (pendampingan pendanaan, kredit bank, distributor/importir, pendanaan RS, IPO, valuasi, KJPP, seller side RS, peluang investasi, RS/BPR dijual, RM bank, sekuritas),
-  Digital (apps, Jupiter, Saturn, Venus, Venus RS, Galaxy, PSAK 118 Studio, kalkulator keuangan/pajak, Bankability, aplikasi akuntansi, AI analis RS),
-  Lainnya (CariAkuntan, UpdateSAK, Jurnal Accurance, Penerbit FA, artikel, layanan, RFP, keluarga FA).
+  Isi tab hanya halaman yang tidak di-redirect (cek live 17 Des 12.50: 19 link awal ternyata 301 ke 4 halaman produk, dibuang). Daftar di TABS.
   Daftar link di TABS (script cek semua path ada). Tab halaman aktif diberi class on. CSS #fx17-css, JS #fx17-js (satu terbuka, klik luar/Escape menutup, label tab ikut tombol bahasa). HP: grid 5 kolom, panel selebar layar, bisa di-scroll.
 - Belum ada halaman sustainability report; tambahkan ke TABS Advisory bila halamannya dibuat. Folder toko/bayar/kkx/api tidak disentuh.
 
@@ -1126,5 +1122,5 @@ shared/dhn/dhn.py (dipanggil prep.py sebelum zip): kartu KAP DHN (logo, izin KMK
 - `fa_visual_unik_20261217.py` (idempoten, --dry, JALANKAN PALING AKHIR, sesudah fa_keluarga_20261216.py dan fa_jurnal_20261217.py yang masih menulis svg.hub):
   /cariakuntan-dan-updatesak/ = pohon ekosistem (svg.vu-eco: FA di atas, 5 cabang dengan alamat situs, garis tergambar, titik berjalan);
   /frontiers-in-accounting-and-assurance/ = alur double-blind review (svg.vu-rev); /penerbit-fa/ = rak buku 8 kategori (svg.vu-shelf).
-  23 halaman audit-laporan-keuangan-<industri>/: langkah Perikatan dan Pekerjaan lapangan khas per industri (tabel IND).
+  23 halaman audit-laporan-keuangan-<industri>/: langkah Perikatan dan Pekerjaan lapangan khas per industri (tabel IND). CATATAN: halaman ini sekarang 301 ke /jasa-pendampingan-audit/ (lebur 13 Des), jadi tidak tampil.
 - Sisa kemiripan yang disengaja: 510 halaman kota akuntan forensik memakai alur yang sama (layanan sama per kota); komponen p16 di 4 halaman produk memakai kerangka sama tetapi isi berbeda.
