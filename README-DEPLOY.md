@@ -7,13 +7,14 @@ Deploy OTOMATIS: push ke GitHub anantawsasongko/fa-websites (branch main) -> Clo
 ## 7 Project Cloudflare Pages
 | Project | Domain | Isi |
 |---|---|---|
-| cariakuntan | cariakuntan.com (+www) | Lead-gen makelar jasa (build dari cariakuntan/build.py) |
+| cariakuntan-web | ca.faindonesia.co.id (sejak 17 Des 2026; cariakuntan.com + www 301 ke sini) | Lead-gen makelar jasa (build dari cariakuntan/build.py) |
 | faindonesia | faindonesia.co.id (+www) | Website FA + apps digabung (audit-ready, saturn, cek-psak-118) |
 | faindonesia-jupiter | faindonesia-jupiter.pages.dev | Jupiter standalone, / redirect ke faindonesia.co.id/audit-ready/ |
 | faindonesia-saturn | faindonesia-saturn.pages.dev | Saturn standalone + host /saturn/kk/ |
 | faindonesia-venus | faindonesia-venus.pages.dev | Venus standalone, / redirect ke /cek-psak-118/ |
 | faindonesia-apps | faindonesia-apps.pages.dev | Host /files/ (PDF, xlsx, cv noindex), / redirect ke faindonesia.co.id/apps/ |
 | kja-farhani | kja-farhani.pages.dev | Website KJA Farhani |
+| updatesak | us.faindonesia.co.id (sejak 17 Des 2026; updatesak.com + www 301 ke sini) | UpdateSAK |
 
 ## Alur Update
 1. Update `cariakuntan/feed.json` (berita bisnis/pajak/bank/pasar modal terbaru, format [tanggal, judul, link, sumber]).
@@ -1098,3 +1099,13 @@ shared/dhn/dhn.py (dipanggil prep.py sebelum zip): kartu KAP DHN (logo, izin KMK
 - Template naskah Word (anonim) dan title page: sumber fa_content/jurnal/templates/, disalin fa_jurnal_20261217.py ke out/faindonesia/frontiers-in-accounting-and-assurance/templates/ (URL faindonesia.co.id/frontiers-in-accounting-and-assurance/templates/accurance-manuscript-template.docx dan accurance-title-page-template.docx). JANGAN taruh di /files/: project faindonesia-apps tidak auto-deploy (deploy terakhir ~2 bulan lalu, cek dashboard 17 Des), jadi file baru di sana tidak pernah live. Tombol unduh di Author Guidelines (FA hub, /submissions/, US).
 - Paket OJS (belum dipasang, menunggu hosting): fa_content/jurnal/ojs/README.md (syarat server, install, isian Settings per field, peran, langkah setelah live) + accurance-ojs.css (stylesheet Default theme senada FA: hitam #0c0d10, emas #c9a227, Georgia).
 - CATATAN BUILD: cariakuntan/build.py + prep.py dari clone segar menimpa ribuan halaman out/ (judul beranda lama, teks CTA, dsb.) karena out/ yang ter-commit hasil rantai script lebih panjang. Untuk perubahan jurnal cukup jalankan fa_jurnal_20261217.py (menulis langsung ke out/) lalu commit; file unduhan baru taruh di out/faindonesia (bukan /files/).
+
+## 17 Des 2026 (3): CariAkuntan dan UpdateSAK pindah ke subdomain FA
+- Bos 11.17: CA dan US dikerjakan sekarang; domain cariakuntan.com dan updatesak.com TIDAK diperpanjang tahun depan.
+- Alamat baru: https://ca.faindonesia.co.id (project Pages cariakuntan-web) dan https://us.faindonesia.co.id (project Pages updatesak). Custom domain ditambah di dashboard, CNAME otomatis di zone faindonesia.co.id. Tetap Cloudflare Pages (bukan folder di FA: batas 20.000 file per deploy).
+- `caus_subdomain_20261217.py` (idempoten, --dry, JALANKAN PALING AKHIR): 27.052 file di out/ + sumber. URL (www, %3A%2F%2F, %3A//) ke subdomain; teks domain polos jadi merek CariAkuntan/UpdateSAK (JSON-LD name, isi, pesan WA); konstanta di script .py hanya URL; share.js deteksi ^ca./^us.; _worker.js hanya AI_ORIGINS ditambah 2 origin (payment tidak disentuh, folder toko/bayar/kkx/api dilewati).
+- Redirect: Cloudflare Redirect Rules (Single Redirect, dynamic) di zone cariakuntan.com (urutan 1, sebelum rule www lama) dan updatesak.com: http.host in {apex www} -> concat("https://<sub>.faindonesia.co.id", http.request.uri.path), 301, query dipertahankan. Teruji: www.cariakuntan.com/kota/malang/?utm_source=test dan updatesak.com/psak/116/ mendarat di path yang sama.
+- GSC: properti domain ca.faindonesia.co.id dan us.faindonesia.co.id (auto verified lewat DNS faindonesia.co.id); Change of Address cariakuntan.com -> ca.faindonesia.co.id dan updatesak.com -> us.faindonesia.co.id dimulai 17 Des (validasi lolos); sitemap baru dikirim (CA 189, US 193 URL ditemukan); request indexing beranda CA dan US.
+- Dicek live: canonical, robots.txt Sitemap, sitemap.xml, AI asisten (CORS) dan link /bayar/ kertas kerja US, link FA /cariakuntan-dan-updatesak/ (0 link domain lama).
+- Sumber lead: tag lead.js jadi "ca"/"us" (split hostname), pesan WA "saya dari CariAkuntan/UpdateSAK".
+- Selama domain lama masih aktif (sampai habis 2027) JANGAN hapus custom domain lama di Pages maupun rule redirect.
