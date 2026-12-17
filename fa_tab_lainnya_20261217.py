@@ -98,7 +98,7 @@ CSS = ('<style id="fx17-css">nav.fx5{display:flex!important;gap:clamp(18px,2.6vw
        '@media(max-width:820px){nav.fx5{display:grid!important;grid-template-columns:repeat(5,1fr)!important;gap:0!important;position:relative}.fx17,.fx17.r{position:static;display:block;text-align:center}'
        '.fx17>summary{padding:9px 0;font-size:12.5px}.fx17>summary::after{width:5px;height:5px;margin-left:4px}'
        '.fx17p,.fx17.r .fx17p,.fx17.n .fx17p{left:8px;right:8px;width:auto;top:100%;grid-template-columns:1fr;max-height:70vh}}'
-       '@media(max-width:390px){.fx17>summary{font-size:11.5px}.fx17>summary::after{display:none}}</style>')
+       '@media(max-width:440px){.fx17>summary{font-size:12px}.fx17>summary::after{display:none}}@media(max-width:360px){.fx17>summary{font-size:11px}}</style>')
 _L = {l: [t[1][l] for t in TABS] for l in ("id", "en", "zh", "ja")}
 JS = ('<script id="fx17-js">(function(){var L=' + json.dumps(_L, ensure_ascii=False) + ';var D=document.querySelectorAll("details.fx17");'
       'function ap(){var t=L[(document.documentElement.lang||"id").slice(0,2)];if(!t)return;D.forEach(function(d,i){var s=d.querySelector("summary");if(s&&t[i])s.textContent=t[i]})}'
