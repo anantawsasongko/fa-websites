@@ -1091,3 +1091,4 @@ shared/dhn/dhn.py (dipanggil prep.py sebelum zip): kartu KAP DHN (logo, izin KMK
 - 17 Des 07.25 (Bos): nama jurnal jadi "Accurance" (ACCoUnting + assuRANCE), judul lengkap "Accurance: Frontiers in Accounting and Assurance". URL tetap /frontiers-in-accounting-and-assurance/ (redirect butuh _worker.js yang memuat payment, jadi tidak disentuh). Singkatan FAA tidak dipakai lagi di halaman.
 - 17 Des 07.30 (Bos): bahasa jurnal Accurance = English dan Bahasa Indonesia (naskah Indonesia wajib judul, abstrak, keywords English). Artikel di issues.json boleh isi "lang": "id".
 - 17 Des 07.35 (Bos): jabatan redaksi dibuat setara: Farhani Editor-in-Chief, Ananta dan Dwi Co-Editor-in-Chief (tidak ada Associate/Section Editor).
+- 17 Des 07.39 (Bos): gelar Ko Dwi + "Dr. (C)", Ananta + ASEAN CPA.

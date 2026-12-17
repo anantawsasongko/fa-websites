@@ -39,8 +39,8 @@ TOPICS = ["Critical perspectives on accounting", "Financial reporting and standa
           "Risk-based audit and IT general controls", "Sustainability and climate assurance", "Audit technology and AI",
           "Governance and audit committees", "Small audit practices and ISQM", "Fraud and forensic accounting", "Public sector, healthcare, Islamic and non-profit"]
 EDS = [("FN", "Editor-in-Chief", "Farhani Kautsar Nugraha, S.E., M.S.A., Ak., CA", "Institut Teknologi dan Bisnis Tuban, Indonesia"),
-       ("AS", "Co-Editor-in-Chief", "Dr. (C) Ananta Wahyu Sasongko, S.E., M.S.A., Ak., CPA, CTT, FMVA, FPAP", "Universitas Merdeka Malang, Indonesia"),
-       ("DN", "Co-Editor-in-Chief", "Dwi Haryadi Nugraha, S.S.T., M.Si., Ak., CA, BKP, ASEAN CPA, CPA, CFI", "Institut Teknologi dan Bisnis STIKOM Bali, Indonesia")]
+       ("AS", "Co-Editor-in-Chief", "Dr. (C) Ananta Wahyu Sasongko, S.E., M.S.A., Ak., CPA, ASEAN CPA, CTT, FMVA, FPAP", "Universitas Merdeka Malang, Indonesia"),
+       ("DN", "Co-Editor-in-Chief", "Dr. (C) Dwi Haryadi Nugraha, S.S.T., M.Si., Ak., CA, BKP, ASEAN CPA, CPA, CFI", "Institut Teknologi dan Bisnis STIKOM Bali, Indonesia")]
 TYPES = [["Research article", "6,000 to 10,000 words", "IMRAD"], ["Critical essay", "5,000 to 8,000 words", "Argument-led"],
          ["Systematic review", "7,000 to 12,000 words", "PRISMA or equivalent"], ["Research note or replication", "3,000 to 5,000 words", "IMRAD, condensed"]]
 TL = [("10 d", "Desk decision", "working days"), ("2+", "Double-blind review", "independent reviewers"), ("8 wk", "First decision", "from submission"),
