@@ -1093,3 +1093,8 @@ shared/dhn/dhn.py (dipanggil prep.py sebelum zip): kartu KAP DHN (logo, izin KMK
 - 17 Des 07.35 (Bos): jabatan redaksi dibuat setara: Farhani Editor-in-Chief, Ananta dan Dwi Co-Editor-in-Chief (tidak ada Associate/Section Editor).
 - 17 Des 07.39 (Bos): gelar Ko Dwi + "Dr. (C)", Ananta + ASEAN CPA.
 - 17 Des 07.46 (Bos): edisi pertama Accurance Januari 2027; terbit Januari dan Juli (batas naskah 31 Des 2026 dan 30 Apr 2027).
+
+## 17 Des 2026 (2): Accurance: template Word penulis + paket OJS
+- Template naskah Word (anonim) dan title page: FA-Indonesia_Website_SIAP-UPLOAD-v58/files/accurance/ (prep.py memindahkan ke faindonesia-apps/files/accurance/; URL publik faindonesia.co.id/files/accurance/accurance-manuscript-template.docx dan accurance-title-page-template.docx via redirect /files/*). Tombol unduh di Author Guidelines (FA hub, /submissions/, US) lewat TPL di fa_jurnal_20261217.py.
+- Paket OJS (belum dipasang, menunggu hosting): fa_content/jurnal/ojs/README.md (syarat server, install, isian Settings per field, peran, langkah setelah live) + accurance-ojs.css (stylesheet Default theme senada FA: hitam #0c0d10, emas #c9a227, Georgia).
+- CATATAN BUILD: cariakuntan/build.py + prep.py dari clone segar menimpa ribuan halaman out/ (judul beranda lama, teks CTA, dsb.) karena out/ yang ter-commit hasil rantai script lebih panjang. Untuk perubahan jurnal cukup jalankan fa_jurnal_20261217.py (menulis langsung ke out/) lalu commit; file baru di /files/ disalin manual ke out/faindonesia-apps/files/.

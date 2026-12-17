@@ -83,11 +83,16 @@ def editors():
             % (C, "".join("<div><i>%s</i><small>%s</small><b>%s</b><span>%s</span></div>" % (i, E(r), E(n), E(a)) for i, r, n, a in EDS)))
 
 
+TPLU = "%s/files/accurance/" % SITE
+TPL = ('<div class="kact" style="margin:0 0 16px"><a class="p" style="--c:%s" href="%saccurance-manuscript-template.docx" download>Manuscript template (Word)</a>'
+       '<a href="%saccurance-title-page-template.docx" download>Title page template (Word)</a></div>' % (C, TPLU, TPLU))
+
+
 def guide():
-    return ('<div class="kpw" style="padding-top:0"><h2 class="krv">Author Guidelines</h2>%s%s%s</div>' % (
-        K.table(["Article type", "Length", "Structure"], TYPES),
+    return ('<div class="kpw" style="padding-top:0"><h2 class="krv">Author Guidelines</h2>%s%s%s%s</div>' % (
+        TPL, K.table(["Article type", "Length", "Structure"], TYPES),
         K.fold("Manuscript structure and format", "<ol><li>Title, 15 words at most.</li><li>Structured abstract, 200 to 250 words: Purpose; Design/methodology/approach; Findings; Originality; Implications.</li><li>Four to six keywords.</li><li>Introduction; literature and theory; method; results; discussion; conclusion with implications and limitations.</li><li>Declarations: CRediT contributions, funding, conflicts of interest, data availability, generative AI use.</li><li>References in APA 7th edition with DOIs.</li></ol><p>English or Indonesian (Bahasa Indonesia); Indonesian manuscripts carry an English title, abstract and keywords. 12-point serif font, 1.5 spacing, anonymised file plus a separate title page. Critical essays state a thesis and argue it in titled sections of the author's choosing.</p>"),
-        K.fold("How to submit", '<p>Until the online submission system opens, send the anonymised manuscript and title page to <a href="mailto:%s">%s</a>.</p>' % (MAIL, MAIL))))
+        K.fold("How to submit", '<p>Until the online submission system opens, send the anonymised manuscript and title page (use the Word templates above) to <a href="mailto:%s">%s</a>.</p>' % (MAIL, MAIL))))
 
 
 def policies():
@@ -166,7 +171,7 @@ def article_pages(tpl):
 CRIT = ("<ul><li>Editors: doctorate or recognised professional qualification with a peer-reviewed record; at least three indexed articles in five years; ORCID and a Scopus, Google Scholar or Sinta profile.</li>"
         "<li>Board: at least five institutions, no institution above 30% of seats, at least 40% from outside Indonesia within four issues.</li>"
         "<li>Reviewers: doctorate or doctoral candidacy with a publication on the topic; no conflict of interest; reports within three weeks.</li></ul>")
-CHECK = ("<ul><li>Original, not under review elsewhere.</li><li>Anonymised Word file plus a separate title page.</li><li>APA 7th edition references with DOIs.</li>"
+CHECK = ("<ul><li>Original, not under review elsewhere.</li><li>Anonymised Word file plus a separate title page, using the journal templates.</li><li>APA 7th edition references with DOIs.</li>"
          "<li>Similarity within 20% overall and 3% per source.</li><li>Declarations: CRediT, funding, conflicts, data availability, generative AI use.</li></ul>")
 
 

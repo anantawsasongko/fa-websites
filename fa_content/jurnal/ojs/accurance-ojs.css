@@ -1,0 +1,46 @@
+/* Accurance: Frontiers in Accounting and Assurance - stylesheet untuk OJS 3.4/3.5 Default Theme.
+   Pasang: Settings > Website > Appearance > Advanced > Journal style sheet (upload file ini).
+   Theme option Default: Colour = #0c0d10, Typography = Noto Sans / Noto Serif, Show the journal summary = Yes. */
+:root{--acc-gold:#c9a227;--acc-ink:#0c0d10;--acc-ink2:#16181d;--acc-text:#1d1f24;--acc-mute:#5e636e;--acc-line:#e6e2d6;--acc-cream:#fbf8ef}
+body{color:var(--acc-text);background:#fff}
+.pkp_structure_page{background:#fff}
+a{color:#8a6d0f}a:hover,a:focus{color:var(--acc-ink)}
+/* header */
+.pkp_structure_head{background:var(--acc-ink);border-bottom:3px solid var(--acc-gold)}
+.pkp_site_name .is_text{font-family:Georgia,"Noto Serif",serif;font-size:2.1rem;font-weight:400;letter-spacing:.01em;color:#fff}
+.pkp_site_name .is_img img{max-height:72px}
+.pkp_site_name_wrapper{padding-top:18px;padding-bottom:14px}
+.pkp_navigation_primary_wrapper{background:var(--acc-ink2)}
+.pkp_navigation_primary>li>a,.pkp_navigation_user>li>a{color:#e9e6dc;font-size:.93rem;letter-spacing:.02em;border-bottom:2px solid transparent}
+.pkp_navigation_primary>li>a:hover,.pkp_navigation_primary>li>a:focus{color:var(--acc-gold);border-color:var(--acc-gold)}
+.pkp_navigation_search_wrapper a{color:#e9e6dc}
+.pkp_head_wrapper .pkp_search .search_controls .search_prompt{color:#e9e6dc}
+/* headings */
+h1,h2,h3,.page_title,.obj_article_details .page_title,.obj_issue_toc .heading{font-family:Georgia,"Noto Serif",serif;font-weight:400;color:var(--acc-ink)}
+.page_title{border-bottom:1px solid var(--acc-line);padding-bottom:.4em}
+.cmp_breadcrumbs{font-size:.85rem;color:var(--acc-mute)}
+/* journal summary on home */
+.page_index_journal .homepage_about,.page_index_journal .additional_content{background:var(--acc-cream);border-left:4px solid var(--acc-gold);padding:18px 22px;border-radius:4px}
+.page_index_journal .homepage_image img{border-radius:6px}
+/* buttons */
+.cmp_button,.cmp_button_wire,.pkp_button,.obj_galley_link,.cmp_form .buttons button,.block_make_submission a,.page_submissions .cmp_notification a{
+ background:var(--acc-gold)!important;color:#111!important;border:0!important;border-radius:999px!important;box-shadow:none!important;font-weight:600;padding:.45em 1.1em}
+.obj_galley_link.pdf:before{color:#111}
+.cmp_button:hover,.obj_galley_link:hover,.block_make_submission a:hover{background:#b18c1c!important}
+/* issue and articles */
+.obj_issue_toc .sections .section>h2{font-size:1.1rem;text-transform:uppercase;letter-spacing:.12em;color:#8a6d0f;border-bottom:1px solid var(--acc-line)}
+.obj_article_summary{border-bottom:1px solid var(--acc-line);padding:14px 0}
+.obj_article_summary>.title a{font-family:Georgia,"Noto Serif",serif;font-size:1.12rem;color:var(--acc-ink)}
+.obj_article_summary .meta .authors{color:var(--acc-mute)}
+.obj_article_details .abstract{background:var(--acc-cream);padding:16px 20px;border-radius:4px}
+.obj_article_details .item .label,.obj_article_details .entry_details .item .label{color:#8a6d0f;text-transform:uppercase;letter-spacing:.08em;font-size:.8rem}
+.obj_issue_summary .cover img,.obj_issue_toc .cover img{box-shadow:0 10px 30px rgba(0,0,0,.25);border-radius:4px}
+/* sidebar */
+.pkp_structure_sidebar .pkp_block .title{font-family:Georgia,"Noto Serif",serif;color:var(--acc-ink);border-bottom:2px solid var(--acc-gold);padding-bottom:.3em}
+.pkp_block{padding-top:1.2rem}
+/* footer */
+.pkp_structure_footer_wrapper{background:var(--acc-ink);color:#cfccc2;border-top:3px solid var(--acc-gold)}
+.pkp_structure_footer_wrapper a{color:var(--acc-gold)}
+.pkp_brand_footer{opacity:.6}
+.pkp_footer_content{font-size:.9rem;line-height:1.6}
+@media (max-width:992px){.pkp_site_nav_menu{background:var(--acc-ink2)}.pkp_site_name .is_text{font-size:1.6rem}}
