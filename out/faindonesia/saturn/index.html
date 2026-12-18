@@ -415,7 +415,7 @@ table.cap td:not(:first-child),table.cap th:not(:first-child){text-align:center;
 </style>
 <header class="top">
 <div class="top-inner">
-<div class="brand"><a aria-label="Kembali ke FA Apps" class="fa" href="/apps/"><img alt="FA Consult" class="mk" src="/img/brand/mark-light.png"/><span class="bt"><b>Saturn</b><small>by FA Indonesia</small></span></a><span class="kap"><span class="kaplogo"><img alt="KAP Dwi Haryadi Nugraha &amp; Rekan" src="/img/brand/kap-dhn.png"/></span><span class="bt"><small>Kertas kerja</small><em>KAP DHN &amp; Rekan</em></span></span></div>
+<div class="brand"><a aria-label="Kembali ke FA Apps" class="fa" href="/apps/"><img alt="FA Consult" class="mk" src="/img/brand/mark-light.png"/><span class="bt"><b>Saturn</b><small>by FA Indonesia</small></span></a></div>
 <div class="eng" id="eng"></div>
 <div class="ind"><label for="indSel">Industri</label><select id="indSel"></select></div><div class="role"><label for="roleSel">Masuk sebagai</label><select id="roleSel"></select></div>
 </div>
@@ -610,7 +610,7 @@ function licExp(l){return l?new Date(2000+ +l.exp.slice(0,2),+l.exp.slice(2,4)-1
 function licOK(){var l=licGet();return !!l&&licExp(l)>=new Date()}
 async function licChk(body){var b=new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(LIC_S+'|'+body)));return Array.from(b.slice(0,4),function(x){return LALPH[x%32]}).join('')}
 async function licVerify(code){var m=String(code||'').trim().toUpperCase().replace(/\s+/g,'').match(/^FAS-([PY])(\d{6})-(\d{2})([A-Z0-9]{3})-([A-Z0-9]{4})$/);
-  if(!m)return{ok:false,msg:'Format kode tidak dikenali. Contoh: FAS-P271018-10DHN-ABCD.'};
+  if(!m)return{ok:false,msg:'Format kode tidak dikenali. Contoh: FAS-P271018-10FAI-ABCD.'};
   var c=await licChk(m[1]+m[2]+'-'+m[3]+m[4]);if(c!==m[5])return{ok:false,msg:'Kode lisensi tidak valid. Cek lagi penulisannya.'};
   var l={code:'FAS-'+m[1]+m[2]+'-'+m[3]+m[4]+'-'+m[5],type:m[1],exp:m[2],users:+m[3],kap:m[4],at:now()};
   if(licExp(l)<new Date())return{ok:false,msg:'Kode lisensi sudah kedaluwarsa. Hubungi FA Consult untuk perpanjangan.'};return{ok:true,l:l}}
@@ -618,7 +618,7 @@ function licLine(){var l=licGet();if(!l||!licOK())return 'Mode coba tanpa lisens
 function renderLic(){var l=licGet(),exp=l&&!licOK(),ok=licOK(),c=drvCfg(),on=drvOn(),fold=ok&&on&&!!c.folderId,tb=!!tbMain();
   var box=function(n,done,active,title,body){return '<div class="act'+(done?' done':'')+(active?' now':'')+'"><span class="no">'+(done?'✓':n)+'</span><div><b>'+title+'</b>'+(active||done?body:'')+'</div></div>'};
   var b1=ok?'<p>KAP '+esc(l.kap)+' · '+(l.type==='P'?'Pilot':'Tahunan')+' · '+l.users+' user · s.d. '+fmtD(licExp(l))+'</p>':
-   (exp?'<p class="warn-t">Kode '+esc(l.code)+' sudah kedaluwarsa.</p>':'')+'<div class="ctl" style="grid-template-columns:1fr auto;max-width:460px"><label>'+inp('lic-code','','FAS-P271018-10DHN-ABCD')+'</label><button class="btn pri sm" data-action="c-lic">Aktifkan</button></div><p class="hint">Belum punya? <a href="https://wa.me/6282245260121?text=Halo%20Pak%20Ananta%2C%20saya%20ingin%20berlangganan%20FA%20Saturn." target="_blank" rel="noopener">Minta lisensi</a></p>';
+   (exp?'<p class="warn-t">Kode '+esc(l.code)+' sudah kedaluwarsa.</p>':'')+'<div class="ctl" style="grid-template-columns:1fr auto;max-width:460px"><label>'+inp('lic-code','','FAS-P271018-10FAI-ABCD')+'</label><button class="btn pri sm" data-action="c-lic">Aktifkan</button></div><p class="hint">Belum punya? <a href="https://wa.me/6282245260121?text=Halo%20Pak%20Ananta%2C%20saya%20ingin%20berlangganan%20FA%20Saturn." target="_blank" rel="noopener">Minta lisensi</a></p>';
   var b2=!on?'<p>Folder KAP dibuat di Drive Partner. Tim cukup login dengan Google masing-masing.</p><button class="btn pri sm" data-action="drv-login">Login dengan Google</button>':
    DRV.busy?'<p>Memproses…</p>':!c.folderId?'<p>'+esc(DRV.email)+'</p><div class="upl"><button class="btn pri sm" data-action="drv-mkfolder">Saya Partner: buat folder KAP</button><button class="btn sm" data-action="drv-pickfolder">Saya anggota tim: pilih folder</button></div>':
    '<p>'+esc(DRV.email)+' · '+esc(c.folderName||'')+'</p>';
@@ -1413,7 +1413,7 @@ function renderDrawer(){var w=document.getElementById('drawerWrap');if(!S.open||
   var link={profile:['profile','Buka profil & industri'],mat:['mat','Buka materialitas'],mat2:['mat','Buka materialitas final'],cra:['cra','Buka CRA'],wt:['wt','Buka walkthrough & ToC'],tb:['tb','Buka rekap asersi'],aje:['aje','Buka AJE & salah saji'],op:['op','Buka kesimpulan & opini']}[t.kind];
   var wp,vers=t.v.length?'<ul class="vers">'+t.v.map(function(v,i){return '<li><b>'+esc(v.f)+'</b><span class="muted">'+(i===0?'Terbaru · ':'')+esc(first(v.by))+' · '+fmt(v.at)+'</span></li>'}).join('')+'</ul>':'';
   if(isMemo)wp=memoHTML(t)+'<div class="upl">'+((r==='staf'||r==='senior')&&!locked()&&!pl&&!t.s.staf?'<button class="btn pri sm" data-action="gen" data-ref="'+t.ref+'"'+(gate(t)?'':' disabled')+'>Susun '+(t.kind==='asm'?'ASM':'SRM')+' dari data engagement</button>':'')+'</div>'+vers;
-  else wp='<div class="tpl"><span class="ftype '+t.type+'">'+(t.type==='x'?'XLSX':'DOCX')+'</span><span class="n"><b>'+tplName(t)+'</b><small>Template KAP DHN &amp; Rekan · terproteksi</small></span>'+dlBtn(t)+'</div>'+
+  else wp='<div class="tpl"><span class="ftype '+t.type+'">'+(t.type==='x'?'XLSX':'DOCX')+'</span><span class="n"><b>'+tplName(t)+'</b><small>Template Saturn by FA Indonesia · terproteksi</small></span>'+dlBtn(t)+'</div>'+
     (t.kind==='acct'?'<div class="upl"><button class="btn sm" data-action="acct" data-a="'+t.acc+'">Buka lead schedule & asersi</button></div>':link?'<div class="upl"><button class="btn sm" data-action="view" data-v="'+link[0]+'">'+link[1]+'</button></div>':'')+
     (canUpload(t,r)?'<div class="upl"><label class="btn pri sm" for="up">Upload KK terisi</label><input id="up" type="file" accept=".xlsx,.xls,.xlsm,.docx,.doc,.pdf" data-ref="'+t.ref+'"><span class="hint" style="margin:0">Upload ulang membatalkan semua sign-off.</span></div>':'')+(vers||'<p class="hint">Belum ada KK yang di-upload.</p>');
   var chainH=ch.map(function(l){var s=t.s[l],act='';
