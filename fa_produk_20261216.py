@@ -491,7 +491,7 @@ else:
     hs = re.sub(r'<p class="lede"[^>]*>.*?</p>', '<p class="lede">%s</p>' % E(C.BERANDA["lede"]), hs, count=1, flags=re.S)
     hs = re.sub(r'<div class="actions">.*?</div>', '<div class="actions">%s%s</div>' % (
         btn("Chat Ananta, CPA", C.wa("Halo, saya ingin konsultasi soal usaha saya."), "red"), btn("Lihat Layanan", "#produk", "line")), hs, count=1, flags=re.S)
-    hs = re.sub(r'<p class="hk"[^>]*>.*?</p>', '<p class="hk">Pendanaan · Audit · Manajemen · Apps</p>', hs, count=1, flags=re.S)
+    hs = re.sub(r'\s*<p class="hk"[^>]*>.*?</p>', '', hs, count=1, flags=re.S)  # 19 Des 2026: kicker dihapus (Bos)
     hero_html = "<!--p16-hero-->" + hs + "<!--/p16-hero-->"
 bd = dict(C.BERANDA, path="/", og=None)
 hh = set_head(home, bd)

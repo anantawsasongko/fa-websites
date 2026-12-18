@@ -1180,3 +1180,11 @@ shared/dhn/dhn.py (dipanggil prep.py sebelum zip): kartu KAP DHN (logo, izin KMK
 - Pagar: tanpa harga, tanpa janji opini atau waktu, tanpa nama orang; catatan "gambaran awal, bukan penilaian auditor". Title, description, H1, JSON-LD, URL tidak berubah.
 - Bila fa_produk_20261216.py dijalankan ulang, jalankan lagi script ini (script berhenti bila jangkar section#tim atau tombol checklist di hero berubah).
 - Cek: Playwright 1280 dan 375 (isi 8 jawaban, pilih keperluan, klik tombol: pesan dan ref benar, tanpa error JS, tanpa geser horizontal); layout_check 12 LAYOUT OK.
+
+## 19 Des 2026 (2): Kicker (garis + kata huruf besar berjarak di atas judul) dihapus di FA, CA, US
+- Bos 00.32 (screenshot hero FA "Pendanaan · Audit · Manajemen · Apps"): "Ini hapus ya di web, 3 web, M dash lalu kata kata gitu. Itu Claude AI banget jadi hapus."
+- `fa_hapus_kicker_20261219.py` (idempoten, --dry, JALANKAN PALING AKHIR sesudah semua script dan build CA/US): elemen dihapus dari HTML, bukan disembunyikan CSS. (1) FA beranda `<p class="hk">`; (2) CA dan US `<p class="label">` di dalam header.rxh / section.hero sebelum judul (CA 11.360 file, US 183 file); (3) beranda CA dan US `<p class="rx-ey">`, dan `<h2 class="rx-ey">` dihapus dengan `<p class="rx-h">` sesudahnya naik jadi `<h2>`; (4) garis di depan "Saya Butuh" (.want .hd:before).
+- fa_produk_20261216.py baris hero: tidak lagi menulis `<p class="hk">`, sekarang menghapusnya.
+- ATURAN BARU: jangan bikin lagi kicker/eyebrow bergaris di atas judul (garis pendek + teks kapital berjarak + titik tengah) di halaman, poster, atau template baru.
+- TIDAK diubah: label kecil tanpa garis di luar hero (mis. `.head .label` di US /eksplor/, CA /magang/, `.eyebrow` FA "Penulis"), breadcrumb, label tanggal kartu artikel.
+- Cek lokal Playwright 1280 dan 375 (FA beranda, CA beranda, CA kecamatan, US beranda, US SPR 2400): tanpa scroll horizontal, tanpa error JS, hero rapi.
