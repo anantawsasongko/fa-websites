@@ -5,7 +5,7 @@
 const fs = require("fs");
 const path = require("path");
 const {
-  Document, Packer, Paragraph, TextRun, Table, TableRow, TableCell, Header, Footer,
+  Document, Packer, Paragraph, TextRun, ImageRun, Table, TableRow, TableCell, Header, Footer,
   AlignmentType, BorderStyle, WidthType, ShadingType, VerticalAlign, PageNumber,
   TabStopType, FootnoteReferenceRun, LevelFormat, HeightRule, TableLayoutType,
 } = require("docx");
@@ -77,7 +77,9 @@ function masthead(issueLine) {
     width: { size: W, type: WidthType.DXA }, columnWidths: cw, layout: TableLayoutType.FIXED,
     borders: { top: rule(4), bottom: rule(24), left: NONE, right: NONE, insideHorizontal: NONE, insideVertical: NONE },
     rows: [new TableRow({ children: [
-      side([{ t: "A", s: 76, b: true, c: GOLD }, { t: "ACCURANCE", s: 13, b: true, c: INK, sp: 40 }], AlignmentType.CENTER),
+      cell([p(new ImageRun({ type: "png", data: fs.readFileSync(path.join(__dirname, "fa-mark.png")), transformation: { width: 44, height: 58 },
+        altText: { title: "FA Indonesia", description: "Logo FA Indonesia", name: "FA Indonesia" } }), { alignment: AlignmentType.CENTER, spacing: { before: 0, after: 0, line: 240, lineRule: "auto" } })],
+        1500, { verticalAlign: VerticalAlign.CENTER, margins: { top: 120, bottom: 120, left: 60, right: 60 } }),
       cell([
         p(r("Open access  \u00B7  Published in January and July by FA Indonesia", { size: 15, color: MUTE }), { alignment: AlignmentType.CENTER, spacing: { after: 90, line: 240 } }),
         p(r(JOURNAL, { size: 30, color: INK }), { alignment: AlignmentType.CENTER, spacing: { after: 90, line: 300 } }),
