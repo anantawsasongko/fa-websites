@@ -86,7 +86,7 @@ function masthead(issueLine) {
         p(r(issueLine, { size: 15, color: MUTE }), { alignment: AlignmentType.CENTER, spacing: { after: 0, line: 240 } }),
       ], 6638, { shading: { type: ShadingType.CLEAR, fill: BAND, color: "auto" }, verticalAlign: VerticalAlign.CENTER,
         margins: { top: 200, bottom: 200, left: 120, right: 120 } }),
-      side([{ t: "OPEN ACCESS", s: 14, b: true, c: GOLD, sp: 20 }, { t: "CC BY 4.0" }, { t: "Double-anonymous" }, { t: "peer review" }], AlignmentType.CENTER),
+      side([{ t: "OPEN ACCESS", s: 14, b: true, c: GOLD, sp: 20 }, { t: "CC BY-SA 4.0" }, { t: "Double-anonymous" }, { t: "peer review" }], AlignmentType.CENTER),
     ] })],
   });
 }
@@ -261,7 +261,7 @@ function manuscript() {
       headers: { first: firstHeader, default: runHeader("[Short title of fifty characters at most]") },
       footers: { first: firstFooter([
         "https://doi.org/10.xxxxx/accurance.v1i1.xxx (assigned by the editorial office)",
-        "\u00A9 2027 The Author(s). Published by FA Indonesia. This is an open access article under the CC BY 4.0 licence (https://creativecommons.org/licenses/by/4.0/).",
+        "\u00A9 2027 The Author(s). Published by FA Indonesia. This is an open access article under the CC BY-SA 4.0 licence (https://creativecommons.org/licenses/by-sa/4.0/).",
       ]), default: pageFooter },
       children,
     }],
@@ -312,7 +312,7 @@ function titlePage() {
       "All authors approve the submission and take responsibility for its content.",
       "Text reused from our own thesis, working paper or preprint is disclosed and cited.",
       "Any use of generative AI is disclosed in the manuscript.",
-      "We agree to publication under CC BY 4.0; the authors keep copyright and grant the journal first publication.",
+      "We agree to publication under CC BY-SA 4.0; the authors keep copyright and grant the journal first publication.",
     ], "Author confirmation", "By submitting, the corresponding author confirms on behalf of all authors that:"),
   ];
   return new Document({
@@ -323,7 +323,7 @@ function titlePage() {
       headers: { first: firstHeader, default: runHeader("Title page") },
       footers: { first: firstFooter([
         "Send the anonymised manuscript and this title page to ananta@faindonesia.co.id until the online submission system opens.",
-        "Accurance: Frontiers in Accounting and Assurance is published by FA Indonesia. Open access under the CC BY 4.0 licence.",
+        "Accurance: Frontiers in Accounting and Assurance is published by FA Indonesia. Open access under the CC BY-SA 4.0 licence.",
       ]), default: pageFooter },
       children,
     }],

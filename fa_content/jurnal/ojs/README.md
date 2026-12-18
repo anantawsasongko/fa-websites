@@ -28,7 +28,7 @@ faindonesia.co.id/frontiers-in-accounting-and-assurance/ dan Claude Doc "paket p
 | Journal > Sections | Sections | Research Articles (ABS required, 250 kata); Critical Essays; Systematic Reviews; Research Notes and Replications |
 | Website > Appearance | Theme | Default; Colour #0c0d10; Typography Noto Sans/Noto Serif; Journal style sheet = accurance-ojs.css |
 | | Logo / Homepage image / Favicon | sampul SVG Vol. 1 No. 1 (export PNG 600x840), favicon FA |
-| | Footer | Accurance is published by FA Indonesia under CC BY 4.0. Contact: jurnal@faindonesia.co.id |
+| | Footer | Accurance is published by FA Indonesia under CC BY-SA 4.0. Contact: jurnal@faindonesia.co.id |
 | Website > Setup | Languages | UI + Forms + Submissions: English (primary), Bahasa Indonesia |
 | | Navigation | Home, Current, Archives, About (submenu: About the Journal, Editorial Team, Submissions, Policies, Contact), Announcements |
 | Website > Plugins | aktifkan | Google Scholar Indexing, Dublin Core, OAI-PMH, Usage Statistics, Custom Block Manager, Static Pages, PDF.js Viewer, Crossref (nanti saat DOI) |
@@ -38,7 +38,7 @@ faindonesia.co.id/frontiers-in-accounting-and-assurance/ dan Claude Doc "paket p
 | Workflow > Review | Default review mode | Anonymous Reviewer/Anonymous Author (double-blind); response 2 minggu, completion 3 minggu |
 | | Review form | 6 pertanyaan: contribution, theory, method, evidence, implications, recommendation + alasan |
 | Workflow > Emails | Sender | Tim Redaksi Accurance <jurnal@faindonesia.co.id>; signature: Accurance Editorial Office, FA Indonesia |
-| Distribution > License | Copyright | Author; License CC BY 4.0 |
+| Distribution > License | Copyright | Author; License CC BY-SA 4.0 |
 | Distribution > Indexing | Description, keywords | accounting, auditing, assurance, sustainability assurance, audit technology |
 | Distribution > Access | Open access | Yes |
 | Policies (Static Pages) | Peer Review, Publication Ethics, Plagiarism, Generative AI, Open Access | teks halaman /policies/ |

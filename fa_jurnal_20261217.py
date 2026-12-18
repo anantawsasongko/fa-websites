@@ -62,7 +62,7 @@ def hero(us=False):
 def facts():
     return ('<div class="kpw" style="padding-top:0">%s</div>' % K.table(["", "Journal at a glance"], [
         ["Short title", "Accurance"], ["Publisher", "FA Indonesia"], ["Language", "English and Indonesian (Bahasa Indonesia)"], ["Frequency", "Two issues a year: January and July"],
-        ["Access", "Open access, CC BY 4.0, authors keep copyright"], ["Article processing charge", "None for Volumes 1 and 2"],
+        ["Access", "Open access, CC BY-SA 4.0, authors keep copyright"], ["Article processing charge", "None for Volumes 1 and 2"],
         ["Peer review", "Double-blind, at least two reviewers"], ["Indexing", "Not yet indexed. Targets: Sinta, DOAJ, Scopus"]]))
 
 
@@ -100,7 +100,7 @@ def policies():
         K.fold("Publication ethics (COPE)", "<p>The journal follows the COPE Core Practices and the Principles of Transparency and Best Practice in Scholarly Publishing.</p><ul><li>Authorship by contribution; CRediT statement in every article.</li><li>Conflicts of interest and funding are declared by authors, reviewers and editors.</li><li>Human-participant research needs informed consent and ethics approval where a committee exists.</li><li>Fabrication, falsification, redundant submission and citation manipulation lead to rejection or retraction.</li><li>Corrections and retractions follow the COPE Retraction Guidelines.</li><li>Manuscripts by editors are handled by an editor from another institution, capped at one per issue and disclosed.</li></ul>"),
         K.fold("Plagiarism", "<ul><li>Every submission is screened with similarity-detection software before review and before acceptance.</li><li>Overall similarity must not exceed 20%, and any single source 3%, excluding references and quoted material.</li><li>The percentage is a trigger, not a verdict: copied ideas or results are plagiarism at any percentage.</li></ul>"),
         K.fold("Use of generative AI", "<ul><li>AI tools cannot be authors; authors are accountable for every statement, citation and number.</li><li>AI may assist language, coding and literature search, and its use is disclosed in a declaration before the references.</li><li>AI must not generate or alter data, results, images or references.</li><li>Reviewers and editors must not upload manuscripts to public AI tools.</li></ul>"),
-        K.fold("Open access and copyright", "<p>Articles are free to read and reuse under CC BY 4.0. Authors keep copyright and grant the journal the right of first publication.</p>")))
+        K.fold("Open access and copyright", "<p>Articles are free to read, share and adapt under CC BY-SA 4.0, with credit to the authors and adaptations shared under the same licence. Authors keep copyright and grant the journal the right of first publication.</p>")))
 
 SUBS = [("", "Home"), ("about/", "About"), ("editorial-team/", "Editorial Team"), ("submissions/", "Submissions"), ("policies/", "Policies"), ("archives/", "Archives")]
 
@@ -131,9 +131,14 @@ def issues():
     return json.load(open(f, encoding="utf-8")) if os.path.exists(f) else []
 
 
+LICBLK = ('<!--cc19--><div class="kpw" style="padding-top:6px;padding-bottom:26px"><p style="display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin:0;font-size:14px;line-height:1.5;color:var(--mu)">'
+          '<a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener" target="_blank" style="flex:none;line-height:0"><img src="/frontiers-in-accounting-and-assurance/cc-by-sa.svg" width="88" height="31" alt="Creative Commons Attribution-ShareAlike 4.0 International licence" loading="lazy"/></a>'
+          '<span style="flex:1 1 260px;min-width:0">Articles in Accurance are licensed under a <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener" target="_blank">Creative Commons Attribution-ShareAlike 4.0 International</a> licence.</span></p></div><!--/cc19-->')
+
+
 def sub_main(cur, h1, lead, body):
-    return ('<main id="top" class="kf" lang="en">%s%s%s%s<div class="kpw" style="padding-bottom:10px"><p class="key">Accurance · Frontiers in Accounting and Assurance</p><h1>%s</h1><p class="kld">%s</p></div>%s%s</main>'
-            % (K.CSS, EXTRA, NAVCSS, jnav(cur), E(h1), E(lead), body, JS))
+    return ('<main id="top" class="kf" lang="en">%s%s%s%s<div class="kpw" style="padding-bottom:10px"><p class="key">Accurance · Frontiers in Accounting and Assurance</p><h1>%s</h1><p class="kld">%s</p></div>%s%s%s</main>'
+            % (K.CSS, EXTRA, NAVCSS, jnav(cur), E(h1), E(lead), body, LICBLK, JS))
 
 
 def archives_body():
@@ -145,27 +150,112 @@ def archives_body():
     out = []
     for it in L:
         arts = "".join('<div class="jart"><a href="%sarticle/%s/"><b>%s</b></a><span>%s</span><span>pp. %s · <a href="%s">PDF</a></span></div>'
-                       % (SLUG, a["slug"], E(a["title"]), E("; ".join(x["name"] for x in a["authors"])), E(a.get("pages", "")), E(a["pdf"])) for a in it["articles"])
+                       % (SLUG, a["slug"], E(a["title"]), E("; ".join(x["name"] for x in a["authors"])), E(a.get("pages", "")), E(art_pdf(a))) for a in it["articles"])
         out.append('<div class="kpw" style="padding-top:10px"><h2>Vol. %s No. %s (%s %s)</h2>%s</div>' % (it["vol"], it["no"], E(it["month"]), it["year"], arts))
     return "".join(out)
 
 
+ISSN = ""  # isi setelah SK ISSN terbit (contoh "3090-1234"); kosong = meta citation_issn tidak ditulis
+LIC_NAME, LIC_URL = "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0/"
+
+
+def art_pdf(a):
+    """Google Scholar: PDF harus satu folder dengan halaman abstrak. Default /article/<slug>/<slug>.pdf."""
+    return a.get("pdf") or (SLUG + "article/%s/%s.pdf" % (a["slug"], a["slug"]))
+
+
+def art_check(it, a):
+    """Syarat Google Scholar (scholar.google.com/intl/en/scholar/inclusion.html). Gagal = berhenti, jangan terbit setengah."""
+    pdf = art_pdf(a)
+    assert pdf.startswith(SLUG + "article/%s/" % a["slug"]), "PDF harus di folder artikel yang sama: " + pdf
+    assert re.match(r"^\d{4}/\d{1,2}/\d{1,2}$", a["date"]), "date harus YYYY/M/D: " + a["date"]
+    assert a["authors"] and len(a["abstract"]) > 200, "penulis dan abstrak lengkap wajib: " + a["slug"]
+    for x in a["authors"]:
+        assert not re.search(r"\b(Dr|Prof|S\.E|M\.S|Ak|CA|CPA|Ph\.?D)\b\.?,?", x["name"]) or x.get("ok_name"), "nama penulis tanpa gelar: " + x["name"]
+    p = os.path.join(FA, pdf.strip("/"))
+    assert os.path.exists(p), "PDF belum ada: " + p
+    assert os.path.getsize(p) <= 5 * 1024 * 1024, "PDF di atas 5 MB (batas Google Scholar): " + p
+
+
+def art_meta(it, a, url):
+    pg = re.split(r"\s*[-\u2013]\s*", str(a.get("pages", "")).strip())
+    L = [("citation_journal_title", "Accurance: Frontiers in Accounting and Assurance"), ("citation_journal_abbrev", "Accurance"), ("citation_publisher", "FA Indonesia")]
+    if ISSN: L.append(("citation_issn", ISSN))
+    L += [("citation_title", a["title"])]
+    for x in a["authors"]:
+        L.append(("citation_author", x["name"]))
+        if x.get("aff"): L.append(("citation_author_institution", x["aff"]))
+        if x.get("orcid"): L.append(("citation_author_orcid", x["orcid"]))
+    L += [("citation_publication_date", a["date"]), ("citation_online_date", a["date"]), ("citation_volume", it["vol"]), ("citation_issue", it["no"])]
+    if pg and pg[0]: L.append(("citation_firstpage", pg[0]))
+    if len(pg) > 1: L.append(("citation_lastpage", pg[1]))
+    if a.get("doi"): L.append(("citation_doi", a["doi"]))
+    L += [("citation_abstract_html_url", url), ("citation_pdf_url", SITE + art_pdf(a)), ("citation_language", a.get("lang", "en")),
+          ("citation_keywords", "; ".join(a["keywords"])), ("citation_abstract", a["abstract"])]
+    L += [("citation_reference", r) for r in a.get("references", [])]
+    L += [("DC.title", a["title"]), ("DC.date", a["date"].replace("/", "-")), ("DC.publisher", "FA Indonesia"), ("DC.rights", LIC_URL), ("DC.language", a.get("lang", "en")),
+          ("DC.identifier", a.get("doi") or url), ("DC.source", "Accurance: Frontiers in Accounting and Assurance")]
+    L += [("DC.creator", x["name"]) for x in a["authors"]]
+    return "".join('<meta name="%s" content="%s"/>' % (k, E(str(v))) for k, v in L) + '<link rel="license" href="%s"/>' % LIC_URL
+
+
+def art_ld(it, a, url):
+    g = [{"@type": "ScholarlyArticle", "@id": url, "url": url, "headline": a["title"], "name": a["title"], "abstract": a["abstract"], "inLanguage": a.get("lang", "en"),
+          "datePublished": a["date"].replace("/", "-"), "keywords": a["keywords"], "pagination": str(a.get("pages", "")), "license": LIC_URL, "isAccessibleForFree": True,
+          "author": [{"@type": "Person", "name": x["name"], "affiliation": {"@type": "Organization", "name": x.get("aff", "")}} for x in a["authors"]],
+          "publisher": {"@type": "Organization", "name": "FA Indonesia", "url": SITE + "/"},
+          "isPartOf": {"@type": "PublicationIssue", "issueNumber": str(it["no"]), "datePublished": str(it["year"]),
+                       "isPartOf": {"@type": "PublicationVolume", "volumeNumber": str(it["vol"]), "isPartOf": {"@id": SITE + SLUG + "#journal"}}},
+          "encoding": {"@type": "MediaObject", "encodingFormat": "application/pdf", "contentUrl": SITE + art_pdf(a)}}]
+    return json.dumps({"@context": "https://schema.org", "@graph": g}, ensure_ascii=False)
+
+
 def article_pages(tpl):
+    urls = []
     for it in issues():
         for a in it["articles"]:
-            meta = "".join('<meta name="%s" content="%s"/>' % (k, E(str(v))) for k, v in (
-                [("citation_journal_title", "Accurance: Frontiers in Accounting and Assurance"), ("citation_journal_abbrev", "Accurance"), ("citation_publisher", "FA Indonesia"),
-                 ("citation_title", a["title"]), ("citation_publication_date", a["date"]), ("citation_volume", it["vol"]), ("citation_issue", it["no"]),
-                 ("citation_pdf_url", SITE + a["pdf"]), ("citation_language", a.get("lang", "en"))]
-                + [("citation_author", x["name"]) for x in a["authors"]]))
-            body = ('<div class="kpw" style="padding-top:10px"><p class="kld">%s</p><p style="margin:14px 0"><span class="jst">Vol. %s No. %s (%s %s)</span><span class="jst">pp. %s</span></p>'
-                    '<h2>Abstract</h2><p style="line-height:1.7;max-width:75ch">%s</p><p class="kld" style="font-size:14px">Keywords: %s</p><div class="kact"><a class="p" style="--c:%s" href="%s">Download PDF</a></div></div>'
+            art_check(it, a)
+            path = SLUG + "article/%s/" % a["slug"]
+            url = SITE + path
+            cite = "%s (%s). %s. Accurance: Frontiers in Accounting and Assurance, %s(%s), %s." % (
+                "; ".join(x["name"] for x in a["authors"]), it["year"], a["title"], it["vol"], it["no"], a.get("pages", ""))
+            refs = a.get("references", [])
+            body = ('<div class="kpw" style="padding-top:10px"><p class="kld">%s</p><p style="margin:14px 0"><span class="jst">Vol. %s No. %s (%s %s)</span><span class="jst">pp. %s</span>%s</p>'
+                    '<div class="kact"><a class="p" style="--c:%s" href="%s">Download PDF</a></div>'
+                    '<h2>Abstract</h2><p style="line-height:1.7;max-width:75ch">%s</p><p class="kld" style="font-size:14px">Keywords: %s</p>'
+                    '<h2>How to cite</h2><p style="line-height:1.7;max-width:75ch">%s %s</p>%s'
+                    '<p class="kld" style="font-size:14px">\u00a9 %s The Author(s). Published by FA Indonesia under the <a href="%s" rel="license">%s</a> licence.</p></div>'
                     % (E("; ".join("%s (%s)" % (x["name"], x["aff"]) for x in a["authors"])), it["vol"], it["no"], E(it["month"]), it["year"], E(a.get("pages", "")),
-                       E(a["abstract"]), E(", ".join(a["keywords"])), C, E(a["pdf"])))
-            h = P.page(tpl, a["title"] + " | Accurance", a["abstract"][:155], SLUG + "article/%s/" % a["slug"], ld(SITE + SLUG + "article/%s/" % a["slug"], SITE),
-                       sub_main("archives/", a["title"], "Research article", body))
-            h = h.replace("</head>", meta + "\n</head>", 1)
+                       ('<span class="jst">%s</span>' % E(a["doi"])) if a.get("doi") else "", C, E(art_pdf(a)),
+                       E(a["abstract"]), E("; ".join(a["keywords"])), E(cite), E(("https://doi.org/" + a["doi"]) if a.get("doi") else url),
+                       (K.fold("References", "<ol>%s</ol>" % "".join("<li>%s</li>" % E(r) for r in refs)) if refs else ""),
+                       it["year"], LIC_URL, LIC_NAME))
+            h = P.page(tpl, a["title"] + " | Accurance", a["abstract"][:155], path, art_ld(it, a, url),
+                       sub_main("archives/", a["title"], a.get("type", "Research article"), body))
+            h = h.replace("</head>", art_meta(it, a, url) + "\n</head>", 1)
             P.wr(os.path.join(FA, SLUG.strip("/"), "article", a["slug"], "index.html"), h)
+            urls.append(path)
+    return urls
+
+
+def terbit():
+    """--artikel: HANYA halaman artikel, halaman Archives, dan sitemap. Tidak menyentuh halaman jurnal lain
+    (menjalankan script tanpa --artikel menimpa 9 halaman dan membuang menu 5 tab; lihat README-DEPLOY 19 Des)."""
+    ap = os.path.join(FA, SLUG.strip("/"), "archives", "index.html")
+    tpl = P.rd(ap)
+    urls = article_pages(tpl)
+    if not urls:
+        print("issues.json kosong: tidak ada yang diterbitkan"); return
+    P.wr(ap, P.page(tpl, "Archives | Accurance", "Current issue and archives of Accurance: Frontiers in Accounting and Assurance.", SLUG + "archives/",
+                    ld(SITE + SLUG + "archives/", SITE), sub_main("archives/", "Current Issue and Archives", "All issues of the journal.", archives_body())))
+    sm = os.path.join(FA, "sitemap.xml")
+    h = P.rd(sm)
+    import datetime
+    for u in urls:
+        if SITE + u + "<" not in h:
+            h = h.replace("</urlset>", "<url><loc>%s%s</loc><lastmod>%s</lastmod></url>\n</urlset>" % (SITE, u, datetime.date.today().isoformat()))
+    P.wr(sm, h)
+    print("artikel:", len(urls), "| file berubah:", len(P.CHANGED), "| dry" if DRY else "")
 
 
 CRIT = ("<ul><li>Editors: doctorate or recognised professional qualification with a peer-reviewed record; at least three indexed articles in five years; ORCID and a Scopus, Google Scholar or Sinta profile.</li>"
@@ -194,18 +284,18 @@ def subpages(tpl):
 
 
 def fa_main():
-    return '<main id="top" class="kf" lang="en">%s%s%s%s%s%s%s%s%s%s%s%s</main>' % (K.CSS, EXTRA, NAVCSS, jnav(''), hero(), facts(), scope(), timeline(), editors(), guide(), policies(), JS)
+    return '<main id="top" class="kf" lang="en">%s%s%s%s%s%s%s%s%s%s%s%s%s</main>' % (K.CSS, EXTRA, NAVCSS, jnav(''), hero(), facts(), scope(), timeline(), editors(), guide(), policies(), LICBLK, JS)
 
 
 def us_main():
-    return '<main class="kf" lang="en">%s%s%s%s%s%s%s</main>' % (K.CSS, EXTRA, hero(True), scope(), guide(), timeline(), JS)
+    return '<main class="kf" lang="en">%s%s%s%s%s%s%s%s</main>' % (K.CSS, EXTRA, hero(True), scope(), guide(), timeline(), LICBLK, JS)
 
 
 def ld(url, pub_url):
     g = [{"@type": "Periodical", "@id": SITE + SLUG + "#journal", "name": "Accurance: Frontiers in Accounting and Assurance", "alternateName": ["Accurance", "Frontiers in Accounting and Assurance"], "url": SITE + SLUG, "inLanguage": ["en", "id"],
           "publisher": {"@type": "Organization", "name": "FA Indonesia", "url": SITE + "/"},
           "editor": {"@type": "Person", "name": "Farhani Kautsar Nugraha", "affiliation": {"@type": "CollegeOrUniversity", "name": "Institut Teknologi dan Bisnis Tuban"}},
-          "about": ["Accounting", "Auditing", "Assurance"], "isAccessibleForFree": True, "license": "https://creativecommons.org/licenses/by/4.0/"},
+          "about": ["Accounting", "Auditing", "Assurance"], "isAccessibleForFree": True, "license": "https://creativecommons.org/licenses/by-sa/4.0/"},
          {"@type": "WebPage", "@id": url, "url": url, "name": "Accurance: Frontiers in Accounting and Assurance", "inLanguage": ["en", "id"], "about": {"@id": SITE + SLUG + "#journal"}}]
     return json.dumps({"@context": "https://schema.org", "@graph": g}, ensure_ascii=False)
 
@@ -249,6 +339,12 @@ def main():
         if not os.path.exists(dst) or open(src, "rb").read() != open(dst, "rb").read():
             if not DRY: shutil.copyfile(src, dst)
             P.CHANGED.append(dst)
+    for site in (FA, US):
+        dst = os.path.join(site, SLUG.strip("/"), "cc-by-sa.svg")
+        srcb = open(os.path.join(P.ROOT, "fa_content", "jurnal", "cc-by-sa.svg"), "rb").read()
+        if not os.path.exists(dst) or open(dst, "rb").read() != srcb:
+            if not DRY: open(dst, "wb").write(srcb)
+            P.CHANGED.append(dst)
     extra_urls = subpages(P.rd(os.path.join(FA, "metode", "index.html")))
     P.wr(os.path.join(US, SLUG.strip("/"), "index.html"), us_page(
         P.rd(os.path.join(US, "dosen", "index.html")), "Call for Papers: Accurance, Frontiers in Accounting and Assurance",
@@ -287,4 +383,4 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    terbit() if "--artikel" in sys.argv else main()

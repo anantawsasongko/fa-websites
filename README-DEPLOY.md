@@ -1188,3 +1188,9 @@ shared/dhn/dhn.py (dipanggil prep.py sebelum zip): kartu KAP DHN (logo, izin KMK
 - ATURAN BARU: jangan bikin lagi kicker/eyebrow bergaris di atas judul (garis pendek + teks kapital berjarak + titik tengah) di halaman, poster, atau template baru.
 - TIDAK diubah: label kecil tanpa garis di luar hero (mis. `.head .label` di US /eksplor/, CA /magang/, `.eyebrow` FA "Penulis"), breadcrumb, label tanggal kartu artikel.
 - Cek lokal Playwright 1280 dan 375 (FA beranda, CA beranda, CA kecamatan, US beranda, US SPR 2400): tanpa scroll horizontal, tanpa error JS, hero rapi.
+
+## 19 Des 2026 (4): Accurance siap Google Scholar + lisensi jadi CC BY-SA 4.0
+- Bos 06.21 (kirim gambar badge CC BY-SA): "Buat terindeks google scholar, dan itu". Ditanya, Bos memilih: ganti lisensi ke CC BY-SA 4.0.
+- Google Scholar: tidak ada formulir daftar, Scholar merayapi sendiri setelah ada artikel. Yang disiapkan: generator halaman artikel di fa_jurnal_20261217.py ditulis ulang mengikuti syarat resmi (meta citation_* lengkap termasuk firstpage/lastpage, author_institution, abstract_html_url, keywords, reference, DC.*, JSON-LD ScholarlyArticle; PDF wajib satu folder dengan halaman abstrak, maks 5 MB, nama penulis tanpa gelar; gagal syarat = script berhenti). Mode baru `--artikel` hanya menulis halaman artikel + Archives + sitemap. Langkah terbit: fa_content/jurnal/README.md. Diuji dengan artikel dummy lalu dibersihkan (tidak ada halaman baru yang ter-push).
+- Lisensi: `fa_jurnal_lisensi_20261219.py` (idempoten, --dry) menambal 7 halaman jurnal (FA 6, US 1): teks dan JSON-LD CC BY 4.0 jadi CC BY-SA 4.0, badge resmi CC BY-SA (cc-by-sa.svg) + kalimat lisensi di akhir tiap halaman. Template Word (masthead, footer, konfirmasi penulis) dan panduan OJS ikut diganti.
+- BELUM diganti (di luar repo): paket jurnal dan MoU di artifact/Google Doc masih menulis CC BY 4.0.
