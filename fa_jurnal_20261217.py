@@ -61,7 +61,7 @@ def hero(us=False):
 
 def facts():
     return ('<div class="kpw" style="padding-top:0">%s</div>' % K.table(["", "Journal at a glance"], [
-        ["Short title", "Accurance"], ["Publisher", "FA Indonesia"], ["Language", "English and Indonesian (Bahasa Indonesia)"], ["Frequency", "Two issues a year: January and July"],
+        ["Short title", "FA - Frontiers in Accurance (Accounting and Assurance)"], ["Publisher", "FA Indonesia"], ["Language", "English and Indonesian (Bahasa Indonesia)"], ["Frequency", "Two issues a year: January and July"],
         ["Access", "Open access, CC BY-SA 4.0, authors keep copyright"], ["Article processing charge", "None for Volumes 1 and 2"],
         ["Peer review", "Double-blind, at least two reviewers"], ["Indexing", "Not yet indexed. Targets: Sinta, DOAJ, Scopus"]]))
 
