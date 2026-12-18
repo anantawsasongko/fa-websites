@@ -1172,3 +1172,11 @@ shared/dhn/dhn.py (dipanggil prep.py sebelum zip): kartu KAP DHN (logo, izin KMK
 - PERINGATAN: JANGAN jalankan ulang fa_jurnal_20261217.py lalu commit begitu saja. Script itu menulis ulang 9 halaman jurnal dan membuang hasil script sesudahnya (menu 5 tab fx17 dan lain-lain). Untuk ganti template cukup salin docx ke out/faindonesia/frontiers-in-accounting-and-assurance/templates/; untuk ubah teks, tambal file out/ langsung atau jalankan ulang rantai script sesudahnya.
 - Cek: validate.py lolos, dirender ke PDF (naskah 4 halaman, title page 2 halaman) dan dilihat per halaman.
 - 00.22 Bos: "Logonya FA lah gak hanya A aja." Monogram "A" di masthead diganti logo FA (fa_content/jurnal/templates/fa-mark.png, digambar ulang 600x800 dari bentuk img/brand/mark-dark.png supaya tajam saat dicetak).
+
+## 19 Des 2026 (2): Cek Kesiapan Audit 2 Menit di /jasa-pendampingan-audit/ (tanpa halaman atau URL baru)
+- Bos 00.21: jalankan strategi online yang menghadirkan lead; apps jadi penangkap lead. Halaman ini tujuan iklan Meta "FA Audit WA Des26" dan link sosmed.
+- `fa_cek_siap_20261219.py` (idempoten, --dry, --buka; jalankan sesudah fa_produk_20261216.py dan fa_tab_lainnya_20261217.py): blok `<!--csa19-->` section#cek-siap tepat sebelum section#tim. Delapan baris Sudah/Belum (data yang biasa diminta auditor), cincin skor, tiga tingkat hasil, daftar "yang belum ada", pilihan keperluan (Bank, Tender atau SBU, SABH atau RUPS, Investor, Lainnya), tombol "Kirim Hasil via WhatsApp" yang pesannya memuat hasil. Tombol ketiga di hero `<!--csa19b-->` menaut ke #cek-siap.
+- Kode [ref: ...] dan event generate_lead tetap dari /js/lead.js (href diperbarui tiap jawaban, data-refd dihapus supaya ref ditempel ulang). Event GA4 tambahan: cek_siap_audit_selesai {skor}.
+- Pagar: tanpa harga, tanpa janji opini atau waktu, tanpa nama orang; catatan "gambaran awal, bukan penilaian auditor". Title, description, H1, JSON-LD, URL tidak berubah.
+- Bila fa_produk_20261216.py dijalankan ulang, jalankan lagi script ini (script berhenti bila jangkar section#tim atau tombol checklist di hero berubah).
+- Cek: Playwright 1280 dan 375 (isi 8 jawaban, pilih keperluan, klik tombol: pesan dan ref benar, tanpa error JS, tanpa geser horizontal); layout_check 12 LAYOUT OK.
