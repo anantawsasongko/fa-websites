@@ -61,6 +61,10 @@ def proc(code, n, p, typ):
             % (ref, ref, e(p[0]), e(asr), body))
 
 
+ATL = {"B-1": "A110", "B-2": "A120", "B-3": "A150", "B-4": "A140", "B-5": "B140", "B-5A": "B140", "B-6": "B160", "B-6E": "B160", "B-5E": "B160", "B-7": "B120",
+       "B-8": "B150, B170", "B-9": "A130", "B-10": "A130, A170", "B-7E": "D110", "C s.d. V": "C110", "X-1": "C120", "X-2": "C110", "X-3": "C130", "X-4": "C110",
+       "A-1": "C110", "A-2": "C110", "Z-1": "C140", "SRM": "D160", "Z-2": "C150", "Z-5": "D140, D150", "Z-3": "C160", "Z-4": "B180", "Z-6": "E110"}
+TAHAP = [(no, nm, [(r, t, sa + (" · ATLAS " + ATL[r] if r in ATL else "")) for r, t, sa in rows]) for no, nm, rows in TAHAP]
 sec = []
 for no, nm, rows in TAHAP:
     sec.append('<section class="pa-g"><h2>Tahap %s · %s</h2>%s</section>' % (no, e(nm), "".join(
