@@ -1,42 +1,2028 @@
 {
- "E.1": {"t": "Rincian piutang per pelanggan sama dengan buku besar, dan saldo yang diuji didukung transaksi yang benar terjadi.",
-  "d": ["Buku pembantu piutang per pelanggan per tanggal neraca", "Buku besar dan neraca saldo", "Faktur penjualan, surat jalan, surat pesanan, berita acara penyelesaian pekerjaan (proyek)", "Daftar alamat pelanggan untuk konfirmasi"],
-  "l": ["Jumlahkan ulang rincian per pelanggan, cocokkan dengan buku besar dan neraca saldo; selisih ditelusuri.", "Uji seluruh saldo di atas ambang pengujian; sisanya dipilih acak (SA 530).", "Vouching sampel ke faktur, surat jalan, dan surat pesanan; untuk jasa proyek ke berita acara penyelesaian.", "Kirim konfirmasi saldo ke pelanggan bersaldo material. Format dari auditor, ditandatangani klien, dikirim dan diterima langsung oleh auditor (SA 505).", "Balasan berbeda direkonsiliasi; yang tidak dibalas masuk prosedur alternatif E.2."],
-  "k": ["Pelanggan", "Saldo buku pembantu", "Saldo buku besar", "Selisih", "No. faktur / surat jalan", "Konfirmasi: dikirim, dibalas, selisih", "Kesimpulan"],
-  "x": "Selisih rincian dengan buku besar, atau saldo tanpa dokumen pendukung: usulkan koreksi di A-2 dan perluas sampel."},
- "E.2": {"t": "Piutang per tanggal neraca benar ada dan tertagih, dibuktikan dari uang masuk setelah tanggal neraca.",
-  "d": ["Rekening koran setelah tanggal neraca sampai tanggal pengujian", "Bukti penerimaan kas dan alokasinya per faktur"],
-  "l": ["Pilih sampel pelanggan dari saldo per tanggal neraca (utamakan yang tidak membalas konfirmasi).", "Telusuri uang masuk di rekening koran setelah tanggal neraca ke faktur yang dilunasi.", "Pastikan pelunasan memang untuk faktur sebelum tanggal neraca, bukan penjualan periode berikutnya.", "Saldo yang belum ada pelunasan sampai tanggal pengujian: tanyakan sebabnya dan bawa ke E.5."],
-  "k": ["Pelanggan", "Saldo per tanggal neraca", "Tanggal uang masuk", "Jumlah diterima", "Faktur yang dilunasi", "Sisa belum tertagih", "Catatan"],
-  "x": "Tidak ada uang masuk sama sekali dari pelanggan bersaldo material: keberadaan dan ketertagihan diragukan, pertimbangkan cadangan atau koreksi."},
- "E.3": {"t": "Kesimpulan pengujian interim tetap berlaku sampai tanggal neraca.",
-  "d": ["Saldo piutang per tanggal interim yang sudah diuji", "Mutasi penjualan, pelunasan, retur, dan nota kredit dari interim sampai tanggal neraca"],
-  "l": ["Dipakai bila pengujian rinci dilakukan di tanggal interim (misalnya September).", "Susun mutasi: saldo interim + penjualan - pelunasan - retur dan nota kredit = saldo tanggal neraca.", "Cocokkan tiap unsur mutasi ke buku besar; fluktuasi tidak biasa ditelusuri.", "Ambil sampel baru atas transaksi periode roll-forward dan vouching ke dokumen pendukung."],
-  "k": ["Saldo interim", "Penjualan", "Pelunasan", "Retur / nota kredit", "Saldo dihitung", "Saldo buku besar", "Selisih"],
-  "x": "Mutasi tidak dapat direkonsiliasi: lakukan pengujian rinci atas saldo tanggal neraca (E.1 dan E.2)."},
- "E.4": {"t": "Penjualan dan piutang di sekitar akhir tahun dicatat pada periode yang benar.",
-  "d": ["Daftar penjualan dan faktur beberapa hari sebelum dan sesudah tanggal neraca", "Surat jalan atau bukti serah terima dengan tanggal penyerahan", "Nota kredit dan retur awal periode berikutnya"],
-  "l": ["Ambil faktur terakhir sebelum dan pertama sesudah tanggal neraca.", "Bandingkan tanggal penyerahan barang atau jasa dengan tanggal pencatatan penjualan.", "Periksa retur dan nota kredit awal periode berikutnya yang berasal dari penjualan akhir tahun.", "Transaksi salah periode diusulkan koreksinya."],
-  "k": ["No. faktur", "Tanggal faktur", "Tanggal penyerahan", "Jumlah", "Dicatat di periode", "Seharusnya", "Koreksi"],
-  "x": "Penjualan diakui sebelum penyerahan: koreksi di A-2 dan nilai sebagai indikasi risiko pengakuan pendapatan (SA 240)."},
- "E.5": {"t": "Cadangan kerugian penurunan nilai cukup, dan piutang disajikan sebesar jumlah yang dapat tertagih.",
-  "d": ["Daftar umur piutang per pelanggan", "Kebijakan dan kertas kerja perhitungan cadangan", "Riwayat penghapusan piutang", "Korespondensi penagihan dan status sengketa"],
-  "l": ["Uji ketepatan daftar umur piutang ke tanggal faktur atas sampel.", "Pahami dasar perhitungan manajemen dan nilai kewajarannya sesuai standar akuntansi klien (PSAK 109 atau SAK EP).", "Hitung ulang cadangan; bandingkan dengan riwayat penghapusan dan hasil E.2.", "Telaah satu per satu saldo lama, bersengketa, atau pelanggan bermasalah.", "Periksa pengungkapan mutasi cadangan."],
-  "k": ["Pelanggan", "Belum jatuh tempo", "1-30", "31-60", "61-90", "Di atas 90 hari", "Tarif cadangan", "Cadangan per auditor", "Cadangan per klien", "Selisih"],
-  "x": "Cadangan kurang: usulkan koreksi di A-2. Karena ini estimasi, dokumentasikan penilaian bias manajemen di X-1 (SA 540)."},
- "E.6": {"t": "Penyesuaian piutang selain cadangan penurunan nilai sah, diotorisasi, dan dicatat pada periode yang benar.",
-  "d": ["Daftar nota kredit, retur, diskon, dan penghapusan piutang selama tahun berjalan", "Bukti otorisasi"],
-  "l": ["Peroleh daftar penyesuaian dan cocokkan totalnya ke buku besar.", "Vouching sampel ke dokumen dan otorisasi pejabat berwenang.", "Perhatikan penyesuaian bernilai besar di akhir periode dan yang dibalik setelah tanggal neraca.", "Nilai dampaknya terhadap pendapatan dan cadangan."],
-  "k": ["Tanggal", "Pelanggan", "Jenis penyesuaian", "Jumlah", "Otorisasi", "Dokumen", "Catatan"],
-  "x": "Penyesuaian tanpa otorisasi atau tanpa dokumen: laporkan sebagai defisiensi pengendalian dan uji ulang saldo terkait."},
- "E.7": {"t": "Piutang dalam mata uang asing dijabarkan dengan kurs yang benar.",
-  "d": ["Rincian piutang per mata uang", "Kurs transaksi dan kurs penutup tanggal neraca beserta sumbernya"],
-  "l": ["Pastikan pengakuan awal memakai kurs tanggal transaksi.", "Hitung ulang penjabaran saldo dengan kurs penutup tanggal neraca (PSAK 221, sebelumnya PSAK 10, atau bab terkait di SAK EP).", "Cocokkan selisih kurs ke laba rugi.", "Perubahan kurs setelah tanggal neraca tidak mengubah saldo; nilai perlunya pengungkapan."],
-  "k": ["Pelanggan", "Mata uang", "Saldo valas", "Kurs penutup", "Nilai Rupiah per auditor", "Nilai Rupiah per klien", "Selisih"],
-  "x": "Kurs yang dipakai bukan kurs penutup: hitung dampak dan usulkan koreksi di A-2."},
- "E.8": {"t": "Saldo kredit dan saldo tidak biasa di piutang dipahami sebabnya dan disajikan dengan benar.",
-  "d": ["Daftar saldo kredit piutang per pelanggan", "Nota, faktur, dan laporan pembayaran pelanggan terkait"],
-  "l": ["Peroleh daftar saldo kredit dan telusuri seluruh item di atas ambang pengujian.", "Cocokkan ke nota, faktur, dan bukti pembayaran untuk menemukan sebabnya: uang muka, lebih bayar, atau salah posting.", "Saldo kredit material direklasifikasi ke liabilitas.", "Telaah saldo tidak biasa: pihak berelasi, karyawan, atau saldo tidak bergerak; kaitkan dengan E.5."],
-  "k": ["Pelanggan", "Saldo kredit", "Sebab", "Dokumen", "Reklasifikasi", "Catatan"],
-  "x": "Saldo kredit material tidak direklasifikasi: usulkan reklasifikasi di A-2."}
+ "E.1": {
+  "t": "Rincian piutang per pelanggan sama dengan buku besar, dan saldo yang diuji didukung transaksi yang benar terjadi.",
+  "d": [
+   "Buku pembantu piutang per pelanggan per tanggal neraca",
+   "Buku besar dan neraca saldo",
+   "Faktur penjualan, surat jalan, surat pesanan, berita acara penyelesaian pekerjaan (proyek)",
+   "Daftar alamat pelanggan untuk konfirmasi"
+  ],
+  "l": [
+   "Jumlahkan ulang rincian per pelanggan, cocokkan dengan buku besar dan neraca saldo; selisih ditelusuri.",
+   "Uji seluruh saldo di atas ambang pengujian; sisanya dipilih acak (SA 530).",
+   "Vouching sampel ke faktur, surat jalan, dan surat pesanan; untuk jasa proyek ke berita acara penyelesaian.",
+   "Kirim konfirmasi saldo ke pelanggan bersaldo material. Format dari auditor, ditandatangani klien, dikirim dan diterima langsung oleh auditor (SA 505).",
+   "Balasan berbeda direkonsiliasi; yang tidak dibalas masuk prosedur alternatif E.2."
+  ],
+  "k": [
+   "Pelanggan",
+   "Saldo buku pembantu",
+   "Saldo buku besar",
+   "Selisih",
+   "No. faktur / surat jalan",
+   "Konfirmasi: dikirim, dibalas, selisih",
+   "Kesimpulan"
+  ],
+  "x": "Selisih rincian dengan buku besar, atau saldo tanpa dokumen pendukung: usulkan koreksi di A-2 dan perluas sampel."
+ },
+ "E.2": {
+  "t": "Piutang per tanggal neraca benar ada dan tertagih, dibuktikan dari uang masuk setelah tanggal neraca.",
+  "d": [
+   "Rekening koran setelah tanggal neraca sampai tanggal pengujian",
+   "Bukti penerimaan kas dan alokasinya per faktur"
+  ],
+  "l": [
+   "Pilih sampel pelanggan dari saldo per tanggal neraca (utamakan yang tidak membalas konfirmasi).",
+   "Telusuri uang masuk di rekening koran setelah tanggal neraca ke faktur yang dilunasi.",
+   "Pastikan pelunasan memang untuk faktur sebelum tanggal neraca, bukan penjualan periode berikutnya.",
+   "Saldo yang belum ada pelunasan sampai tanggal pengujian: tanyakan sebabnya dan bawa ke E.5."
+  ],
+  "k": [
+   "Pelanggan",
+   "Saldo per tanggal neraca",
+   "Tanggal uang masuk",
+   "Jumlah diterima",
+   "Faktur yang dilunasi",
+   "Sisa belum tertagih",
+   "Catatan"
+  ],
+  "x": "Tidak ada uang masuk sama sekali dari pelanggan bersaldo material: keberadaan dan ketertagihan diragukan, pertimbangkan cadangan atau koreksi."
+ },
+ "E.3": {
+  "t": "Kesimpulan pengujian interim tetap berlaku sampai tanggal neraca.",
+  "d": [
+   "Saldo piutang per tanggal interim yang sudah diuji",
+   "Mutasi penjualan, pelunasan, retur, dan nota kredit dari interim sampai tanggal neraca"
+  ],
+  "l": [
+   "Dipakai bila pengujian rinci dilakukan di tanggal interim (misalnya September).",
+   "Susun mutasi: saldo interim + penjualan - pelunasan - retur dan nota kredit = saldo tanggal neraca.",
+   "Cocokkan tiap unsur mutasi ke buku besar; fluktuasi tidak biasa ditelusuri.",
+   "Ambil sampel baru atas transaksi periode roll-forward dan vouching ke dokumen pendukung."
+  ],
+  "k": [
+   "Saldo interim",
+   "Penjualan",
+   "Pelunasan",
+   "Retur / nota kredit",
+   "Saldo dihitung",
+   "Saldo buku besar",
+   "Selisih"
+  ],
+  "x": "Mutasi tidak dapat direkonsiliasi: lakukan pengujian rinci atas saldo tanggal neraca (E.1 dan E.2)."
+ },
+ "E.4": {
+  "t": "Penjualan dan piutang di sekitar akhir tahun dicatat pada periode yang benar.",
+  "d": [
+   "Daftar penjualan dan faktur beberapa hari sebelum dan sesudah tanggal neraca",
+   "Surat jalan atau bukti serah terima dengan tanggal penyerahan",
+   "Nota kredit dan retur awal periode berikutnya"
+  ],
+  "l": [
+   "Ambil faktur terakhir sebelum dan pertama sesudah tanggal neraca.",
+   "Bandingkan tanggal penyerahan barang atau jasa dengan tanggal pencatatan penjualan.",
+   "Periksa retur dan nota kredit awal periode berikutnya yang berasal dari penjualan akhir tahun.",
+   "Transaksi salah periode diusulkan koreksinya."
+  ],
+  "k": [
+   "No. faktur",
+   "Tanggal faktur",
+   "Tanggal penyerahan",
+   "Jumlah",
+   "Dicatat di periode",
+   "Seharusnya",
+   "Koreksi"
+  ],
+  "x": "Penjualan diakui sebelum penyerahan: koreksi di A-2 dan nilai sebagai indikasi risiko pengakuan pendapatan (SA 240)."
+ },
+ "E.5": {
+  "t": "Cadangan kerugian penurunan nilai cukup, dan piutang disajikan sebesar jumlah yang dapat tertagih.",
+  "d": [
+   "Daftar umur piutang per pelanggan",
+   "Kebijakan dan kertas kerja perhitungan cadangan",
+   "Riwayat penghapusan piutang",
+   "Korespondensi penagihan dan status sengketa"
+  ],
+  "l": [
+   "Uji ketepatan daftar umur piutang ke tanggal faktur atas sampel.",
+   "Pahami dasar perhitungan manajemen dan nilai kewajarannya sesuai standar akuntansi klien (PSAK 109 atau SAK EP).",
+   "Hitung ulang cadangan; bandingkan dengan riwayat penghapusan dan hasil E.2.",
+   "Telaah satu per satu saldo lama, bersengketa, atau pelanggan bermasalah.",
+   "Periksa pengungkapan mutasi cadangan."
+  ],
+  "k": [
+   "Pelanggan",
+   "Belum jatuh tempo",
+   "1-30",
+   "31-60",
+   "61-90",
+   "Di atas 90 hari",
+   "Tarif cadangan",
+   "Cadangan per auditor",
+   "Cadangan per klien",
+   "Selisih"
+  ],
+  "x": "Cadangan kurang: usulkan koreksi di A-2. Karena ini estimasi, dokumentasikan penilaian bias manajemen di X-1 (SA 540)."
+ },
+ "E.6": {
+  "t": "Penyesuaian piutang selain cadangan penurunan nilai sah, diotorisasi, dan dicatat pada periode yang benar.",
+  "d": [
+   "Daftar nota kredit, retur, diskon, dan penghapusan piutang selama tahun berjalan",
+   "Bukti otorisasi"
+  ],
+  "l": [
+   "Peroleh daftar penyesuaian dan cocokkan totalnya ke buku besar.",
+   "Vouching sampel ke dokumen dan otorisasi pejabat berwenang.",
+   "Perhatikan penyesuaian bernilai besar di akhir periode dan yang dibalik setelah tanggal neraca.",
+   "Nilai dampaknya terhadap pendapatan dan cadangan."
+  ],
+  "k": [
+   "Tanggal",
+   "Pelanggan",
+   "Jenis penyesuaian",
+   "Jumlah",
+   "Otorisasi",
+   "Dokumen",
+   "Catatan"
+  ],
+  "x": "Penyesuaian tanpa otorisasi atau tanpa dokumen: laporkan sebagai defisiensi pengendalian dan uji ulang saldo terkait."
+ },
+ "E.7": {
+  "t": "Piutang dalam mata uang asing dijabarkan dengan kurs yang benar.",
+  "d": [
+   "Rincian piutang per mata uang",
+   "Kurs transaksi dan kurs penutup tanggal neraca beserta sumbernya"
+  ],
+  "l": [
+   "Pastikan pengakuan awal memakai kurs tanggal transaksi.",
+   "Hitung ulang penjabaran saldo dengan kurs penutup tanggal neraca (PSAK 221, sebelumnya PSAK 10, atau bab terkait di SAK EP).",
+   "Cocokkan selisih kurs ke laba rugi.",
+   "Perubahan kurs setelah tanggal neraca tidak mengubah saldo; nilai perlunya pengungkapan."
+  ],
+  "k": [
+   "Pelanggan",
+   "Mata uang",
+   "Saldo valas",
+   "Kurs penutup",
+   "Nilai Rupiah per auditor",
+   "Nilai Rupiah per klien",
+   "Selisih"
+  ],
+  "x": "Kurs yang dipakai bukan kurs penutup: hitung dampak dan usulkan koreksi di A-2."
+ },
+ "E.8": {
+  "t": "Saldo kredit dan saldo tidak biasa di piutang dipahami sebabnya dan disajikan dengan benar.",
+  "d": [
+   "Daftar saldo kredit piutang per pelanggan",
+   "Nota, faktur, dan laporan pembayaran pelanggan terkait"
+  ],
+  "l": [
+   "Peroleh daftar saldo kredit dan telusuri seluruh item di atas ambang pengujian.",
+   "Cocokkan ke nota, faktur, dan bukti pembayaran untuk menemukan sebabnya: uang muka, lebih bayar, atau salah posting.",
+   "Saldo kredit material direklasifikasi ke liabilitas.",
+   "Telaah saldo tidak biasa: pihak berelasi, karyawan, atau saldo tidak bergerak; kaitkan dengan E.5."
+  ],
+  "k": [
+   "Pelanggan",
+   "Saldo kredit",
+   "Sebab",
+   "Dokumen",
+   "Reklasifikasi",
+   "Catatan"
+  ],
+  "x": "Saldo kredit material tidak direklasifikasi: usulkan reklasifikasi di A-2."
+ },
+ "C.1": {
+  "t": "Saldo dan fasilitas di semua bank benar ada, lengkap, dan milik entitas.",
+  "d": [
+   "Daftar seluruh rekening bank termasuk yang saldo nol dan yang ditutup tahun berjalan",
+   "Rekening koran per tanggal neraca",
+   "Surat konfirmasi bank yang ditandatangani klien"
+  ],
+  "l": [
+   "Susun daftar rekening dari buku besar, perjanjian bank, dan wawancara.",
+   "Kirim konfirmasi ke semua bank; pengiriman dan penerimaan balasan dikendalikan auditor (SA 505).",
+   "Cocokkan balasan dengan buku: saldo, deposito, pinjaman, jaminan, dan pembatasan penggunaan.",
+   "Bank yang tidak membalas: kirim ulang, lalu prosedur alternatif ke rekening koran asli."
+  ],
+  "k": [
+   "Bank",
+   "No. rekening",
+   "Saldo buku",
+   "Saldo konfirmasi",
+   "Selisih",
+   "Fasilitas dan jaminan",
+   "Status balasan"
+  ],
+  "x": "Rekening atau pinjaman yang ada di balasan bank tetapi tidak ada di buku: telusuri dan usulkan koreksi di A-2."
+ },
+ "C.2": {
+  "t": "Selisih antara rekening koran dan buku besar dapat dijelaskan dan diselesaikan.",
+  "d": [
+   "Rekonsiliasi bank per tanggal neraca",
+   "Rekening koran bulan berikutnya",
+   "Buku besar kas dan bank"
+  ],
+  "l": [
+   "Cocokkan saldo rekening koran dan saldo buku ke rekonsiliasi; uji penjumlahannya.",
+   "Telusuri setoran dalam perjalanan dan cek beredar ke rekening koran bulan berikutnya.",
+   "Selidiki pos rekonsiliasi yang lama atau tidak biasa.",
+   "Pastikan rekonsiliasi direviu pejabat yang berwenang."
+  ],
+  "k": [
+   "Bank",
+   "Saldo rekening koran",
+   "Setoran dalam perjalanan",
+   "Cek beredar",
+   "Pos lain",
+   "Saldo buku",
+   "Selisih"
+  ],
+  "x": "Pos rekonsiliasi yang tidak cair di bulan berikutnya: nilai sebagai salah saji dan usulkan koreksi."
+ },
+ "C.3": {
+  "t": "Penerimaan dan pengeluaran kas di sekitar akhir tahun dicatat pada periode yang benar.",
+  "d": [
+   "Buku kas dan bank beberapa hari sebelum dan sesudah tanggal neraca",
+   "Rekening koran, bukti setoran, bukti pengeluaran",
+   "Daftar transfer antarbank"
+  ],
+  "l": [
+   "Ambil transaksi terakhir sebelum dan pertama sesudah tanggal neraca.",
+   "Bandingkan tanggal bukti dan tanggal rekening koran dengan tanggal pencatatan.",
+   "Uji transfer antarbank: keluar dan masuk dicatat di periode yang sama."
+  ],
+  "k": [
+   "Tanggal bukti",
+   "Tanggal rekening koran",
+   "Uraian",
+   "Jumlah",
+   "Dicatat di periode",
+   "Seharusnya",
+   "Koreksi"
+  ],
+  "x": "Transfer antarbank yang tercatat ganda atau lintas periode: koreksi dan nilai kemungkinan window dressing."
+ },
+ "C.4": {
+  "t": "Kas dan setara kas dalam valuta asing dijabarkan dengan kurs yang benar.",
+  "d": [
+   "Rincian saldo per mata uang",
+   "Kurs tengah Bank Indonesia tanggal neraca",
+   "Rincian setara kas (deposito, surat berharga jangka pendek)"
+  ],
+  "l": [
+   "Hitung ulang penjabaran saldo valas dengan kurs penutup tanggal neraca (PSAK 221).",
+   "Cocokkan selisih kurs ke laba rugi.",
+   "Pastikan setara kas memenuhi definisi: jatuh tempo tiga bulan atau kurang dan tidak dibatasi."
+  ],
+  "k": [
+   "Rekening",
+   "Mata uang",
+   "Saldo valas",
+   "Kurs penutup",
+   "Rupiah per auditor",
+   "Rupiah per klien",
+   "Selisih"
+  ],
+  "x": "Kurs bukan kurs penutup atau deposito di atas tiga bulan masuk setara kas: usulkan koreksi atau reklasifikasi."
+ },
+ "D.1": {
+  "t": "Efek yang dicatat benar ada dan dimiliki entitas.",
+  "d": [
+   "Daftar portofolio efek per tanggal neraca",
+   "Laporan kustodian atau rekening efek",
+   "Bukti transaksi beli dan jual"
+  ],
+  "l": [
+   "Kirim konfirmasi ke kustodian, bank, atau perusahaan efek yang menyimpan efek.",
+   "Cocokkan jenis, jumlah, dan nama pemilik dengan daftar portofolio.",
+   "Vouching pembelian dan penjualan tahun berjalan ke bukti transaksi."
+  ],
+  "k": [
+   "Efek",
+   "Jumlah unit",
+   "Nilai tercatat",
+   "Jumlah per konfirmasi",
+   "Selisih",
+   "Nama pemilik"
+  ],
+  "x": "Efek tercatat atas nama pihak lain atau tidak dikonfirmasi: perluas pengujian kepemilikan."
+ },
+ "D.2": {
+  "t": "Tidak ada gadai, jaminan, atau pembatasan atas efek yang belum diungkapkan.",
+  "d": [
+   "Balasan konfirmasi kustodian",
+   "Perjanjian pinjaman dan jaminan"
+  ],
+  "l": [
+   "Telaah balasan konfirmasi atas hak gadai, jaminan, atau pembatasan lain.",
+   "Bandingkan dengan perjanjian pinjaman dan notulen.",
+   "Pastikan pembatasan diungkapkan di catatan atas laporan keuangan."
+  ],
+  "k": [
+   "Efek",
+   "Status jaminan per konfirmasi",
+   "Perjanjian terkait",
+   "Diungkapkan (ya/tidak)",
+   "Catatan"
+  ],
+  "x": "Efek dijaminkan tetapi tidak diungkapkan: minta pengungkapan ditambahkan."
+ },
+ "D.3": {
+  "t": "Nilai tercatat efek sesuai harga pasar tanggal neraca.",
+  "d": [
+   "Daftar portofolio dan harga perolehan",
+   "Harga penutupan pasar tanggal neraca dari sumber independen"
+  ],
+  "l": [
+   "Ambil harga pasar tanggal neraca dari sumber independen.",
+   "Hitung ulang nilai wajar dan bandingkan dengan nilai tercatat.",
+   "Cocokkan laba atau rugi yang belum direalisasi ke buku besar."
+  ],
+  "k": [
+   "Efek",
+   "Unit",
+   "Harga pasar",
+   "Nilai wajar per auditor",
+   "Nilai tercatat",
+   "Selisih"
+  ],
+  "x": "Selisih nilai wajar material: usulkan koreksi di A-2."
+ },
+ "D.4": {
+  "t": "Klasifikasi dan pengukuran efek sesuai standar akuntansi.",
+  "d": [
+   "Kebijakan akuntansi instrumen keuangan",
+   "Dokumentasi model bisnis dan klasifikasi"
+  ],
+  "l": [
+   "Uji klasifikasi tiap efek: biaya diamortisasi, FVOCI, atau FVTPL (PSAK 109).",
+   "Pastikan perubahan nilai wajar dicatat di laba rugi atau penghasilan komprehensif lain sesuai klasifikasinya.",
+   "Telaah pengungkapan hierarki nilai wajar (PSAK 113)."
+  ],
+  "k": [
+   "Efek",
+   "Klasifikasi per klien",
+   "Klasifikasi per auditor",
+   "Perlakuan perubahan nilai",
+   "Pengungkapan"
+  ],
+  "x": "Klasifikasi tidak sesuai model bisnis: usulkan reklasifikasi dan dampaknya."
+ },
+ "F.1": {
+  "t": "Persediaan benar ada, dalam kondisi baik, dan hasil hitungnya andal.",
+  "d": [
+   "Instruksi stock opname klien",
+   "Daftar persediaan per lokasi",
+   "Lembar hitung dan berita acara opname"
+  ],
+  "l": [
+   "Telaah instruksi opname, lalu hadiri perhitungan fisik (SA 501).",
+   "Hitung uji dua arah: dari daftar ke fisik dan dari fisik ke daftar.",
+   "Catat barang rusak, usang, lambat bergerak, dan barang titipan.",
+   "Catat dokumen penerimaan dan pengiriman terakhir untuk uji pisah batas.",
+   "Telusuri selisih hitung ke penyesuaian di buku."
+  ],
+  "k": [
+   "Kode barang",
+   "Lokasi",
+   "Jumlah per daftar",
+   "Jumlah hitung auditor",
+   "Selisih",
+   "Kondisi",
+   "Tindak lanjut"
+  ],
+  "x": "Selisih hitung tidak disesuaikan: usulkan koreksi dan perluas hitung uji."
+ },
+ "F.2": {
+  "t": "Persediaan di gudang pihak ketiga, konsinyasi, atau dalam perjalanan benar ada dan milik entitas.",
+  "d": [
+   "Daftar persediaan yang dipegang pihak lain",
+   "Perjanjian penyimpanan atau konsinyasi",
+   "Dokumen pengiriman"
+  ],
+  "l": [
+   "Kirim konfirmasi ke pihak yang menyimpan persediaan.",
+   "Bila nilainya material, pertimbangkan inspeksi fisik atau laporan auditor lain.",
+   "Uji barang dalam perjalanan ke syarat penyerahan dan dokumen pengiriman."
+  ],
+  "k": [
+   "Pihak penyimpan",
+   "Jenis barang",
+   "Jumlah per buku",
+   "Jumlah per konfirmasi",
+   "Selisih",
+   "Dasar kepemilikan"
+  ],
+  "x": "Tidak ada balasan untuk jumlah material: lakukan inspeksi fisik atau prosedur alternatif."
+ },
+ "F.3": {
+  "t": "Hasil opname yang sudah dinilai sama dengan buku besar.",
+  "d": [
+   "Kompilasi hasil opname bernilai",
+   "Buku besar persediaan",
+   "Kartu stok"
+  ],
+  "l": [
+   "Telusuri lembar hitung ke kompilasi akhir dan sebaliknya.",
+   "Uji perkalian jumlah dengan harga dan penjumlahannya.",
+   "Cocokkan total kompilasi dengan buku besar dan selidiki selisih."
+  ],
+  "k": [
+   "Kode barang",
+   "Jumlah",
+   "Harga satuan",
+   "Nilai kompilasi",
+   "Saldo buku besar",
+   "Selisih"
+  ],
+  "x": "Selisih kompilasi dengan buku besar tidak dapat dijelaskan: usulkan koreksi."
+ },
+ "F.4": {
+  "t": "Saldo persediaan tanggal neraca andal bila opname dilakukan di tanggal lain.",
+  "d": [
+   "Hasil opname tanggal interim",
+   "Mutasi pembelian, produksi, dan penjualan sampai tanggal neraca"
+  ],
+  "l": [
+   "Susun mutasi dari tanggal opname sampai tanggal neraca.",
+   "Uji sampel pembelian dan penjualan pada periode itu ke dokumen.",
+   "Bandingkan saldo hasil hitung dengan buku besar tanggal neraca."
+  ],
+  "k": [
+   "Saldo opname",
+   "Pembelian",
+   "Pemakaian atau penjualan",
+   "Saldo dihitung",
+   "Saldo buku",
+   "Selisih"
+  ],
+  "x": "Mutasi tidak dapat direkonsiliasi: minta opname ulang mendekati tanggal neraca."
+ },
+ "F.5": {
+  "t": "Pembelian dan penjualan di sekitar akhir tahun dicatat pada periode yang benar.",
+  "d": [
+   "Dokumen penerimaan dan pengiriman terakhir saat opname",
+   "Faktur pembelian dan penjualan sekitar tanggal neraca"
+  ],
+  "l": [
+   "Telusuri nomor dokumen terakhir yang dicatat saat opname ke catatan pembelian dan penjualan.",
+   "Bandingkan tanggal penerimaan atau pengiriman dengan tanggal pencatatan.",
+   "Pastikan barang dan utang atau piutangnya dicatat di periode yang sama."
+  ],
+  "k": [
+   "No. dokumen",
+   "Tanggal barang",
+   "Tanggal catat",
+   "Jumlah",
+   "Periode seharusnya",
+   "Koreksi"
+  ],
+  "x": "Barang sudah diterima tetapi utang belum dicatat, atau sebaliknya: usulkan koreksi."
+ },
+ "F.6": {
+  "t": "Metode dan perhitungan biaya persediaan sesuai kebijakan dan standar.",
+  "d": [
+   "Kebijakan akuntansi persediaan",
+   "Kartu stok bernilai",
+   "Faktur pembelian dan kalkulasi biaya produksi"
+  ],
+  "l": [
+   "Pastikan metode biaya (FIFO atau rata-rata tertimbang) diterapkan konsisten (PSAK 202).",
+   "Uji harga satuan sampel ke faktur pembelian.",
+   "Untuk barang jadi dan dalam proses, uji alokasi bahan, tenaga kerja, dan overhead pada kapasitas normal."
+  ],
+  "k": [
+   "Kode barang",
+   "Metode",
+   "Harga per klien",
+   "Harga per auditor",
+   "Selisih",
+   "Catatan"
+  ],
+  "x": "Metode berubah tanpa pengungkapan atau overhead dialokasikan berlebih: usulkan koreksi."
+ },
+ "F.7": {
+  "t": "Persediaan tidak dicatat di atas nilai realisasi neto.",
+  "d": [
+   "Daftar umur persediaan",
+   "Harga jual setelah tanggal neraca",
+   "Estimasi biaya penyelesaian dan penjualan"
+  ],
+  "l": [
+   "Identifikasi barang lambat bergerak, usang, dan rusak dari daftar umur dan hasil opname.",
+   "Bandingkan biaya dengan harga jual setelah tanggal neraca dikurangi biaya penyelesaian dan penjualan.",
+   "Hitung ulang penyisihan penurunan nilai."
+  ],
+  "k": [
+   "Kode barang",
+   "Biaya",
+   "Harga jual",
+   "Biaya penjualan",
+   "Nilai realisasi neto",
+   "Penurunan nilai"
+  ],
+  "x": "Biaya di atas nilai realisasi neto: usulkan penyisihan di A-2 dan catat di X-1."
+ },
+ "G.1": {
+  "t": "Beban dibayar dimuka benar ada dan bagian yang belum menjadi beban dihitung dengan benar.",
+  "d": [
+   "Rincian beban dibayar dimuka",
+   "Polis asuransi, perjanjian sewa, kontrak",
+   "Bukti pembayaran"
+  ],
+  "l": [
+   "Cocokkan rincian dengan buku besar.",
+   "Vouching sampel ke kontrak dan bukti bayar.",
+   "Hitung ulang amortisasi dan sisa yang belum dibebankan per tanggal neraca.",
+   "Pastikan manfaatnya masih ada; yang sudah lewat dibebankan."
+  ],
+  "k": [
+   "Uraian",
+   "Periode manfaat",
+   "Jumlah dibayar",
+   "Beban tahun ini",
+   "Sisa per auditor",
+   "Sisa per klien",
+   "Selisih"
+  ],
+  "x": "Saldo tanpa manfaat masa depan: usulkan pembebanan ke laba rugi."
+ },
+ "H.1": {
+  "t": "Investasi pada entitas afiliasi benar ada dan dimiliki entitas.",
+  "d": [
+   "Akta dan daftar pemegang saham entitas afiliasi",
+   "Sertifikat saham",
+   "Perjanjian investasi"
+  ],
+  "l": [
+   "Inspeksi bukti kepemilikan dan persentasenya.",
+   "Konfirmasi ke entitas afiliasi bila perlu.",
+   "Pastikan persentase kepemilikan dan tingkat pengaruh mendukung metode akuntansinya."
+  ],
+  "k": [
+   "Entitas",
+   "Persentase kepemilikan",
+   "Bukti",
+   "Nilai tercatat",
+   "Metode akuntansi"
+  ],
+  "x": "Persentase kepemilikan berbeda dengan dokumen legal: telaah ulang metode akuntansi."
+ },
+ "H.2": {
+  "t": "Semua transaksi investasi tahun berjalan diotorisasi dan dicatat.",
+  "d": [
+   "Notulen RUPS dan rapat direksi atau komisaris",
+   "Mutasi investasi tahun berjalan"
+  ],
+  "l": [
+   "Baca notulen atas keputusan penambahan, pelepasan, atau penjaminan investasi.",
+   "Cocokkan keputusan dengan mutasi di buku besar.",
+   "Catat komitmen investasi yang belum dicatat."
+  ],
+  "k": [
+   "Tanggal rapat",
+   "Keputusan",
+   "Dampak ke investasi",
+   "Dicatat (ya/tidak)",
+   "Catatan"
+  ],
+  "x": "Keputusan investasi yang belum tercermin di buku: usulkan koreksi atau pengungkapan."
+ },
+ "H.3": {
+  "t": "Investasi diukur sesuai kebijakan dan standar akuntansi.",
+  "d": [
+   "Laporan keuangan entitas afiliasi",
+   "Perhitungan bagian laba atau rugi"
+  ],
+  "l": [
+   "Pastikan metode sesuai tingkat pengaruh: ekuitas untuk asosiasi (PSAK 228), nilai wajar bila berlaku (PSAK 113).",
+   "Hitung ulang bagian laba atau rugi dan dividen yang diterima.",
+   "Cocokkan mutasi investasi dengan buku besar."
+  ],
+  "k": [
+   "Entitas",
+   "Saldo awal",
+   "Bagian laba (rugi)",
+   "Dividen",
+   "Saldo akhir per auditor",
+   "Saldo per klien",
+   "Selisih"
+  ],
+  "x": "Bagian laba dihitung dari laporan yang belum diaudit dan material: minta bukti tambahan."
+ },
+ "H.4": {
+  "t": "Investasi tidak dicatat di atas jumlah terpulihkannya.",
+  "d": [
+   "Laporan keuangan entitas afiliasi",
+   "Harga pasar bila tersedia",
+   "Proyeksi arus kas"
+  ],
+  "l": [
+   "Nilai indikasi penurunan nilai: rugi berulang, ekuitas negatif, harga pasar turun.",
+   "Bila ada indikasi, uji jumlah terpulihkan (PSAK 236).",
+   "Hitung ulang rugi penurunan nilai."
+  ],
+  "k": [
+   "Entitas",
+   "Nilai tercatat",
+   "Indikasi",
+   "Jumlah terpulihkan",
+   "Penurunan nilai"
+  ],
+  "x": "Nilai tercatat di atas jumlah terpulihkan: usulkan rugi penurunan nilai dan catat di X-1."
+ },
+ "I.1": {
+  "t": "Saldo dengan pihak berelasi benar ada, lengkap, dan disepakati kedua pihak.",
+  "d": [
+   "Daftar pihak berelasi",
+   "Rincian saldo piutang dan utang pihak berelasi",
+   "Kontrak, faktur, nota kredit"
+  ],
+  "l": [
+   "Peroleh daftar pihak berelasi dan cocokkan dengan hasil X-3 (SA 550).",
+   "Konfirmasi saldo ke tiap pihak berelasi dan rekonsiliasi selisihnya.",
+   "Vouching transaksi material ke kontrak dan faktur."
+  ],
+  "k": [
+   "Pihak berelasi",
+   "Sifat hubungan",
+   "Saldo per buku",
+   "Saldo per konfirmasi",
+   "Selisih",
+   "Catatan"
+  ],
+  "x": "Saldo tidak cocok antarpihak: rekonsiliasi dan usulkan koreksi."
+ },
+ "I.2": {
+  "t": "Transaksi dan saldo pihak berelasi dicatat pada jumlah yang wajar.",
+  "d": [
+   "Kontrak dan syarat transaksi pihak berelasi",
+   "Pembanding harga dengan pihak ketiga"
+  ],
+  "l": [
+   "Identifikasi semua transaksi pihak berelasi selama tahun berjalan.",
+   "Bandingkan harga dan syarat dengan transaksi pihak ketiga.",
+   "Pastikan pengungkapan sifat hubungan, transaksi, dan saldo (PSAK 224)."
+  ],
+  "k": [
+   "Pihak berelasi",
+   "Jenis transaksi",
+   "Jumlah",
+   "Syarat",
+   "Pembanding",
+   "Diungkapkan"
+  ],
+  "x": "Syarat tidak wajar atau tidak diungkapkan: minta pengungkapan dan nilai dampak pajak di O.6."
+ },
+ "I.3": {
+  "t": "Transaksi pihak berelasi di sekitar akhir tahun dicatat pada periode yang sama oleh kedua pihak.",
+  "d": [
+   "Transaksi pihak berelasi sekitar tanggal neraca",
+   "Dokumen penyerahan"
+  ],
+  "l": [
+   "Uji transaksi terakhir sebelum dan pertama sesudah tanggal neraca.",
+   "Pastikan pendapatan dan beban antarpihak diakui di periode yang sama.",
+   "Selidiki transaksi besar menjelang akhir tahun."
+  ],
+  "k": [
+   "Tanggal",
+   "Pihak",
+   "Jumlah",
+   "Dicatat di periode",
+   "Seharusnya",
+   "Koreksi"
+  ],
+  "x": "Transaksi besar akhir tahun tanpa substansi: nilai sebagai risiko kecurangan (SA 240)."
+ },
+ "I.4": {
+  "t": "Piutang pihak berelasi yang diragukan sudah dicadangkan dengan cukup.",
+  "d": [
+   "Daftar umur piutang pihak berelasi",
+   "Laporan keuangan pihak berelasi",
+   "Riwayat pembayaran"
+  ],
+  "l": [
+   "Telaah umur piutang, riwayat pembayaran, dan kondisi keuangan pihak berelasi.",
+   "Bandingkan tingkat pencadangan dengan piutang pihak ketiga.",
+   "Hitung ulang cadangan yang diperlukan."
+  ],
+  "k": [
+   "Pihak berelasi",
+   "Saldo",
+   "Umur",
+   "Kemampuan bayar",
+   "Cadangan per auditor",
+   "Cadangan per klien"
+  ],
+  "x": "Piutang lama tanpa pembayaran dan tanpa cadangan: usulkan cadangan di A-2."
+ },
+ "J.1": {
+  "t": "Piutang jangka panjang, deposito, dan aset keuangan jangka panjang lain benar ada dan dimiliki entitas.",
+  "d": [
+   "Kontrak atau perjanjian",
+   "Bilyet deposito atau sertifikat",
+   "Rincian saldo"
+  ],
+  "l": [
+   "Inspeksi kontrak, bilyet, atau sertifikat kepemilikan.",
+   "Konfirmasi saldo ke debitur, bank, atau penerbit.",
+   "Pastikan klasifikasi tidak lancar benar dan pembatasan diungkapkan."
+  ],
+  "k": [
+   "Uraian",
+   "Pihak lawan",
+   "Jatuh tempo",
+   "Saldo buku",
+   "Saldo konfirmasi",
+   "Selisih"
+  ],
+  "x": "Bagian yang jatuh tempo dalam 12 bulan belum direklasifikasi: usulkan reklasifikasi."
+ },
+ "J.2": {
+  "t": "Aset keuangan jangka panjang diukur dan dicadangkan dengan benar.",
+  "d": [
+   "Jadwal amortisasi",
+   "Suku bunga efektif",
+   "Informasi kondisi keuangan debitur"
+  ],
+  "l": [
+   "Hitung ulang biaya perolehan diamortisasi dan pendapatan bunga (PSAK 109).",
+   "Nilai kebutuhan cadangan kerugian kredit.",
+   "Untuk yang diukur pada nilai wajar, uji sumber dan teknik penilaiannya (PSAK 113)."
+  ],
+  "k": [
+   "Uraian",
+   "Saldo awal",
+   "Bunga",
+   "Penerimaan",
+   "Saldo per auditor",
+   "Saldo per klien",
+   "Cadangan"
+  ],
+  "x": "Debitur bermasalah tanpa cadangan: usulkan cadangan dan catat di X-1."
+ },
+ "K.1": {
+  "t": "Daftar aset tetap sama dengan buku besar.",
+  "d": [
+   "Daftar aset tetap",
+   "Buku besar harga perolehan dan akumulasi penyusutan"
+  ],
+  "l": [
+   "Jumlahkan ulang daftar aset tetap per kelompok.",
+   "Cocokkan harga perolehan dan akumulasi penyusutan dengan buku besar.",
+   "Cocokkan saldo awal dengan kertas kerja atau laporan auditan tahun lalu."
+  ],
+  "k": [
+   "Kelompok aset",
+   "Harga perolehan daftar",
+   "Harga perolehan buku besar",
+   "Akumulasi daftar",
+   "Akumulasi buku besar",
+   "Selisih"
+  ],
+  "x": "Selisih daftar dengan buku besar: telusuri sebelum melanjutkan pengujian lain."
+ },
+ "K.2": {
+  "t": "Penambahan dan pelepasan aset tetap benar terjadi, diotorisasi, dan dicatat pada jumlah yang benar.",
+  "d": [
+   "Daftar penambahan dan pelepasan",
+   "Faktur, kontrak, berita acara serah terima",
+   "Bukti kepemilikan",
+   "Bukti penjualan aset"
+  ],
+  "l": [
+   "Vouching penambahan ke faktur, otorisasi, dan bukti kepemilikan; inspeksi fisik untuk yang material.",
+   "Pastikan biaya yang dikapitalisasi memenuhi kriteria (PSAK 216).",
+   "Uji pelepasan: hasil penjualan, penghapusan harga perolehan dan akumulasi, serta laba atau ruginya."
+  ],
+  "k": [
+   "Aset",
+   "Tanggal",
+   "Jumlah",
+   "Dokumen",
+   "Kepemilikan",
+   "Fisik dicek",
+   "Catatan"
+  ],
+  "x": "Beban dikapitalisasi atau aset dilepas belum dihapus: usulkan koreksi."
+ },
+ "K.3": {
+  "t": "Sewa, perbaikan, dan pemeliharaan diklasifikasikan dengan benar antara aset dan beban.",
+  "d": [
+   "Rincian beban perbaikan dan pemeliharaan",
+   "Perjanjian sewa"
+  ],
+  "l": [
+   "Telaah beban perbaikan dan pemeliharaan atas pos yang seharusnya dikapitalisasi.",
+   "Identifikasi aset yang disewa dan pastikan perlakuannya (PSAK 116).",
+   "Hubungkan dengan Q.5 untuk aset hak guna dan liabilitas sewa."
+  ],
+  "k": [
+   "Uraian",
+   "Jumlah",
+   "Sifat pengeluaran",
+   "Perlakuan klien",
+   "Perlakuan seharusnya",
+   "Koreksi"
+  ],
+  "x": "Pengeluaran modal dibebankan atau sewa belum diakui sebagai aset hak guna: usulkan koreksi."
+ },
+ "K.4": {
+  "t": "Beban penyusutan dihitung dengan benar dan konsisten.",
+  "d": [
+   "Daftar aset tetap dengan masa manfaat, metode, dan nilai residu",
+   "Kebijakan penyusutan"
+  ],
+  "l": [
+   "Pastikan metode dan masa manfaat sesuai kebijakan dan diterapkan konsisten.",
+   "Hitung ulang penyusutan per kelompok atau per sampel aset.",
+   "Cocokkan beban penyusutan ke laba rugi dan mutasi akumulasi penyusutan."
+  ],
+  "k": [
+   "Kelompok aset",
+   "Harga perolehan",
+   "Masa manfaat",
+   "Penyusutan per auditor",
+   "Penyusutan per klien",
+   "Selisih"
+  ],
+  "x": "Selisih hitung ulang material atau masa manfaat berubah tanpa dasar: usulkan koreksi dan catat di X-1."
+ },
+ "K.5": {
+  "t": "Aset tetap tidak dicatat di atas jumlah terpulihkannya.",
+  "d": [
+   "Informasi aset menganggur, rusak, atau usang",
+   "Laporan penilai bila ada",
+   "Proyeksi arus kas"
+  ],
+  "l": [
+   "Nilai indikasi penurunan nilai dari inspeksi fisik, tingkat utilisasi, dan kinerja unit.",
+   "Bila ada indikasi, uji jumlah terpulihkan (PSAK 236).",
+   "Evaluasi pekerjaan penilai bila dipakai manajemen."
+  ],
+  "k": [
+   "Aset atau unit",
+   "Nilai tercatat",
+   "Indikasi",
+   "Jumlah terpulihkan",
+   "Penurunan nilai"
+  ],
+  "x": "Ada indikasi tetapi manajemen tidak menguji: minta pengujian dan catat di X-1."
+ },
+ "L.1": {
+  "t": "Aset takberwujud benar ada, dimiliki entitas, dan memenuhi kriteria pengakuan.",
+  "d": [
+   "Rincian aset takberwujud",
+   "Kontrak, lisensi, sertifikat hak",
+   "Rincian biaya pengembangan"
+  ],
+  "l": [
+   "Inspeksi dokumen legal kepemilikan atau hak.",
+   "Uji biaya yang dikapitalisasi terhadap kriteria pengakuan (PSAK 238).",
+   "Hitung ulang amortisasi sesuai masa manfaat."
+  ],
+  "k": [
+   "Aset",
+   "Dokumen hak",
+   "Biaya perolehan",
+   "Masa manfaat",
+   "Amortisasi per auditor",
+   "Amortisasi per klien",
+   "Selisih"
+  ],
+  "x": "Biaya riset atau biaya tanpa manfaat masa depan dikapitalisasi: usulkan pembebanan."
+ },
+ "L.2": {
+  "t": "Aset takberwujud tidak dicatat di atas jumlah terpulihkannya.",
+  "d": [
+   "Proyeksi arus kas unit penghasil kas",
+   "Asumsi tingkat diskonto dan pertumbuhan"
+  ],
+  "l": [
+   "Untuk goodwill dan aset bermasa manfaat tidak terbatas, uji penurunan nilai tahunan (PSAK 236).",
+   "Untuk aset lain, nilai indikasi penurunan nilai.",
+   "Uji kewajaran asumsi dan hitung ulang jumlah terpulihkan."
+  ],
+  "k": [
+   "Aset atau unit",
+   "Nilai tercatat",
+   "Asumsi kunci",
+   "Jumlah terpulihkan",
+   "Penurunan nilai"
+  ],
+  "x": "Asumsi terlalu optimistis: lakukan analisis sensitivitas dan catat di X-1."
+ },
+ "M.1": {
+  "t": "Semua pinjaman benar ada, lengkap, dan dicatat pada jumlah yang benar.",
+  "d": [
+   "Rincian pinjaman per kreditur",
+   "Perjanjian kredit",
+   "Rekening koran pinjaman",
+   "Balasan konfirmasi bank"
+  ],
+  "l": [
+   "Cocokkan rincian pinjaman dengan buku besar.",
+   "Konfirmasi saldo, suku bunga, jaminan, dan fasilitas yang belum ditarik ke kreditur.",
+   "Telusuri pencairan dan pelunasan tahun berjalan ke rekening koran.",
+   "Hitung ulang beban bunga dan bunga yang masih harus dibayar."
+  ],
+  "k": [
+   "Kreditur",
+   "Fasilitas",
+   "Saldo buku",
+   "Saldo konfirmasi",
+   "Selisih",
+   "Bunga per auditor",
+   "Bunga per klien"
+  ],
+  "x": "Pinjaman di balasan bank tidak ada di buku: usulkan koreksi dan nilai kelengkapan liabilitas."
+ },
+ "M.2": {
+  "t": "Syarat perjanjian pinjaman tercermin benar di laporan keuangan.",
+  "d": [
+   "Seluruh perjanjian kredit dan adendum"
+  ],
+  "l": [
+   "Baca perjanjian: plafon, jangka waktu, bunga, jadwal angsuran, jaminan, dan pembatasan.",
+   "Pastikan klasifikasi lancar dan tidak lancar sesuai jadwal angsuran.",
+   "Pastikan jaminan dan syarat penting diungkapkan."
+  ],
+  "k": [
+   "Kreditur",
+   "Plafon",
+   "Jatuh tempo",
+   "Bunga",
+   "Jaminan",
+   "Bagian lancar",
+   "Diungkapkan"
+  ],
+  "x": "Bagian jatuh tempo 12 bulan belum direklasifikasi ke lancar: usulkan reklasifikasi."
+ },
+ "M.3": {
+  "t": "Entitas mematuhi pembatasan (covenant) perjanjian pinjaman.",
+  "d": [
+   "Daftar covenant dari perjanjian",
+   "Perhitungan rasio per tanggal neraca",
+   "Surat waiver dari kreditur bila ada"
+  ],
+  "l": [
+   "Susun daftar covenant keuangan dan non-keuangan.",
+   "Hitung ulang rasio dengan angka auditan.",
+   "Bila dilanggar, nilai dampak ke klasifikasi liabilitas dan kelangsungan usaha (Z-2)."
+  ],
+  "k": [
+   "Covenant",
+   "Batas",
+   "Hasil per auditor",
+   "Patuh (ya/tidak)",
+   "Waiver",
+   "Dampak"
+  ],
+  "x": "Covenant dilanggar tanpa waiver sebelum tanggal neraca: reklasifikasi ke lancar dan ungkapkan."
+ },
+ "N.1": {
+  "t": "Rincian utang per pemasok sama dengan buku besar.",
+  "d": [
+   "Buku pembantu utang per pemasok",
+   "Buku besar utang usaha"
+  ],
+  "l": [
+   "Jumlahkan ulang rincian per pemasok.",
+   "Cocokkan total dengan buku besar dan neraca saldo.",
+   "Selidiki selisih dan pos rekonsiliasi."
+  ],
+  "k": [
+   "Pemasok",
+   "Saldo buku pembantu",
+   "Saldo buku besar",
+   "Selisih",
+   "Catatan"
+  ],
+  "x": "Selisih tidak dapat dijelaskan: telusuri sebelum memilih sampel pengujian lain."
+ },
+ "N.2": {
+  "t": "Saldo utang yang tidak biasa dipahami sebabnya dan disajikan dengan benar.",
+  "d": [
+   "Rincian utang per pemasok",
+   "Daftar umur utang"
+  ],
+  "l": [
+   "Telaah saldo debit, saldo lama, saldo pihak berelasi, dan saldo bulat besar.",
+   "Telusuri ke dokumen pendukung untuk menemukan sebabnya.",
+   "Reklasifikasi saldo debit material ke aset."
+  ],
+  "k": [
+   "Pemasok",
+   "Saldo",
+   "Jenis keanehan",
+   "Sebab",
+   "Tindakan"
+  ],
+  "x": "Saldo debit material atau utang lama yang tidak ditagih: usulkan reklasifikasi atau penghapusan sesuai bukti."
+ },
+ "N.3": {
+  "t": "Pembelian dan utang di sekitar akhir tahun dicatat pada periode yang benar.",
+  "d": [
+   "Laporan penerimaan barang sekitar tanggal neraca",
+   "Faktur pemasok"
+  ],
+  "l": [
+   "Ambil penerimaan barang terakhir sebelum dan pertama sesudah tanggal neraca.",
+   "Bandingkan tanggal penerimaan dengan tanggal pencatatan utang.",
+   "Cocokkan dengan hasil pisah batas persediaan (F.5)."
+  ],
+  "k": [
+   "No. penerimaan",
+   "Tanggal terima",
+   "Faktur",
+   "Jumlah",
+   "Dicatat di periode",
+   "Seharusnya"
+  ],
+  "x": "Barang diterima sebelum tanggal neraca tetapi utang dicatat sesudahnya: usulkan koreksi."
+ },
+ "N.4": {
+  "t": "Tidak ada liabilitas material yang belum dicatat.",
+  "d": [
+   "Pembayaran setelah tanggal neraca",
+   "Faktur yang belum diproses",
+   "Laporan penerimaan barang yang belum difakturkan"
+  ],
+  "l": [
+   "Uji pembayaran setelah tanggal neraca di atas ambang: untuk periode mana barang atau jasanya.",
+   "Telaah faktur dan penerimaan barang yang belum dicatat sampai tanggal pengujian.",
+   "Wawancara manajemen dan baca kontrak serta korespondensi atas kewajiban lain."
+  ],
+  "k": [
+   "Tanggal bayar",
+   "Pemasok",
+   "Jumlah",
+   "Periode barang atau jasa",
+   "Sudah dicatat (ya/tidak)",
+   "Koreksi"
+  ],
+  "x": "Kewajiban tahun berjalan belum dicatat: usulkan koreksi dan perluas periode pengujian."
+ },
+ "N.5": {
+  "t": "Saldo pemasok utama lengkap dan sesuai catatan pemasok.",
+  "d": [
+   "Rekening koran atau pernyataan saldo dari pemasok",
+   "Volume pembelian per pemasok"
+  ],
+  "l": [
+   "Pilih pemasok berdasarkan volume pembelian, bukan hanya saldo akhir.",
+   "Konfirmasi saldo atau rekonsiliasi dengan pernyataan pemasok.",
+   "Selidiki pemasok aktif bersaldo nol atau kecil."
+  ],
+  "k": [
+   "Pemasok",
+   "Pembelian setahun",
+   "Saldo buku",
+   "Saldo per pemasok",
+   "Selisih",
+   "Penjelasan"
+  ],
+  "x": "Saldo per pemasok lebih besar dari buku: telusuri faktur yang belum dicatat."
+ },
+ "N.6": {
+  "t": "Utang dalam valuta asing dijabarkan dengan kurs yang benar.",
+  "d": [
+   "Rincian utang per mata uang",
+   "Kurs tengah Bank Indonesia tanggal neraca"
+  ],
+  "l": [
+   "Hitung ulang penjabaran saldo dengan kurs penutup (PSAK 221).",
+   "Cocokkan selisih kurs ke laba rugi."
+  ],
+  "k": [
+   "Pemasok",
+   "Mata uang",
+   "Saldo valas",
+   "Kurs penutup",
+   "Rupiah per auditor",
+   "Rupiah per klien",
+   "Selisih"
+  ],
+  "x": "Kurs bukan kurs penutup: hitung dampak dan usulkan koreksi."
+ },
+ "O.1": {
+  "t": "Rekonsiliasi fiskal lengkap dan beda tetap serta beda temporer dipisahkan dengan benar.",
+  "d": [
+   "Rekonsiliasi fiskal",
+   "SPT tahunan dan masa",
+   "Rincian koreksi fiskal"
+  ],
+  "l": [
+   "Cocokkan laba sebelum pajak di rekonsiliasi dengan laporan laba rugi.",
+   "Uji tiap koreksi fiskal ke dasar aturannya dan pisahkan beda tetap dan temporer.",
+   "Bandingkan pos koreksi dengan tahun lalu dan selidiki perubahan.",
+   "Ekualisasi pendapatan dengan omzet PPN dan beban dengan objek PPh pemotongan."
+  ],
+  "k": [
+   "Pos koreksi",
+   "Jumlah",
+   "Tetap atau temporer",
+   "Dasar",
+   "Tahun lalu",
+   "Catatan"
+  ],
+  "x": "Koreksi fiskal tanpa dasar atau ekualisasi berselisih material: hitung potensi kurang bayar dan bawa ke O.5."
+ },
+ "O.2": {
+  "t": "Beban pajak kini dan utang pajak penghasilan dihitung dengan benar.",
+  "d": [
+   "Perhitungan pajak kini",
+   "Bukti angsuran PPh 25 dan kredit pajak",
+   "SPT tahun lalu"
+  ],
+  "l": [
+   "Hitung ulang laba kena pajak dan pajak terutang dengan tarif yang berlaku.",
+   "Kurangkan kredit pajak dan angsuran; cocokkan sisa dengan utang pajak di buku.",
+   "Cocokkan beban pajak kini ke laba rugi (PSAK 212)."
+  ],
+  "k": [
+   "Laba kena pajak",
+   "Tarif",
+   "Pajak terutang",
+   "Kredit pajak",
+   "Kurang (lebih) bayar per auditor",
+   "Per klien",
+   "Selisih"
+  ],
+  "x": "Selisih pajak terutang: usulkan koreksi di A-2."
+ },
+ "O.3": {
+  "t": "Aset pajak tangguhan hanya diakui sebesar yang dapat dipulihkan.",
+  "d": [
+   "Perhitungan pajak tangguhan",
+   "Proyeksi laba kena pajak",
+   "Rincian rugi fiskal dan masa kedaluwarsanya"
+  ],
+  "l": [
+   "Hitung ulang pajak tangguhan dari beda temporer.",
+   "Nilai kewajaran proyeksi laba kena pajak yang menjadi dasar pengakuan.",
+   "Pastikan rugi fiskal yang hampir kedaluwarsa tidak diakui berlebih."
+  ],
+  "k": [
+   "Sumber beda temporer",
+   "Jumlah",
+   "Tarif",
+   "Aset (liabilitas) tangguhan",
+   "Dapat dipulihkan (ya/tidak)"
+  ],
+  "x": "Laba kena pajak masa depan tidak cukup: usulkan penurunan aset pajak tangguhan dan catat di X-1."
+ },
+ "O.4": {
+  "t": "Mutasi akun pajak penghasilan sepanjang tahun lengkap dan benar.",
+  "d": [
+   "Mutasi utang pajak dan pajak dibayar dimuka",
+   "Bukti setor dan bukti potong"
+  ],
+  "l": [
+   "Susun mutasi: saldo awal, beban, pembayaran, restitusi, saldo akhir.",
+   "Vouching pembayaran ke bukti setor dan kredit pajak ke bukti potong.",
+   "Cocokkan saldo akhir dengan buku besar."
+  ],
+  "k": [
+   "Jenis pajak",
+   "Saldo awal",
+   "Beban",
+   "Pembayaran",
+   "Saldo akhir per auditor",
+   "Per klien",
+   "Selisih"
+  ],
+  "x": "Pajak dibayar dimuka tanpa bukti potong: nilai keterpulihannya."
+ },
+ "O.5": {
+  "t": "Posisi pajak yang tidak pasti sudah dicadangkan atau diungkapkan.",
+  "d": [
+   "Surat ketetapan pajak, keberatan, banding",
+   "Korespondensi dengan kantor pajak dan konsultan pajak"
+  ],
+  "l": [
+   "Peroleh daftar pemeriksaan, ketetapan, dan sengketa pajak.",
+   "Nilai kemungkinan hasilnya bersama konsultan pajak.",
+   "Pastikan provisi atau pengungkapan kontinjensi memadai (PSAK 237)."
+  ],
+  "k": [
+   "Tahun pajak",
+   "Jenis",
+   "Jumlah sengketa",
+   "Status",
+   "Provisi",
+   "Pengungkapan"
+  ],
+  "x": "Kemungkinan besar kalah tanpa provisi: usulkan provisi di A-2."
+ },
+ "O.6": {
+  "t": "Transaksi dengan pihak berelasi dicatat atas dasar kewajaran usaha untuk tujuan pajak.",
+  "d": [
+   "Daftar transaksi pihak berelasi",
+   "Dokumentasi penentuan harga transfer"
+  ],
+  "l": [
+   "Cocokkan transaksi dengan hasil I.2.",
+   "Telaah dokumentasi harga transfer dan metode yang dipakai.",
+   "Nilai risiko koreksi pajak bila syarat tidak wajar."
+  ],
+  "k": [
+   "Pihak berelasi",
+   "Transaksi",
+   "Jumlah",
+   "Metode",
+   "Dokumentasi ada (ya/tidak)",
+   "Risiko"
+  ],
+  "x": "Tidak ada dokumentasi untuk transaksi material: laporkan dan nilai kebutuhan provisi di O.5."
+ },
+ "P.1": {
+  "t": "Beban akrual didukung dokumen dan dihitung dengan benar.",
+  "d": [
+   "Rincian beban akrual",
+   "Kontrak, tagihan, perhitungan",
+   "Pembayaran setelah tanggal neraca"
+  ],
+  "l": [
+   "Cocokkan rincian dengan buku besar.",
+   "Vouching sampel ke tagihan atau kontrak dan hitung ulang.",
+   "Bandingkan dengan pembayaran setelah tanggal neraca."
+  ],
+  "k": [
+   "Uraian",
+   "Jumlah akrual",
+   "Dasar hitung",
+   "Pembayaran setelahnya",
+   "Selisih"
+  ],
+  "x": "Akrual tanpa dasar atau jauh berbeda dari pembayaran: usulkan koreksi."
+ },
+ "P.2": {
+  "t": "Liabilitas imbalan kerja dihitung dengan data dan asumsi yang wajar.",
+  "d": [
+   "Laporan aktuaris",
+   "Data karyawan",
+   "Kebijakan imbalan kerja"
+  ],
+  "l": [
+   "Evaluasi kompetensi dan objektivitas aktuaris (SA 500).",
+   "Uji data karyawan yang dipakai ke catatan penggajian.",
+   "Nilai kewajaran asumsi: tingkat diskonto, kenaikan gaji, tingkat pengunduran diri (PSAK 219).",
+   "Cocokkan liabilitas dan beban ke buku besar."
+  ],
+  "k": [
+   "Asumsi",
+   "Tahun ini",
+   "Tahun lalu",
+   "Wajar (ya/tidak)",
+   "Liabilitas per aktuaris",
+   "Per buku",
+   "Selisih"
+  ],
+  "x": "Data karyawan tidak lengkap atau asumsi tidak wajar: minta perhitungan ulang dan catat di X-1."
+ },
+ "P.3": {
+  "t": "Liabilitas lain benar ada dan didukung dokumen.",
+  "d": [
+   "Rincian liabilitas lain",
+   "Kontrak, faktur, bukti penerimaan"
+  ],
+  "l": [
+   "Cocokkan rincian dengan buku besar.",
+   "Vouching pos material ke dokumen pendukung.",
+   "Konfirmasi ke pihak ketiga untuk saldo material."
+  ],
+  "k": [
+   "Uraian",
+   "Pihak",
+   "Saldo",
+   "Dokumen",
+   "Konfirmasi",
+   "Catatan"
+  ],
+  "x": "Saldo tanpa dokumen: selidiki sifatnya dan usulkan koreksi atau reklasifikasi."
+ },
+ "P.4": {
+  "t": "Perkara hukum dan klaim sudah dicadangkan atau diungkapkan.",
+  "d": [
+   "Daftar perkara dari manajemen",
+   "Balasan konfirmasi penasihat hukum",
+   "Rincian biaya hukum"
+  ],
+  "l": [
+   "Kirim konfirmasi ke semua penasihat hukum yang dipakai tahun berjalan (SA 501).",
+   "Bandingkan balasan dengan daftar perkara manajemen.",
+   "Nilai kebutuhan provisi atau pengungkapan (PSAK 237)."
+  ],
+  "k": [
+   "Perkara",
+   "Pihak lawan",
+   "Jumlah klaim",
+   "Penilaian penasihat hukum",
+   "Provisi",
+   "Pengungkapan"
+  ],
+  "x": "Perkara material tidak diungkapkan: minta provisi atau pengungkapan."
+ },
+ "P.5": {
+  "t": "Tidak ada akrual dan provisi material yang belum dicatat.",
+  "d": [
+   "Pembayaran setelah tanggal neraca",
+   "Kontrak berjalan",
+   "Notulen rapat"
+  ],
+  "l": [
+   "Telaah pembayaran dan tagihan setelah tanggal neraca atas beban tahun berjalan.",
+   "Bandingkan akrual dengan tahun lalu untuk menemukan yang hilang.",
+   "Baca kontrak dan notulen atas kewajiban yang belum dicatat."
+  ],
+  "k": [
+   "Uraian",
+   "Sumber temuan",
+   "Jumlah",
+   "Periode beban",
+   "Sudah dicatat (ya/tidak)",
+   "Koreksi"
+  ],
+  "x": "Beban tahun berjalan belum diakrualkan: usulkan koreksi."
+ },
+ "Q.1": {
+  "t": "Beban bunga utang jangka panjang benar dan pembatasan perjanjian dipatuhi.",
+  "d": [
+   "Perjanjian utang",
+   "Jadwal angsuran dan bunga",
+   "Perhitungan covenant"
+  ],
+  "l": [
+   "Hitung ulang beban bunga dan bunga yang masih harus dibayar.",
+   "Cocokkan pembayaran pokok dan bunga ke rekening koran.",
+   "Uji kepatuhan covenant (lihat M.3)."
+  ],
+  "k": [
+   "Kreditur",
+   "Pokok",
+   "Suku bunga",
+   "Bunga per auditor",
+   "Bunga per klien",
+   "Selisih",
+   "Covenant"
+  ],
+  "x": "Bunga kurang dicatat atau covenant dilanggar: usulkan koreksi dan nilai klasifikasi."
+ },
+ "Q.2": {
+  "t": "Perjanjian utang dan sewa baru tahun berjalan dicatat dan diungkapkan dengan benar.",
+  "d": [
+   "Perjanjian baru dan adendum",
+   "Notulen persetujuan",
+   "Mutasi saldo utang"
+  ],
+  "l": [
+   "Peroleh semua perjanjian baru dan adendum tahun berjalan.",
+   "Cocokkan pencairan dengan mutasi saldo dan rekening koran.",
+   "Pastikan syarat, jaminan, dan jatuh tempo diungkapkan."
+  ],
+  "k": [
+   "Perjanjian",
+   "Tanggal",
+   "Jumlah",
+   "Syarat utama",
+   "Dicatat",
+   "Diungkapkan"
+  ],
+  "x": "Fasilitas baru belum dicatat atau diungkapkan: usulkan koreksi atau pengungkapan."
+ },
+ "Q.3": {
+  "t": "Aset yang dijaminkan teridentifikasi lengkap dan diungkapkan.",
+  "d": [
+   "Perjanjian jaminan",
+   "Balasan konfirmasi bank",
+   "Sertifikat atau bukti pengikatan"
+  ],
+  "l": [
+   "Baca klausul jaminan di tiap perjanjian.",
+   "Cocokkan dengan balasan konfirmasi bank.",
+   "Pastikan aset yang dijaminkan diungkapkan di catatan aset terkait."
+  ],
+  "k": [
+   "Kreditur",
+   "Aset dijaminkan",
+   "Nilai tercatat",
+   "Sumber bukti",
+   "Diungkapkan"
+  ],
+  "x": "Jaminan di konfirmasi bank tidak ada di catatan: minta pengungkapan."
+ },
+ "Q.4": {
+  "t": "Utang jangka panjang benar ada, lengkap, dan diklasifikasikan dengan benar.",
+  "d": [
+   "Rincian utang jangka panjang",
+   "Balasan konfirmasi kreditur",
+   "Jadwal angsuran"
+  ],
+  "l": [
+   "Konfirmasi saldo ke kreditur dan lembaga pembiayaan.",
+   "Cocokkan rincian dengan buku besar.",
+   "Pisahkan bagian jatuh tempo 12 bulan sebagai liabilitas lancar."
+  ],
+  "k": [
+   "Kreditur",
+   "Saldo buku",
+   "Saldo konfirmasi",
+   "Selisih",
+   "Bagian lancar",
+   "Bagian tidak lancar"
+  ],
+  "x": "Bagian lancar tidak dipisahkan: usulkan reklasifikasi."
+ },
+ "Q.5": {
+  "t": "Aset hak guna dan liabilitas sewa dihitung dengan benar.",
+  "d": [
+   "Daftar kontrak sewa",
+   "Jadwal pembayaran sewa",
+   "Suku bunga yang dipakai"
+  ],
+  "l": [
+   "Pastikan daftar sewa lengkap, termasuk hasil telaah K.3.",
+   "Hitung ulang nilai kini liabilitas sewa dan jadwal bunganya (PSAK 116).",
+   "Hitung ulang penyusutan aset hak guna."
+  ],
+  "k": [
+   "Kontrak",
+   "Masa sewa",
+   "Pembayaran",
+   "Suku bunga",
+   "Liabilitas per auditor",
+   "Per klien",
+   "Selisih"
+  ],
+  "x": "Sewa yang memenuhi kriteria belum diakui di neraca: usulkan koreksi."
+ },
+ "S.1": {
+  "t": "Derivatif dan instrumen lindung nilai benar ada dan dimiliki entitas.",
+  "d": [
+   "Kontrak derivatif",
+   "Balasan konfirmasi bank atau lawan transaksi"
+  ],
+  "l": [
+   "Kirim konfirmasi ke bank atau lawan transaksi atas kontrak yang masih berjalan.",
+   "Inspeksi kontrak dan cocokkan syaratnya.",
+   "Pastikan otorisasi sesuai kebijakan entitas."
+  ],
+  "k": [
+   "Kontrak",
+   "Lawan transaksi",
+   "Nilai nosional",
+   "Jatuh tempo",
+   "Dikonfirmasi",
+   "Otorisasi"
+  ],
+  "x": "Kontrak di konfirmasi tidak ada di buku: usulkan pengakuan."
+ },
+ "S.2": {
+  "t": "Keputusan tentang derivatif, komitmen, dan kontinjensi tercermin di laporan keuangan.",
+  "d": [
+   "Notulen RUPS, direksi, komisaris",
+   "Memo dan korespondensi"
+  ],
+  "l": [
+   "Baca notulen sampai tanggal laporan auditor.",
+   "Catat keputusan atas derivatif, komitmen, jaminan, dan perkara.",
+   "Cocokkan dengan pencatatan dan pengungkapan."
+  ],
+  "k": [
+   "Tanggal rapat",
+   "Keputusan",
+   "Dampak",
+   "Dicatat atau diungkapkan",
+   "Catatan"
+  ],
+  "x": "Keputusan material belum tercermin: minta pencatatan atau pengungkapan."
+ },
+ "S.3": {
+  "t": "Semua kontrak derivatif sudah dicatat.",
+  "d": [
+   "Daftar kontrak derivatif",
+   "Balasan konfirmasi bank",
+   "Rekening koran"
+  ],
+  "l": [
+   "Bandingkan daftar manajemen dengan balasan konfirmasi bank.",
+   "Telaah arus kas penyelesaian di rekening koran atas kontrak yang tidak terdaftar.",
+   "Wawancara bagian treasuri."
+  ],
+  "k": [
+   "Sumber",
+   "Kontrak ditemukan",
+   "Ada di daftar (ya/tidak)",
+   "Tindakan"
+  ],
+  "x": "Kontrak tidak terdaftar: minta pengakuan dan pengukuran nilai wajar."
+ },
+ "S.4": {
+  "t": "Derivatif melekat di kontrak lain teridentifikasi.",
+  "d": [
+   "Kontrak pembelian, penjualan, pinjaman, dan sewa yang material"
+  ],
+  "l": [
+   "Telaah kontrak material atas klausul yang mengubah arus kas mengikuti harga, kurs, atau indeks.",
+   "Nilai apakah klausul itu harus dipisahkan (PSAK 109)."
+  ],
+  "k": [
+   "Kontrak",
+   "Klausul",
+   "Derivatif melekat (ya/tidak)",
+   "Perlu dipisah",
+   "Perlakuan"
+  ],
+  "x": "Derivatif melekat belum dipisahkan: nilai dampaknya dan usulkan koreksi."
+ },
+ "S.5": {
+  "t": "Derivatif diukur pada nilai wajar yang andal.",
+  "d": [
+   "Laporan penilaian dari bank",
+   "Data pasar tanggal neraca"
+  ],
+  "l": [
+   "Peroleh nilai wajar dari bank lawan transaksi dan dari sumber independen bila ada.",
+   "Uji kewajaran input dan teknik penilaian (PSAK 113).",
+   "Cocokkan perubahan nilai wajar ke laba rugi atau penghasilan komprehensif lain."
+  ],
+  "k": [
+   "Kontrak",
+   "Nilai wajar per bank",
+   "Per auditor",
+   "Per buku",
+   "Selisih",
+   "Level hierarki"
+  ],
+  "x": "Selisih nilai wajar material: usulkan koreksi dan catat di X-1."
+ },
+ "S.6": {
+  "t": "Komitmen penting teridentifikasi lengkap dan diungkapkan.",
+  "d": [
+   "Kontrak pembelian jangka panjang, kontrak pembangunan, perjanjian sewa",
+   "Pesanan pembelian terbuka"
+  ],
+  "l": [
+   "Peroleh daftar komitmen dari manajemen.",
+   "Telaah kontrak, pesanan terbuka, dan notulen atas komitmen lain.",
+   "Pastikan komitmen material diungkapkan."
+  ],
+  "k": [
+   "Komitmen",
+   "Pihak",
+   "Jumlah",
+   "Jangka waktu",
+   "Diungkapkan"
+  ],
+  "x": "Komitmen material tidak diungkapkan: minta pengungkapan."
+ },
+ "S.7": {
+  "t": "Kontinjensi penting teridentifikasi, dinilai, dan diungkapkan.",
+  "d": [
+   "Daftar perkara dan klaim",
+   "Balasan penasihat hukum",
+   "Perjanjian jaminan yang diberikan"
+  ],
+  "l": [
+   "Wawancara manajemen dan bagian hukum.",
+   "Cocokkan dengan balasan penasihat hukum (P.4) dan notulen (S.2).",
+   "Nilai perlakuan: provisi, pengungkapan, atau tidak keduanya (PSAK 237)."
+  ],
+  "k": [
+   "Kontinjensi",
+   "Jumlah",
+   "Kemungkinan",
+   "Provisi",
+   "Pengungkapan"
+  ],
+  "x": "Kemungkinan besar dan dapat diestimasi tetapi tanpa provisi: usulkan provisi."
+ },
+ "T.1": {
+  "t": "Mutasi ekuitas lengkap dan saldo akhirnya benar.",
+  "d": [
+   "Laporan perubahan ekuitas",
+   "Akta pendirian dan perubahan",
+   "Pengesahan Kemenkumham"
+  ],
+  "l": [
+   "Cocokkan saldo awal dengan laporan auditan tahun lalu.",
+   "Susun mutasi: setoran modal, laba (rugi), dividen, penghasilan komprehensif lain.",
+   "Cocokkan modal dasar, ditempatkan, dan disetor dengan akta terakhir."
+  ],
+  "k": [
+   "Komponen ekuitas",
+   "Saldo awal",
+   "Penambahan",
+   "Pengurangan",
+   "Saldo akhir per auditor",
+   "Per klien",
+   "Selisih"
+  ],
+  "x": "Modal disetor berbeda dengan akta: telusuri dan minta koreksi atau pengungkapan."
+ },
+ "T.2": {
+  "t": "Transaksi ekuitas disetujui RUPS dan dicatat dengan benar.",
+  "d": [
+   "Notulen RUPS",
+   "Bukti setoran modal"
+  ],
+  "l": [
+   "Baca notulen RUPS tahun berjalan.",
+   "Cocokkan keputusan penambahan modal, pembagian laba, dan cadangan dengan pencatatan.",
+   "Vouching setoran modal ke rekening koran."
+  ],
+  "k": [
+   "Tanggal RUPS",
+   "Keputusan",
+   "Jumlah",
+   "Dicatat (ya/tidak)",
+   "Bukti"
+  ],
+  "x": "Keputusan RUPS belum dicatat: usulkan koreksi."
+ },
+ "T.3": {
+  "t": "Opsi saham dan pembayaran berbasis saham dicatat dan diungkapkan.",
+  "d": [
+   "Perjanjian opsi saham",
+   "Daftar penerima dan syarat vesting"
+  ],
+  "l": [
+   "Tanyakan dan baca perjanjian opsi atau program saham karyawan.",
+   "Bila ada, uji pengukuran beban dan pengungkapannya (PSAK 102)."
+  ],
+  "k": [
+   "Program",
+   "Jumlah opsi",
+   "Syarat",
+   "Beban per auditor",
+   "Per klien",
+   "Selisih"
+  ],
+  "x": "Program ada tetapi belum dicatat: usulkan pengakuan beban."
+ },
+ "T.4": {
+  "t": "Dividen dibayar sesuai keputusan yang sah.",
+  "d": [
+   "Notulen RUPS dan direksi",
+   "Bukti pembayaran dividen",
+   "Bukti potong PPh"
+  ],
+  "l": [
+   "Cocokkan dividen yang diumumkan dengan keputusan RUPS.",
+   "Vouching pembayaran ke rekening koran.",
+   "Pastikan pajak atas dividen dipotong dan dividen yang belum dibayar dicatat sebagai utang."
+  ],
+  "k": [
+   "Tanggal keputusan",
+   "Jumlah diumumkan",
+   "Dibayar",
+   "Utang dividen",
+   "PPh dipotong"
+  ],
+  "x": "Pembayaran melebihi keputusan RUPS: laporkan ke pihak tata kelola."
+ },
+ "UA.1": {
+  "t": "Pendapatan secara keseluruhan wajar dibanding ekspektasi auditor.",
+  "d": [
+   "Pendapatan per bulan, per produk, per pelanggan",
+   "Anggaran dan angka tahun lalu"
+  ],
+  "l": [
+   "Bentuk ekspektasi dari volume, harga, dan tren (SA 520).",
+   "Bandingkan dengan angka tercatat per bulan dan per lini.",
+   "Selidiki fluktuasi di atas ambang dan margin yang tidak biasa.",
+   "Ekualisasi dengan omzet PPN."
+  ],
+  "k": [
+   "Bulan atau lini",
+   "Tahun ini",
+   "Tahun lalu",
+   "Ekspektasi",
+   "Selisih",
+   "Penjelasan",
+   "Bukti"
+  ],
+  "x": "Fluktuasi tanpa penjelasan yang didukung bukti: lanjutkan dengan uji rinci di UA.2."
+ },
+ "UA.2": {
+  "t": "Pendapatan diakui atas transaksi yang benar terjadi, pada jumlah dan periode yang benar.",
+  "d": [
+   "Kontrak pelanggan",
+   "Faktur, surat jalan, berita acara serah terima",
+   "Kebijakan pengakuan pendapatan"
+  ],
+  "l": [
+   "Pahami kebijakan pengakuan pendapatan dan nilai kesesuaiannya (PSAK 115 atau SAK EP).",
+   "Vouching sampel dari buku besar ke kontrak, faktur, dan bukti penyerahan.",
+   "Uji pisah batas di sekitar tanggal neraca dan retur setelahnya.",
+   "Perlakukan pengakuan pendapatan sebagai risiko kecurangan (SA 240 par. 26)."
+  ],
+  "k": [
+   "No. faktur",
+   "Pelanggan",
+   "Jumlah",
+   "Tanggal penyerahan",
+   "Tanggal catat",
+   "Sesuai (ya/tidak)",
+   "Catatan"
+  ],
+  "x": "Pendapatan diakui sebelum kewajiban pelaksanaan dipenuhi: usulkan koreksi dan perluas sampel."
+ },
+ "UB.1": {
+  "t": "Pendapatan lain benar terjadi dan diklasifikasikan dengan benar.",
+  "d": [
+   "Rincian pendapatan lain",
+   "Dokumen pendukung"
+  ],
+  "l": [
+   "Analisis isi akun per jenis.",
+   "Vouching pos material ke dokumen.",
+   "Pastikan tidak ada pendapatan usaha atau pos tidak berulang yang salah klasifikasi."
+  ],
+  "k": [
+   "Jenis",
+   "Jumlah",
+   "Dokumen",
+   "Klasifikasi benar (ya/tidak)",
+   "Catatan"
+  ],
+  "x": "Pos material salah klasifikasi: usulkan reklasifikasi."
+ },
+ "UC.1": {
+  "t": "Pendapatan bunga dan dividen dicatat lengkap dan pada jumlah yang benar.",
+  "d": [
+   "Rincian deposito dan investasi",
+   "Rekening koran",
+   "Pengumuman dividen"
+  ],
+  "l": [
+   "Hitung ulang pendapatan bunga dari saldo rata-rata dan suku bunga.",
+   "Cocokkan dividen dengan pengumuman dan penerimaan kas.",
+   "Pastikan bunga yang masih harus diterima dicatat."
+  ],
+  "k": [
+   "Instrumen",
+   "Pokok",
+   "Suku bunga",
+   "Bunga per auditor",
+   "Per klien",
+   "Selisih"
+  ],
+  "x": "Selisih hitung ulang material: selidiki dan usulkan koreksi."
+ },
+ "UC.2": {
+  "t": "Perubahan nilai investasi dicatat pada jumlah dan pos yang benar.",
+  "d": [
+   "Daftar investasi dengan nilai awal dan akhir",
+   "Harga pasar tanggal neraca"
+  ],
+  "l": [
+   "Hitung ulang laba atau rugi perubahan nilai wajar.",
+   "Cocokkan dengan hasil D.3.",
+   "Pastikan disajikan di laba rugi atau penghasilan komprehensif lain sesuai klasifikasi."
+  ],
+  "k": [
+   "Investasi",
+   "Nilai awal",
+   "Nilai akhir",
+   "Perubahan per auditor",
+   "Per klien",
+   "Selisih"
+  ],
+  "x": "Perubahan nilai dicatat di pos yang salah: usulkan reklasifikasi."
+ },
+ "VA.1": {
+  "t": "Beban pokok penjualan wajar dibanding tahun lalu dan pendapatan.",
+  "d": [
+   "Beban pokok per bulan dan per produk",
+   "Margin bruto tahun lalu"
+  ],
+  "l": [
+   "Bandingkan beban pokok dan margin bruto per bulan dan per lini dengan tahun lalu.",
+   "Selidiki perubahan margin di atas ambang.",
+   "Rekonsiliasi beban pokok dengan mutasi persediaan: saldo awal + pembelian atau produksi - saldo akhir."
+  ],
+  "k": [
+   "Bulan atau lini",
+   "Penjualan",
+   "Beban pokok",
+   "Margin tahun ini",
+   "Margin tahun lalu",
+   "Penjelasan"
+  ],
+  "x": "Margin berubah tanpa penjelasan: uji pisah batas dan penilaian persediaan lagi."
+ },
+ "VA.2": {
+  "t": "Pos signifikan dan tidak biasa dalam beban pokok benar terjadi.",
+  "d": [
+   "Buku besar beban pokok",
+   "Jurnal penyesuaian persediaan"
+  ],
+  "l": [
+   "Pindai buku besar atas jurnal manual, penyesuaian besar, dan pos akhir tahun.",
+   "Vouching ke dokumen dan otorisasi.",
+   "Hubungkan dengan hasil uji jurnal di X-2."
+  ],
+  "k": [
+   "Tanggal",
+   "No. jurnal",
+   "Uraian",
+   "Jumlah",
+   "Dokumen",
+   "Wajar (ya/tidak)"
+  ],
+  "x": "Penyesuaian besar tanpa dokumen: nilai sebagai indikasi pengabaian pengendalian."
+ },
+ "VB.1": {
+  "t": "Beban gaji benar terjadi, lengkap, dan dihitung dengan benar.",
+  "d": [
+   "Daftar gaji per bulan",
+   "Data jumlah karyawan",
+   "SPT masa PPh 21",
+   "Bukti iuran BPJS"
+  ],
+  "l": [
+   "Analitis: jumlah karyawan x rata-rata gaji, dibanding beban tercatat per bulan.",
+   "Rekonsiliasi beban gaji dengan objek PPh 21 dan dasar iuran BPJS.",
+   "Uji sampel karyawan ke kontrak kerja dan bukti transfer."
+  ],
+  "k": [
+   "Bulan",
+   "Jumlah karyawan",
+   "Beban gaji",
+   "Ekspektasi",
+   "Selisih",
+   "Objek PPh 21",
+   "Penjelasan"
+  ],
+  "x": "Beban gaji berbeda material dengan objek PPh 21: telusuri dan nilai risiko pajak."
+ },
+ "VB.2": {
+  "t": "Beban imbalan pasca kerja sesuai perhitungan aktuaria.",
+  "d": [
+   "Laporan aktuaris",
+   "Mutasi liabilitas imbalan kerja"
+  ],
+  "l": [
+   "Cocokkan beban dengan laporan aktuaris: jasa kini, bunga, pengukuran kembali.",
+   "Pastikan pengukuran kembali disajikan di penghasilan komprehensif lain (PSAK 219).",
+   "Cocokkan mutasi liabilitas dengan P.2."
+  ],
+  "k": [
+   "Komponen",
+   "Per aktuaris",
+   "Per buku",
+   "Selisih",
+   "Penyajian"
+  ],
+  "x": "Beban tidak sama dengan laporan aktuaris: usulkan koreksi."
+ },
+ "VC.1": {
+  "t": "Beban penjualan wajar dibanding tahun lalu dan volume penjualan.",
+  "d": [
+   "Rincian beban penjualan per jenis dan per bulan"
+  ],
+  "l": [
+   "Bandingkan per jenis dengan tahun lalu dan sebagai persentase penjualan.",
+   "Selidiki fluktuasi di atas ambang.",
+   "Vouching sampel ke faktur, kontrak, dan bukti bayar."
+  ],
+  "k": [
+   "Jenis beban",
+   "Tahun ini",
+   "Tahun lalu",
+   "Persen penjualan",
+   "Selisih",
+   "Penjelasan"
+  ],
+  "x": "Kenaikan tanpa dokumen: perluas vouching."
+ },
+ "VC.2": {
+  "t": "Pos signifikan dan tidak biasa dalam beban penjualan benar terjadi.",
+  "d": [
+   "Buku besar beban penjualan",
+   "Kontrak komisi, promosi, dan distribusi"
+  ],
+  "l": [
+   "Pindai buku besar atas pos besar, pihak berelasi, dan pembayaran tunai.",
+   "Vouching ke kontrak dan bukti penerimaan jasa.",
+   "Hitung ulang komisi sesuai kontrak."
+  ],
+  "k": [
+   "Tanggal",
+   "Penerima",
+   "Uraian",
+   "Jumlah",
+   "Dokumen",
+   "Wajar (ya/tidak)"
+  ],
+  "x": "Pembayaran komisi tanpa kontrak atau ke pihak tidak jelas: laporkan dan nilai risiko kecurangan."
+ },
+ "VD.1": {
+  "t": "Beban umum dan administrasi benar terjadi dan diklasifikasikan dengan benar.",
+  "d": [
+   "Rincian beban per jenis dan per bulan"
+  ],
+  "l": [
+   "Analisis isi akun per jenis dan bandingkan dengan tahun lalu.",
+   "Pilih sampel dan vouching ke faktur, kuitansi, kontrak.",
+   "Pastikan tidak ada pengeluaran modal atau beban pribadi yang dibebankan."
+  ],
+  "k": [
+   "Jenis beban",
+   "Tahun ini",
+   "Tahun lalu",
+   "Selisih",
+   "Sampel diuji",
+   "Temuan"
+  ],
+  "x": "Beban pribadi atau pengeluaran modal dibebankan: usulkan koreksi dan nilai dampak pajak."
+ },
+ "VD.2": {
+  "t": "Transaksi beban umum dan administrasi didukung dokumen yang sah.",
+  "d": [
+   "Sampel transaksi",
+   "Faktur, kuitansi, bukti bayar, otorisasi"
+  ],
+  "l": [
+   "Periksa tiap sampel: dokumen asli, otorisasi, kesesuaian periode.",
+   "Uji pisah batas beban di sekitar tanggal neraca.",
+   "Catat transaksi tanpa dokumen."
+  ],
+  "k": [
+   "Tanggal",
+   "Uraian",
+   "Jumlah",
+   "Dokumen",
+   "Otorisasi",
+   "Periode benar",
+   "Catatan"
+  ],
+  "x": "Banyak sampel tanpa dokumen: perluas sampel dan laporkan sebagai defisiensi pengendalian."
+ },
+ "VD.3": {
+  "t": "Biaya hukum konsisten dengan daftar perkara dan konfirmasi penasihat hukum lengkap.",
+  "d": [
+   "Rincian biaya jasa hukum",
+   "Daftar penasihat hukum",
+   "Balasan konfirmasi"
+  ],
+  "l": [
+   "Telaah akun biaya hukum untuk menemukan penasihat hukum yang belum dikonfirmasi.",
+   "Kirim konfirmasi tambahan bila ada.",
+   "Cocokkan dengan P.4 dan S.7."
+  ],
+  "k": [
+   "Penasihat hukum",
+   "Biaya tahun ini",
+   "Dikonfirmasi (ya/tidak)",
+   "Perkara terkait"
+  ],
+  "x": "Ada pembayaran ke penasihat hukum yang tidak dikonfirmasi: kirim konfirmasi sebelum opini."
+ },
+ "VE.1": {
+  "t": "Beban bunga dihitung dengan benar dan lengkap.",
+  "d": [
+   "Perjanjian pinjaman",
+   "Rekening koran pinjaman",
+   "Jadwal bunga"
+  ],
+  "l": [
+   "Hitung ulang beban bunga dari saldo pokok rata-rata dan suku bunga perjanjian.",
+   "Cocokkan dengan pembayaran dan bunga yang masih harus dibayar.",
+   "Uji bunga yang dikapitalisasi ke aset kualifikasian (PSAK 223)."
+  ],
+  "k": [
+   "Pinjaman",
+   "Pokok rata-rata",
+   "Suku bunga",
+   "Bunga per auditor",
+   "Per klien",
+   "Selisih"
+  ],
+  "x": "Selisih hitung ulang material: usulkan koreksi."
+ },
+ "VE.2": {
+  "t": "Rugi atau laba perubahan nilai investasi dalam beban keuangan dicatat dengan benar.",
+  "d": [
+   "Laporan portofolio investasi",
+   "Harga pasar tanggal neraca"
+  ],
+  "l": [
+   "Hitung ulang perubahan nilai wajar.",
+   "Cocokkan dengan D.3 dan UC.2 supaya tidak tercatat ganda.",
+   "Pastikan penyajian sesuai klasifikasi instrumen."
+  ],
+  "k": [
+   "Investasi",
+   "Perubahan per auditor",
+   "Per klien",
+   "Selisih",
+   "Penyajian"
+  ],
+  "x": "Tercatat ganda dengan pendapatan keuangan: usulkan koreksi."
+ }
 }
