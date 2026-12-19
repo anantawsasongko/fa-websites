@@ -1206,3 +1206,4 @@ shared/dhn/dhn.py (dipanggil prep.py sebelum zip): kartu KAP DHN (logo, izin KMK
 - Kode file (B-1, C, Z-5) dan gerbang ASM/SRM tidak berubah; tampilan lama 'P' diarahkan ke 'P1'.
 - Isi program kerja rinci: `fa_content/saturn_psp_program.json` (kunci ref PSP, mis. "E.1"), sumber buku Prosedur Audit Substantif Primer. Baru akun E Piutang Usaha (8 dari 93). Menambah akun: tambah entri JSON, jalankan ulang fa_galaxy_prosedur_audit.
 - Diuji Playwright 1382, 600, 375: tanpa error JS, tidak tumpuk, tanpa scroll horizontal.
+- 19 Des 10.07 (Bos: "Ini apa. Lipat aja gitu-gitu"): `fa_saturn_lipat_seo_20261219.py` melipat blok SEO fa-prod di bawah app Saturn jadi satu baris (isi tetap di HTML) dan memberi grid untuk daftar aplikasi .fpg yang sebelumnya menempel. Jalankan paling akhir.
