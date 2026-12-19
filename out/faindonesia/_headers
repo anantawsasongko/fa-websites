@@ -11,3 +11,6 @@ https://faindonesia.pages.dev/*
 
 https://faindonesia-web.pages.dev/*
   X-Robots-Tag: noindex
+
+/saturn/lihat/*
+  X-Robots-Tag: noindex

@@ -774,7 +774,7 @@ function goClient(){if(!isCli()){save();loadMode('client');try{localStorage.setI
 document.addEventListener('click',function(e){var b=e.target.closest('[data-action="go-demo"],[data-action="go-act"],[data-action="go-imp"]');if(!b)return;e.stopImmediatePropagation();var a=b.getAttribute('data-action');
   if(a==='go-demo'){if(isCli()){save();loadMode('demo');try{localStorage.setItem(KEYM,'demo')}catch(x){}}S.view='dash';toast('Demo: semua klien dummy. Ganti industri dan peran di kanan atas.')}
   else if(a==='go-act'){goClient();S.view='lic'}
-  else{goClient();S.view=licOK()?'imp':'lic';if(!licOK())toast('Aktifkan lisensi dulu supaya data yang di-upload tersimpan.')}
+  else{goClient();S.view='imp';if(!licOK())toast('Mode coba: semua fitur terbuka. Menyimpan pekerjaan butuh lisensi.')}
   render(true);window.scrollTo(0,0)},true);
 
 /* ---------- MODE KLIEN: data sendiri, import TB & GL (Tahap 1, tanpa server) ---------- */
@@ -1367,7 +1367,7 @@ function renderPSP(){var cd=PSPD.ind[S.ind].code,inv={};Object.keys(cd).forEach(
     '<details><summary style="cursor:pointer;padding:10px 14px;font-size:13px">'+L[2].length+' prosedur</summary><div class="tbwrap" style="border:0;border-radius:0"><table class="tb" style="min-width:560px"><thead><tr><th>Ref</th><th>Prosedur</th>'+['E','V','C','R','P'].map(function(x){return '<th class="c">'+lt[x]+'</th>'}).join('')+'</tr></thead><tbody>'+
     L[2].map(function(p,i){return row(c+'.'+(i+1),p[0],p[1],'')}).join('')+extra.map(function(e){return row(e[0],e[1],e[2],'Tambahan · '+e[3])}).join('')+'</tbody></table></div></details></section>'}).join('');
   var psp=MAN.umum['PSP'];
-  return '<div class="head"><div><h2>Pustaka · Whitepaper</h2><h1>Asersi dan Prosedur Substantif Primer</h1><p>Indeks akun baku: C Kas sampai T Ekuitas, UA–UC pendapatan, VA–VE beban. Asersi akun neraca E V C R P, akun laba rugi O M C P. Prosedur tambahan muncul sesuai industri yang dipilih ('+esc(I().l)+').</p></div><a class="btn sm" href="/saturn/kk/umum/'+psp+'" download="'+psp+'" data-action="dlx" data-ref="PSP">Unduh pustaka PSP (xlsx)</a></div>'+
+  return '<div class="head"><div><h2>Pustaka · Whitepaper</h2><h1>Asersi dan Prosedur Substantif Primer</h1><p>Indeks akun baku: C Kas sampai T Ekuitas, UA–UC pendapatan, VA–VE beban. Asersi akun neraca E V C R P, akun laba rugi O M C P. Prosedur tambahan muncul sesuai industri yang dipilih ('+esc(I().l)+').</p></div><span style="display:flex;gap:8px;flex-wrap:wrap">'+pvBtn('umum',psp)+'<a class="btn sm" href="/saturn/kk/umum/'+psp+'" download="'+psp+'" data-action="dlx" data-ref="PSP">Unduh pustaka PSP (xlsx)</a></span></div>'+
   '<div style="display:grid;gap:14px">'+lib+'</div>'}
 
 /* ---------- A-2 AJE & SUM ---------- */
@@ -1402,7 +1402,8 @@ function renderOp(){var me=mat('exec'),op=opinion(),o=S.op,acc=I().acc,aj=ajes()
 /* ---------- library ---------- */
 function tplDir(t){return MAN[S.ind]&&MAN[S.ind][t.ref]?S.ind:'umum'}
 function tplUrl(t){return '/saturn/kk/'+tplDir(t)+'/'+tplName(t)}
-function dlBtn(t){return '<a class="btn sm" href="'+tplUrl(t)+'" download="'+tplName(t)+'" data-action="dlx" data-ref="'+t.ref+'">Unduh</a>'}
+/*buka*/var PVB=/(^|\.)faindonesia\.co\.id$|^localhost$|^127\./.test(location.hostname)?'':'https://faindonesia.co.id';function pvUrl(dir,name){return PVB+'/saturn/lihat/'+dir+'/'+String(name).replace(/\.(xlsx|docx)$/,'.pdf')}function pvBtn(dir,name){return name?'<a class="btn sm" href="'+pvUrl(dir,name)+'" target="_blank" rel="noopener" title="Lihat form di browser (PDF, tidak bisa diedit)">Lihat</a>':''}
+function dlBtn(t){return pvBtn(tplDir(t),tplName(t))+'<a class="btn sm" href="'+tplUrl(t)+'" download="'+tplName(t)+'" data-action="dlx" data-ref="'+t.ref+'">Unduh</a>'}
 function tplName(t){return (MAN[tplDir(t)]||{})[t.ref]||''}
 function renderLib(){return '<div class="head"><div><h2>Library</h2><h1>Template Kertas Kerja</h1><p>Template mengikuti industri dan hasil penilaian kompleksitas. Setiap akun memakai indeks whitepaper: sheet Lead (lead schedule, jawaban asersi, kesimpulan), sheet Program (PSP plus prosedur tambahan dengan matriks asersi), lalu satu KK anak per prosedur tempat staf mengisi pengujian, status, dan hasil.</p></div></div>'+
   '<div class="lib">'+['C','P','E'].map(function(k){var nm={P:'B · Planning',E:'Tahap 3 · Eksekusi (Execution)',C:'Tahap 4 dan 5 · Kesimpulan dan Pelaporan'}[k];return '<section class="card"><h2>'+nm+'</h2><ul>'+list(k).map(function(t){return '<li><span class="idx">'+t.ref+'</span><span style="min-width:0"><b style="font-weight:500">'+esc(t.title)+'</b><br><small class="muted" style="overflow-wrap:anywhere">'+tplName(t)+'</small></span>'+dlBtn(t)+'</li>'}).join('')+'</ul></section>'}).join('')+'</div>'}
