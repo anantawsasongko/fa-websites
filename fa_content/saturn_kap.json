@@ -1,0 +1,71 @@
+{
+ "per": "19 Desember 2026",
+ "dasar": "UU 5/2011 tentang Akuntan Publik, PP 20/2015 tentang Praktik Akuntan Publik, PMK 186/PMK.01/2021 tentang Pembinaan dan Pengawasan Akuntan Publik, dan Panduan Layanan Perizinan PPPK Kementerian Keuangan.",
+ "sumber": [
+  ["Panduan Layanan Perizinan Profesi Akuntan Publik (PPPK)", "https://pppk.kemenkeu.go.id/api/Medias/e597b5d9-2986-4cba-a3a9-b7a4f3be4013"],
+  ["Standar layanan Izin Usaha KAP (PPPK)", "https://pppk.kemenkeu.go.id/api/Medias/d658404d-17be-487c-b46b-2b02fc174a51"],
+  ["Standar layanan Perubahan Susunan Rekan KAP (PPPK)", "https://pppk.kemenkeu.go.id/api/Medias/c82003c8-9416-40d2-9558-83f2d2dd610e"],
+  ["PMK 186/PMK.01/2021 (JDIH Kemenkeu)", "https://jdih.kemenkeu.go.id/dok/186-pmk-01-2021/view"]
+ ],
+ "grup": [
+  {"id": "1", "judul": "Prinsip dan tenggat", "ket": "Berlaku untuk pindah KAP maupun buka KAP sendiri", "butir": [
+   {"t": "Izin AP melekat ke pribadi, tanpa surat pelepasan dari KAP lama", "s": "PPPK",
+    "d": ["Izin Akuntan Publik diberikan kepada orangnya, bukan kepada KAP tempat ia bernaung.",
+          "Layanan PPPK untuk izin usaha KAP dan perubahan susunan rekan tidak meminta surat pelepasan atau semacam \"lolos butuh\" dari KAP lama. Yang diatur adalah kewajiban lapor dan tenggat untuk kembali bernaung di KAP."]},
+   {"t": "Lapor tertulis ke Menteri paling lambat 30 hari sejak mundur dari KAP", "s": "30 hari",
+    "d": ["AP wajib melapor secara tertulis kepada Menteri Keuangan paling lambat 30 hari sejak mengundurkan diri dari KAP.",
+          "Catat tanggal efektif mundur. Tanggal itu menjadi awal hitungan 30 hari dan 180 hari."]},
+   {"t": "Mendirikan atau menjadi Rekan KAP paling lambat 180 hari sejak mundur", "s": "180 hari",
+    "d": ["AP wajib mendirikan KAP atau menjadi Rekan pada KAP dalam 180 hari sejak izin AP terbit, atau sejak mengundurkan diri dari suatu KAP.",
+          "Izin usaha KAP dan perubahan susunan rekan masing-masing diproses paling lama 10 hari kerja sejak berkas lengkap. Sisakan waktu untuk akta notaris, kantor, dan perekrutan tenaga pemeriksa."]},
+   {"t": "Selama belum bernaung di KAP, tidak menandatangani laporan", "s": "Jasa lewat KAP",
+    "d": ["AP wajib memberikan jasa melalui KAP. Selama jeda antara mundur dari KAP lama dan resmi di KAP baru, AP tidak menandatangani laporan auditor independen.",
+          "Atur jadwal perikatan yang sedang berjalan supaya tidak ada laporan yang jatuh tempo di masa jeda."]},
+   {"t": "Lapor tertulis ke Menteri paling lambat 30 hari sejak menjadi Rekan", "s": "30 hari",
+    "d": ["Setelah resmi menjadi Rekan pada KAP baru, AP melapor lagi secara tertulis kepada Menteri paling lambat 30 hari.",
+          "Kewajiban lapor 30 hari yang sama berlaku bila AP merangkap jabatan yang tidak dilarang undang-undang."]}
+  ]},
+  {"id": "2", "judul": "Pindah ke KAP lain", "ket": "Masuk sebagai Rekan di KAP persekutuan", "butir": [
+   {"t": "Keluar dari KAP lama dituangkan dalam akta notaris (bila sebelumnya Rekan)", "s": "Akta",
+    "d": ["Bila di KAP lama berstatus Rekan, keluarnya dituangkan dalam akta notaris perubahan susunan rekan. KAP lama mengajukannya ke PPPK dengan akun KAP di elsa-pk.",
+          "Bila di KAP lama bukan Rekan (staf, senior, manajer, ketua tim), cukup pengunduran diri sebagai pegawai sesuai kontrak kerja."]},
+   {"t": "Masuk KAP baru lewat akta notaris perubahan susunan rekan", "s": "Akta",
+    "d": ["Dokumen yang diminta PPPK hanya satu: akta notaris yang memuat perubahan susunan rekan KAP."]},
+   {"t": "KAP baru mengajukan di elsa-pk: Perubahan Data KAP, Susunan Rekan", "s": "elsa-pk",
+    "d": ["Login di elsa-pk.kemenkeu.go.id dengan akun KAP, pilih menu Perubahan Data KAP lalu Susunan Rekan, isi formulir, upload akta, kirim.",
+          "Biaya: gratis. Proses paling lama 10 hari kerja sejak berkas lengkap. Hasilnya Surat Perubahan Susunan Rekan KAP yang ditandatangani Kepala PPPK, bisa di-download dari elsa-pk."]},
+   {"t": "Update data di asosiasi profesi dan regulator lain", "s": "Data",
+    "d": ["Perbarui data KAP pada keanggotaan IAPI.",
+          "Bila terdaftar di OJK (STTD) atau regulator lain, perbarui juga data KAP di sana sesuai ketentuan masing-masing."]}
+  ]},
+  {"id": "3", "judul": "Buka KAP sendiri", "ket": "Izin usaha KAP perseorangan lewat elsa-pk", "butir": [
+   {"t": "Kantor terpisah dari kegiatan lain, satu domisili dengan pemimpin KAP", "s": "Kantor",
+    "d": ["Siapkan bukti kepemilikan atau sewa kantor. Domisili kantor sama dengan domisili pemimpin KAP.",
+          "Lampirkan video, foto, dan denah ruangan yang menunjukkan kantor terpisah dari kegiatan lain."]},
+   {"t": "NPWP orang pribadi (KAP perseorangan)", "s": "NPWP",
+    "d": ["KAP perseorangan memakai NPWP orang pribadi. KAP persekutuan perdata atau firma memakai NPWP badan."]},
+   {"t": "Minimal 2 tenaga pemeriksa: 1 S1 akuntansi dan 1 minimal D3 akuntansi", "s": "2 orang",
+    "d": ["Daftar tenaga kerja profesional pemeriksa di bidang akuntansi paling sedikit 2 orang: satu berpendidikan S1 akuntansi dan satu paling rendah D3 akuntansi.",
+          "Untuk tiap orang: bukti identitas, surat pengangkatan sebagai pegawai tetap, dan ijazah."]},
+   {"t": "Rancangan sistem pengendalian mutu KAP sesuai SPAP", "s": "SPAP",
+    "d": ["Susun rancangan sistem pengendalian mutu KAP sesuai SPAP sebelum mengajukan izin."]},
+   {"t": "Surat pernyataan pendirian KAP bermeterai, tanpa akta notaris", "s": "Pernyataan",
+    "d": ["KAP perseorangan cukup surat pernyataan pendirian bermeterai yang memuat nama dan alamat AP, nama dan alamat KAP, serta maksud dan tujuan pendirian.",
+          "KAP persekutuan perdata atau firma memakai akta notaris pendirian yang paling sedikit memuat nama dan alamat rekan, bentuk usaha, nama dan alamat KAP, maksud dan tujuan, hak dan kewajiban rekan, serta mekanisme penyelesaian sengketa antar rekan."]},
+   {"t": "Bayar PNBP Rp1.500.000 dan ajukan di elsa-pk", "s": "Rp1,5 juta",
+    "d": ["Daftarkan akun KAP di elsa-pk.kemenkeu.go.id, aktivasi lewat email, isi data pemimpin KAP, KAP, dan tenaga pemeriksa, upload dokumen, bayar PNBP dengan kode billing, lalu kirim.",
+          "Biaya izin usaha: perseorangan Rp1.500.000; persekutuan 2 sampai 4 rekan Rp3.000.000; persekutuan 5 rekan atau lebih Rp6.000.000.",
+          "Proses paling lama 10 hari kerja sejak berkas lengkap. Hasilnya Keputusan Menteri Keuangan tentang Izin Usaha KAP, bisa di-download dari elsa-pk."]}
+  ]},
+  {"id": "4", "judul": "Sebelum teken akta Rekan", "ket": "Praktik yang disarankan, bukan ketentuan PPPK", "butir": [
+   {"t": "Klausul keluar: masa pemberitahuan dan kewajiban rekan lain meneken akta perubahan", "s": "Praktik",
+    "d": ["Perubahan susunan rekan hanya bisa diajukan dengan akta notaris, dan akta butuh tanda tangan para rekan. Inilah titik yang paling mirip \"lolos butuh\": rekan lain bisa memperlambat bila perpisahan tidak baik.",
+          "Minta akta persekutuan mengatur masa pemberitahuan dan kewajiban rekan lain meneken akta perubahan dalam jangka waktu tertentu. Jauh lebih mudah dinegosiasikan saat masuk daripada saat mau pisah."]},
+   {"t": "Nasib klien bawaan dan klausul non-solicit", "s": "Praktik",
+    "d": ["Perikatan dibuat atas nama KAP. Klien yang ikut pindah meneken perikatan baru dengan KAP baru.",
+          "Baca klausul non-solicit sebelum teken, dan sepakati sejak awal perlakuan atas klien yang dibawa sendiri."]},
+   {"t": "Penyimpanan kertas kerja setelah keluar", "s": "Praktik",
+    "d": ["Sepakati siapa yang menyimpan kertas kerja perikatan yang ditandatangani dan bagaimana akses AP setelah keluar, karena AP tetap bertanggung jawab atas kertas kerjanya."]}
+  ]}
+ ]
+}

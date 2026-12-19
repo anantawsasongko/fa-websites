@@ -1216,3 +1216,10 @@ shared/dhn/dhn.py (dipanggil prep.py sebelum zip): kartu KAP DHN (logo, izin KMK
 ### Lanjutan 19 Des 2026 (kop form dan program kerja lengkap)
 - `fa_saturn_kop_20261219.py`: judul di kop 101 form Excel tidak lagi terpotong (judul di-merge sampai kolom sebelum "Indeks KK", wrap, tinggi baris). Isi, proteksi, logo, validasi tidak berubah (dicek sebelum dan sesudah). Salinan `out/faindonesia/kkx/saturn`, ZIP dan `.sig` dibangun ulang; PDF `/saturn/lihat/` dibuat ulang dengan `fa_saturn_buka_20261219.py`.
 - `fa_content/saturn_psp_program.json`: program kerja rinci sekarang 93 dari 93 prosedur (25 akun). Halaman `/galaxy/prosedur-audit/` dibangun ulang dengan `fa_galaxy_prosedur_audit_20261219.py`.
+
+## Saturn: tab "Pindah atau Buka KAP" untuk AP (19 Des 2026 11.04)
+- Pemicu (Bos): rekap AP pindah KAP / buka KAP sendiri "harusnya masuk ke Saturn untuk orang buka KAP. Jangan dicampur dengan Saturn yang versi KAP-nya sudah ada. Jadi ada tab tambahan."
+- `fa_saturn_kap_20261219.py` (idempoten, penanda /*kap*/, --dry): menu baru "Pindah atau Buka KAP" di grup "Untuk AP" di bawah Lainnya, view `kap`, 18 butir dalam 4 bagian terlipat (prinsip dan tenggat, pindah KAP, buka KAP sendiri, sebelum teken akta Rekan). Centang disimpan di S.kap. Task, tahap, dan data engagement tidak disentuh.
+- Isi lengkap di halaman baru `/galaxy/buka-kap/` (kotak cari, hash #KAP-3.3), ubin di /galaxy/, sitemap. Template halaman: /galaxy/prosedur-audit/, jadi jalankan sesudah fa_galaxy_prosedur_audit.
+- Sumber isi: `fa_content/saturn_kap.json`, dicek 19 Des 2026 ke Panduan Layanan Perizinan PPPK (kewajiban AP 30 dan 180 hari, izin usaha KAP, perubahan susunan rekan). Bagian 4 adalah saran praktik, bukan ketentuan PPPK. Tidak memuat nama KAP mana pun. Mengubah isi: edit JSON, `git checkout` tiga file app Saturn atau hapus blok /*kap*/, lalu jalankan ulang.
+- Uji lokal (Playwright, 1382 dan 375): tanpa error JS, centang tersimpan, bagian tetap terbuka setelah centang, 5 tahap audit dan menu Lainnya tidak berubah, pencarian Galaxy jalan.
