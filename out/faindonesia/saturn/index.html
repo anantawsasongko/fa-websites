@@ -68,6 +68,8 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .nav button:hover{background:var(--sunk);color:var(--ink)}
 .nav button[aria-current="true"]{background:var(--surface);color:var(--ink);font-weight:500;box-shadow:inset 0 0 0 1px var(--line)}
 .nav .count{font-size:11px}
+.nav button.grpb{color:var(--ink);font-weight:500;margin-top:4px}.nav button.grpb .idx{margin-right:10px}.nav button.grpb[aria-expanded="true"]{box-shadow:inset 2px 0 0 var(--ink)}
+.shell>.wrap{grid-column:2;min-width:0}@media (max-width:980px){.shell>.wrap{grid-column:1/-1}}@media (min-width:981px){.nav{max-height:calc(100vh - 96px);overflow-y:auto;scrollbar-width:thin}}
 .nav .lk{font-size:10px;color:var(--idle);border:1px solid var(--line);border-radius:999px;padding:0 6px}
 main{min-width:0}
 main.enter{animation:enter .45s cubic-bezier(.2,.7,.2,1)}
@@ -535,6 +537,7 @@ function I(){return isCli()&&CI?CI:IND[S.ind]}
 function accIdx(k){var c=PSPD.ind[S.ind].code[k];return c||'?'}
 function ckey(c){var b=c.replace(/[0-9]+$/,'');return PSPD.order.indexOf(b)*10+(parseInt(c.slice(b.length))||0)}
 function accS(){return I().acc.slice().sort(function(a,b){return ckey(accIdx(a[0]))-ckey(accIdx(b[0]))})}
+/*pspx*/function pxHTML(r){return ' <a href="https://faindonesia.co.id/galaxy/prosedur-audit/#'+String(r).replace(/^([A-Z]+)[0-9]*\./,'$1.')+'" target="_blank" rel="noopener" style="font-size:12px;white-space:nowrap">Cara kerja</a>'}/*/pspx*/
 function procsOf(k){return PSPD.ind[S.ind].procs[k]||[]}
 function buildTD(){
   var d=[
@@ -542,9 +545,9 @@ function buildTD(){
    ['P','B-2','Penerimaan dan Keberlanjutan Perikatan','SA 210, SA 220','w','all','','B'],
    ['P','B-3','Independensi dan Etika Tim Perikatan','Kode Etik Profesi AP, SA 220','w','all','','B'],
    ['P','B-4','Surat Perikatan Audit','SA 210','w','all','','B'],
-   ['P','B-5','Pemahaman Entitas dan Lingkungannya','SA 315','w','all','','B'],
+   ['P','B-5','Pemahaman Bisnis, Entitas, dan Lingkungannya (UTB)','SA 315','w','all','','B'],
    ['P','B-5A','Pemahaman Lingkungan TI dan ITGC','SA 315','w','cx','','B'],
-   ['P','B-6','Walkthrough SCOT (Significant Class of Transactions)','SA 315','x','cx','wt','B'],
+   ['P','B-6','Walkthrough per SCOT (Significant Class of Transactions)','SA 315','x','cx','wt','B'],
    ['P','B-6N','Walkthrough SCOT (Pendekatan Substantif)','SA 315','w','nce','','B'],
    ['P','B-7','Materialitas Perencanaan','SA 320','x','all','mat','B'],
    ['P','B-8','Penilaian Risiko dan Combined Risk Assessment','SA 315, SA 330','x','all','cra','B'],
@@ -1187,17 +1190,17 @@ function renderTop(){
   renderBar();document.getElementById('indSel').disabled=false;document.getElementById('indSel').title=isCli()?'Template industri klien: mengganti ini memetakan ulang akun TB':'';document.getElementById('roleSel').innerHTML=ROLES.map(function(r){return '<option value="'+r+'"'+(S.role===r?' selected':'')+'>'+LV[r].l+' · '+esc(first(r))+'</option>'}).join('');
 }
 function renderNav(){
-  var c=function(p){var ts=list(p);return ts.filter(done).length+'/'+ts.length};
+  var c=function(p){var ts=plist(p);return ts.filter(done).length+'/'+ts.length};
   var nOpen=list().reduce(function(a,t){return a+open(t)},0);
   var it=function(v,label,right,cls){return '<button class="'+(cls||'')+'" data-action="view" data-v="'+v+'" aria-current="'+(S.view===v)+'"><span>'+label+'</span>'+(right||'')+'</button>'};
   var lk=function(p){return phaseLocked(p)?'<span class="lk">terkunci</span>':'<span class="count">'+c(p)+'</span>'};
-  var g=function(i,t){return '<div class="grp sec-l"><span class="idx">'+i+'</span>'+t+'</div>'};
+  var g=function(i,t){return '<div class="grp sec-l"><span class="idx">'+i+'</span>'+t+'</div>'};/*lipat*/var G=function(i,t,v,vs,right,sub){var on=vs.indexOf(S.view)>=0;return '<button class="grpb" data-action="view" data-v="'+v+'" aria-expanded="'+on+'" aria-current="false"><span><span class="idx">'+i+'</span>'+t+'</span>'+(right||'')+'</button>'+(on?sub:'')};var cn=function(p){return '<span class="count">'+c(p)+'</span>'};
   document.getElementById('nav').innerHTML=it('start','Mulai','<span class="count">'+stepState().filter(Boolean).length+'/4</span>')+(isCli()?'<div class="grp">Klien</div>'+it('imp','Setup & Import TB','<span class="count">'+(tbMain()?tbCheck(tbMain()).un+' unmap':'baru')+'</span>','sub')+it('gl','GL & Uji Jurnal',S.cust.gl?'<span class="count">'+S.cust.gl.nflag+'</span>':'','sub')+it('drv','Google Drive & Tim','<span class="count">'+(drvOn()&&drvCfg().fileId?'on':'off')+'</span>','sub'):'')+it('dash','Dashboard',nOpen?'<span class="count">'+nOpen+' note</span>':'')+
-   g('A','LK & Neraca Saldo')+it('tb','A-1 TB & Rekap Asersi','','sub')+it('aje','A-2 AJE & Salah Saji','','sub')+
-   g('B','Planning')+it('P','Task Planning','<span class="count">'+c('P')+'</span>','sub')+it('profile','B-1 Profil & Industri','<span class="count">'+(isCx()?'CX':'NCE')+'</span>','sub')+it('wt','B-6 Walkthrough SCOT & ToC','','sub')+it('mat','B-7 Materialitas','','sub')+it('cra','B-8 CRA','<span class="count">'+srs().length+' SR</span>','sub')+
-   g('C–V','Akun (PSP)')+it('E','Task Akun & Lainnya',lk('E'),'sub')+
-   g('Z','Completion')+it('C','Task Completion',lk('C'),'sub')+it('op','Z-5 Kesimpulan & Opini','','sub')+
-   '<div class="grp">Lainnya</div>'+it('met','Metodologi & Petunjuk','','sub')+it('psp','Pustaka Asersi & PSP','<span class="count">'+PSPD.order.length+'</span>','sub')+it('lib','Template KK','<span class="count">'+list().length+'</span>','sub');
+   G('1','Pra Perikatan','P1',['P1','profile'],cn('P1'),it('P1','Daftar Task',cn('P1'),'sub')+it('profile','B-1 Profil & Industri','<span class="count">'+(isCx()?'CX':'NCE')+'</span>','sub'))+
+   G('2','Risiko & Pengendalian','P2',['P2','wt','mat','cra'],cn('P2'),it('P2','Daftar Task',cn('P2'),'sub')+'<button class="sub" data-action="open" data-ref="B-5" aria-current="false"><span>UTB · Pemahaman Bisnis</span><span class="count">B-5</span></button>'+it('wt','Walkthrough & ToC','<span class="count">B-6</span>','sub')+it('mat','B-7 Materialitas','','sub')+it('cra','B-8 CRA','<span class="count">'+srs().length+' SR</span>','sub'))+
+   G('3','Eksekusi','E',['E','tb','aje','acct'],lk('E'),it('E','Uji Akun per Asersi',lk('E'),'sub')+it('tb','A-1 TB & Rekap Asersi','','sub')+it('aje','A-2 AJE & SAD','','sub'))+
+   G('4','Pelaporan','C',['C','op'],lk('C'),it('C','Daftar Task',lk('C'),'sub')+it('op','Z-5 Kesimpulan & Opini','','sub'))+
+   G('+','Lainnya','met',['met','psp','lib'],'',it('met','Metodologi & Petunjuk','','sub')+it('psp','Pustaka Asersi & PSP','<span class="count">'+PSPD.order.length+'</span>','sub')+it('lib','Template KK','<span class="count">'+list().length+'</span>','sub'));
 }
 
 /* ---------- task ledger ---------- */
@@ -1222,11 +1225,12 @@ function rowHTML(t){
 function lockBanner(){if(!S.locked)return'';var a=new Date(S.locked),arc=new Date(a.getTime()+60*864e5);
   return '<div class="banner ok"><span>LAI ditandatangani '+esc(TM().partner||'Partner')+' pada '+fmt(S.locked)+'. Engagement terkunci. Batas penyusunan arsip final '+fmtD(arc)+' (60 hari, SA 230).</span></div>'}
 function asmLock(what){return planEditable()?'':'<div class="banner lockb"><span>'+what+' terkunci karena ASM sudah disetujui. Perubahan butuh pembukaan ASM oleh Partner.</span>'+(S.role==='partner'&&!locked()?'<button class="btn sm" data-action="unlock-asm">Buka kunci untuk revisi</button>':'')+'</div>'}
-var PH={P:['B','Planning','Profil entitas dan industri, penerimaan perikatan, walkthrough, materialitas, CRA, dan strategi. Ditutup dengan ASM.'],E:['C–V, X','Akun (PSP) dan prosedur lain','Pembaruan materialitas, ToC, KK per akun (induk dan anak), estimasi, jurnal, pihak berelasi. Ditutup dengan SRM.'],C:['A · Z','Completion','Neraca saldo dan rekap asersi, AJE, peristiwa kemudian, kelangsungan usaha, representasi, opini, dan LAI.']};
-function renderPhase(k){var p=PH[k],ts=list(k),pct=Math.round(ts.filter(done).length/ts.length*100),gm='';
+var ST1={'B-1':1,'B-2':1,'B-3':1,'B-4':1};/*4tahap*/function plist(k){return k==='P1'?list('P').filter(function(t){return ST1[t.ref]}):k==='P2'?list('P').filter(function(t){return !ST1[t.ref]}):list(k)}
+var PH={P1:['Tahap 1','Pra Perikatan','Profil entitas dan kompleksitas, penerimaan dan keberlanjutan perikatan, independensi, dan surat perikatan.'],P2:['Tahap 2','Penilaian Risiko dan Pengendalian Internal','Pemahaman entitas dan TI, walkthrough SCOT, materialitas, CRA per akun dan asersi, strategi audit. Ditutup dengan ASM.'],P:['Indeks B','Planning','Profil entitas dan industri, penerimaan perikatan, walkthrough, materialitas, CRA, dan strategi. Ditutup dengan ASM.'],E:['Tahap 3','Eksekusi: Uji Akun per Asersi','Tiap akun diuji per asersi dengan prosedur substantif primer (SA 330). Pembaruan materialitas, ToC, KK per akun (induk dan anak), estimasi, jurnal, pihak berelasi. Ditutup dengan SRM.'],C:['Tahap 4','Pelaporan','Neraca saldo dan rekap asersi, AJE, peristiwa kemudian, kelangsungan usaha, representasi, opini, dan LAI.']};
+function renderPhase(k){var p=PH[k],ts=plist(k),pct=Math.round(ts.filter(done).length/ts.length*100),gm='';
   if(k==='E'&&!asmOK())gm='<div class="banner lockb"><span>Terkunci sampai ASM disetujui Partner.</span><button class="btn sm" data-action="open" data-ref="B-10">Buka ASM</button></div>';
   if(k==='C'&&!srmOK())gm='<div class="banner lockb"><span>Terkunci sampai SRM disetujui Partner.</span><button class="btn sm" data-action="open" data-ref="SRM">Buka SRM</button></div>';
-  return lockBanner()+gm+'<div class="head"><div><h2>Indeks '+p[0]+'</h2><h1>'+p[1]+'</h1><p>'+p[2]+' Entitas '+(isCx()?'Complex':'Non-Complex')+': '+ts.length+' task.</p></div>'+
+  return lockBanner()+gm+'<div class="head"><div><h2>'+p[0]+'</h2><h1>'+p[1]+'</h1><p>'+p[2]+' Entitas '+(isCx()?'Complex':'Non-Complex')+': '+ts.length+' task.</p></div>'+
    '<div style="min-width:200px"><div style="display:flex;justify-content:space-between;font-size:12px"><span class="muted">Selesai</span><span class="num">'+N('ph'+k,pct,'int')+'%</span></div><div class="bar"><i'+W('ph'+k,pct)+'></i></div></div></div>'+
    '<div class="ledger"><div class="lhead"><span>Ref</span><span>Task</span><span>File</span><span>Sign-off</span><span>Status</span></div>'+ts.map(rowHTML).join('')+'</div>'}
 
@@ -1245,18 +1249,18 @@ function renderDash(){var m=mat('plan'),me=mat('exec'),C=list('C'),op=opinion();
   '<div class="grid"><section class="card span12"><h2>Alur Engagement</h2>'+tl+'</section>'+
   '<section class="card span4"><h2>Materialitas</h2><dl class="kv"><dt>Basis</dt><dd>'+String(m.pct).replace('.',',')+'% '+BENCH[m.bench].l.toLowerCase()+'</dd><dt>OM perencanaan</dt><dd class="num">'+N('d1',m.om)+'</dd><dt>OM final</dt><dd class="num">'+N('d2',me.om)+'</dd><dt>PM final</dt><dd class="num">'+N('d3',me.pm)+'</dd><dt>Clearly trivial</dt><dd class="num">'+N('d4',me.ct)+'</dd></dl><p style="margin:12px 0 0"><button class="btn sm" data-action="view" data-v="mat">B-7 Materialitas</button></p></section>'+
   '<section class="card span4"><h2>Rekap Asersi (A-1)</h2><dl class="kv"><dt>Wajar, tanpa salah saji</dt><dd class="num">'+N('k1',cnt.T,'int')+' akun</dd><dt>Wajar setelah AJE</dt><dd class="num">'+N('k2',cnt.TK,'int')+' akun</dd><dt>Belum selesai</dt><dd class="num">'+N('k3',cnt.W,'int')+' akun</dd><dt>Risiko signifikan</dt><dd>'+srs().length+'</dd></dl><p style="margin:12px 0 0"><button class="btn sm" data-action="view" data-v="tb">Buka rekap</button></p></section>'+
-  '<section class="card span4"><h2>Kesiapan LAI</h2><ul class="gatelist" style="margin:12px 0 14px">'+li(asmOK(),'ASM disetujui Partner')+li(srmOK(),'SRM disetujui Partner')+li(C.every(done),'Semua task completion selesai')+li(R.notes===0,R.notes?R.notes+' review note terbuka':'Tidak ada review note terbuka')+'</ul><p class="hint" style="margin:0 0 10px">Opini sementara: <b style="color:#fff">'+op.l+'</b></p>'+action+'</section>'+
+  '<section class="card span4"><h2>Kesiapan LAI</h2><ul class="gatelist" style="margin:12px 0 14px">'+li(asmOK(),'ASM disetujui Partner')+li(srmOK(),'SRM disetujui Partner')+li(C.every(done),'Semua task pelaporan selesai')+li(R.notes===0,R.notes?R.notes+' review note terbuka':'Tidak ada review note terbuka')+'</ul><p class="hint" style="margin:0 0 10px">Opini sementara: <b style="color:#fff">'+op.l+'</b></p>'+action+'</section>'+
   '<section class="card span12"><h2>Review Note Terbuka</h2>'+nl+'</section></div>'}
 
 /* ---------- B-1 profile & industry ---------- */
 function renderProfile(){var sc=score(),cx=isCx(),ed=planEditable();
   var adds=TD.filter(function(d){return d[5]==='cx'}),nce=TD.filter(function(d){return d[5]==='nce'});
-  return lockBanner()+asmLock('Profil entitas')+'<div class="head"><div><h2>B-1 · Planning</h2><h1>Profil Entitas dan Industri</h1><p>Industri menentukan akun, SCOT, dan risiko bawaan. Enam indikator di bawah menentukan alur Non-Complex Entity atau Complex. Dua indikator atau lebih berarti Complex.</p></div></div>'+
+  return lockBanner()+asmLock('Profil entitas')+'<div class="head"><div><h2>B-1 · Tahap 1 Pra Perikatan</h2><h1>Profil Entitas dan Industri</h1><p>Industri menentukan akun, SCOT, dan risiko bawaan. Enam indikator di bawah menentukan alur Non-Complex Entity atau Complex. Dua indikator atau lebih berarti Complex.</p></div></div>'+
   '<section class="card"><h2>Profil Industri · '+esc(I().l)+'</h2><div class="inote">'+I().note.map(function(n,i){return '<div><small>'+(i+1)+'. '+esc(n[0])+'</small><p>'+esc(n[1])+'</p></div>'}).join('')+'</div></section>'+
   '<div class="grid" style="margin-top:16px"><div class="span7"><ul class="qs">'+QS.map(function(q){var on=!!S.ent[q[0]];return '<li class="q'+(on?' yes':'')+'"><div><p>'+esc(q[1])+'</p></div><button class="sw" aria-pressed="'+on+'" aria-label="'+esc(q[1])+'" data-action="q" data-q="'+q[0]+'"'+(ed?'':' disabled')+'></button></li>'}).join('')+'</ul></div>'+
   '<div class="span5"><section class="card verdict"><h2>Hasil Penilaian</h2><div class="big '+(S._flip?'flip':'')+'">'+(cx?'Complex':'Non-Complex Entity')+'</div><div class="gauge"><i'+W('gauge',sc/6*100)+'></i></div><p class="muted" style="margin:0">'+N('sc',sc,'int')+' dari 6 indikator. Batas Complex: 2.</p>'+
   '<h2 style="margin-top:8px">Dampak ke Daftar Task</h2><ul class="diff">'+adds.map(function(d){return '<li class="'+(cx?'plus':'minus')+'"><span>'+(cx?'+':'−')+'</span><span>'+d[1]+' '+esc(d[2])+'</span></li>'}).join('')+nce.map(function(d){return '<li class="'+(cx?'minus':'plus')+'"><span>'+(cx?'−':'+')+'</span><span>'+d[1]+' '+esc(d[2])+'</span></li>'}).join('')+'</ul>'+
-  '<p class="hint">Total task: '+list().length+' ('+list('P').length+' planning, '+list('E').length+' akun dan prosedur lain, '+list('C').length+' completion).</p></section></div></div>'}
+  '<p class="hint">Total task: '+list().length+' ('+plist('P1').length+' pra perikatan, '+plist('P2').length+' penilaian risiko, '+list('E').length+' eksekusi, '+list('C').length+' pelaporan).</p></section></div></div>'}
 
 /* ---------- B-6 walkthrough & ToC ---------- */
 function renderWT(){var cx=isCx(),ed=!locked()&&!srmOK();
@@ -1289,7 +1293,7 @@ function renderCRA(){var ed=planEditable(),cx=isCx(),i=0,pm=mat('plan').pm,acc=a
     '<td style="text-align:center"><button class="sw rely" aria-pressed="'+(c.rely&&cx)+'" data-action="rely" data-a="'+a[0]+'"'+(ed&&sig&&cx&&a[4]?'':' disabled')+' aria-label="Andalkan pengendalian '+esc(a[1])+'"></button></td></tr>'}).join('');
   var dist={min:0,low:0,mod:0,high:0},sigs=acc.filter(sigAcc);sigs.forEach(function(a){dist[accCR(a[0])]++});
   var apr='<table class="twr-w apr"><thead><tr><th>Akun</th><th>Risiko gabungan</th><th>Pendekatan</th><th class="r">Sampel*</th></tr></thead><tbody>'+sigs.map(function(a){var lvl=accCR(a[0]);return '<tr><td><span class="idx" style="margin-right:6px">'+accIdx(a[0])+'</span>'+esc(a[1])+'</td><td><span class="chip" style="border-color:var(--cr-'+lvl+');color:#fff;background:var(--cr-'+lvl+')">'+CRN[lvl]+'</span></td><td>'+(relyEff(a[0])?'Andalkan pengendalian + substantif':lvl==='min'?'Analitis substantif':'Substantif penuh')+'</td><td class="r num">'+sample(a)+'</td></tr>'}).join('')+'</tbody></table><p class="hint">*Ilustratif: saldo dibagi PM final dikali faktor keyakinan per tingkat risiko, sebelum stratifikasi dan pengujian item kunci.</p>';
-  return lockBanner()+asmLock('CRA')+'<div class="head"><div><h2>B-8 · Planning</h2><h1>Combined Risk Assessment</h1><p>Risiko inheren per asersi digabung dengan keputusan mengandalkan pengendalian. Klik sel untuk mengubah risiko inheren.'+(cx?' Pengandalan kontrol otomatis gugur bila ToC SCOT-nya tidak efektif (B-6E).':' Entitas NCE: substantif penuh, tanpa mengandalkan kontrol.')+'</p></div></div>'+
+  return lockBanner()+asmLock('CRA')+'<div class="head"><div><h2>B-8 · Tahap 2 Penilaian Risiko</h2><h1>Combined Risk Assessment</h1><p>Risiko inheren per asersi digabung dengan keputusan mengandalkan pengendalian. Klik sel untuk mengubah risiko inheren.'+(cx?' Pengandalan kontrol otomatis gugur bila ToC SCOT-nya tidak efektif (B-6E).':' Entitas NCE: substantif penuh, tanpa mengandalkan kontrol.')+'</p></div></div>'+
   '<div class="legend">'+REV.map(function(k){return '<span><i style="background:var(--cr-'+k+')"></i>'+CRN[k]+'</span>'}).join('')+'<span><i style="box-shadow:inset 0 0 0 2px #ffb3ab;background:var(--cr-high)"></i>Risiko signifikan</span><span>Akun signifikan: saldo ≥ PM planning ('+rp(pm)+')</span></div>'+
   '<div class="crawrap"><table class="cra" style="min-width:920px"><thead><tr><th class="l">Akun</th>'+AS.map(function(x){return '<th title="'+x[1]+'">'+x[2]+'<small style="display:block;font-weight:400;text-transform:none;letter-spacing:0">'+x[1]+'</small></th>'}).join('')+'<th>Andalkan kontrol</th></tr></thead><tbody>'+rows+'</tbody></table></div>'+
   '<div class="grid" style="margin-top:16px"><section class="card span4"><h2>Distribusi Akun Signifikan</h2><div class="dist">'+REV.slice().reverse().map(function(k){return '<div class="hrow"><span>'+CRN[k]+'</span><span class="tr"><i class="cr-'+k+'"'+W('cd'+k,sigs.length?dist[k]/sigs.length*100:0)+'></i></span><b class="num">'+N('cn'+k,dist[k],'int')+'</b></div>'}).join('')+'</div>'+
@@ -1338,7 +1342,7 @@ function indFocus(t){var c=I(),nt=function(n){var x=c.note.find(function(q){retu
   else if(['B-8','B-7','B-7E','X-1','X-4'].indexOf(t.ref)>=0){out.push('<b>Pedoman audit</b>: '+esc(nt('Pedoman audit')));if(t.ref==='B-7'||t.ref==='B-7E')out.push('<b>Benchmark default '+esc(c.l)+'</b>: '+BENCH[c.bench].l+' ('+BENCH[c.bench].lo+'% sampai '+BENCH[c.bench].hi+'%).');if(t.ref==='X-1')out.push('<b>Pedoman akuntansi</b>: '+esc(nt('Pedoman akuntansi')))}
   return out}
 function guideHTML(t,open){var g=t.kind==='acct'?GD.acct:GD.g[t.ref];if(!g)return '';var f=indFocus(t);
-  var pr='';if(t.kind==='acct'){var k=t.acc;pr='<h4>Prosedur dan Langkah Kerja</h4><ol class="gproc">'+procsOf(k).map(function(p){return '<li><b>'+p[0]+' '+esc(p[1])+'</b> <span class="muted">· '+p[2].split('').map(function(x){return ASL(k,x)}).join(' ')+(p[3]==='PSP'?' · PSP':' · tambahan')+'</span><br>'+esc(p[4])+'</li>'}).join('')+'</ol>'}
+  var pr='';if(t.kind==='acct'){var k=t.acc;pr='<h4>Prosedur dan Langkah Kerja</h4><ol class="gproc">'+procsOf(k).map(function(p){return '<li><b>'+p[0]+' '+esc(p[1])+'</b> <span class="muted">· '+p[2].split('').map(function(x){return ASL(k,x)}).join(' ')+(p[3]==='PSP'?' · PSP':' · tambahan')+'</span><br>'+esc(p[4])+(p[3]==='PSP'?pxHTML(p[0]):'')+'</li>'}).join('')+'</ol>'}
   return '<details class="guide"'+(open?' open':'')+'><summary>Metodologi dan petunjuk pengisian</summary><div class="gbody"><h4>Tujuan</h4><p>'+esc(g[0])+'</p><h4>Dasar Standar</h4>'+saChips(g[1])+
    '<h4>Petunjuk Pengisian</h4><ol>'+g[2].map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ol>'+pr+
    (f.length?'<h4>Fokus Industri: '+esc(I().l)+'</h4><ul>'+f.map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul>':'')+
@@ -1356,17 +1360,17 @@ function renderMet(){var m=GD.method;
 function renderPSP(){var cd=PSPD.ind[S.ind].code,inv={};Object.keys(cd).forEach(function(k){inv[cd[k].replace(/[0-9]+$/,'')]=(inv[cd[k].replace(/[0-9]+$/,'')]||[]).concat(k)});
   var lib=PSPD.order.map(function(c){var L=PSPD.lib[c],pl=L[1]==='pl',lt=LTR[pl?'pl':'bs'],used=(inv[c]||[]).filter(function(k){return !!accOf(k)});
     var extra=[];used.forEach(function(k){procsOf(k).filter(function(p){return p[3]!=='PSP'}).forEach(function(p){extra.push([p[0],p[1],p[2],accOf(k)[1]])})});
-    var row=function(ref,t,a,tag){return '<tr><td><span class="idx">'+ref+'</span></td><td style="white-space:normal;min-width:240px">'+esc(t)+(tag?' <span class="chip" style="font-size:10px">'+tag+'</span>':'')+'</td>'+['E','V','C','R','P'].map(function(x){return '<td class="c">'+(pl&&x==='R'?'<span class="muted">-</span>':a.indexOf(x)>=0?'<span class="as" data-s="P" style="min-width:24px">X</span>':'')+'</td>'}).join('')+'</tr>'};
+    var row=function(ref,t,a,tag){return '<tr><td><span class="idx">'+ref+'</span></td><td style="white-space:normal;min-width:240px">'+esc(t)+(tag?' <span class="chip" style="font-size:10px">'+tag+'</span>':pxHTML(ref))+'</td>'+['E','V','C','R','P'].map(function(x){return '<td class="c">'+(pl&&x==='R'?'<span class="muted">-</span>':a.indexOf(x)>=0?'<span class="as" data-s="P" style="min-width:24px">X</span>':'')+'</td>'}).join('')+'</tr>'};
     return '<section class="card" style="padding:0;overflow:hidden'+(used.length?'':';opacity:.72')+'"><div style="display:flex;justify-content:space-between;gap:8px;align-items:center;padding:12px 14px;border-bottom:1px solid var(--line)"><h2 style="margin:0"><span class="idx" style="margin-right:8px">'+c+'</span>'+esc(L[0])+'</h2>'+(used.length?'<button class="btn sm" data-action="acct" data-a="'+used[0]+'">Akun klien: '+used.map(function(k){return esc(accOf(k)[1])}).join(', ')+'</button>':'<small class="muted">Tidak ada di neraca saldo klien ini</small>')+'</div>'+
-    '<div class="tbwrap" style="border:0;border-radius:0"><table class="tb" style="min-width:560px"><thead><tr><th>Ref</th><th>Prosedur</th>'+['E','V','C','R','P'].map(function(x){return '<th class="c">'+lt[x]+'</th>'}).join('')+'</tr></thead><tbody>'+
-    L[2].map(function(p,i){return row(c+'.'+(i+1),p[0],p[1],'')}).join('')+extra.map(function(e){return row(e[0],e[1],e[2],'Tambahan · '+e[3])}).join('')+'</tbody></table></div></section>'}).join('');
+    '<details><summary style="cursor:pointer;padding:10px 14px;font-size:13px">'+L[2].length+' prosedur</summary><div class="tbwrap" style="border:0;border-radius:0"><table class="tb" style="min-width:560px"><thead><tr><th>Ref</th><th>Prosedur</th>'+['E','V','C','R','P'].map(function(x){return '<th class="c">'+lt[x]+'</th>'}).join('')+'</tr></thead><tbody>'+
+    L[2].map(function(p,i){return row(c+'.'+(i+1),p[0],p[1],'')}).join('')+extra.map(function(e){return row(e[0],e[1],e[2],'Tambahan · '+e[3])}).join('')+'</tbody></table></div></details></section>'}).join('');
   var psp=MAN.umum['PSP'];
   return '<div class="head"><div><h2>Pustaka · Whitepaper</h2><h1>Asersi dan Prosedur Substantif Primer</h1><p>Indeks akun baku: C Kas sampai T Ekuitas, UA–UC pendapatan, VA–VE beban. Asersi akun neraca E V C R P, akun laba rugi O M C P. Prosedur tambahan muncul sesuai industri yang dipilih ('+esc(I().l)+').</p></div><a class="btn sm" href="/saturn/kk/umum/'+psp+'" download="'+psp+'" data-action="dlx" data-ref="PSP">Unduh pustaka PSP (xlsx)</a></div>'+
   '<div style="display:grid;gap:14px">'+lib+'</div>'}
 
 /* ---------- A-2 AJE & SUM ---------- */
 function renderAJE(){var me=mat('exec'),aj=ajes(),sm=sums(),tot=aj.reduce(function(a,b){return a+b.amt},0),pbt=aj.reduce(function(a,b){return a+(b.pbt?b.pbt*b.amt:0)},0),st=sm.reduce(function(a,b){return a+Math.abs(b.amt)},0);
-  return lockBanner()+'<div class="head"><div><h2>A-2 · Neraca Saldo</h2><h1>Jurnal Penyesuaian dan Salah Saji Tidak Dikoreksi</h1><p>AJE yang disetujui manajemen mengalir ke saldo audit di A-1. Salah saji yang tidak dikoreksi dievaluasi terhadap materialitas final (SA 450).</p></div></div>'+
+  return lockBanner()+'<div class="head"><div><h2>A-2 · Neraca Saldo</h2><h1>Jurnal Penyesuaian (AJE) dan Salah Saji Tidak Dikoreksi (SAD)</h1><p>AJE yang disetujui manajemen mengalir ke saldo audit di A-1. Salah saji yang tidak dikoreksi dievaluasi terhadap materialitas final (SA 450).</p></div></div>'+
   '<div class="tbwrap"><table class="tb"><thead><tr><th>Ref</th><th>Uraian</th><th>Debit</th><th>Kredit</th><th class="r">Jumlah (Rp jt)</th><th>Akun · asersi</th></tr></thead><tbody>'+aj.map(function(j){return '<tr class="click" data-action="acct" data-a="'+j.acc+'"><td>'+j.ref+'</td><td>'+esc(j.desc)+'</td><td>'+esc(j.dr)+'</td><td>'+esc(j.cr)+'</td><td class="r num">'+num(j.amt)+'</td><td><span class="idx">'+accIdx(j.acc)+'</span> '+ASL(j.acc,j.asr)+' · '+ASN(j.acc,j.asr)+'</td></tr>'}).join('')+'</tbody><tfoot><tr><td colspan="4">Jumlah · dampak ke laba sebelum pajak '+rp(pbt)+'</td><td class="r num">'+num(tot)+'</td><td></td></tr></tfoot></table></div>'+
   '<h2 style="margin:20px 0 10px">Ringkasan Salah Saji Tidak Dikoreksi</h2><div class="tbwrap"><table class="tb"><thead><tr><th>Uraian</th><th>Akun</th><th class="r">Dampak laba (Rp jt)</th><th class="r">% PM</th></tr></thead><tbody>'+sm.map(function(s){return '<tr><td>'+esc(s.desc)+'</td><td><span class="idx">'+accIdx(s.acc)+'</span></td><td class="r num">'+num(s.amt)+'</td><td class="r num">'+pct1(Math.abs(s.amt)/me.pm)+'</td></tr>'}).join('')+'</tbody><tfoot><tr><td colspan="2">Jumlah absolut</td><td class="r num">'+num(st)+'</td><td class="r num">'+pct1(st/me.pm)+'</td></tr></tfoot></table></div>'+
   '<div class="banner '+(st>me.om?'warn':'ok')+'" style="margin-top:12px"><span>'+(st>me.om?'Melebihi materialitas keseluruhan: berdampak ke opini (Z-5).':st>me.pm?'Di atas PM, di bawah OM: pertimbangkan prosedur tambahan.':st>me.ct?'Di atas clearly trivial, di bawah PM: tidak material, dikomunikasikan ke TCWG.':'Di bawah clearly trivial.')+'</span></div>'+ajeForm()}
@@ -1399,7 +1403,7 @@ function tplUrl(t){return '/saturn/kk/'+tplDir(t)+'/'+tplName(t)}
 function dlBtn(t){return '<a class="btn sm" href="'+tplUrl(t)+'" download="'+tplName(t)+'" data-action="dlx" data-ref="'+t.ref+'">Unduh</a>'}
 function tplName(t){return (MAN[tplDir(t)]||{})[t.ref]||''}
 function renderLib(){return '<div class="head"><div><h2>Library</h2><h1>Template Kertas Kerja</h1><p>Template mengikuti industri dan hasil penilaian kompleksitas. Setiap akun memakai indeks whitepaper: sheet Lead (lead schedule, jawaban asersi, kesimpulan), sheet Program (PSP plus prosedur tambahan dengan matriks asersi), lalu satu KK anak per prosedur tempat staf mengisi pengujian, status, dan hasil.</p></div></div>'+
-  '<div class="lib">'+['C','P','E'].map(function(k){var nm={P:'B · Planning',E:'C–V, X · Akun (PSP) dan prosedur lain',C:'A dan Z · LK, TB, dan completion'}[k];return '<section class="card"><h2>'+nm+'</h2><ul>'+list(k).map(function(t){return '<li><span class="idx">'+t.ref+'</span><span style="min-width:0"><b style="font-weight:500">'+esc(t.title)+'</b><br><small class="muted" style="overflow-wrap:anywhere">'+tplName(t)+'</small></span>'+dlBtn(t)+'</li>'}).join('')+'</ul></section>'}).join('')+'</div>'}
+  '<div class="lib">'+['C','P','E'].map(function(k){var nm={P:'B · Planning',E:'Tahap 3 · Eksekusi: uji akun per asersi',C:'Tahap 4 · Pelaporan'}[k];return '<section class="card"><h2>'+nm+'</h2><ul>'+list(k).map(function(t){return '<li><span class="idx">'+t.ref+'</span><span style="min-width:0"><b style="font-weight:500">'+esc(t.title)+'</b><br><small class="muted" style="overflow-wrap:anywhere">'+tplName(t)+'</small></span>'+dlBtn(t)+'</li>'}).join('')+'</ul></section>'}).join('')+'</div>'}
 
 /* ---------- drawer ---------- */
 function memoHTML(t){var m=mat('plan'),me=mat('exec');
@@ -1433,7 +1437,7 @@ function renderDrawer(){var w=document.getElementById('drawerWrap');if(!S.open||
   w.innerHTML='<aside class="drawer" role="dialog" aria-label="'+esc(t.ref+' '+t.title)+'"><div class="dhead"><div style="min-width:0"><span class="muted"><span class="idx">'+t.ref+'</span> '+esc(t.sa)+'</span><h3>'+esc(t.title)+'</h3><span class="pill '+st.c+'">'+st.l+'</span></div><button class="x" data-action="close" aria-label="Tutup">✕</button></div>'+
    '<div class="dbody"><section class="sec"><h2>'+(isMemo?'Memorandum':'Kertas kerja')+'</h2>'+guideHTML(t,!t.v.length)+wp+'</section><section class="sec"><h2>Sign-Off Berjenjang</h2><ul class="chain">'+chainH+'</ul>'+(why?'<p class="hint">'+why+'</p>':'')+'</section><section class="sec"><h2>Review Note</h2>'+notes+add+'</section></div></aside>'}
 
-function render(enter){if(!isCli()&&(S.view==='lic'||S.view==='imp'||S.view==='gl'||S.view==='drv'))S.view='dash';renderTop();renderNav();var m=document.getElementById('main'),v=S.view;
+function render(enter){if(S.view==='P')S.view='P1';if(!isCli()&&(S.view==='lic'||S.view==='imp'||S.view==='gl'||S.view==='drv'))S.view='dash';renderTop();renderNav();var m=document.getElementById('main'),v=S.view;
   m.innerHTML=cliBanner(v)+(v==='start'?renderStart():v==='drv'?renderDrv():v==='lic'?renderLic():v==='imp'?renderImp():v==='gl'?renderGL():v==='dash'?renderDash():v==='profile'?renderProfile():v==='mat'?renderMat():v==='cra'?renderCRA():v==='wt'?renderWT():v==='tb'?renderTB():v==='acct'?renderAcct():v==='aje'?renderAJE():v==='op'?renderOp():v==='lib'?renderLib():v==='psp'?renderPSP():v==='met'?renderMet():renderPhase(v));
   if(enter){m.classList.remove('enter');void m.offsetWidth;m.classList.add('enter')}
   S._flip=false;S.added={};renderDrawer();animate();save();render.n=1}

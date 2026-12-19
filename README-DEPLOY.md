@@ -1197,3 +1197,11 @@ shared/dhn/dhn.py (dipanggil prep.py sebelum zip): kartu KAP DHN (logo, izin KMK
 
 ## 19 Des 2026 (5): Accurance: Short title di "Journal at a glance"
 - Bos 06.37: Short title jadi "FA - Frontiers in Accurance (Accounting and Assurance)" (sebelumnya "Accurance"). Diganti di hub jurnal FA dan /about/ (ditambal langsung di out/) dan di TABEL fa_jurnal_20261217.py supaya tidak kembali bila generator dijalankan. Judul lengkap jurnal, H1, title, JSON-LD, template Word, dan halaman US TIDAK diubah.
+
+## Saturn 4 Tahap, Terlipat, dan Cara Kerja di Galaxy (19 Des 2026)
+- Pemicu (Bos): menu Saturn numpuk saat scroll dan alurnya membingungkan. "Lipat jadi 4 tahap sesuai ATLAS dan EY Canvas. Jangan banyak tulisan; cara kerja dan metodologi lengkap masuk FA Galaxy dan bisa di-search. Saturn dilipat, bertingkat, kelak bisa jadi aplikasi offline."
+- Urutan script (semua idempoten, --dry; BUKAN prep penuh): `fa_saturn_4tahap_20261219.py` (menu 4 tahap; bug tumpuk: blok SEO .wrap adalah anak ketiga grid .shell dan jatuh ke kolom menu, dipindah ke kolom isi), `fa_saturn_psp_program_20261219.py` (link "Cara kerja" per PSP ke Galaxy), `fa_saturn_lipat_20261219.py` (menu hanya 4 tahap + Lainnya, sub-menu terbuka per tahap; Pustaka PSP terlipat per akun), `fa_saturn_utb_20261219.py` (label UTB, Walkthrough, SAD), `fa_galaxy_prosedur_audit_20261219.py` (halaman /galaxy/prosedur-audit/ dari template live /saturn/metodologi/, kotak cari, ubin di /galaxy/, sitemap).
+- Istilah: UTB = understanding the business (B-5), BUKAN unadjusted trial balance. SAD = salah saji tidak dikoreksi (A-2).
+- Kode file (B-1, C, Z-5) dan gerbang ASM/SRM tidak berubah; tampilan lama 'P' diarahkan ke 'P1'.
+- Isi program kerja rinci: `fa_content/saturn_psp_program.json` (kunci ref PSP, mis. "E.1"), sumber buku Prosedur Audit Substantif Primer. Baru akun E Piutang Usaha (8 dari 93). Menambah akun: tambah entri JSON, jalankan ulang fa_galaxy_prosedur_audit.
+- Diuji Playwright 1382, 600, 375: tanpa error JS, tidak tumpuk, tanpa scroll horizontal.
