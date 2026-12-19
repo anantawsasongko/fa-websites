@@ -556,7 +556,7 @@ function buildTD(){
    ['P','B-10','ASM: Memorandum Ringkasan Perencanaan Audit','SA 300','w','all','asm','B'],
    ['E','B-7E','Pembaruan Materialitas Awal Execution','SA 320.12','x','all','mat2','B'],
    ['E','B-5E','Pengujian ITGC','SA 330','x','cx','','B'],
-   ['E','B-6E','Pengujian Pengendalian (ToC)','SA 330','x','cx','wt','B']];
+   ['E','B-6E','TOC: Uji Pengendalian (Test of Control)','SA 330','x','cx','wt','B']];
   accS().forEach(function(a){var c=accIdx(a[0]);d.push(['E',c,a[1],'SA 330, SA 500 · PSP','x','all','acct',c,a[0]])});
   d=d.concat([
    ['E','X-1','Estimasi Akuntansi','SA 540','x','cx','','X'],
@@ -1099,7 +1099,7 @@ function open(t){return t.n.filter(function(n){return n.status==='open'}).length
 function done(t){var c=chain(t);return !!t.s[c[c.length-1]]&&open(t)===0}
 function asmOK(){return done(T('B-10'))}
 function srmOK(){return done(T('SRM'))}
-function phaseLocked(p){return (p==='E'&&!asmOK())||(p==='C'&&!srmOK())}
+function phaseLocked(p){return false}
 function gate(t){
   if(t.kind==='asm')return list('P').filter(function(x){return x.kind!=='asm'}).every(done);
   if(t.kind==='srm')return list('E').filter(function(x){return x.kind!=='srm'}).every(done);
@@ -1112,7 +1112,7 @@ function canUnsign(t,r){var c=chain(t),i=c.indexOf(r);if(i<0||locked()||!t.s[r])
 function canUpload(t,r){return !locked()&&!phaseLocked(t.phase)&&(r==='staf'||r==='senior')&&t.kind!=='asm'&&t.kind!=='srm'}
 function canNote(t,r){return !locked()&&RIDX[r]>=1&&t.v.length>0}
 function canClear(n,r){return !locked()&&RIDX[r]>=RIDX[n.role]}
-function planEditable(){return !locked()&&!asmOK()}
+function planEditable(){return !locked()}
 function execEditable(){return !locked()&&asmOK()&&!srmOK()}
 
 function mat(which){var m=S.mat[which],b=I().base[which];var src=(which==='exec'&&!m.touched)?S.mat.plan:m;
@@ -1196,10 +1196,11 @@ function renderNav(){
   var lk=function(p){return phaseLocked(p)?'<span class="lk">terkunci</span>':'<span class="count">'+c(p)+'</span>'};
   var g=function(i,t){return '<div class="grp sec-l"><span class="idx">'+i+'</span>'+t+'</div>'};/*lipat*/var G=function(i,t,v,vs,right,sub){var on=vs.indexOf(S.view)>=0;return '<button class="grpb" data-action="view" data-v="'+v+'" aria-expanded="'+on+'" aria-current="false"><span><span class="idx">'+i+'</span>'+t+'</span>'+(right||'')+'</button>'+(on?sub:'')};var cn=function(p){return '<span class="count">'+c(p)+'</span>'};
   document.getElementById('nav').innerHTML=it('start','Mulai','<span class="count">'+stepState().filter(Boolean).length+'/4</span>')+(isCli()?'<div class="grp">Klien</div>'+it('imp','Setup & Import TB','<span class="count">'+(tbMain()?tbCheck(tbMain()).un+' unmap':'baru')+'</span>','sub')+it('gl','GL & Uji Jurnal',S.cust.gl?'<span class="count">'+S.cust.gl.nflag+'</span>':'','sub')+it('drv','Google Drive & Tim','<span class="count">'+(drvOn()&&drvCfg().fileId?'on':'off')+'</span>','sub'):'')+it('dash','Dashboard',nOpen?'<span class="count">'+nOpen+' note</span>':'')+
-   G('1','Pra Perikatan','P1',['P1','profile'],cn('P1'),it('P1','Daftar Task',cn('P1'),'sub')+it('profile','B-1 Profil & Industri','<span class="count">'+(isCx()?'CX':'NCE')+'</span>','sub'))+
-   G('2','Perencanaan','P2',['P2','wt','mat','cra'],cn('P2'),it('P2','Daftar Task',cn('P2'),'sub')+'<button class="sub" data-action="open" data-ref="B-5" aria-current="false"><span>UTB · Pemahaman Bisnis</span><span class="count">B-5</span></button>'+it('wt','Walkthrough & ToC','<span class="count">B-6</span>','sub')+it('mat','B-7 Materialitas','','sub')+it('cra','B-8 CRA','<span class="count">'+srs().length+' SR</span>','sub'))+
-   G('3','Eksekusi','E',['E','tb','aje','acct'],lk('E'),it('E','Uji Akun per Asersi',lk('E'),'sub')+it('tb','A-1 TB & Rekap Asersi','','sub')+it('aje','A-2 AJE & SAD','','sub'))+
-   G('4','Pelaporan','C',['C','op'],lk('C'),it('C','Daftar Task',lk('C'),'sub')+it('op','Z-5 Kesimpulan & Opini','','sub'))+
+   G('1','Pra Perikatan','P1',['P1','profile'],cn('P1'),'')+
+   G('2','Perencanaan','P2',['P2','wt','mat','cra'],cn('P2'),'')+
+   G('3','Eksekusi','E',['E','tb','aje','acct'],cn('E'),'')+
+   G('4','Kesimpulan','K',['K','op'],cn('K'),'')+
+   G('5','Pelaporan','C',['C'],cn('C'),'')+
    G('+','Lainnya','met',['met','psp','lib'],'',it('met','Metodologi & Petunjuk','','sub')+it('psp','Pustaka Asersi & PSP','<span class="count">'+PSPD.order.length+'</span>','sub')+it('lib','Template KK','<span class="count">'+list().length+'</span>','sub'));
 }
 
@@ -1225,11 +1226,11 @@ function rowHTML(t){
 function lockBanner(){if(!S.locked)return'';var a=new Date(S.locked),arc=new Date(a.getTime()+60*864e5);
   return '<div class="banner ok"><span>LAI ditandatangani '+esc(TM().partner||'Partner')+' pada '+fmt(S.locked)+'. Engagement terkunci. Batas penyusunan arsip final '+fmtD(arc)+' (60 hari, SA 230).</span></div>'}
 function asmLock(what){return planEditable()?'':'<div class="banner lockb"><span>'+what+' terkunci karena ASM sudah disetujui. Perubahan butuh pembukaan ASM oleh Partner.</span>'+(S.role==='partner'&&!locked()?'<button class="btn sm" data-action="unlock-asm">Buka kunci untuk revisi</button>':'')+'</div>'}
-var ST1={'B-1':1,'B-2':1,'B-3':1,'B-4':1};/*4tahap*/function plist(k){return k==='P1'?list('P').filter(function(t){return ST1[t.ref]}):k==='P2'?list('P').filter(function(t){return !ST1[t.ref]}):list(k)}
-var PH={P1:['Tahap 1','Pra Perikatan (Pre Engagement)','Profil entitas dan kompleksitas, penerimaan dan keberlanjutan perikatan, independensi, dan surat perikatan.'],P2:['Tahap 2','Perencanaan (Planning)','Pemahaman entitas dan TI, walkthrough SCOT, materialitas, CRA per akun dan asersi, strategi audit. Ditutup dengan ASM.'],P:['Indeks B','Planning','Profil entitas dan industri, penerimaan perikatan, walkthrough, materialitas, CRA, dan strategi. Ditutup dengan ASM.'],E:['Tahap 3','Eksekusi (Execution)','Tiap akun diuji per asersi dengan prosedur substantif primer (SA 330). Pembaruan materialitas, ToC, KK per akun (induk dan anak), estimasi, jurnal, pihak berelasi. Ditutup dengan SRM.'],C:['Tahap 4','Pelaporan (Reporting)','Neraca saldo dan rekap asersi, AJE, peristiwa kemudian, kelangsungan usaha, representasi, opini, dan LAI.']};
+var ST1={'B-1':1,'B-2':1,'B-3':1,'B-4':1};/*4tahap*//*5tahap*/var STG={'B-1':'P1','B-2':'P1','B-3':'P1','B-4':'P1','B-6E':'P2','B-5E':'P2','A-1':'E','A-2':'E','Z-1':'E','SRM':'K','Z-2':'K','Z-5':'K'},PH2={P:'P2',E:'E',C:'C'};function stg(t){return STG[t.ref]||PH2[t['phase']]}function plist(k){if(k==='P')return list('P');var a=list().filter(function(t){return stg(t)===k});if(k!=='P2')return a;var x=a.filter(function(t){return t.ref==='B-6E'||t.ref==='B-5E'}).sort(function(p,q){return p.ref<q.ref?1:-1}),b=a.filter(function(t){return x.indexOf(t)<0}),i=0;b.forEach(function(t,j){if(t.ref==='B-5'||t.ref==='B-5A'||t.ref==='B-6'||t.ref==='B-6N')i=Math.max(i,j+1)});return b.slice(0,i).concat(x,b.slice(i))}
+var PH={P1:['Tahap 1','Pra Perikatan (Pre Engagement)','Profil entitas dan kompleksitas, penerimaan dan keberlanjutan perikatan, independensi, dan surat perikatan.'],P2:['Tahap 2','Perencanaan (Planning)','Pemahaman bisnis (UTB), walkthrough per SCOT, uji pengendalian (TOC), materialitas, CRA per akun dan asersi, strategi. Ditutup dengan ASM.'],P:['Indeks B','Planning','Profil entitas dan industri, penerimaan perikatan, walkthrough, materialitas, CRA, dan strategi. Ditutup dengan ASM.'],E:['Tahap 3','Eksekusi (Execution)','Pembaruan materialitas, uji akun per asersi (PSP), estimasi, jurnal, pihak berelasi, konfirmasi, neraca saldo dan AJE, peristiwa kemudian.'],K:['Tahap 4','Kesimpulan (Conclusion)','Ringkasan reviu (SRM), kelangsungan usaha, kesimpulan audit dan perumusan opini.'],C:['Tahap 5','Pelaporan (Reporting)','Surat representasi manajemen, komunikasi dengan pihak tata kelola, dan laporan auditor independen.']};
 function renderPhase(k){var p=PH[k],ts=plist(k),pct=Math.round(ts.filter(done).length/ts.length*100),gm='';
-  if(k==='E'&&!asmOK())gm='<div class="banner lockb"><span>Terkunci sampai ASM disetujui Partner.</span><button class="btn sm" data-action="open" data-ref="B-10">Buka ASM</button></div>';
-  if(k==='C'&&!srmOK())gm='<div class="banner lockb"><span>Terkunci sampai SRM disetujui Partner.</span><button class="btn sm" data-action="open" data-ref="SRM">Buka SRM</button></div>';
+  if(0)gm='<div class="banner lockb"><span>Terkunci sampai ASM disetujui Partner.</span><button class="btn sm" data-action="open" data-ref="B-10">Buka ASM</button></div>';
+  if(0)gm='<div class="banner lockb"><span>Terkunci sampai SRM disetujui Partner.</span><button class="btn sm" data-action="open" data-ref="SRM">Buka SRM</button></div>';
   return lockBanner()+gm+'<div class="head"><div><h2>'+p[0]+'</h2><h1>'+p[1]+'</h1><p>'+p[2]+' Entitas '+(isCx()?'Complex':'Non-Complex')+': '+ts.length+' task.</p></div>'+
    '<div style="min-width:200px"><div style="display:flex;justify-content:space-between;font-size:12px"><span class="muted">Selesai</span><span class="num">'+N('ph'+k,pct,'int')+'%</span></div><div class="bar"><i'+W('ph'+k,pct)+'></i></div></div></div>'+
    '<div class="ledger"><div class="lhead"><span>Ref</span><span>Task</span><span>File</span><span>Sign-off</span><span>Status</span></div>'+ts.map(rowHTML).join('')+'</div>'}
@@ -1260,7 +1261,7 @@ function renderProfile(){var sc=score(),cx=isCx(),ed=planEditable();
   '<div class="grid" style="margin-top:16px"><div class="span7"><ul class="qs">'+QS.map(function(q){var on=!!S.ent[q[0]];return '<li class="q'+(on?' yes':'')+'"><div><p>'+esc(q[1])+'</p></div><button class="sw" aria-pressed="'+on+'" aria-label="'+esc(q[1])+'" data-action="q" data-q="'+q[0]+'"'+(ed?'':' disabled')+'></button></li>'}).join('')+'</ul></div>'+
   '<div class="span5"><section class="card verdict"><h2>Hasil Penilaian</h2><div class="big '+(S._flip?'flip':'')+'">'+(cx?'Complex':'Non-Complex Entity')+'</div><div class="gauge"><i'+W('gauge',sc/6*100)+'></i></div><p class="muted" style="margin:0">'+N('sc',sc,'int')+' dari 6 indikator. Batas Complex: 2.</p>'+
   '<h2 style="margin-top:8px">Dampak ke Daftar Task</h2><ul class="diff">'+adds.map(function(d){return '<li class="'+(cx?'plus':'minus')+'"><span>'+(cx?'+':'−')+'</span><span>'+d[1]+' '+esc(d[2])+'</span></li>'}).join('')+nce.map(function(d){return '<li class="'+(cx?'minus':'plus')+'"><span>'+(cx?'−':'+')+'</span><span>'+d[1]+' '+esc(d[2])+'</span></li>'}).join('')+'</ul>'+
-  '<p class="hint">Total task: '+list().length+' ('+plist('P1').length+' pra perikatan, '+plist('P2').length+' perencanaan, '+list('E').length+' eksekusi, '+list('C').length+' pelaporan).</p></section></div></div>'}
+  '<p class="hint">Total task: '+list().length+' ('+plist('P1').length+' pra perikatan, '+plist('P2').length+' perencanaan, '+plist('E').length+' eksekusi, '+plist('K').length+' kesimpulan, '+plist('C').length+' pelaporan).</p></section></div></div>'}
 
 /* ---------- B-6 walkthrough & ToC ---------- */
 function renderWT(){var cx=isCx(),ed=!locked()&&!srmOK();
@@ -1403,7 +1404,7 @@ function tplUrl(t){return '/saturn/kk/'+tplDir(t)+'/'+tplName(t)}
 function dlBtn(t){return '<a class="btn sm" href="'+tplUrl(t)+'" download="'+tplName(t)+'" data-action="dlx" data-ref="'+t.ref+'">Unduh</a>'}
 function tplName(t){return (MAN[tplDir(t)]||{})[t.ref]||''}
 function renderLib(){return '<div class="head"><div><h2>Library</h2><h1>Template Kertas Kerja</h1><p>Template mengikuti industri dan hasil penilaian kompleksitas. Setiap akun memakai indeks whitepaper: sheet Lead (lead schedule, jawaban asersi, kesimpulan), sheet Program (PSP plus prosedur tambahan dengan matriks asersi), lalu satu KK anak per prosedur tempat staf mengisi pengujian, status, dan hasil.</p></div></div>'+
-  '<div class="lib">'+['C','P','E'].map(function(k){var nm={P:'B · Planning',E:'Tahap 3 · Eksekusi (Execution)',C:'Tahap 4 · Pelaporan (Reporting)'}[k];return '<section class="card"><h2>'+nm+'</h2><ul>'+list(k).map(function(t){return '<li><span class="idx">'+t.ref+'</span><span style="min-width:0"><b style="font-weight:500">'+esc(t.title)+'</b><br><small class="muted" style="overflow-wrap:anywhere">'+tplName(t)+'</small></span>'+dlBtn(t)+'</li>'}).join('')+'</ul></section>'}).join('')+'</div>'}
+  '<div class="lib">'+['C','P','E'].map(function(k){var nm={P:'B · Planning',E:'Tahap 3 · Eksekusi (Execution)',C:'Tahap 4 dan 5 · Kesimpulan dan Pelaporan'}[k];return '<section class="card"><h2>'+nm+'</h2><ul>'+list(k).map(function(t){return '<li><span class="idx">'+t.ref+'</span><span style="min-width:0"><b style="font-weight:500">'+esc(t.title)+'</b><br><small class="muted" style="overflow-wrap:anywhere">'+tplName(t)+'</small></span>'+dlBtn(t)+'</li>'}).join('')+'</ul></section>'}).join('')+'</div>'}
 
 /* ---------- drawer ---------- */
 function memoHTML(t){var m=mat('plan'),me=mat('exec');

@@ -24,17 +24,22 @@ i = app.index("var PSPD=") + len("var PSPD=")
 PSPD = json.JSONDecoder().raw_decode(app[i:])[0]
 PX = json.load(open(J("fa_content", "saturn_psp_program.json"), encoding="utf-8"))
 
-TAHAP = [
+TAHAP = [  # 5 tahap: buku Prosedur Audit Substantif Primer bab 1.2, nama dan letak dari Bos (19 Des 2026)
  ("1", "Pra Perikatan (Pre Engagement)", [("B-1", "Profil entitas, industri, dan kompleksitas", "SA 220, SA 300"), ("B-2", "Penerimaan dan keberlanjutan perikatan", "SA 210, SA 220"),
                          ("B-3", "Independensi dan etika tim", "Kode Etik Profesi AP, SA 220"), ("B-4", "Surat perikatan audit", "SA 210")]),
  ("2", "Perencanaan (Planning)", [("B-5", "UTB (understanding the business): pemahaman bisnis, entitas, dan lingkungannya", "SA 315"), ("B-5A", "Lingkungan TI dan ITGC", "SA 315"),
-                         ("B-6", "Walkthrough per SCOT: telusuri satu transaksi dari awal sampai buku besar, kenali kontrol kunci", "SA 315"), ("B-7", "Materialitas perencanaan", "SA 320"), ("B-8", "Penilaian risiko per akun dan asersi (CRA)", "SA 315, SA 330"),
-                         ("B-9", "Strategi dan rencana audit", "SA 300"), ("B-10", "ASM: ringkasan perencanaan, disetujui Partner", "SA 300")]),
- ("3", "Eksekusi (Execution)", [("B-7E", "Pembaruan materialitas", "SA 320"), ("B-6E", "Pengujian pengendalian (ToC)", "SA 330"), ("C s.d. V", "Kertas kerja per akun, prosedur di bawah", "SA 330, SA 500"),
+                         ("B-6", "Walkthrough (WT) per SCOT: telusuri satu transaksi dari awal sampai buku besar, kenali kontrol kunci", "SA 315"),
+                         ("B-6E", "TOC (test of controls): uji efektivitas operasi kontrol kunci yang akan diandalkan", "SA 330"), ("B-5E", "Pengujian ITGC", "SA 330"),
+                         ("B-7", "Materialitas perencanaan", "SA 320"), ("B-8", "CRA (combined risk assessment) per akun dan asersi", "SA 315, SA 330"),
+                         ("B-9", "Strategi dan rencana audit", "SA 300"), ("B-10", "ASM (audit strategy memorandum), disetujui Partner", "SA 300")]),
+ ("3", "Eksekusi (Execution)", [("B-7E", "Pembaruan materialitas", "SA 320"), ("C s.d. V", "Uji akun per asersi (PSP), prosedur di bawah", "SA 330, SA 500"),
                          ("X-1", "Estimasi akuntansi", "SA 540"), ("X-2", "Pengujian jurnal", "SA 240"), ("X-3", "Pihak berelasi", "SA 550"), ("X-4", "Kontrol konfirmasi eksternal", "SA 505"),
-                         ("A-1", "Neraca saldo, koreksi, dan kesimpulan asersi per akun", "SA 330, SA 500"), ("A-2", "Jurnal penyesuaian (AJE) dan ringkasan salah saji tidak dikoreksi (SAD)", "SA 450"), ("SRM", "Ringkasan reviu, disetujui Partner", "SA 220, SA 230")]),
- ("4", "Pelaporan (Reporting)", [("Z-1", "Peristiwa setelah periode pelaporan", "SA 560"), ("Z-2", "Kelangsungan usaha", "SA 570"), ("Z-3", "Surat representasi manajemen", "SA 580"),
-                         ("Z-4", "Komunikasi dengan pihak tata kelola", "SA 260, SA 265"), ("Z-5", "Kesimpulan audit dan perumusan opini", "SA 700, SA 705, SA 706"), ("Z-6", "Laporan auditor independen", "SA 700")]),
+                         ("A-1", "Neraca saldo, koreksi, dan kesimpulan asersi per akun", "SA 330, SA 500"), ("A-2", "Jurnal penyesuaian (AJE) dan ringkasan salah saji tidak dikoreksi (SAD)", "SA 450"),
+                         ("Z-1", "Peristiwa setelah periode pelaporan (subsequent events)", "SA 560")]),
+ ("4", "Kesimpulan (Conclusion)", [("SRM", "SRM (summary review memorandum), disetujui Partner", "SA 220, SA 230"), ("Z-2", "Kelangsungan usaha", "SA 570"),
+                         ("Z-5", "Kesimpulan audit dan perumusan opini", "SA 700, SA 705, SA 706")]),
+ ("5", "Pelaporan (Reporting)", [("Z-3", "Surat representasi manajemen", "SA 580"), ("Z-4", "Komunikasi dengan manajemen dan pihak tata kelola (management letter)", "SA 260, SA 265"),
+                         ("Z-6", "Laporan auditor independen", "SA 700")]),
 ]
 AS = {"bs": {"E": "Keberadaan", "V": "Penilaian", "C": "Kelengkapan", "R": "Hak dan kewajiban", "P": "Penyajian"},
       "pl": {"E": "Keterjadian", "V": "Akurasi", "C": "Kelengkapan", "R": "", "P": "Penyajian"}}
@@ -74,7 +79,7 @@ MAIN = ('<main class="wrap"><!--pa-audit--><style>'
         '.pa-b{padding:0 0 14px 56px;line-height:1.6}.pa-b p{margin:6px 0}.pa-b ul,.pa-b ol{margin:4px 0 8px 20px;padding:0}'
         '@media (max-width:600px){.pa-b{padding-left:0}}[hidden]{display:none!important}</style>'
         '<h1>Cara Kerja Audit per Akun dan Asersi</h1>'
-        '<p class="lead">Tahap audit dan %d prosedur substantif untuk %d akun. Ketik akun, asersi, dokumen, atau nomor SA.</p>'
+        '<p class="lead">Lima tahap audit dan %d prosedur substantif untuk %d akun. Ketik akun, asersi, dokumen, atau nomor SA.</p>'
         '<div class="pa-top"><input id="pa-q" type="search" placeholder="Cari: piutang, pisah batas, konfirmasi, SA 505 ..." aria-label="Cari prosedur audit" autocomplete="off"><small id="pa-n"></small></div>'
         '%s'
         '<script>(function(){var q=document.getElementById("pa-q"),n=document.getElementById("pa-n"),it=[].slice.call(document.querySelectorAll(".pa-i")),gs=[].slice.call(document.querySelectorAll(".pa-g"));'

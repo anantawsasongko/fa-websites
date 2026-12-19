@@ -13,7 +13,8 @@ REPL = [
     ("it('aje','A-2 AJE & Salah Saji','','sub')", "it('aje','A-2 AJE & SAD','','sub')"),
     ("<h1>Jurnal Penyesuaian dan Salah Saji Tidak Dikoreksi</h1>", "<h1>Jurnal Penyesuaian (AJE) dan Salah Saji Tidak Dikoreksi (SAD)</h1>"),
     ("['P','B-5','Pemahaman Entitas dan Lingkungannya','SA 315','w','all','','B']", "['P','B-5','Pemahaman Bisnis, Entitas, dan Lingkungannya (UTB)','SA 315','w','all','','B']"),
-    ("['P','B-6','Walkthrough SCOT (Significant Class of Transactions)','SA 315','x','cx','wt','B']", "['P','B-6','Walkthrough per SCOT (Significant Class of Transactions)','SA 315','x','cx','wt','B']"),
+    ("['E','B-6E','Pengujian Pengendalian (ToC)','SA 330','x','cx','wt','B']", "['E','B-6E','TOC: Uji Pengendalian (Test of Control)','SA 330','x','cx','wt','B']"),
+    ("['P','B-6','Walkthrough SCOT (Significant Class of Transactions)','SA 315','x','cx','wt','B']", "['P','B-6','WT: Walkthrough per SCOT (Significant Class of Transactions)','SA 315','x','cx','wt','B']"),
 ]
 for p in APP:
     s = open(p, encoding="utf-8").read(); n = 0; miss = []
