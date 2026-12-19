@@ -44,23 +44,23 @@ REPL = [
     # 3. judul tampilan tahap
     ("var PH={P:['B','Planning',",
      PLIST +
-     "var PH={P1:['Tahap 1','Pra Perikatan','Profil entitas dan kompleksitas, penerimaan dan keberlanjutan perikatan, independensi, dan surat perikatan.'],"
-     "P2:['Tahap 2','Penilaian Risiko dan Pengendalian Internal','Pemahaman entitas dan TI, walkthrough SCOT, materialitas, CRA per akun dan asersi, strategi audit. Ditutup dengan ASM.'],"
+     "var PH={P1:['Tahap 1','Pra Perikatan (Pre Engagement)','Profil entitas dan kompleksitas, penerimaan dan keberlanjutan perikatan, independensi, dan surat perikatan.'],"
+     "P2:['Tahap 2','Perencanaan (Planning)','Pemahaman entitas dan TI, walkthrough SCOT, materialitas, CRA per akun dan asersi, strategi audit. Ditutup dengan ASM.'],"
      "P:['Indeks B','Planning',"),
     ("E:['C–V, X','Akun (PSP) dan prosedur lain','Pembaruan materialitas, ToC, KK per akun",
-     "E:['Tahap 3','Eksekusi: Uji Akun per Asersi','Tiap akun diuji per asersi dengan prosedur substantif primer (SA 330). Pembaruan materialitas, ToC, KK per akun"),
-    ("C:['A · Z','Completion',", "C:['Tahap 4','Pelaporan',"),
+     "E:['Tahap 3','Eksekusi (Execution)','Tiap akun diuji per asersi dengan prosedur substantif primer (SA 330). Pembaruan materialitas, ToC, KK per akun"),
+    ("C:['A · Z','Completion',", "C:['Tahap 4','Pelaporan (Reporting)',"),
     ("function renderPhase(k){var p=PH[k],ts=list(k),", "function renderPhase(k){var p=PH[k],ts=plist(k),"),
     ("'<div class=\"head\"><div><h2>Indeks '+p[0]+'</h2><h1>'+p[1]+'</h1>", "'<div class=\"head\"><div><h2>'+p[0]+'</h2><h1>'+p[1]+'</h1>"),
     # 4. tampilan lama 'P' diarahkan ke tahap 1
     ("function render(enter){if(!isCli()&&", "function render(enter){if(S.view==='P')S.view='P1';if(!isCli()&&"),
     # 5. label yang terlihat
     ("list('P').length+' planning, '+list('E').length+' akun dan prosedur lain, '+list('C').length+' completion",
-     "plist('P1').length+' pra perikatan, '+plist('P2').length+' penilaian risiko, '+list('E').length+' eksekusi, '+list('C').length+' pelaporan"),
+     "plist('P1').length+' pra perikatan, '+plist('P2').length+' perencanaan, '+list('E').length+' eksekusi, '+list('C').length+' pelaporan"),
     ("<h2>B-1 · Planning</h2>", "<h2>B-1 · Tahap 1 Pra Perikatan</h2>"),
-    ("<h2>B-8 · Planning</h2>", "<h2>B-8 · Tahap 2 Penilaian Risiko</h2>"),
+    ("<h2>B-8 · Planning</h2>", "<h2>B-8 · Tahap 2 Perencanaan</h2>"),
     ("E:'C–V, X · Akun (PSP) dan prosedur lain',C:'A dan Z · LK, TB, dan completion'",
-     "E:'Tahap 3 · Eksekusi: uji akun per asersi',C:'Tahap 4 · Pelaporan'"),
+     "E:'Tahap 3 · Eksekusi (Execution)',C:'Tahap 4 · Pelaporan (Reporting)'"),
     ("'Semua task completion selesai'", "'Semua task pelaporan selesai'"),
 ]
 

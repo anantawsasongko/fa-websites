@@ -16,7 +16,7 @@ J = lambda *a: os.path.join(ROOT, *a)
 OUT = J("out", "faindonesia")
 URL = "https://faindonesia.co.id/galaxy/prosedur-audit/"
 TITLE = "Cara Kerja Audit per Akun dan Asersi: Prosedur, Dokumen, Kertas Kerja"
-DESC = "Cara kerja audit 4 tahap dan prosedur substantif per akun dan asersi: tujuan, dokumen diminta, langkah kerja, dan kolom kertas kerja. Bisa dicari."
+DESC = "Cara kerja audit per tahap dan prosedur substantif per akun dan asersi: tujuan, dokumen diminta, langkah kerja, dan kolom kertas kerja. Bisa dicari."
 e = html.escape
 
 app = open(J("FA-Saturn_SIAP-UPLOAD-v4", "saturn", "index.html"), encoding="utf-8").read()
@@ -25,15 +25,15 @@ PSPD = json.JSONDecoder().raw_decode(app[i:])[0]
 PX = json.load(open(J("fa_content", "saturn_psp_program.json"), encoding="utf-8"))
 
 TAHAP = [
- ("1", "Pra Perikatan", [("B-1", "Profil entitas, industri, dan kompleksitas", "SA 220, SA 300"), ("B-2", "Penerimaan dan keberlanjutan perikatan", "SA 210, SA 220"),
+ ("1", "Pra Perikatan (Pre Engagement)", [("B-1", "Profil entitas, industri, dan kompleksitas", "SA 220, SA 300"), ("B-2", "Penerimaan dan keberlanjutan perikatan", "SA 210, SA 220"),
                          ("B-3", "Independensi dan etika tim", "Kode Etik Profesi AP, SA 220"), ("B-4", "Surat perikatan audit", "SA 210")]),
- ("2", "Penilaian Risiko dan Pengendalian Internal", [("B-5", "UTB (understanding the business): pemahaman bisnis, entitas, dan lingkungannya", "SA 315"), ("B-5A", "Lingkungan TI dan ITGC", "SA 315"),
+ ("2", "Perencanaan (Planning)", [("B-5", "UTB (understanding the business): pemahaman bisnis, entitas, dan lingkungannya", "SA 315"), ("B-5A", "Lingkungan TI dan ITGC", "SA 315"),
                          ("B-6", "Walkthrough per SCOT: telusuri satu transaksi dari awal sampai buku besar, kenali kontrol kunci", "SA 315"), ("B-7", "Materialitas perencanaan", "SA 320"), ("B-8", "Penilaian risiko per akun dan asersi (CRA)", "SA 315, SA 330"),
                          ("B-9", "Strategi dan rencana audit", "SA 300"), ("B-10", "ASM: ringkasan perencanaan, disetujui Partner", "SA 300")]),
- ("3", "Eksekusi: Uji Akun per Asersi", [("B-7E", "Pembaruan materialitas", "SA 320"), ("B-6E", "Pengujian pengendalian (ToC)", "SA 330"), ("C s.d. V", "Kertas kerja per akun, prosedur di bawah", "SA 330, SA 500"),
+ ("3", "Eksekusi (Execution)", [("B-7E", "Pembaruan materialitas", "SA 320"), ("B-6E", "Pengujian pengendalian (ToC)", "SA 330"), ("C s.d. V", "Kertas kerja per akun, prosedur di bawah", "SA 330, SA 500"),
                          ("X-1", "Estimasi akuntansi", "SA 540"), ("X-2", "Pengujian jurnal", "SA 240"), ("X-3", "Pihak berelasi", "SA 550"), ("X-4", "Kontrol konfirmasi eksternal", "SA 505"),
                          ("A-1", "Neraca saldo, koreksi, dan kesimpulan asersi per akun", "SA 330, SA 500"), ("A-2", "Jurnal penyesuaian (AJE) dan ringkasan salah saji tidak dikoreksi (SAD)", "SA 450"), ("SRM", "Ringkasan reviu, disetujui Partner", "SA 220, SA 230")]),
- ("4", "Pelaporan", [("Z-1", "Peristiwa setelah periode pelaporan", "SA 560"), ("Z-2", "Kelangsungan usaha", "SA 570"), ("Z-3", "Surat representasi manajemen", "SA 580"),
+ ("4", "Pelaporan (Reporting)", [("Z-1", "Peristiwa setelah periode pelaporan", "SA 560"), ("Z-2", "Kelangsungan usaha", "SA 570"), ("Z-3", "Surat representasi manajemen", "SA 580"),
                          ("Z-4", "Komunikasi dengan pihak tata kelola", "SA 260, SA 265"), ("Z-5", "Kesimpulan audit dan perumusan opini", "SA 700, SA 705, SA 706"), ("Z-6", "Laporan auditor independen", "SA 700")]),
 ]
 AS = {"bs": {"E": "Keberadaan", "V": "Penilaian", "C": "Kelengkapan", "R": "Hak dan kewajiban", "P": "Penyajian"},
@@ -74,7 +74,7 @@ MAIN = ('<main class="wrap"><!--pa-audit--><style>'
         '.pa-b{padding:0 0 14px 56px;line-height:1.6}.pa-b p{margin:6px 0}.pa-b ul,.pa-b ol{margin:4px 0 8px 20px;padding:0}'
         '@media (max-width:600px){.pa-b{padding-left:0}}[hidden]{display:none!important}</style>'
         '<h1>Cara Kerja Audit per Akun dan Asersi</h1>'
-        '<p class="lead">Empat tahap audit dan %d prosedur substantif untuk %d akun. Ketik akun, asersi, dokumen, atau nomor SA.</p>'
+        '<p class="lead">Tahap audit dan %d prosedur substantif untuk %d akun. Ketik akun, asersi, dokumen, atau nomor SA.</p>'
         '<div class="pa-top"><input id="pa-q" type="search" placeholder="Cari: piutang, pisah batas, konfirmasi, SA 505 ..." aria-label="Cari prosedur audit" autocomplete="off"><small id="pa-n"></small></div>'
         '%s'
         '<script>(function(){var q=document.getElementById("pa-q"),n=document.getElementById("pa-n"),it=[].slice.call(document.querySelectorAll(".pa-i")),gs=[].slice.call(document.querySelectorAll(".pa-g"));'
