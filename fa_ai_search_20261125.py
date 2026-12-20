@@ -222,16 +222,16 @@ BOTS = ["Googlebot", "Google-Extended", "Bingbot", "msnbot", "GPTBot", "OAI-Sear
 
 def robots(dom, extra=""):
     body = "User-agent: *\nAllow: /\n" + extra + "\n# Mesin pencari dan asisten AI dipersilakan membaca seluruh situs\n"
-    body += "".join(f"User-agent: {b}\nAllow: /\n" for b in BOTS)
+    body += "".join(f"User-agent: {b}\nAllow: /\nDisallow: /cdn-cgi/\n" for b in BOTS)
     extra_sm = "Sitemap: https://faindonesia.co.id/sitemap-audit.xml\n" if dom == "faindonesia.co.id" else ""
     return body + f"\nSitemap: https://{dom}/sitemap.xml\n" + extra_sm
 
 
 for f, dom, extra in (
-    (os.path.join(FA, "robots.txt"), "faindonesia.co.id", ""),
-    (os.path.join(SRC, "robots.txt"), "faindonesia.co.id", ""),
-    (os.path.join(OUT, "cariakuntan", "robots.txt"), "cariakuntan.com", ""),
-    (os.path.join(ROOT, "cariakuntan", "site", "robots.txt"), "cariakuntan.com", ""),
+    (os.path.join(FA, "robots.txt"), "faindonesia.co.id", "Disallow: /cdn-cgi/\n"),
+    (os.path.join(SRC, "robots.txt"), "faindonesia.co.id", "Disallow: /cdn-cgi/\n"),
+    (os.path.join(OUT, "cariakuntan", "robots.txt"), "cariakuntan.com", "Disallow: /cdn-cgi/\n"),
+    (os.path.join(ROOT, "cariakuntan", "site", "robots.txt"), "cariakuntan.com", "Disallow: /cdn-cgi/\n"),
     (os.path.join(OUT, "updatesak", "robots.txt"), "updatesak.com", "Disallow: /cdn-cgi/\n"),
     (os.path.join(ROOT, "updatesak", "site", "robots.txt"), "updatesak.com", "Disallow: /cdn-cgi/\n"),
 ):
