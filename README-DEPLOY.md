@@ -1236,3 +1236,7 @@ Urutan setelah `fa_saturn_kop`: `fa_saturn_form5`, `fa_saturn_nce`, `fa_saturn_e
 - `fa_saturn_nce_20261219.py`: X-1 Estimasi, X-3 Pihak Berelasi, B-5A Pemahaman TI tampil untuk semua entitas (SA 540, SA 550, SA 315 berlaku di semua audit). TOC (B-6E) dan uji ITGC (B-5E) wajib tampil di Complex, opsional di NCE lewat tombol di tahap Perencanaan dan Profil (SA 330 par. 8).
 - `fa_saturn_export_pesan_20261219.py`: export tanpa lisensi langsung memberi pesan butuh lisensi, tidak lagi lewat gerbang QRIS dulu. `donasi.js` tidak diubah.
 - Galaxy `/galaxy/prosedur-audit/`: bagian "NCE dan CE: apa yang boleh dikurangi" (17 butir, bisa dicari, `#nce`) dan lima butir baru di tabel tahap.
+
+### PDF pratinjau terlindungi (21 Des 2026)
+- `fa_saturn_lihat_aman_20261221.py`: semua PDF di `/saturn/lihat/` (tombol Lihat) dibuat tidak bisa dicopy dan tidak bisa dikonversi. Teks jadi garis vektor (tidak ada lapisan teks), tekstur kertas sekuriti vektor berulang (tanpa tulisan watermark), dikunci AES-256 (buka tanpa password; copy, ekstrak, edit, cetak resolusi tinggi dilarang). Uji: 129 PDF nol teks; OCR Tesseract 300 dpi pada 8 sampel acak 0 sampai 1 persen kata. Total 15 MB jadi 24 MB (bentuk huruf disimpan sekali dan dipakai ulang).
+- Urutan wajib: `fa_saturn_buka_20261219.py` (membuat ulang PDF polos) lalu `fa_saturn_lihat_aman_20261221.py`. Butuh `pymupdf` dan `pikepdf`. Idempoten lewat penanda Producer.
