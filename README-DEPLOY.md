@@ -1279,4 +1279,4 @@ Urutan setelah `fa_saturn_kop`: `fa_saturn_form5`, `fa_saturn_nce`, `fa_saturn_e
   4. Nilai dropdown (`<option>` tanpa value) dikunci ke bahasa asli, supaya form lead dan RFP tidak mengirim pilihan berbahasa Inggris atau Mandarin ke WA.
   5. Hero /apps/saturn|jupiter|venus/ di HP tidak lagi terpotong per suku kata.
   6. Uji: 309 URL x EN/ZH x 1280/375 dengan Google disimulasikan = 0 error JS, 0 scroll horizontal; hasil hitung 25 kalkulator sama di tiga bahasa.
-
+  7. /apps/saturn|jupiter|venus/ juga terjemahan tertulis penuh; di Mandarin nama aplikasi dikunci (Google mengubahnya jadi nama planet), dan SIM, SCOT, LAI ditulis lengkap dulu.

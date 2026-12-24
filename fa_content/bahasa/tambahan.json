@@ -2930,6 +2930,18 @@
   "/dr-amien-mujib-bahruddin/": [
    "dr. Amien Mujib Bahruddin, M.Kes | Hospital Consultant",
    "dr. Amien Mujib Bahruddin, M.Kes | 医院顾问"
+  ],
+  "/apps/saturn/": [
+   "Saturn by FA Indonesia: Audit App for Audit Firms",
+   "Saturn by FA Indonesia：会计师事务所审计应用"
+  ],
+  "/apps/jupiter/": [
+   "Jupiter by FA Indonesia: Audit-Ready Financial Statements",
+   "Jupiter by FA Indonesia：可审计财务报表"
+  ],
+  "/apps/venus/": [
+   "Venus by FA Indonesia: Valuation, Credit, and Decisions",
+   "Venus by FA Indonesia：估值、信贷与决策"
   ]
  }
 }

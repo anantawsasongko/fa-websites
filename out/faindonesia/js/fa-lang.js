@@ -6,7 +6,7 @@
    HTML asli tidak berubah, jadi SEO tidak terpengaruh. */
 (function () {
   if (window.__faLang) return; window.__faLang = 1;
-  var KEY = 'fa-lang', V = '20261224f', D = document, H = D.documentElement;
+  var KEY = 'fa-lang', V = '20261224g', D = document, H = D.documentElement;
   var GT = { id: 'id', en: 'en', zh: 'zh-CN' };
   var src = (H.lang || 'id').slice(0, 2).toLowerCase(), pick = null;
   try { pick = localStorage.getItem(KEY); } catch (e) {}
@@ -120,7 +120,7 @@
   var GANTI = [
     ['Tim FA Indonesia', 'Tim dari FA Indonesia'], ['tim FA Indonesia', 'tim dari FA Indonesia'],
     ['RM (?:Bank|bank)', 'relationship manager bank'], ['KAP', 'kantor akuntan publik'], ['KJA', 'kantor jasa akuntansi'], ['KJPP', 'kantor jasa penilai publik'],
-    ['KKP', 'kantor konsultan pajak'], ['KMK', 'kredit modal kerja'], ['LK', 'laporan keuangan'], ['CALK', 'catatan atas laporan keuangan'], ['RS', 'rumah sakit'], ['RUPS', 'rapat umum pemegang saham'],
+    ['KKP', 'kantor konsultan pajak'], ['KMK', 'kredit modal kerja'], ['LK', 'laporan keuangan'], ['CALK', 'catatan atas laporan keuangan'], ['RS', 'rumah sakit'], ['[Ww]alkthrough SCOT', 'uji penelusuran transaksi signifikan'], ['SCOT', 'transaksi signifikan'], ['SIM', 'sistem informasi manajemen'], ['LAI', 'laporan auditor independen'], ['RUPS', 'rapat umum pemegang saham'],
     ['WTP', 'wajar tanpa pengecualian'], ['WDP', 'wajar dengan pengecualian'],
     ['[Pp]lafon kredit', 'batas kredit'], ['[Pp]lafon', 'batas kredit'], ['[Dd]ana cair', 'dana dicairkan'], ['[Kk]redit cair', 'kredit dicairkan'], ['cair', 'dicairkan'], ['Cair', 'Dicairkan'],
     ['[Pp]erapian', 'penataan'], ['peredaran usaha', 'omzet'], ['[Tt]erima beres', 'dikerjakan lengkap'], ['chip in', 'penyertaan modal'], ['akad', 'penandatanganan perjanjian']
