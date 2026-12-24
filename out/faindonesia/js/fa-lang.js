@@ -6,7 +6,7 @@
    HTML asli tidak berubah, jadi SEO tidak terpengaruh. */
 (function () {
   if (window.__faLang) return; window.__faLang = 1;
-  var KEY = 'fa-lang', V = '20261224e', D = document, H = D.documentElement;
+  var KEY = 'fa-lang', V = '20261224f', D = document, H = D.documentElement;
   var GT = { id: 'id', en: 'en', zh: 'zh-CN' };
   var src = (H.lang || 'id').slice(0, 2).toLowerCase(), pick = null;
   try { pick = localStorage.getItem(KEY); } catch (e) {}
@@ -125,9 +125,24 @@
     ['[Pp]lafon kredit', 'batas kredit'], ['[Pp]lafon', 'batas kredit'], ['[Dd]ana cair', 'dana dicairkan'], ['[Kk]redit cair', 'kredit dicairkan'], ['cair', 'dicairkan'], ['Cair', 'Dicairkan'],
     ['[Pp]erapian', 'penataan'], ['peredaran usaha', 'omzet'], ['[Tt]erima beres', 'dikerjakan lengkap'], ['chip in', 'penyertaan modal'], ['akad', 'penandatanganan perjanjian']
   ].map(function (x) { return [new RegExp('(^|[^A-Za-z(-])' + '(?:' + x[0] + ')(?![A-Za-z-])', 'g'), '$1' + x[1]]; });
+  /* Mandarin: tanpa ini Google menerjemahkan nama aplikasi menjadi nama planet. */
+  var PRODUK = /\b((?:Saturn|Jupiter|Venus|Galaxy)(?: by FA Indonesia)?|FA Indonesia)\b/;
+  function pecah(n) {
+    var luar = D.createElement('bdi');
+    n.data.split(new RegExp(PRODUK.source, 'g')).forEach(function (x, i) {
+      if (!x) return;
+      if (i % 2) { var b = D.createElement('bdi'); b.className = 'notranslate'; b.setAttribute('translate', 'no'); b.textContent = '\u00a0' + x + '\u00a0'; luar.appendChild(b); }
+      else { var t = D.createTextNode(x); luar.appendChild(t); if (rapi(x)) ganti(t); }
+    });
+    n.parentNode.replaceChild(luar, n);
+  }
   function jaga(n) {
     if (ISTILAH.test(rapi(n.data))) { kunci(n); return; }
     if (src !== 'id') return;
+    if (L === 'zh' && PRODUK.test(n.data)) { pecah(n); return; }
+    ganti(n);
+  }
+  function ganti(n) {
     var s = n.data; GANTI.forEach(function (g) { s = s.replace(g[0], g[1]); });
     if (s !== n.data) n.data = /^\s*[A-Z]/.test(n.data) ? s.replace(/^(\s*)([a-z])/, function (_, a, b) { return a + b.toUpperCase(); }) : s;
   }

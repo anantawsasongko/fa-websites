@@ -10,7 +10,7 @@ Idempoten. --dry tanpa menulis. JALANKAN PALING AKHIR (menggantikan fa_lang_glob
 import os, re, json, sys, glob
 from bs4 import BeautifulSoup, Comment
 ROOT = os.path.dirname(os.path.abspath(__file__)); OUT = os.path.join(ROOT, "out", "faindonesia"); B = os.path.join(ROOT, "fa_content", "bahasa")
-V = "20261224e"; DRY = "--dry" in sys.argv
+V = "20261224f"; DRY = "--dry" in sys.argv
 TAG = '<script defer id="fa-lang-js" src="/js/fa-lang.js?v=%s"></script>' % V
 INTI = ["/", "/layanan/", "/pendampingan-pendanaan/", "/jasa-pendampingan-audit/", "/konsultan-manajemen/", "/apps/"]
 UI = '<script>window.__ui=function(k){return ({id:{copy:"Salin",copied:"Tersalin",selected:"Terpilih"},en:{copy:"Copy",copied:"Copied",selected:"Selected"},zh:{copy:"复制",copied:"已复制",selected:"已选中"}}[(document.documentElement.lang||"id").slice(0,2)]||{copy:"Salin",copied:"Tersalin",selected:"Terpilih"})[k]};</script>'
@@ -42,7 +42,7 @@ for sel in ("nav.fx5", "footer", "dialog", ".modal"):
 # kalimat panjang tidak ambigu: berlaku di semua halaman, bukan hanya halaman asalnya
 for d in [T, *lama.values(), *khusus.values()]:
     for k, v in d.items():
-        if len(k) >= 25: umum.setdefault(k, v)
+        if len(k) >= 25 or re.search(r"\b(Saturn|Jupiter|Venus|Galaxy|Apps)\b", k): umum.setdefault(k, v)
 hal, kurang = {}, {}
 for u in INTI + [x for x in khusus if x not in INTI]:
     d = dict(lama["/layanan/"] if u != "/galaxy/" else lama[u]); d.update({k: v for k, v in T.items() if u != "/galaxy/"}); d.update(khusus.get(u, {})); o = {}
