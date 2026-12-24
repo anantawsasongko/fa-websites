@@ -1,26 +1,3 @@
-# Cloudflare Pages. www -> apex diatur lewat Redirect Rule di zone faindonesia.co.id.
-# FA Apps digabung ke project ini saat deploy (folder audit-ready, saturn, cek-psak-118).
-/saturnus/*      /saturn/:splat      301
-/jupiter/*       /audit-ready/:splat 301
-/unduhan/*       /buku/#unduhan      301
-/unduhan         /buku/#unduhan      301
-# lepas24 (fa_lepas_kap_kja_20261224.py)
-/kap-dhn/ /jasa-pendampingan-audit/ 301
-/kap-dhn /jasa-pendampingan-audit/ 301
-/kja-farhani/ /jasa-penyusunan-laporan-keuangan/ 301
-/kja-farhani /jasa-penyusunan-laporan-keuangan/ 301
-/files/fa-consult-outsourcing-laporan-keuangan.pdf /jasa-laporan-keuangan-bulanan/ 302
-/files/fa-consult-laporan-pajak-sistem.pdf /jasa-penyusunan-laporan-keuangan/ 302
-# /lepas24
-/files/fa-psak118-*  /bayar/?produk=psak118-kit  302
-/files/*      https://faindonesia-apps.pages.dev/files/:splat        302
-# fa-kw
-/konsultan-ipo/ /konsultan-persiapan-ipo/ 301
-/konsultan-ipo /konsultan-persiapan-ipo/ 301
-/jasa-laporan-keuangan/ /jasa-penyusunan-laporan-keuangan/ 301
-/jasa-laporan-keuangan /jasa-penyusunan-laporan-keuangan/ 301
-/akuntan-publik-terdekat/ /jasa-pendampingan-audit/ 301
-# /fa-kw
 # lipat24
 /artikel/ahli-akuntansi-di-penyidikan-dan-persidangan/ /artikel/metode-menghitung-kerugian-keuangan/#ahli-akuntansi-di-penyidikan-dan-persidangan 301
 /artikel/ahli-akuntansi-di-penyidikan-dan-persidangan /artikel/metode-menghitung-kerugian-keuangan/#ahli-akuntansi-di-penyidikan-dan-persidangan 301
@@ -199,3 +176,26 @@
 /laporan-keuangan-yayasan-sekolah/ /jasa-penyusunan-laporan-keuangan/#lk-yayasan-sekolah 301
 /laporan-keuangan-yayasan-sekolah /jasa-penyusunan-laporan-keuangan/#lk-yayasan-sekolah 301
 # /lipat24
+# Cloudflare Pages. www -> apex diatur lewat Redirect Rule di zone faindonesia.co.id.
+# FA Apps digabung ke project ini saat deploy (folder audit-ready, saturn, cek-psak-118).
+/saturnus/*      /saturn/:splat      301
+/jupiter/*       /audit-ready/:splat 301
+/unduhan/*       /buku/#unduhan      301
+/unduhan         /buku/#unduhan      301
+# lepas24 (fa_lepas_kap_kja_20261224.py)
+/kap-dhn/ /jasa-pendampingan-audit/ 301
+/kap-dhn /jasa-pendampingan-audit/ 301
+/kja-farhani/ /jasa-penyusunan-laporan-keuangan/ 301
+/kja-farhani /jasa-penyusunan-laporan-keuangan/ 301
+/files/fa-consult-outsourcing-laporan-keuangan.pdf /jasa-laporan-keuangan-bulanan/ 302
+/files/fa-consult-laporan-pajak-sistem.pdf /jasa-penyusunan-laporan-keuangan/ 302
+# /lepas24
+/files/fa-psak118-*  /bayar/?produk=psak118-kit  302
+/files/*      https://faindonesia-apps.pages.dev/files/:splat        302
+# fa-kw
+/konsultan-ipo/ /konsultan-persiapan-ipo/ 301
+/konsultan-ipo /konsultan-persiapan-ipo/ 301
+/jasa-laporan-keuangan/ /jasa-penyusunan-laporan-keuangan/ 301
+/jasa-laporan-keuangan /jasa-penyusunan-laporan-keuangan/ 301
+/akuntan-publik-terdekat/ /jasa-pendampingan-audit/ 301
+# /fa-kw

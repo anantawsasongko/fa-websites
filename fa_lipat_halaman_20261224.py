@@ -344,7 +344,8 @@ tulis(p, s)
 # redirect: _redirects (path di luar worker) + worker
 p = os.path.join(OUT, "_redirects"); s = baca(p)
 s = re.sub(r"# lipat24\n.*?# /lipat24\n", "", s, flags=re.S)
-s = s.rstrip("\n") + "\n# lipat24\n" + "".join("%s %s#%s 301\n%s %s#%s 301\n" % (u, *PETA[u], u.rstrip("/"), *PETA[u]) for u in sorted(PETA)) + "# /lipat24\n"
+# DI ATAS semua baris wildcard: Cloudflare menghitung aturan sesudah wildcard pertama sebagai dinamis (maks 100, sisanya diabaikan)
+s = "# lipat24\n" + "".join("%s %s#%s 301\n%s %s#%s 301\n" % (u, *PETA[u], u.rstrip("/"), *PETA[u]) for u in sorted(PETA)) + "# /lipat24\n" + s
 s = s.replace("/akuntan-publik-terdekat/ /akuntan-terdekat/ 301", "/akuntan-publik-terdekat/ /jasa-pendampingan-audit/ 301")
 tulis(p, s)
 p = os.path.join(OUT, "_worker.js"); s = baca(p)

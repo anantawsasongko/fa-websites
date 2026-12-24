@@ -1294,3 +1294,4 @@ Urutan setelah `fa_saturn_kop`: `fa_saturn_form5`, `fa_saturn_nce`, `fa_saturn_e
   4. `fa_bahasa_20261224.py` paling akhir (V 20261224h; terjemahan baru di khusus.json dan tambahan.json).
 - Menambah atau mengubah lipatan: edit peta.py atau isi.json lalu jalankan ulang nomor 1.
 - Uji: 678 muatan (FA semua sitemap, CA 113 kota) di 1280 dan 375 dengan semua lipatan dibuka: 0 scroll horizontal, 0 error JS; semua link internal dan anchor hidup; 12.277 URL lama semuanya berakhir di halaman hidup.
+- PELAJARAN _redirects: aturan statis harus DI ATAS baris wildcard pertama. Sesudah wildcard, semua aturan dihitung dinamis (maks 100) dan sisanya diabaikan diam-diam. Terjadi di push pertama c9ef1cb67 (sebagian artikel dan /indonesia-timur/ sempat 404), diperbaiki di push berikutnya.
