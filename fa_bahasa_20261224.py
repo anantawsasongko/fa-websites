@@ -10,7 +10,7 @@ Idempoten. --dry tanpa menulis. JALANKAN PALING AKHIR (menggantikan fa_lang_glob
 import os, re, json, sys, glob
 from bs4 import BeautifulSoup, Comment
 ROOT = os.path.dirname(os.path.abspath(__file__)); OUT = os.path.join(ROOT, "out", "faindonesia"); B = os.path.join(ROOT, "fa_content", "bahasa")
-V = "20261224b"; DRY = "--dry" in sys.argv
+V = "20261224d"; DRY = "--dry" in sys.argv
 TAG = '<script defer id="fa-lang-js" src="/js/fa-lang.js?v=%s"></script>' % V
 INTI = ["/", "/layanan/", "/pendampingan-pendanaan/", "/jasa-pendampingan-audit/", "/konsultan-manajemen/", "/apps/"]
 UI = '<script>window.__ui=function(k){return ({id:{copy:"Salin",copied:"Tersalin",selected:"Terpilih"},en:{copy:"Copy",copied:"Copied",selected:"Selected"},zh:{copy:"复制",copied:"已复制",selected:"已选中"}}[(document.documentElement.lang||"id").slice(0,2)]||{copy:"Salin",copied:"Tersalin",selected:"Terpilih"})[k]};</script>'
@@ -39,13 +39,17 @@ for sel in ("nav.fx5", "footer", "dialog", ".modal"):
     for e in S.select(sel):
         for t in teks(e):
             if t in T: umum[t] = T[t]
+# kalimat panjang tidak ambigu: berlaku di semua halaman, bukan hanya halaman asalnya
+for d in [T, *lama.values(), *khusus.values()]:
+    for k, v in d.items():
+        if len(k) >= 25: umum.setdefault(k, v)
 hal, kurang = {}, {}
-for u in INTI + ["/galaxy/"]:
+for u in INTI + [x for x in khusus if x not in INTI]:
     d = dict(lama["/layanan/"] if u != "/galaxy/" else lama[u]); d.update({k: v for k, v in T.items() if u != "/galaxy/"}); d.update(khusus.get(u, {})); o = {}
     for t in teks(sup(u).body):
         if t in umum and umum[t] == d.get(t, umum[t]): continue
         if t in d: o[t] = d[t]
-        elif u in INTI and t not in ("ID", "EN"): kurang.setdefault(u, []).append(t)
+        elif t not in ("ID", "EN"): kurang.setdefault(u, []).append(t)
     if u in plus["judul"]: o["#title"] = plus["judul"][u]
     hal[u] = o
 for u, l in kurang.items(): print("BELUM ADA DI KAMUS", u, len(l), *l, sep="\n | ")
@@ -62,6 +66,8 @@ for p in glob.glob(os.path.join(OUT, "**", "index.html"), recursive=True) + glob
     if p.endswith("jasa-pendampingan-audit/index.html"):   # pesan WA tetap berbahasa Indonesia walau halaman diterjemahkan
         t = t.replace("miss.push(x.querySelector('span').textContent)", "miss.push(x.querySelector('span').getAttribute('data-idn')||x.querySelector('span').textContent)")
         t = t.replace("tj=b.classList.contains('on')?'':b.textContent;", "tj=b.classList.contains('on')?'':(b.getAttribute('data-idn')||b.textContent);")
+    # hero /apps/<nama>/: grid inline mengalahkan aturan HP, judul terpotong per suku kata di layar kecil
+    t = t.replace('class="pa16-orb" style="grid-template-columns:minmax(0,1.2fr) minmax(0,260px)"', 'class="pa16-orb" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))"')
     if TAG not in t and "<header" in t and "</body>" in t and not p.endswith(os.sep + "saturn" + os.sep + "index.html"):
         t = re.sub(r'<script defer id="fa-lang-js" src="[^"]*"></script>', "", t)
         k = t.rindex("</body>"); t = t[:k] + TAG + t[k:]

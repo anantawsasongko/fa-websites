@@ -1272,3 +1272,11 @@ Urutan setelah `fa_saturn_kop`: `fa_saturn_form5`, `fa_saturn_nce`, `fa_saturn_e
 - `fa_bahasa_20261224.py` (idempoten, --dry, JALANKAN PALING AKHIR; MENGGANTIKAN fa_lang_global_20261114.py, jangan dijalankan lagi). Sumber: `fa_content/bahasa/` (nomor|English|中文). Setiap kali teks halaman inti atau menu berubah: jalankan script, baca baris "BELUM ADA DI KAMUS", tambahkan ke `tambahan.json`. Kalau terlewat, kalimat itu ditangani Google, tidak lagi macet di bahasa Indonesia.
 - Mengubah isi fa-lang.js atau kamus: naikkan V di script dan di fa-lang.js supaya cache browser berganti.
 - Tidak disentuh: app /saturn/ (antarmuka tetap Indonesia), CA, US. Tanpa URL baru; HTML asli dan SEO tidak berubah.
+- Lanjutan 24 Des siang (Bos: "Bereskan sampe bener bener beres"):
+  1. Tombol bahasa ditambah di 13 halaman ber-header `header.bar` (7 kalkulator + TP Doc, /audit-ready/, /cek-psak-118/, /apps/saturn|jupiter|venus/) yang semula terlewat.
+  2. Kamus tertulis bertambah: /ananta-w-sasongko/, /mitra-kap-kja/, /galaxy/, /dr-sigit-riyarto/, /dr-amien-mujib-bahruddin/, judul artikel, dan semua kalimat yang muncul di 5 halaman atau lebih (`khusus.json`, `tambahan.json`). Kalimat 25 huruf ke atas berlaku lintas halaman. Nama kota dan provinsi dikunci (Google mengubah Batu jadi "Stone"). Tanggal diformat oleh kode.
+  3. Halaman yang masih lewat Google: singkatan dan istilah ditulis lengkap dulu sebelum diterjemahkan (daftar GANTI di fa-lang.js: KAP, KJA, KKP, RS, LK, plafon, cair, dst.).
+  4. Nilai dropdown (`<option>` tanpa value) dikunci ke bahasa asli, supaya form lead dan RFP tidak mengirim pilihan berbahasa Inggris atau Mandarin ke WA.
+  5. Hero /apps/saturn|jupiter|venus/ di HP tidak lagi terpotong per suku kata.
+  6. Uji: 309 URL x EN/ZH x 1280/375 dengan Google disimulasikan = 0 error JS, 0 scroll horizontal; hasil hitung 25 kalkulator sama di tiga bahasa.
+
