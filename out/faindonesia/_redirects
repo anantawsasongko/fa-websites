@@ -4,6 +4,14 @@
 /jupiter/*       /audit-ready/:splat 301
 /unduhan/*       /buku/#unduhan      301
 /unduhan         /buku/#unduhan      301
+# lepas24 (fa_lepas_kap_kja_20261224.py)
+/kap-dhn/ /jasa-pendampingan-audit/ 301
+/kap-dhn /jasa-pendampingan-audit/ 301
+/kja-farhani/ /jasa-penyusunan-laporan-keuangan/ 301
+/kja-farhani /jasa-penyusunan-laporan-keuangan/ 301
+/files/fa-consult-outsourcing-laporan-keuangan.pdf /jasa-laporan-keuangan-bulanan/ 302
+/files/fa-consult-laporan-pajak-sistem.pdf /jasa-penyusunan-laporan-keuangan/ 302
+# /lepas24
 /files/fa-psak118-*  /bayar/?produk=psak118-kit  302
 /files/*      https://faindonesia-apps.pages.dev/files/:splat        302
 # fa-kw

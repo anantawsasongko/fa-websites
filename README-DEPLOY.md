@@ -1240,3 +1240,15 @@ Urutan setelah `fa_saturn_kop`: `fa_saturn_form5`, `fa_saturn_nce`, `fa_saturn_e
 ### PDF pratinjau terlindungi (21 Des 2026)
 - `fa_saturn_lihat_aman_20261221.py`: semua PDF di `/saturn/lihat/` (tombol Lihat) dibuat tidak bisa dicopy dan tidak bisa dikonversi. Teks jadi garis vektor (tidak ada lapisan teks), tekstur kertas sekuriti vektor berulang (tanpa tulisan watermark), dikunci AES-256 (buka tanpa password; copy, ekstrak, edit, cetak resolusi tinggi dilarang). Uji: 129 PDF nol teks; OCR Tesseract 300 dpi pada 8 sampel acak 0 sampai 1 persen kata. Total 15 MB jadi 24 MB (bentuk huruf disimpan sekali dan dipakai ulang).
 - Urutan wajib: `fa_saturn_buka_20261219.py` (membuat ulang PDF polos) lalu `fa_saturn_lihat_aman_20261221.py`. Butuh `pymupdf` dan `pikepdf`. Idempoten lewat penanda Producer.
+
+## 24 Des 2026: Afiliasi KAP DHN & Rekan dan KJA Farhani K.N. dilepas dari situs FA
+- Bos 24 Des: situs FA tidak lagi terafiliasi KAP DHN dan KJA Farhani, logo dihapus; foto dan profil pribadi Dwi dan Farhani tetap. Alasan: Bos menyiapkan KAP sendiri.
+- `fa_lepas_kap_kja_20261224.py` (idempoten, --dry, JALANKAN PALING AKHIR untuk FA, sesudah shared/dhn, build.py, prep.py, dan semua script lain; script lama masih menulis nama kantor). Berlaku untuk halaman FA yang tersaji (303 file + llms.txt). Halaman beku yang sudah 301 di worker TIDAK diubah; bila redirect-nya dicabut, jalankan ulang script ini dulu.
+  1. Nama kantor, izin KMK kantor, logo, dan PA Global diganti sebutan netral: "KAP terdaftar OJK", "KJA berizin". Dua kartu kantor jadi dua kartu layanan tanpa logo; tombol WA tetap. Menu dan footer: link dua kantor dibuang, "Tim dan Izin" jadi "Tim Kami".
+  2. /kap-dhn/ 301 ke /jasa-pendampingan-audit/, /kja-farhani/ 301 ke /jasa-penyusunan-laporan-keuangan/ (di _redirects, keduanya tidak lewat worker), keluar dari sitemap.xml. kja-farhani.pages.dev masih mengarah ke /kja-farhani/, jadi ikut berakhir di halaman jasa FA.
+  3. /mitra-kap-kja/ (URL tetap) jadi halaman Tim dengan profil tiga orang (#farhani-kautsar-nugraha, #dwi-haryadi-nugraha).
+  4. /jasa-pendampingan-audit/: angka klien audit KAP DHN 2026 (60+, 18 BPR, tabel) dibuang karena bukan klien FA; diganti Pengalaman Pendampingan FA (anonim, isi lama dari /kap-dhn/).
+  5. /buku/: dua brosur lama yang memuat logo atau nama KJA dibuang; URL file-nya dialihkan ke halaman jasa.
+- ATURAN BARU: jangan menulis nama atau logo KAP DHN, PA Global, KKP DHN, dan KJA Farhani di faindonesia.co.id. KAP milik Bos belum boleh disebut sampai izin AP dan izin usaha KAP terbit.
+- BELUM: ca. dan us.faindonesia.co.id masih menyebut kedua kantor (di luar permintaan 24 Des).
+- Cek: JSON-LD valid semua, rerun --dry 0, gambar rusak 0, Playwright 13 halaman x 1280 dan 375, layout_check LAYOUT OK.
