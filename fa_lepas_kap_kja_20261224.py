@@ -205,6 +205,9 @@ def khusus(u, t):
         t = re.sub(r'(<b>Audit</b>)KAP DHN (?:&amp;|&) Rekan mengaudit', r"\1KAP mengaudit", t)
         t = re.sub(r'KAP DHN (?:&amp;|&) Rekan, kantor akuntan publik terdaftar OJK, untuk audit laporan keuangan, termasuk', "KAP yang terdaftar OJK dan berikatan langsung dengan perusahaan Anda, termasuk", t)
         t = t.replace("/img/og-page/mitra-kap-kja.jpg", "/img/og/fa-indonesia-og.jpg")
+    if u == TIM:
+        t = t.replace("Tim dan Izin Praktik: Audit, Laporan Keuangan, Pajak", "Tim FA Indonesia: Audit, Laporan Keuangan, Pendanaan")
+        t = t.replace('<p class="eyebrow">Tim · Audit, Laporan Keuangan, dan Pajak</p>', "")
     return t
 
 
