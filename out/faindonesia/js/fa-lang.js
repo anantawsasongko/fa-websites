@@ -6,7 +6,7 @@
    HTML asli tidak berubah, jadi SEO tidak terpengaruh. */
 (function () {
   if (window.__faLang) return; window.__faLang = 1;
-  var KEY = 'fa-lang', V = '20261224d', D = document, H = D.documentElement;
+  var KEY = 'fa-lang', V = '20261224e', D = document, H = D.documentElement;
   var GT = { id: 'id', en: 'en', zh: 'zh-CN' };
   var src = (H.lang || 'id').slice(0, 2).toLowerCase(), pick = null;
   try { pick = localStorage.getItem(KEY); } catch (e) {}
@@ -46,7 +46,7 @@
       hr.appendChild(box);
       if (getComputedStyle(box).display !== 'flex') {
         var s = D.createElement('style');
-        s.textContent = 'header.bar .hright{margin-left:auto;padding-left:14px;flex:none}@media(max-width:820px){header.bar .wrap>:first-child{order:-2}header.bar .wrap>.hright{order:-1;margin-left:auto}}header .lang{display:flex;border:1px solid rgba(128,128,128,.45);border-radius:2px;overflow:hidden;flex:none}header .lang button{all:unset;cursor:pointer;font-size:11px;letter-spacing:.06em;padding:6px 9px;opacity:.75}header .lang button[aria-pressed="true"]{background:#111;color:#fff;opacity:1}@media(max-width:520px){header.nav .btn.wa{white-space:nowrap;font-size:12px!important;padding:8px 11px!important}header.nav .w{gap:8px!important}header.nav .brand img{width:96px!important;height:auto!important}header .lang button{padding:6px 6px;white-space:nowrap}}';
+        s.textContent = 'header .lang button{white-space:nowrap}header.nav .btn.wa,header.nav .pill a{white-space:nowrap}@media(max-width:1100px){header.nav .pill{display:none}}header.bar .hright{margin-left:auto;padding-left:14px;flex:none}@media(max-width:820px){header.bar .wrap>:first-child{order:-2}header.bar .wrap>.hright{order:-1;margin-left:auto}}header .lang{display:flex;border:1px solid rgba(128,128,128,.45);border-radius:2px;overflow:hidden;flex:none}header .lang button{all:unset;cursor:pointer;font-size:11px;letter-spacing:.06em;padding:6px 9px;opacity:.75}header .lang button[aria-pressed="true"]{background:#111;color:#fff;opacity:1}@media(max-width:520px){header.nav .btn.wa{white-space:nowrap;font-size:12px!important;padding:8px 11px!important}header.nav .w{gap:8px!important}header.nav .brand img{width:96px!important;height:auto!important}header .lang button{padding:6px 6px;white-space:nowrap}}';
         D.head.appendChild(s);
       }
     }
