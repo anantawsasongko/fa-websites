@@ -1,0 +1,770 @@
+{
+"/apps/": {
+"Produk 04 · FA Apps": [
+"Product 04 · FA Apps",
+"产品 04 · FA 应用"
+],
+"FA Apps: Empat Aplikasi dari Pekerjaan Keuangan Sehari-hari": [
+"FA Apps: Four Apps Born from Everyday Finance Work",
+"FA 应用：源自日常财务工作的四款应用"
+],
+"Dibuat tim FA Indonesia dari pekerjaan yang kami lakukan untuk klien: menyusun laporan keuangan, mendampingi audit, dan menyiapkan pendanaan.": [
+"Built by the FA Indonesia team from the work we do for clients: preparing financial statements, supporting audits, and preparing funding.",
+"由 FA Indonesia 团队根据服务客户的实际工作打造：编制财务报表、陪同审计、筹备融资。"
+],
+"Buka Jupiter by FA Indonesia": [
+"Open Jupiter by FA Indonesia",
+"打开 Jupiter by FA Indonesia"
+],
+"Tanya soal FA Apps": [
+"Ask about FA Apps",
+"咨询 FA 应用"
+],
+"Empat aplikasi, satu ekosistem": [
+"Four apps, one ecosystem",
+"四款应用，一个生态"
+],
+"Peta Apps by FA Indonesia": [
+"Apps Map by FA Indonesia",
+"FA Indonesia 应用地图"
+],
+"Pakai sebagai SIM lengkap yang saling tersambung, atau ambil eceran satu alat sesuai kebutuhan.": [
+"Use it as a complete, connected information system, or pick a single tool as needed.",
+"可作为互相连接的完整信息系统使用，也可按需选用单个工具。"
+],
+"Saturn by FA Indonesia": [
+"Saturn by FA Indonesia",
+"Saturn by FA Indonesia"
+],
+"Audit dan KAP": [
+"Audit and Audit Firms",
+"审计与会计师事务所"
+],
+"16 alat": [
+"16 tools",
+"16 个工具"
+],
+"Jupiter by FA Indonesia": [
+"Jupiter by FA Indonesia",
+"Jupiter by FA Indonesia"
+],
+"Penyusunan LK dan Sistem Informasi": [
+"Financial Statement Preparation and Information Systems",
+"财务报表编制与信息系统"
+],
+"12 alat": [
+"12 tools",
+"12 个工具"
+],
+"Venus by FA Indonesia": [
+"Venus by FA Indonesia",
+"Venus by FA Indonesia"
+],
+"Alat Bantu Keputusan": [
+"Decision Support Tools",
+"决策辅助工具"
+],
+"14 alat": [
+"14 tools",
+"14 个工具"
+],
+"Galaxy by FA Indonesia": [
+"Galaxy by FA Indonesia",
+"Galaxy by FA Indonesia"
+],
+"Tutorial dan Metodologi": [
+"Tutorials and Methodology",
+"教程与方法论"
+],
+"by FA Indonesia": [
+"by FA Indonesia",
+"by FA Indonesia"
+],
+"Audit dari penerimaan perikatan sampai opini, dalam satu jejak.": [
+"Audit from engagement acceptance to opinion, in one trail.",
+"从承接业务到出具意见，审计全程留痕。"
+],
+"SIM Lengkap": [
+"Complete System",
+"完整系统"
+],
+"Semua modul tersambung dalam satu perusahaan atau engagement, data mengalir dari modul ke modul.": [
+"All modules connected within one company or engagement, with data flowing from module to module.",
+"所有模块在同一公司或项目内互相连接，数据在模块之间流转。"
+],
+"Penerimaan perikatan": [
+"Engagement acceptance",
+"业务承接"
+],
+"Materialitas": [
+"Materiality",
+"重要性水平"
+],
+"Walkthrough SCOT": [
+"SCOT walkthrough",
+"SCOT 穿行测试"
+],
+"ITGC (baru)": [
+"ITGC (new)",
+"ITGC（新）"
+],
+"Penilaian risiko berwarna": [
+"Color-coded risk assessment",
+"颜色标示的风险评估"
+],
+"Uji pengendalian": [
+"Tests of controls",
+"控制测试"
+],
+"Prosedur substantif per akun": [
+"Substantive procedures per account",
+"各科目实质性程序"
+],
+"Uji jurnal X-2": [
+"X-2 journal testing",
+"X-2 分录测试"
+],
+"Review note": [
+"Review notes",
+"复核意见"
+],
+"Sign-off 5 tingkat": [
+"5-level sign-off",
+"五级签核"
+],
+"Opini dan LAI": [
+"Opinion and auditor’s report",
+"审计意见与审计报告"
+],
+"Pustaka kertas kerja Excel": [
+"Excel working paper library",
+"Excel 工作底稿库"
+],
+"PMPJ (baru)": [
+"Client due diligence, PMPJ (new)",
+"客户尽职调查 PMPJ（新）"
+],
+"Jam audit Pelita (baru)": [
+"Pelita audit hours (new)",
+"Pelita 审计工时（新）"
+],
+"Budget audit (baru)": [
+"Audit budget (new)",
+"审计预算（新）"
+],
+"Template opini WTM, WDP, TW, TMP (baru)": [
+"Opinion templates: unqualified, qualified, adverse, disclaimer (new)",
+"意见模板：无保留、保留、否定、无法表示（新）"
+],
+"Eceran": [
+"Single Tools",
+"单个工具"
+],
+"Satu alat untuk satu kebutuhan. Langsung dipakai, hasil ringkas gratis.": [
+"One tool for one need. Use it right away; summary results are free.",
+"一个需求对应一个工具。即开即用，简要结果免费。"
+],
+"Modul ITGC": [
+"ITGC Module",
+"ITGC 模块"
+],
+"FA": [
+"FA",
+"FA"
+],
+"Template KAP: PMPJ, Jam, Budget, Opini": [
+"Audit Firm Templates: PMPJ, Hours, Budget, Opinion",
+"事务所模板：PMPJ、工时、预算、意见"
+],
+"Cek Wajib Audit": [
+"Mandatory Audit Check",
+"法定审计检测"
+],
+"CA": [
+"CA",
+"CA"
+],
+"Kertas Kerja PSAK": [
+"PSAK Working Papers",
+"PSAK 工作底稿"
+],
+"US": [
+"US",
+"US"
+],
+"Buka Saturn": [
+"Open Saturn",
+"打开 Saturn"
+],
+"Peta Saturn": [
+"Saturn Map",
+"Saturn 地图"
+],
+"Dari buku besar ke laporan keuangan siap audit, SOP, dan sistem informasi.": [
+"From the general ledger to audit-ready financial statements, SOPs, and information systems.",
+"从总账到可供审计的财务报表、标准作业流程与信息系统。"
+],
+"Import buku besar atau Excel": [
+"Import general ledger or Excel",
+"导入总账或 Excel"
+],
+"Mapping COA": [
+"COA mapping",
+"会计科目映射"
+],
+"Neraca saldo tied-up": [
+"Tied-up trial balance",
+"勾稽一致的试算平衡表"
+],
+"LK PSAK, SAK EP, SAK EMKM": [
+"Financial statements under PSAK, SAK EP, SAK EMKM",
+"PSAK、SAK EP、SAK EMKM 财务报表"
+],
+"CALK": [
+"Notes to the financial statements",
+"财务报表附注"
+],
+"Lead schedule": [
+"Lead schedules",
+"导引表"
+],
+"Checklist PBC": [
+"PBC checklist",
+"PBC 资料清单"
+],
+"Generator SOP (baru)": [
+"SOP Generator (new)",
+"SOP 生成器（新）"
+],
+"Bagan alir dan RACI": [
+"Flowcharts and RACI",
+"流程图与 RACI"
+],
+"Struktur akun (COA)": [
+"Chart of accounts (COA)",
+"会计科目表（COA）"
+],
+"Penyusutan dan pajak tangguhan": [
+"Depreciation and deferred tax",
+"折旧与递延所得税"
+],
+"Generator SOP dan Sistem Informasi": [
+"SOP and Information System Generator",
+"SOP 与信息系统生成器"
+],
+"Penyusutan Fiskal": [
+"Fiscal Depreciation",
+"税务折旧"
+],
+"PPh 21 TER": [
+"Employee Income Tax (PPh 21 TER)",
+"员工所得税（PPh 21 TER）"
+],
+"PPh Badan dan UMKM": [
+"Corporate and Small Business Income Tax",
+"企业及中小微企业所得税"
+],
+"Potput dan PPN": [
+"Withholding Tax and VAT",
+"预扣税与增值税"
+],
+"TP Doc": [
+"TP Doc",
+"转让定价文档"
+],
+"LK Siap Bank dari Mutasi Rekening": [
+"Bank-Ready Financial Statements from Account Transactions",
+"由银行流水生成银行适用的财务报表"
+],
+"Kalender Kewajiban Lapor": [
+"Reporting Obligations Calendar",
+"申报义务日历"
+],
+"Contoh Buku Besar dan Neraca Saldo": [
+"Sample General Ledger and Trial Balance",
+"总账与试算平衡表示例"
+],
+"Buka Jupiter": [
+"Open Jupiter",
+"打开 Jupiter"
+],
+"Peta Jupiter": [
+"Jupiter Map",
+"Jupiter 地图"
+],
+"Venus": [
+"Venus",
+"Venus"
+],
+"Kumpulan alat bantu: valuasi, kredit, kesehatan keuangan, dan biaya.": [
+"A set of tools for valuation, credit, financial health, and costs.",
+"估值、信贷、财务健康与成本的工具集合。"
+],
+"Valuasi DCF dan WACC": [
+"DCF and WACC valuation",
+"DCF 与 WACC 估值"
+],
+"Valuasi rumah sakit": [
+"Hospital valuation",
+"医院估值"
+],
+"Kapasitas kredit": [
+"Credit capacity",
+"信贷能力"
+],
+"DSCR": [
+"DSCR",
+"DSCR"
+],
+"Cicilan dan biaya kredit": [
+"Installments and credit costs",
+"分期与信贷成本"
+],
+"Simulasi plafon": [
+"Credit limit simulation",
+"授信额度模拟"
+],
+"Rasio dan Altman Z": [
+"Ratios and Altman Z",
+"比率与 Altman Z"
+],
+"Bankability index": [
+"Bankability index",
+"Bankability index"
+],
+"Kesiapan pendanaan": [
+"Funding readiness",
+"融资准备度"
+],
+"Kelayakan IPO": [
+"IPO eligibility",
+"IPO 可行性"
+],
+"Unit cost ABC RS": [
+"Hospital ABC unit cost",
+"医院 ABC 单位成本"
+],
+"ABC-VEN obat": [
+"ABC-VEN for medicines",
+"药品 ABC-VEN"
+],
+"Koding INA-CBG": [
+"INA-CBG coding",
+"INA-CBG 编码"
+],
+"AI analis RS": [
+"AI hospital analyst",
+"AI 医院分析师"
+],
+"Valuasi DCF": [
+"DCF Valuation",
+"DCF 估值"
+],
+"Valuasi Rumah Sakit": [
+"Hospital Valuation",
+"医院估值"
+],
+"Kapasitas Kredit": [
+"Credit Capacity",
+"信贷能力"
+],
+"Cicilan Pinjaman": [
+"Loan Installments",
+"贷款分期"
+],
+"Plafon Kredit Usaha": [
+"Business Credit Limit",
+"企业授信额度"
+],
+"Kesiapan Pendanaan": [
+"Funding Readiness",
+"融资准备度"
+],
+"Toolkit Rumah Sakit": [
+"Hospital Toolkit",
+"医院工具包"
+],
+"Screening Siap Kredit": [
+"Credit Readiness Screening",
+"信贷准备度筛查"
+],
+"Buka Venus": [
+"Open Venus",
+"打开 Venus"
+],
+"Peta Venus": [
+"Venus Map",
+"Venus 地图"
+],
+"Tutorial tiap aplikasi dan metodologi di balik setiap angka.": [
+"Tutorials for each app and the methodology behind every number.",
+"各应用的教程，以及每个数字背后的方法论。"
+],
+"Tutorial Saturn": [
+"Saturn Tutorial",
+"Saturn 教程"
+],
+"Tutorial ITGC": [
+"ITGC Tutorial",
+"ITGC 教程"
+],
+"Tutorial Jupiter": [
+"Jupiter Tutorial",
+"Jupiter 教程"
+],
+"Tutorial Generator SOP": [
+"SOP Generator Tutorial",
+"SOP 生成器教程"
+],
+"Tutorial Venus": [
+"Venus Tutorial",
+"Venus 教程"
+],
+"Metodologi audit berbasis risiko": [
+"Risk-based audit methodology",
+"风险导向审计方法论"
+],
+"Metodologi ITGC": [
+"ITGC methodology",
+"ITGC 方法论"
+],
+"Pengendalian internal COSO": [
+"COSO internal control",
+"COSO 内部控制"
+],
+"Penyajian PSAK 118": [
+"PSAK 118 presentation",
+"PSAK 118 列报"
+],
+"Legenda warna risiko": [
+"Risk color legend",
+"风险颜色图例"
+],
+"Kamus istilah": [
+"Glossary",
+"词汇表"
+],
+"Linimasa SAK": [
+"SAK timeline",
+"SAK 时间线"
+],
+"Metodologi Audit Saturn": [
+"Saturn Audit Methodology",
+"Saturn 审计方法论"
+],
+"Cek PSAK 118": [
+"PSAK 118 Check",
+"PSAK 118 检测"
+],
+"Standar Audit Ringkas": [
+"Auditing Standards in Brief",
+"审计准则摘要"
+],
+"Update PSAK Terbaru": [
+"Latest PSAK Updates",
+"最新 PSAK 动态"
+],
+"Penerapan PSAK": [
+"PSAK Implementation",
+"PSAK 准则实施"
+],
+"Menghadapi Auditor": [
+"Facing the Auditor",
+"如何应对审计师"
+],
+"Materi dan Studi Kasus": [
+"Materials and Case Studies",
+"资料与案例研究"
+],
+"Jadwal Ujian Profesi": [
+"Professional Exam Schedule",
+"专业考试日程"
+],
+"Cek Izin Praktik": [
+"Practice License Check",
+"执业许可查询"
+],
+"Cek Kebutuhan Jasa": [
+"Service Needs Check",
+"服务需求检测"
+],
+"Buka Galaxy": [
+"Open Galaxy",
+"打开 Galaxy"
+],
+"Peta Galaxy": [
+"Galaxy Map",
+"Galaxy 地图"
+],
+"Cocok untuk": [
+"Best for",
+"适用于"
+],
+"KAP, perusahaan, rumah sakit yang ingin satu sistem rapi": [
+"Audit firms, companies, and hospitals that want one orderly system",
+"希望拥有一套有条理系统的会计师事务所、企业与医院"
+],
+"Kebutuhan sekali jalan: satu hitungan, satu cek, satu dokumen": [
+"One-off needs: one calculation, one check, one document",
+"一次性需求：一次计算、一次检测、一份文件"
+],
+"Data": [
+"Data",
+"数据"
+],
+"Satu engagement atau perusahaan, mengalir antar modul": [
+"One engagement or company, flowing between modules",
+"同一项目或公司，在模块之间流转"
+],
+"Per alat, tersimpan di browser Anda": [
+"Per tool, stored in your browser",
+"按工具分别保存在您的浏览器中"
+],
+"Hasil": [
+"Results",
+"结果"
+],
+"Laporan lengkap, kertas kerja, SOP, jejak sign-off": [
+"Full reports, working papers, SOPs, sign-off trail",
+"完整报告、工作底稿、SOP、签核记录"
+],
+"Hasil ringkas langsung tampil": [
+"Summary results shown immediately",
+"简要结果即时显示"
+],
+"Pendampingan": [
+"Support",
+"辅导"
+],
+"Bisa didampingi tim FA Indonesia": [
+"The FA Indonesia team can support you",
+"可由 FA Indonesia 团队陪同"
+],
+"Tanya lewat WhatsApp bila perlu": [
+"Ask via WhatsApp when needed",
+"如有需要，可通过 WhatsApp 咨询"
+],
+"Empat Aplikasi": [
+"Four Apps",
+"四款应用"
+],
+"Laporan keuangan siap audit": [
+"Audit-ready financial statements",
+"可供审计的财务报表"
+],
+"Perusahaan, bagian akuntansi, dan konsultan yang menyusun laporan keuangan.": [
+"Companies, accounting departments, and consultants who prepare financial statements.",
+"编制财务报表的企业、会计部门与顾问。"
+],
+"Audit Ready": [
+"Audit Ready",
+"Audit Ready"
+],
+"PPh Badan": [
+"Corporate Income Tax",
+"企业所得税"
+],
+"Detail": [
+"Details",
+"详情"
+],
+"Dari buku besar jadi laporan keuangan sesuai PSAK atau SAK EMKM, dengan kontrol tied up dan lead schedule seperti yang diminta auditor.": [
+"From the general ledger to financial statements under PSAK or SAK EMKM, with tie-up controls and lead schedules like the ones auditors ask for.",
+"从总账生成符合 PSAK 或 SAK EMKM 的财务报表，并附审计师所要求的勾稽控制与导引表。"
+],
+"Audit KAP berbasis risiko": [
+"Risk-based audits for audit firms",
+"会计师事务所风险导向审计"
+],
+"KAP, auditor internal, dan akuntan yang menyusun kertas kerja audit.": [
+"Audit firms, internal auditors, and accountants who prepare audit working papers.",
+"编制审计底稿的会计师事务所、内部审计师与会计人员。"
+],
+"Workspace": [
+"Workspace",
+"工作区"
+],
+"Metodologi": [
+"Methodology",
+"方法论"
+],
+"Untuk KAP": [
+"For Audit Firms",
+"会计师事务所专区"
+],
+"Buka Saturn by FA Indonesia": [
+"Open Saturn by FA Indonesia",
+"打开 Saturn by FA Indonesia"
+],
+"Alur perencanaan, penilaian risiko, respons, sampai pelaporan mengikuti Standar Audit IAPI yang merujuk ISA.": [
+"The flow of planning, risk assessment, response, and reporting follows the IAPI Standards on Auditing, which refer to ISA.",
+"计划、风险评估、应对直至报告的流程遵循以 ISA 为参照的 IAPI 审计准则。"
+],
+"Valuasi, kredit, dan biaya": [
+"Valuation, credit, and costs",
+"估值、信贷与成本"
+],
+"Pemilik usaha, direksi, CFO, dan manajemen rumah sakit.": [
+"Business owners, directors, CFOs, and hospital management.",
+"企业主、董事、CFO 与医院管理层。"
+],
+"Unit Cost RS": [
+"Hospital Unit Cost",
+"医院单位成本"
+],
+"Buka Venus by FA Indonesia": [
+"Open Venus by FA Indonesia",
+"打开 Venus by FA Indonesia"
+],
+"Valuasi DCF dan WACC, kapasitas kredit dan DSCR, unit cost rumah sakit, dan kesiapan pendanaan, dihitung dalam hitungan menit.": [
+"DCF and WACC valuation, credit capacity and DSCR, hospital unit cost, and funding readiness, calculated in minutes.",
+"DCF 与 WACC 估值、信贷能力与 DSCR、医院单位成本及融资准备度，几分钟即可算出。"
+],
+"Belajar standar dan membaca hasil": [
+"Learn the standards and read the results",
+"学习准则，读懂结果"
+],
+"Mahasiswa, staf akuntansi, auditor, dan siapa saja yang ingin paham logika di balik angka.": [
+"Students, accounting staff, auditors, and anyone who wants to understand the logic behind the numbers.",
+"学生、会计人员、审计师，以及任何想了解数字背后逻辑的人。"
+],
+"Buka Galaxy by FA Indonesia": [
+"Open Galaxy by FA Indonesia",
+"打开 Galaxy by FA Indonesia"
+],
+"Rujukan SAK dan standar audit, kamus, serta panduan memakai tiga aplikasi lainnya.": [
+"References to SAK and auditing standards, a glossary, and guides to using the other three apps.",
+"SAK 与审计准则参考、词汇表，以及其他三款应用的使用指南。"
+],
+"Tentang layanan ini": [
+"About this service",
+"关于此服务"
+],
+"Dibuat tim FA Indonesia dari pekerjaan yang kami lakukan untuk klien: menyusun laporan keuangan, mendampingi audit, dan menyiapkan pendanaan. Hasil ringkas bisa dicoba langsung di browser, tanpa instalasi dan tanpa akun.": [
+"Built by the FA Indonesia team from the work we do for clients: preparing financial statements, supporting audits, and preparing funding. Summary results can be tried directly in the browser, with no installation and no account.",
+"由 FA Indonesia 团队根据服务客户的实际工作打造：编制财务报表、陪同审计、筹备融资。简要结果可直接在浏览器中试用，无需安装，也无需账户。"
+],
+"Satu Alur, dari Angka Mentah sampai Keputusan": [
+"One Flow, from Raw Numbers to Decisions",
+"一条流程，从原始数字到决策"
+],
+"Angka mentah": [
+"Raw numbers",
+"原始数字"
+],
+"buku besar, rekening koran": [
+"general ledger, bank statements",
+"总账、银行对账单"
+],
+"laporan keuangan siap audit": [
+"audit-ready financial statements",
+"可供审计的财务报表"
+],
+"diperiksa KAP": [
+"examined by an audit firm",
+"由会计师事务所审计"
+],
+"valuasi, kredit, unit cost": [
+"valuation, credit, unit cost",
+"估值、信贷、单位成本"
+],
+"Gratis Dicoba, Lanjut Sesuai Kebutuhan": [
+"Free to Try, Continue as Needed",
+"免费试用，按需继续"
+],
+"Coba Gratis": [
+"Try for Free",
+"免费试用"
+],
+"Laporan Lengkap": [
+"Full Report",
+"完整报告"
+],
+"Dikerjakan Tim FA": [
+"Done by the FA Team",
+"由 FA 团队完成"
+],
+"Hasil ringkas dan kalkulator di browser": [
+"Summary results and calculators in the browser",
+"浏览器中的简要结果与计算器"
+],
+"Tanpa instalasi dan tanpa akun": [
+"No installation and no account",
+"无需安装，无需账户"
+],
+"Template Excel, laporan lengkap, kertas kerja": [
+"Excel templates, full reports, working papers",
+"Excel 模板、完整报告、工作底稿"
+],
+"Dikerjakan dan didampingi tim FA": [
+"Done and supported by the FA team",
+"由 FA 团队完成并陪同"
+],
+"Ketentuan laporan lengkap tampil di halaman tiap aplikasi. Dikerjakan tim:": [
+"Terms for full reports are shown on each app’s page. Done by the team:",
+"完整报告的条款显示于各应用页面。由团队完成："
+],
+"Audit": [
+"Audit",
+"审计"
+],
+"Manajemen": [
+"Management",
+"管理"
+],
+"Apa itu FA Apps?": [
+"What are FA Apps?",
+"什么是 FA 应用？"
+],
+"Kumpulan aplikasi web buatan FA Indonesia untuk pekerjaan akuntansi, audit, pajak, dan keuangan: Jupiter by FA Indonesia untuk laporan keuangan siap audit, Saturn by FA Indonesia untuk audit KAP, Venus by FA Indonesia untuk valuasi, kredit, dan strategi keuangan, serta Galaxy by FA Indonesia untuk belajar standar.": [
+"A set of web apps made by FA Indonesia for accounting, audit, tax, and finance work: Jupiter by FA Indonesia for audit-ready financial statements, Saturn by FA Indonesia for audits by audit firms, Venus by FA Indonesia for valuation, credit, and financial strategy, and Galaxy by FA Indonesia for learning the standards.",
+"FA Indonesia 为会计、审计、税务与财务工作打造的一组网页应用：Jupiter by FA Indonesia 用于可供审计的财务报表，Saturn by FA Indonesia 用于会计师事务所审计，Venus by FA Indonesia 用于估值、信贷与财务策略，Galaxy by FA Indonesia 用于学习准则。"
+],
+"Apakah bisa dicoba gratis?": [
+"Can I try them for free?",
+"可以免费试用吗？"
+],
+"Bisa. Hasil ringkas dan kalkulator dapat dicoba langsung di browser. File yang diunduh, seperti laporan lengkap, template Excel, dan kertas kerja, punya ketentuan sendiri di halaman masing-masing.": [
+"Yes. Summary results and calculators can be tried directly in the browser. Downloadable files, such as full reports, Excel templates, and working papers, have their own terms on their respective pages.",
+"可以。简要结果与计算器可直接在浏览器中试用。可下载的文件，如完整报告、Excel 模板与工作底稿，其条款载于各自页面。"
+],
+"Apakah hasil aplikasi menggantikan auditor atau konsultan?": [
+"Do the app results replace an auditor or consultant?",
+"应用结果能取代审计师或顾问吗？"
+],
+"Tidak. Aplikasi membantu menghitung, merapikan, dan menelusuri angka. Opini audit tetap diterbitkan KAP, dan hasil kalkulator adalah estimasi yang perlu ditinjau sebelum dipakai untuk keputusan atau pelaporan resmi.": [
+"No. The apps help calculate, tidy up, and trace numbers. The audit opinion is still issued by an audit firm, and calculator results are estimates that need review before being used for decisions or official reporting.",
+"不能。应用协助计算、整理与追溯数字。审计意见仍由会计师事务所出具，计算器结果为估算值，用于决策或正式申报前需经复核。"
+],
+"Standar apa yang diikuti?": [
+"Which standards are followed?",
+"遵循哪些准则？"
+],
+"Jupiter by FA Indonesia menyajikan laporan keuangan mengikuti PSAK dan SAK EMKM. Saturn by FA Indonesia mengikuti alur Standar Audit IAPI yang merujuk ISA. Galaxy by FA Indonesia memuat rujukan SAK dan standar audit.": [
+"Jupiter by FA Indonesia presents financial statements under PSAK and SAK EMKM. Saturn by FA Indonesia follows the flow of the IAPI Standards on Auditing, which refer to ISA. Galaxy by FA Indonesia contains references to SAK and auditing standards.",
+"Jupiter by FA Indonesia 依据 PSAK 与 SAK EMKM 列报财务报表。Saturn by FA Indonesia 遵循以 ISA 为参照的 IAPI 审计准则流程。Galaxy by FA Indonesia 收录 SAK 与审计准则参考。"
+],
+"Kalau laporan keuangan saya belum rapi, bisa dikerjakan tim?": [
+"If my financial statements are not in order yet, can the team do them?",
+"如果我的财务报表尚未理清，团队能代为处理吗？"
+],
+"Bisa, lewat Pendampingan Audit atau Pendampingan Pendanaan. Mulai dari konsultasi lewat WhatsApp.": [
+"Yes, through Audit Support or Funding Support. Start with a consultation via WhatsApp.",
+"可以，通过审计辅导或融资辅导服务。先从 WhatsApp 咨询开始。"
+],
+"Coba Dulu, Lihat Hasilnya": [
+"Try It First, See the Results",
+"先试用，看看结果"
+],
+"Mulai dari aplikasi yang paling dekat dengan pekerjaan Anda hari ini.": [
+"Start with the app closest to your work today.",
+"从最贴近您当前工作的应用开始。"
+]
+},
+"/jasa-pendampingan-audit/": {
+"Lainnya": [
+"Other",
+"其他"
+]
+}
+}

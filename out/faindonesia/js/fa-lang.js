@@ -6,7 +6,7 @@
    HTML asli tidak berubah, jadi SEO tidak terpengaruh. */
 (function () {
   if (window.__faLang) return; window.__faLang = 1;
-  var KEY = 'fa-lang', V = '20261224a', D = document, H = D.documentElement;
+  var KEY = 'fa-lang', V = '20261224b', D = document, H = D.documentElement;
   var GT = { id: 'id', en: 'en', zh: 'zh-CN' };
   var src = (H.lang || 'id').slice(0, 2).toLowerCase(), pick = null;
   try { pick = localStorage.getItem(KEY); } catch (e) {}
@@ -105,17 +105,10 @@
     });
     return sisa;
   }
-  var ISTILAH = /\b(FA Indonesia|CariAkuntan|UpdateSAK|Update SAK|Accurance|Jupiter|Saturn|Venus|Galaxy|INA-CBG|KJPP|KAP|KJA|SABH|PSAK|SAK EMKM|SAK EP|SAK|SBU|BPRS|BPR|BPJS|OJK|IAPI|DSCR|SPPG|KDMP|WTP)\b/;
-  function jaga(n) {
-    var s = n.data; if (!ISTILAH.test(s)) return;
-    var p = n.parentNode, luar = D.createElement('bdi');
-    s.split(new RegExp(ISTILAH.source, 'g')).forEach(function (x, i) {
-      if (!x) return;
-      if (i % 2) { var b = D.createElement('bdi'); b.className = 'notranslate'; b.setAttribute('translate', 'no'); b.textContent = x; luar.appendChild(b); }
-      else luar.appendChild(D.createTextNode(x));
-    });
-    p.replaceChild(luar, n);
-  }
+  /* Istilah yang berdiri sendiri (sel tabel, tombol, label) dikunci: tanpa konteks, Google mengubah KAP jadi "hood".
+     Di dalam kalimat dibiarkan utuh supaya susunan dan spasinya benar. */
+  var ISTILAH = /^(?:(?:by|FA Indonesia|FA Apps|FA|CariAkuntan|UpdateSAK|Update SAK|Accurance|Jupiter|Saturn|Venus|Galaxy|INA-CBG|KJPP|KAP|KJA|SABH|PSAK|SAK EMKM|SAK EP|SAK|SBU|BPRS|BPR|BPJS|OJK|IAPI|DSCR|SPPG|KDMP|WTP|[\d()]+)[\s,.:\/·&]*)+$/;
+  function jaga(n) { if (ISTILAH.test(rapi(n.data))) kunci(n); }
   function google() {
     cookie('/' + src + '/' + GT[L]);
     var st = D.createElement('style');

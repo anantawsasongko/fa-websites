@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """24 Des 2026 (Bos: "English Indonesia Mandarin situs FA rusak. Selesaikan").
 Satu mesin bahasa untuk semua halaman FA: js/fa-lang.js + kamus js/fa-i18n.json.
-Sumber kamus: fa_content/bahasa/{urutan.json,a.txt,b.txt,lama.json,tambahan.json}.
+Sumber kamus: fa_content/bahasa/{urutan.json,a.txt,b.txt,lama.json,tambahan.json,khusus.json (khusus satu halaman, menang atas yang lain)}.
  - urutan.json: teks Indonesia; a.txt/b.txt: nomor|English|中文 ("nomor|=" berarti sama di semua bahasa)
  - lama.json: kamus I18N lama /layanan/ dan /galaxy/ yang masih cocok; tambahan.json: teks buatan JS, judul tab, pola
 Kamus per halaman hanya memuat teks yang benar-benar ada di halaman itu. Teks baru yang belum ada di kamus otomatis
@@ -10,9 +10,9 @@ Idempoten. --dry tanpa menulis. JALANKAN PALING AKHIR (menggantikan fa_lang_glob
 import os, re, json, sys, glob
 from bs4 import BeautifulSoup, Comment
 ROOT = os.path.dirname(os.path.abspath(__file__)); OUT = os.path.join(ROOT, "out", "faindonesia"); B = os.path.join(ROOT, "fa_content", "bahasa")
-V = "20261224a"; DRY = "--dry" in sys.argv
+V = "20261224b"; DRY = "--dry" in sys.argv
 TAG = '<script defer id="fa-lang-js" src="/js/fa-lang.js?v=%s"></script>' % V
-INTI = ["/", "/layanan/", "/pendampingan-pendanaan/", "/jasa-pendampingan-audit/", "/konsultan-manajemen/"]
+INTI = ["/", "/layanan/", "/pendampingan-pendanaan/", "/jasa-pendampingan-audit/", "/konsultan-manajemen/", "/apps/"]
 UI = '<script>window.__ui=function(k){return ({id:{copy:"Salin",copied:"Tersalin",selected:"Terpilih"},en:{copy:"Copy",copied:"Copied",selected:"Selected"},zh:{copy:"复制",copied:"已复制",selected:"已选中"}}[(document.documentElement.lang||"id").slice(0,2)]||{copy:"Salin",copied:"Tersalin",selected:"Terpilih"})[k]};</script>'
 rapi = lambda t: re.sub(r"\s+", " ", t).strip()
 baca = lambda f: json.load(open(os.path.join(B, f), encoding="utf-8"))
@@ -32,7 +32,7 @@ urut, T = baca("urutan.json"), {}
 for f in ("a.txt", "b.txt"):
     for l in open(os.path.join(B, f), encoding="utf-8"):
         c = l.rstrip("\n").split("|"); i = int(c[0]); T[urut[i]] = [urut[i]] * 2 if c[1] == "=" else c[1:3]
-lama, plus = baca("lama.json"), baca("tambahan.json")
+lama, plus, khusus = baca("lama.json"), baca("tambahan.json"), baca("khusus.json")
 T.update(plus["umum"])
 S = sup("/"); umum = dict(plus["umum"])
 for sel in ("nav.fx5", "footer", "dialog", ".modal"):
@@ -41,7 +41,7 @@ for sel in ("nav.fx5", "footer", "dialog", ".modal"):
             if t in T: umum[t] = T[t]
 hal, kurang = {}, {}
 for u in INTI + ["/galaxy/"]:
-    d = dict(lama["/layanan/"] if u != "/galaxy/" else lama[u]); d.update({k: v for k, v in T.items() if u != "/galaxy/"}); o = {}
+    d = dict(lama["/layanan/"] if u != "/galaxy/" else lama[u]); d.update({k: v for k, v in T.items() if u != "/galaxy/"}); d.update(khusus.get(u, {})); o = {}
     for t in teks(sup(u).body):
         if t in umum and umum[t] == d.get(t, umum[t]): continue
         if t in d: o[t] = d[t]
