@@ -68,7 +68,7 @@ for p in glob.glob(os.path.join(OUT, "**", "index.html"), recursive=True) + glob
         t = t.replace("tj=b.classList.contains('on')?'':b.textContent;", "tj=b.classList.contains('on')?'':(b.getAttribute('data-idn')||b.textContent);")
     # hero /apps/<nama>/: grid inline mengalahkan aturan HP, judul terpotong per suku kata di layar kecil
     t = t.replace('class="pa16-orb" style="grid-template-columns:minmax(0,1.2fr) minmax(0,260px)"', 'class="pa16-orb" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))"')
-    if TAG not in t and "<header" in t and "</body>" in t and not p.endswith(os.sep + "saturn" + os.sep + "index.html"):
+    if TAG not in t and "<header" in t and "</body>" in t and p != os.path.join(OUT, "saturn", "index.html"):
         t = re.sub(r'<script defer id="fa-lang-js" src="[^"]*"></script>', "", t)
         k = t.rindex("</body>"); t = t[:k] + TAG + t[k:]
     if t != a:
