@@ -1280,3 +1280,17 @@ Urutan setelah `fa_saturn_kop`: `fa_saturn_form5`, `fa_saturn_nce`, `fa_saturn_e
   5. Hero /apps/saturn|jupiter|venus/ di HP tidak lagi terpotong per suku kata.
   6. Uji: 309 URL x EN/ZH x 1280/375 dengan Google disimulasikan = 0 error JS, 0 scroll horizontal; hasil hitung 25 kalkulator sama di tiga bahasa.
   7. /apps/saturn|jupiter|venus/ juga terjemahan tertulis penuh; di Mandarin nama aplikasi dikunci (Google mengubahnya jadi nama planet), dan SIM, SCOT, LAI ditulis lengkap dulu.
+
+## 24 Des 2026 (3): Halaman dikurangi, tulisan dilipat, satu halaman audit untuk 113 kota (FA, CA)
+- Bos 14.16: "Kerjakan SEO tanpa menambah halaman. Kalau bisa malah mengurangi halaman dan melipat banyak tulisan. Tapi coverage nya masih semua kota besar di indonesia, khususnya yang audit."
+- URUTAN (sesudah semua script 24 Des lain; semua idempoten, ada --dry):
+  1. `fa_lipat_halaman_20261224.py`: 88 halaman FA dilipat ke induknya (`<details>`) dan 301 ke induk#lipatan. Peta di `fa_content/lipat24/peta.py`, isi di `isi.json`, angka KAP per kota di `kap_kota.json` (registri PPPK per 1 Des 2026). `--ambil` hanya untuk mengambil ulang isi dari halaman sumber, yang sekarang sudah dihapus: JANGAN dijalankan lagi tanpa mengembalikan halamannya. Sitemap FA 309 jadi 221.
+     - /jasa-pendampingan-audit/: title dan H1 baru, bagian #kota (113 kota terlipat per pulau, tiap kota punya anchor, mis. #surabaya), kewajiban audit ditambah Persero dan lembaga keuangan, "Yang Anda Terima" jadi tabel tahap, dokumen, pihak; 4 halaman audit sektor dan /indonesia-timur/ masuk ke sini.
+     - /jasa-penyusunan-laporan-keuangan/: 23 halaman industri dilipat (hanya bagian yang unik), daftar provinsi dan kabupaten yang tinggal teks mati dihapus. Daftar mati serupa juga dibuang di 7 halaman lain.
+     - 27 artikel induk memuat 60 artikel yang dilebur. Dasar: GSC dan Bing 3 bulan, artikel sumber hampir tanpa klik dan niat pencarinya sama.
+     - Worker: blok LIPAT24 dijalankan sebelum PROD16 dan LEBUR13. /wilayah/<kota>/ dan audit per kota ke #<kota> di halaman audit (sebelumnya Surabaya, Medan, Semarang mendarat di halaman Indonesia Timur); layanan lain per kota kembali ke halaman layanannya. Semua redirect satu lompatan.
+  2. `node fa_hapus_beku_20261224.js`: 12.249 halaman beku (sudah 301 sejak 12 sampai 16 Des) dihapus fisik dari out/faindonesia. fa_lebur dan fa_sitemap_beku memindai halaman itu, jadi JANGAN dijalankan ulang; sitemap-beku.xml sudah final (ditambah 88 URL baru).
+  3. `ca_pangkas2_20261224.py` (sesudah ca_pangkas): 1.356 subhalaman layanan per kota CA (semua noindex) dihapus, 301 ke /kota/<kota>/. CA 1.671 jadi 315 halaman.
+  4. `fa_bahasa_20261224.py` paling akhir (V 20261224h; terjemahan baru di khusus.json dan tambahan.json).
+- Menambah atau mengubah lipatan: edit peta.py atau isi.json lalu jalankan ulang nomor 1.
+- Uji: 678 muatan (FA semua sitemap, CA 113 kota) di 1280 dan 375 dengan semua lipatan dibuka: 0 scroll horizontal, 0 error JS; semua link internal dan anchor hidup; 12.277 URL lama semuanya berakhir di halaman hidup.

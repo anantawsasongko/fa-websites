@@ -396,9 +396,26 @@ function prod16(p) {
   return null;
 }
 /* PROD16:end */
+/* LIPAT24:start (fa_lipat_halaman_20261224.py; jangan diedit manual) */
+const L24 = {"/audit-laporan-keuangan-rumah-sakit/": "/jasa-pendampingan-audit/#audit-rumah-sakit", "/audit-laporan-keuangan-klinik/": "/jasa-pendampingan-audit/#audit-klinik", "/audit-laporan-keuangan-kontraktor/": "/jasa-pendampingan-audit/#audit-kontraktor", "/audit-laporan-keuangan-yayasan/": "/jasa-pendampingan-audit/#audit-yayasan", "/laporan-keuangan-perusahaan/": "/jasa-penyusunan-laporan-keuangan/#lk-perusahaan", "/laporan-keuangan-manufaktur/": "/jasa-penyusunan-laporan-keuangan/#lk-manufaktur", "/laporan-keuangan-kontraktor/": "/jasa-penyusunan-laporan-keuangan/#lk-kontraktor", "/laporan-keuangan-toko-distributor/": "/jasa-penyusunan-laporan-keuangan/#lk-toko-distributor", "/laporan-keuangan-cafe-restoran/": "/jasa-penyusunan-laporan-keuangan/#lk-cafe-restoran", "/laporan-keuangan-hotel/": "/jasa-penyusunan-laporan-keuangan/#lk-hotel", "/laporan-keuangan-rumah-sakit/": "/jasa-penyusunan-laporan-keuangan/#lk-rumah-sakit", "/laporan-keuangan-klinik/": "/jasa-penyusunan-laporan-keuangan/#lk-klinik", "/laporan-keuangan-developer-properti/": "/jasa-penyusunan-laporan-keuangan/#lk-developer-properti", "/laporan-keuangan-pertambangan/": "/jasa-penyusunan-laporan-keuangan/#lk-pertambangan", "/laporan-keuangan-perkebunan-sawit/": "/jasa-penyusunan-laporan-keuangan/#lk-perkebunan-sawit", "/laporan-keuangan-agribisnis/": "/jasa-penyusunan-laporan-keuangan/#lk-agribisnis", "/laporan-keuangan-logistik/": "/jasa-penyusunan-laporan-keuangan/#lk-logistik", "/laporan-keuangan-data-center/": "/jasa-penyusunan-laporan-keuangan/#lk-data-center", "/laporan-keuangan-startup-teknologi/": "/jasa-penyusunan-laporan-keuangan/#lk-startup-teknologi", "/laporan-keuangan-e-commerce/": "/jasa-penyusunan-laporan-keuangan/#lk-e-commerce", "/laporan-keuangan-pma/": "/jasa-penyusunan-laporan-keuangan/#lk-pma", "/laporan-keuangan-spbu/": "/jasa-penyusunan-laporan-keuangan/#lk-spbu", "/laporan-keuangan-travel-umrah/": "/jasa-penyusunan-laporan-keuangan/#lk-travel-umrah", "/laporan-keuangan-farmasi-pbf/": "/jasa-penyusunan-laporan-keuangan/#lk-farmasi-pbf", "/laporan-keuangan-koperasi/": "/jasa-penyusunan-laporan-keuangan/#lk-koperasi", "/laporan-keuangan-yayasan-sekolah/": "/jasa-penyusunan-laporan-keuangan/#lk-yayasan-sekolah", "/laporan-keuangan-bumd/": "/jasa-penyusunan-laporan-keuangan/#lk-bumd", "/indonesia-timur/": "/jasa-pendampingan-audit/#kota"};
+const K24 = new Set(["ambon", "badung", "balikpapan", "banda-aceh", "bandar-lampung", "bandung", "banjarbaru", "banjarmasin", "banjarnegara", "bantul", "banyuwangi", "batam", "batu", "baubau", "bekasi", "bengkulu", "biak", "bima", "bitung", "blitar", "bogor", "bojonegoro", "bontang", "brebes", "bukittinggi", "cilacap", "cilegon", "cimahi", "cirebon", "denpasar", "depok", "dumai", "fakfak", "gorontalo", "gresik", "jakarta", "jambi", "jayapura", "jember", "jepara", "karawang", "kebumen", "kediri", "kendari", "klaten", "kolaka", "kudus", "kupang", "labuan-bajo", "lamongan", "lhokseumawe", "lumajang", "luwuk", "madiun", "magelang", "makassar", "malang", "mamuju", "manado", "manokwari", "mataram", "maumere", "medan", "merauke", "mojokerto", "morowali", "nabire", "padang", "palangka-raya", "palembang", "palopo", "palu", "pangkalpinang", "parepare", "pasuruan", "pati", "pekalongan", "pekanbaru", "pematangsiantar", "ponorogo", "pontianak", "probolinggo", "purbalingga", "purwakarta", "purwokerto", "purworejo", "salatiga", "samarinda", "semarang", "serang", "sidoarjo", "singaraja", "singkawang", "sleman", "sorong", "sukabumi", "sumbawa-besar", "surabaya", "surakarta", "tangerang", "tangerang-selatan", "tanjungpinang", "tarakan", "tasikmalaya", "tegal", "ternate", "timika", "tual", "tuban", "tulungagung", "weda", "wonosobo", "yogyakarta"]);
+function lipat24(p) {
+  if (/\.[a-z0-9]{2,5}$/i.test(p)) return null;
+  if (!p.endsWith("/")) p += "/";
+  if (L24[p]) return L24[p];
+  const s = p.split("/"), A = "/jasa-pendampingan-audit/";
+  const k = (s[2] || "").replace(/^(kota|kabupaten)-/, ""), h = K24.has(k) ? "#" + k : "#kota";
+  if (s[1] === "wilayah") return A + h;
+  if (!s[2] || !(LB_FAM.test(p) || P16["/" + s[1] + "/"])) return null;
+  if (LB_AUD.test(s[1])) return A + h;
+  const f = "/" + s[1] + "/", t = P16[f] || f;
+  return L24[t] || t;
+}
+/* LIPAT24:end */
 export default {
   async fetch(req, env, ctx) {
     const url = new URL(req.url);
+    const lp24 = lipat24(url.pathname); if (lp24) return new Response(null, { status: 301, headers: { location: lp24, "cache-control": "public, max-age=3600" } }); /* LIPAT24:hook */
     const pr16 = prod16(url.pathname); if (pr16) return new Response(null, { status: 301, headers: { location: pr16, "cache-control": "public, max-age=3600" } }); /* PROD16:hook */
     const lb13 = lebur(url.pathname); if (lb13) return new Response(null, { status: 301, headers: { location: lb13, "cache-control": "public, max-age=3600" } }); /* LEBUR13:hook */
     if (url.pathname.startsWith("/api/ai/")) return aiRoute(req, env, url);
