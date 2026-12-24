@@ -1,0 +1,270 @@
+0|Assurance|鉴证
+1|Audit Support|审计辅导
+2|Data put in order until audit-ready|整理数据，直至可接受会计师事务所审计
+3|Our Team|我们的团队
+4|The people behind FA Indonesia|FA Indonesia 背后的团队
+5|Forensic Accountant|法证会计
+6|Loss calculation for investigators|为调查机关计算损失
+7|Audit Committee|审计委员会
+8|Audit committee and independent commissioners|审计委员会与独立监事
+9|Audit Committee Pool|审计委员会人才库
+10|Audit committee and commissioner candidates|审计委员会及监事候选人
+11|Back Office for Audit Firms|会计师事务所后台支持
+12|Working paper team and Saturn|工作底稿团队与 Saturn
+13|Advisory|咨询
+14|Management Consulting|管理咨询
+15|Unit cost, efficiency, cost decisions|单位成本、效率与成本决策
+16|Financial Statement Preparation|财务报表编制
+17|For PT and CV companies|适用于 PT 与 CV 公司
+18|Monthly Financial Reports|月度财务报告
+19|Done for you every month|每月全程代办
+20|General Ledger Services|总账服务
+21|A clean, audit-ready general ledger|总账清晰，可供审计
+22|Small Business Financial Statements|中小微企业财务报表
+23|For KUR loans and banks|用于 KUR 贷款及银行
+24|Rural Bank (BPR) Financial Statements|农村银行（BPR）财务报表
+25|Prepared by a licensed accounting firm (KJA)|由持牌会计服务事务所（KJA）编制
+26|Company Annual Report|公司年度报告
+27|Under Law Minister Regulation 49/2025|依据法律部长条例 49/2025
+28|Financial Statements for SABH|用于 SABH 的财务报表
+29|Guide and templates|指南与模板
+30|New PSAK Implementation|新 PSAK 准则实施
+31|=
+32|=
+33|New income statement format|新利润表格式
+34|PSAK 110 Consolidation|PSAK 110 合并报表
+35|Group financial statements|集团财务报表
+36|SAK EP to PSAK Transition|从 SAK EP 过渡到 PSAK
+37|Moving to full Indonesian SAK|转用印尼 SAK 准则
+38|Funding|融资
+39|Funding Support|融资辅导
+40|Bank credit, investors, IPO, sell side|银行信贷、投资者、IPO、卖方顾问
+41|Funding Readiness Check|融资准备度检测
+42|Bank credit or investors|银行信贷或投资者
+43|IPO Eligibility Check|IPO 可行性检测
+44|IDX listing board requirements|印尼证券交易所板块要求
+45|IPO-Experienced CFO|具备 IPO 经验的 CFO
+46|Supporting the board toward listing|协助董事会迈向上市
+47|Valuation by Licensed Appraisers (KJPP)|持牌评估事务所（KJPP）评估
+48|Collateral, land, buildings, brands|抵押物、土地、建筑、品牌
+49|Investment and Acquisition Opportunities|投资与收购机会
+50|Private company acquisition targets|民营企业收购标的
+51|For Bank Relationship Managers|银行客户经理专区
+52|Credit prospects ready for processing|可进入放款流程的信贷客户
+53|For Securities Firms|证券公司专区
+54|IPO candidates ready to proceed|可启动流程的拟上市企业
+55|Digital|数字化
+56|All Apps|全部应用
+57|Map of Jupiter, Saturn, Venus, Galaxy|Jupiter、Saturn、Venus、Galaxy 总览
+58|=
+59|Audit-ready financial statements from the GL|由总账生成可供审计的财务报表
+60|=
+61|Audit working papers for audit firms|供会计师事务所使用的审计底稿
+62|Venus: Credit Check|Venus：信贷检测
+63|DSCR, credit limit, eligibility|DSCR、授信额度、可行性
+64|Venus for Hospitals|Venus 医院版
+65|Unit cost, medicines, BPJS coding|单位成本、药品、BPJS 编码
+66|=
+67|Guides and methodology|指南与方法论
+68|=
+69|PSAK 118 implementation|PSAK 118 实施
+70|Finance Calculators|财务计算器
+71|DSCR, installments, ratios, valuation|DSCR、分期、比率、估值
+72|Tax Calculators|税务计算器
+73|PPh 21, corporate income tax, VAT|个人所得税（PPh 21）、企业所得税、增值税
+74|=
+75|Check your bank credit readiness|检测银行信贷准备度
+76|Free Accounting App|免费会计应用
+77|SAK-compliant financial statements|符合 SAK 准则的财务报表
+78|AI Hospital Analyst|AI 医院分析师
+79|Hospital financial analysis|医院财务分析
+80|More|更多
+81|=
+82|Directory of licensed audit, accounting, and valuation firms|持牌审计、会计及评估事务所名录
+83|=
+84|Latest accounting and auditing standards|最新会计与审计准则
+85|Accurance Journal|Accurance 期刊
+86|Journal of accounting, auditing, and assurance|会计、审计与鉴证期刊
+87|FA Publishing|FA 出版社
+88|Books and e-books|图书与电子书
+89|Articles|文章
+90|Insights on financial statements, credit, IPO|财务报表、信贷与 IPO 洞见
+91|Services and Track Record|服务与业绩
+92|All FA Indonesia services|FA Indonesia 全部服务
+93|How We Work|工作方法
+94|How the FA team works|FA 团队的工作方式
+95|For Notaries|公证人专区
+96|Financial statements for SABH|用于 SABH 的财务报表
+97|Submit an RFP|提交 RFP
+98|Request for proposal|征求建议书
+99|The FA Indonesia Family|FA Indonesia 家族
+100|Get to know all our sites|了解我们的所有网站
+103|Company Numbers Ready to Be Read by|让企业的数字经得起审阅：
+104|Banks, Auditors, and the Board.|银行、审计师与董事会。
+105|Three services and one suite of apps with a single goal: business finances you can trust and use to make decisions.|三项服务加一套应用，目标只有一个：让您的企业财务值得信赖，并真正用于决策。
+106|Chat Ananta, CPA|咨询 Ananta, CPA
+107|View Services|查看服务
+108|=
+109|What We Do|我们的服务
+110|Bank credit, syndication, investors|银行信贷、银团贷款、投资者
+111|Ready for examination by an OJK-registered audit firm|可接受 OJK 注册会计师事务所审计
+112|Unit cost for hospitals, manufacturers, contractors|医院、制造业、承包商单位成本
+113|FA Apps|FA 应用
+114|=
+115|About FA Indonesia|关于 FA Indonesia
+116|Funding Support.|融资辅导。
+117|Bank credit, syndication, investors, through to buying or selling a business. Readiness diagnosis and a realistic credit limit; financial model and application memo; support until a decision is made.|银行信贷、银团贷款、投资者，直至企业买卖。准备度诊断与务实的授信额度；财务模型与申请备忘录；全程陪同直至作出决定。
+118|Audit Support.|审计辅导。
+119|From messy data to ready for examination by an OJK-registered audit firm. Preparer and auditor are separate parties; auditor documents are prepared; for SABH, banks, tenders, and SBU.|从杂乱数据到可接受 OJK 注册会计师事务所审计。编制方与审计方相互独立；备妥审计师所需文件；用于 SABH、银行、投标及 SBU。
+120|Management Consulting.|管理咨询。
+121|Hospital unit cost, manufacturing cost of goods, contractor project costs. The true cost of each service or product; recommendations backed by numbers; support until it is up and running.|医院单位成本、制造业产品成本、承包商项目成本。每项服务或产品的真实成本；以数字支撑的建议；陪同落地直至顺利运行。
+122|FA Apps.|FA 应用。
+123|Four apps built in-house: Jupiter, Saturn, Venus, Galaxy. Audit-ready financial statements; risk-based audits for audit firms; valuation, credit, and unit cost.|四款自主开发的应用：Jupiter、Saturn、Venus、Galaxy。可供审计的财务报表；风险导向审计；估值、信贷与单位成本。
+124|How We Work|我们的工作方式
+125|Start with data, not promises|从数据出发，而非承诺
+126|Every engagement begins with reading your numbers. We never promise that funds will be disbursed or that a particular opinion will be issued.|每个项目都从解读您的数字开始。我们不承诺一定放款，也不承诺特定审计意见。
+127|Roles are never mixed|角色绝不混同
+128|The financial statement preparer and the auditor are always different parties. FA Indonesia works on the company’s side.|财务报表编制方与审计师始终是不同的机构。FA Indonesia 站在企业一方提供辅导。
+129|Numbers can be traced|数字可追溯
+130|Calculations are done with apps we built ourselves, so every number can be traced to its source.|计算均使用自主开发的应用完成，因此每个数字都能追溯来源。
+131|year established|成立年份
+132|hospital and rural bank (BPR) divestment mandates|医院及农村银行（BPR）出售委托
+133|apps built in-house|款自主开发的应用
+134|Remote|远程服务
+135|across Indonesia via Drive and WhatsApp|通过 Drive 与 WhatsApp 覆盖全印尼
+136|Track record and engagement gallery|业绩与项目图集
+137|Our team|我们的团队
+138|Not Sure Where to Start?|不确定从哪里开始？
+139|Tell us about your business and your goals. We will point you to the right service, or tell you frankly if you do not need one yet.|告诉我们您的企业状况与目标。我们会为您指引合适的服务；如果暂时不需要，也会坦率相告。
+140|=
+141|=
+142|=
+143|More Menu|更多菜单
+144|Track Record and Gallery|业绩与图集
+145|Company Annual Report in SABH|SABH 公司年度报告
+146|Central and Eastern Indonesia|印尼中部与东部
+147|CariAkuntan and Update SAK|CariAkuntan 与 Update SAK
+148|=
+149|=
+150|Terms & Conditions|条款与条件
+151|Privacy|隐私
+152|Refunds|退款
+153|Download free materials|下载免费资料
+154|Fill this in once. The file downloads as soon as you click the button.|只需填写一次，点击按钮后资料立即下载。
+155|Name|姓名
+156|Work Email|工作邮箱
+157|Company (Optional)|公司（选填）
+158|You may send me FA Indonesia materials and updates. See the|同意接收 FA Indonesia 的资料与更新。查看
+159|Privacy Policy|隐私政策
+160|Download Now|立即下载
+161|Cancel|取消
+162|=
+163|Discussing Pre-Funding Recommendations with a Contractor Client’s Management|与承包商客户管理层讨论融资前建议
+164|Meeting with Sharia Bank Management on a Client’s Financing Facility|就客户融资额度与伊斯兰银行管理层会面
+165|Visit to a State-Owned Bank’s Commercial Banking Center|走访国有银行商业银行中心
+166|Bank Team Visit to a Client Hospital Group’s Head Office|银行团队走访客户医院集团总部
+167|With the Bank Team after a Due Diligence Session at a Client Hospital Group|在客户医院集团完成尽职调查后与银行团队合影
+168|Funding Meeting with Prospective Partners, Some Attending Online|与潜在合作方召开融资会议，部分人员线上参加
+169|With the Directors of a Client Hospital|与客户医院董事会合影
+170|With a Partner Bank’s Team after a Meeting|会后与合作银行团队合影
+171|Discussion with a Partner Bank’s Team|与合作银行团队讨论
+172|Lunch with a Partner Bank’s Team|与合作银行团队共进午餐
+173|Dinner with a Partner Bank’s Team|与合作银行团队聚餐
+174|Services|服务
+175|Financial Statements and Audit|财务报表与审计
+176|Prepared by a licensed accounting firm (KJA), audited by an OJK-registered audit firm (KAP). For banks, company annual reports, tenders, and investors.|由持牌会计服务事务所（KJA）编制，由 OJK 注册会计师事务所（KAP）审计。用于银行、公司年度报告、投标及投资者。
+177|Financial Statement Audit|财务报表审计
+178|Bookkeeping and Monthly Reports|记账与月度报告
+179|Company Annual Report (SABH)|公司年度报告（SABH）
+180|PSAK Implementation|PSAK 准则实施
+181|Audit by Industry|分行业审计
+182|Bank Credit and Funding|银行信贷与融资
+183|Preparing reports, projections, and application documents until the facility is disbursed or the investor comes in.|准备报告、预测及申请文件，直至贷款发放或投资者入股。
+184|Bank Credit Support|银行信贷辅导
+185|Credit for Distributors and Importers|分销商与进口商信贷
+186|Business Valuation|企业估值
+187|IPO Preparation|IPO 筹备
+188|Hospitals and Clinics|医院与诊所
+189|Working with hospital teams: finance, unit cost, tariffs, funding, and buying or selling hospitals and clinics.|与医院团队合作：财务、单位成本、收费标准、融资，以及医院与诊所买卖。
+190|Hospital Consulting|医院咨询
+191|Hospital Unit Cost|医院单位成本
+192|Clinic Consulting|诊所咨询
+193|Hospital M&A|医院买卖
+194|Selling a Hospital|出售医院
+195|CFO and Governance|CFO 与公司治理
+196|An outsourced finance function, internal control, and loss calculation.|外包财务职能、内部控制及损失计算。
+197|Fractional CFO|兼职 CFO
+198|Corporate Governance (GCG) Support|公司治理（GCG）辅导
+199|Audit Committee and Independent Commissioners|审计委员会与独立监事
+200|Rural Banks (BPR and BPRS)|农村银行（BPR 与 BPRS）
+201|A dedicated team with audit and consulting experience at more than 70 rural banks, plus 5+ BPR sell-side transactions taken to closing.|专责团队拥有70余家农村银行的审计与咨询经验，并完成5宗以上农村银行卖方交易交割。
+202|Rural Bank Financial Statements and Loan Loss Allowance (CKPN)|农村银行财务报表与贷款损失准备（CKPN）
+203|BPR and BPRS Audit|BPR 与 BPRS 审计
+204|BPR Consulting and M&A|BPR 咨询与买卖
+205|Special Sectors|特殊行业
+206|Reports and audits governed by their own rules.|适用专门规定的报告与审计。
+207|Merah Putih Village Cooperatives|红白村合作社（Koperasi Desa Merah Putih）
+208|SPPG Reports and Audit|SPPG 报告与审计
+209|Campaign Fund Audit|竞选资金审计
+210|Serving all of Indonesia.|服务覆盖全印尼。
+211|See services by city|按城市查看服务
+212|Methods, Tools, and Deliverables|方法、工具与交付成果
+213|A Written, Testable Way of Working|书面化、可检验的工作方式
+214|Every FA Indonesia engagement rests on three things: the same written method for every client, digital tools built by our own team, and deliverables agreed from the start. The three modules below are the basic methods behind our services, open for anyone to read.|FA Indonesia 的每个项目都建立在三点之上：对每位客户采用同一套书面方法、自主开发的数字工具，以及一开始就约定的交付成果。以下三个模块是我们服务的基础方法，向所有人开放阅读。
+215|MODULE 01|模块 01
+216|Mergers and Acquisitions|并购
+217|Seven transaction steps from investment thesis to 100-day integration, with a quality of earnings bridge and an equity bridge.|从投资论点到百日整合的七个交易步骤，附盈利质量调节与股权价值调节。
+218|Summary|摘要
+219|Download PDF|下载 PDF
+220|MODULE 02|模块 02
+221|Transfer Pricing|转让定价
+222|Eight steps of transfer pricing documentation under PMK 172/2023, from the obligation test to readiness for a tax audit.|依据 PMK 172/2023 编制转让定价文档的八个步骤，从义务测试到税务稽查准备。
+223|MODULE 03|模块 03
+224|Funding and Investors|融资与投资者
+225|Eight steps to raise funds from bank credit, private equity, and venture capital through to an IPO, with dilution and DSCR calculations.|从银行信贷、私募股权、风险投资到 IPO 的八个筹资步骤，附股权稀释与 DSCR 计算。
+226|Written by|作者
+227|=
+228|with the FA Indonesia Team.|与 FA Indonesia 团队。
+229|All methods|全部方法
+230|Digital Tools Used in Our Engagements|项目中使用的数字工具
+231|=
+232|Audits and working papers for audit firms, with a color-coded risk flow.|会计师事务所审计与工作底稿，风险流程以颜色标示。
+233|=
+234|Financial statements through to audit readiness, tax, and TP Doc.|财务报表直至可供审计，涵盖税务与转让定价文档。
+235|=
+236|Valuation, DCF, credit, DSCR, funding readiness.|估值、DCF、信贷、DSCR、融资准备度。
+237|=
+238|Accounting standards, materials, and glossary.|会计准则、资料与词汇表。
+239|Deliverables You Receive|您将获得的交付成果
+240|Engagement|项目
+241|Written output|书面成果
+242|One-page investment thesis and target criteria; quality of earnings report (normalized EBITDA); valuation model and equity bridge through to equity value; indexed data room for prospective buyers or investors.|一页式投资论点与标的标准；盈利质量报告（标准化 EBITDA）；估值模型及直至股权价值的调节表；供潜在买方或投资者使用的编目数据室。
+243|Memo on documentation obligations per entity per year; group chart and affiliated transaction matrix; functions, assets, and risks analysis; profit segmentation reconciled to the financial statements.|按实体、按年度的文档义务备忘录；集团架构图与关联交易矩阵；功能、资产与风险分析；与财务报表相符的利润分部。
+244|Funding readiness diagnosis report; three-statement financial model with scenarios; valuation range and its basis; equity story and investor presentation materials.|融资准备度诊断报告；含情景分析的三表财务模型；估值区间及其计算依据；股权故事与投资者演示材料。
+245|2016 to 2026|2016 至 2026
+246|Ten Years of Keeping Trust|十年，守护信任
+247|Ten years is not about how long we have been around. From 2016 until today we have looked after just one thing: the trust of people who hand us their numbers.|十年，不在于我们存在了多久。从 2016 年到今天，我们守护的只有一件事：把数字托付给我们的人的信任。
+248|From a furniture shop’s catalog, annual reports, hospitals, and campuses to funding support. The work has changed; the way we treat that trust has not.|从一家家具店的产品目录，到年度报告、医院、校园，再到融资辅导。工作在变，我们对待信任的方式没有变。
+249|Trust is not built by one big project. It is kept through small things done over and over: numbers that can be accounted for, promises kept, and honest news even when it is hard to hear.|信任不是靠一个大项目建立的，而是靠一再重复的小事来守护：经得起追问的数字、兑现的承诺，以及即使不中听也如实相告。
+250|Thank you to every client and colleague who has walked with us. We are still learning.|感谢每一位与我们同行的客户与伙伴。我们仍在学习。
+251|Spirit & Hope. The FA Indonesia Team|Spirit & Hope. FA Indonesia 团队
+252|Video|视频
+253|How We Work|我们的工作方式
+254|Numbers You Can Trace|可追溯的数字
+255|Three short videos on how the FA Indonesia team works. Everything we deliver starts from data and calculation, done with tools we built ourselves, so every number can be traced to its source.|三段短片介绍 FA Indonesia 团队的工作方式。我们的每项成果都源自数据与计算，使用自主开发的工具完成，因此每个数字都能追溯来源。
+256|Financial statements built from the general ledger, line by line.|从总账出发，逐行编制财务报表。
+257|Audit work planned, tested, and signed off in a single trail.|审计工作的计划、测试与签署，尽在同一条轨迹。
+258|Valuation, credit, and cost questions answered with calculation models.|以计算模型回答估值、信贷与成本问题。
+259|Other Engagements Since 2016|2016 年以来的其他项目
+260|See more|查看更多
+261|Clients|客户
+262|Clients and Banks|客户与银行
+263|Other Services|其他服务
+264|Consulting, Systems, and Training|咨询、系统与培训
+265|Beyond financial statements and funding, the FA Indonesia team also works in these three lines. Each runs in stages with a written way of working, from scope agreement to handover of the final result.|除财务报表与融资外，FA Indonesia 团队还从事以下三条业务线。每条业务线都按书面流程分阶段推进，从约定范围到移交最终成果。
+266|=
+267|M&A support and valuation, from written scope and due diligence to closing.|并购辅导与估值，从书面范围、尽职调查到交割。
+268|=
+269|Hospital information systems (SIMRS), from workflow mapping and design to go-live and handover.|医院信息系统（SIMRS），从流程梳理、设计到上线与移交。
+270|=
+271|Case-based accounting and audit training, from needs mapping to a ready-to-use toolkit.|以案例为基础的会计与审计培训，从需求梳理到即用工具包。

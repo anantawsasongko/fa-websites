@@ -1,0 +1,105 @@
+{
+ "umum": {
+  "Asisten AI": [
+   "AI Assistant",
+   "AI 助手"
+  ],
+  "Powered by Claude": [
+   "Powered by Claude",
+   "Powered by Claude"
+  ],
+  "Data Hampir Siap Diperiksa": [
+   "Data Almost Ready for Examination",
+   "数据基本可供审计"
+  ],
+  "Tinggal dicek kecocokan angka dan kelengkapan bukti sebelum masuk ke auditor.": [
+   "Only number matching and completeness of evidence remain to be checked before the auditor starts.",
+   "进入审计前，只需核对数字是否一致、凭证是否齐全。"
+  ],
+  "Sebagian Perlu Dirapikan Dulu": [
+   "Some Parts Need Tidying First",
+   "部分内容需先整理"
+  ],
+  "Bagian yang belum ada bisa disusun sambil berjalan, mulai dari data yang sudah tersedia.": [
+   "Missing parts can be prepared along the way, starting from the data already available.",
+   "缺少的部分可以边做边补，从现有数据开始。"
+  ],
+  "Mulai dari Merapikan Data": [
+   "Start by Tidying the Data",
+   "先从整理数据开始"
+  ],
+  "Wajar untuk audit pertama. Titik mulainya rekening koran dan bukti yang ada.": [
+   "Normal for a first audit. The starting point is the bank statements and evidence you have.",
+   "首次审计属正常情况。起点是现有的银行对账单与凭证。"
+  ],
+  "© FA Indonesia, since 2016": [
+   "© FA Indonesia, since 2016",
+   "© FA Indonesia, since 2016"
+  ],
+  "FA Indonesia mendampingi dari sisi perusahaan. Penyusun laporan keuangan dan auditor selalu pihak yang berbeda.": [
+   "FA Indonesia supports the company’s side. The financial statement preparer and the auditor are always different parties.",
+   "FA Indonesia 站在企业一方提供辅导。财务报表编制方与审计师始终是不同的机构。"
+  ],
+  "Konsultasi, Business Wrapping, dan Valuasi": [
+   "Consulting, Business Wrapping, and Valuation",
+   "咨询、企业整备与估值"
+  ],
+  "Pembukuan dan Penyusunan Laporan Keuangan": [
+   "Bookkeeping and Financial Statement Preparation",
+   "记账与财务报表编制"
+  ],
+  "Audit Laporan Keuangan": [
+   "Financial Statement Audit",
+   "财务报表审计"
+  ],
+  "Audit dan opininya dilakukan KAP terdaftar OJK. Untuk satu entitas, penyusun laporan keuangan dan auditornya selalu pihak yang berbeda.": [
+   "The audit and opinion are the work of an OJK-registered audit firm (KAP). For any one entity, the financial statement preparer and the auditor are always different parties.",
+   "审计与意见由 OJK 注册会计师事务所（KAP）负责。对同一实体，财务报表编制方与审计师始终是不同的机构。"
+  ],
+  "Pertanyaan Umum": [
+   "Frequently Asked Questions",
+   "常见问题"
+  ],
+  "CFO dan Direktur Keuangan, berlatar audit Big 4. CPA, lulus Ujian Profesi Akuntan Publik IAPI. FMVA® dan FPAP™ (CFI). Kandidat doktor ilmu akuntansi.": [
+   "CFO and Finance Director with a Big 4 audit background. CPA, passed the IAPI public accountant professional exam. FMVA® and FPAP™ (CFI). Doctoral candidate in accounting.",
+   "CFO 兼财务董事，具四大审计背景。CPA，通过 IAPI 注册会计师专业考试。FMVA® 与 FPAP™（CFI）。会计学博士候选人。"
+  ],
+  "Aplikasi Audit untuk KAP": [
+   "Audit App for Audit Firms",
+   "会计师事务所审计应用"
+  ],
+  "Audit Laporan Keuangan PT PMA": [
+   "PT PMA Financial Statement Audit",
+   "外资企业（PT PMA）财务报表审计"
+  ]
+ },
+ "pola": [
+  [
+   "^Terisi (\\d+) dari (\\d+)$",
+   "Filled in $1 of $2",
+   "已填写 $1/$2"
+  ]
+ ],
+ "judul": {
+  "/": [
+   "FA Indonesia | Funding, Audit Support, Management Consulting",
+   "FA Indonesia | 融资、审计辅导、管理咨询"
+  ],
+  "/layanan/": [
+   "Services and Track Record | FA Indonesia",
+   "服务与业绩 | FA Indonesia"
+  ],
+  "/pendampingan-pendanaan/": [
+   "Funding Support: Bank Credit, Investors, IPO | FA Indonesia",
+   "融资辅导：银行信贷、投资者、IPO | FA Indonesia"
+  ],
+  "/jasa-pendampingan-audit/": [
+   "Audit Support for Financial Statements | FA Indonesia",
+   "财务报表审计辅导 | FA Indonesia"
+  ],
+  "/konsultan-manajemen/": [
+   "Management Consulting: Unit Cost and Decisions | FA Indonesia",
+   "管理咨询：单位成本与决策 | FA Indonesia"
+  ]
+ }
+}

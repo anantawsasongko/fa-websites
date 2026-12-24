@@ -1,0 +1,364 @@
+272|Product 01 · Funding|产品 01 · 融资
+273|Funding Support, from Financial Statements to Funds Disbursed|融资辅导：从财务报表到资金到账
+274|Banks and investors read the same numbers differently from business owners.|面对同样的数字，银行和投资者的读法与企业主不同。
+275|Discuss Your Funding Plan|讨论您的融资计划
+276|Check Credit Capacity|检测信贷能力
+277|Four Routes We Support|我们辅导的四条路径
+278|Bank Credit|银行信贷
+279|Investment, working capital, take over, top up|投资贷款、流动资金、转贷、增贷
+280|Syndicated Loans|银团贷款
+281|Between banks or between rural banks (BPR)|银行之间或农村银行（BPR）之间
+282|Investors and IPO|投资者与 IPO
+283|PE, VC, strategic investors|私募股权、风险投资、战略投资者
+284|Buying or Selling a Business|企业买卖
+285|Valuation, due diligence, transaction|估值、尽职调查、交易
+286|Each route explained|各路径说明
+287|Bank Credit.|银行信贷。
+288|Investment loans, working capital, take over, or top up. We first work out a sensible credit limit from cash flow, then choose the bank and the structure.|投资贷款、流动资金、转贷或增贷。先依据现金流算出合理额度，再选择银行与结构。
+289|Syndicated Loans.|银团贷款。
+290|For needs beyond a single bank’s limit, including syndication among rural banks so the loan stays within the legal lending limit.|适用于超出单一银行上限的需求，包括农村银行之间的银团，以符合法定贷款集中度上限。
+291|Investors and IPO.|投资者与 IPO。
+292|Private equity, venture capital, or strategic investors. Valuation, information memorandum, data room, through to term sheet discussions.|私募股权、风险投资或战略投资者。估值、信息备忘录、数据室，直至投资条款书谈判。
+293|Buying or Selling a Business.|企业买卖。
+294|Sell side or buy side, including hospitals and rural banks: valuation, NDA, due diligence, and transaction structure.|卖方或买方均可，包括医院与农村银行：估值、保密协议、尽职调查及交易结构。
+295|About this service|关于此服务
+296|Banks and investors read the same numbers differently from business owners. We prepare your company so its numbers read clearly, look reasonable, and can be defended before the application goes in.|面对同样的数字，银行和投资者的读法与企业主不同。在提交申请之前，我们先协助您的企业，让数字清晰、合理、经得起质询。
+297|Four Steps|四个步骤
+298|Diagnosis|诊断
+299|1 to 2 weeks|1 至 2 周
+300|Fix|整改
+301|depends on findings|视诊断结果而定
+302|Build the File|编制申请文件
+303|file ready to submit|文件可供提交
+304|Support until a Decision|陪同至作出决定
+305|until signing|直至签约
+306|Each step in detail|各步骤详情
+307|Diagnosis.|诊断。
+308|We read 2 to 3 years of financial statements, bank statements, and the planned use of funds. The result: the ratios analysts look at (DSCR, debt to EBITDA, DER), weak points, and a realistic credit limit.|我们审阅 2 至 3 年的财务报表、银行对账单及资金使用计划。成果包括分析师关注的比率（DSCR、债务/EBITDA、DER）、薄弱环节及务实的授信额度。
+309|Fix.|整改。
+310|Obstacles are cleared first: financial statements that are not audit-ready, personal expenses mixed in, collateral, or legal documents.|先清除障碍：尚不可供审计的财务报表、混入的个人开支、抵押物或法律文件问题。
+311|Build the File.|编制申请文件。
+312|A three-statement financial model with scenarios and cash flow projections, then a credit application memo or an information memorandum for investors.|含情景分析的三表财务模型与现金流预测，然后编制信贷申请备忘录，或面向投资者的信息备忘录。
+313|Support until a Decision.|陪同至作出决定。
+314|We help answer analyst questions and take part in site visits and discussions of terms: interest, tenor, covenants, or term sheet.|我们协助回答分析师提问，参与实地考察及条款讨论：利率、期限、约定条款或投资条款书。
+315|What Credit Analysts Look At|信贷分析师关注什么
+316|Ratio|比率
+317|Meaning|含义
+318|Common benchmark|常用基准
+319|=
+320|Operating cash flow divided by principal and interest payments|经营现金流除以应还本息
+321|at least 1.25x|至少 1.25 倍
+322|Debt / EBITDA|债务 / EBITDA
+323|Years of operating profit needed to repay debt|以经营利润偿清债务所需年数
+324|at most 3.5x|最高 3.5 倍
+325|=
+326|Debt compared with owners’ equity|债务与自有资本之比
+327|at most 2.5x|最高 2.5 倍
+328|Collateral LTV|抵押物 LTV
+329|Credit limit compared with collateral value|授信额度与抵押物价值之比
+330|around 70%|约 70%
+331|These are benchmarks analysts commonly use, not regulations. Each bank has its own policy.|以上为分析师常用基准，并非法规。各银行有自己的政策。
+332|IDR 300 bn|3000亿印尼盾
+333|credit facility for a hospital group, 2025-26|医院集团信贷额度，2025-26 年
+334|US$3 mn|300万美元
+335|investor funding for a hospital group|医院集团投资者融资
+336|IDR 5-15 bn|50-150亿印尼盾
+337|syndicated loan among rural banks, 2026|农村银行银团贷款，2026 年
+338|3 hospitals|3 家医院
+339|buy-side acquisition, Central Java|买方收购，中爪哇
+340|A short story of each engagement|各项目简介
+341|Private hospital group, 2025-26.|民营医院集团，2025-26 年。
+342|A credit facility of up to IDR 300 billion for expansion, plus investor funding of up to US$3 million, from the information memorandum until funds were received.|最高 3000 亿印尼盾的扩张信贷额度，以及最高 300 万美元的投资者融资，从信息备忘录直至资金到账。
+343|Rural bank (BPR), 2026.|农村银行（BPR），2026 年。
+344|A need of IDR 5 to 15 billion structured through syndication among rural banks, keeping it under the legal lending limit.|50 亿至 150 亿印尼盾的需求，通过农村银行银团安排，使其保持在法定贷款集中度上限之内。
+345|Three hospitals in Central Java, 2025-26.|中爪哇三家医院，2025-26 年。
+346|Buy-side acquisition: due diligence, funding structure, transaction closing, and post-deal integration.|买方收购：尽职调查、融资结构、交易交割及后续整合。
+347|Clients are not named because of confidentiality agreements.|受保密协议约束，客户名称不予披露。
+348|Behind the Funding Process|融资过程的幕后
+349|Discussing pre-funding recommendations with a contractor client’s management|与承包商客户管理层讨论融资前建议
+350|Meeting with sharia bank management on a client’s financing facility|就客户融资额度与伊斯兰银行管理层会面
+351|Visit to a state-owned bank’s Commercial Banking Center|走访国有银行商业银行中心
+352|Bank team visit to a client hospital group’s head office|银行团队走访客户医院集团总部
+353|With the bank team after a due diligence session at a client hospital group|在客户医院集团完成尽职调查后与银行团队合影
+354|Bank due diligence visit at a client’s hospital|银行赴客户医院开展尽职调查
+355|Meeting with the management of a state-owned venture capital firm|与国有风险投资公司管理层会面
+356|Audience with a regional government on a client’s hospital expansion plan|就客户医院扩张计划拜会地方政府
+357|Audience with the leadership of the national health insurance agency|拜会国家医疗保险机构领导层
+358|Dinner with a state-owned pharmaceutical partner|与国有制药合作伙伴聚餐
+359|With the bank team after a meeting|会后与银行团队合影
+360|Discussion with the bank team|与银行团队讨论
+361|A selection of engagement photos. Clients are not named.|部分项目照片。客户名称不予披露。
+362|What You Receive|您将获得
+363|Funding readiness diagnosis report|融资准备度诊断报告
+364|Financial model and projections with several scenarios|含多种情景的财务模型与预测
+365|Credit application memo or information memorandum|信贷申请备忘录或信息备忘录
+366|Document list and work schedule|文件清单与工作时间表
+367|Support at every meeting with banks or investors|陪同参加与银行或投资者的每次会议
+368|What you need to prepare|您需要准备
+369|Financial statements for the last 2 to 3 years, audited or not|最近 2 至 3 年的财务报表，无论是否已审计
+370|12 months of bank statements|12 个月的银行对账单
+371|Amount and planned use of funds|资金金额与使用计划
+372|Collateral data, if any|抵押物资料（如有）
+373|Lines We Do Not Cross|我们坚守的界限
+374|Credit and investment decisions belong entirely to the bank or investor. We do not promise that funds will be disbursed.|信贷与投资决定完全由银行或投资者作出。我们不承诺一定放款。
+375|Numbers are never dressed up. Projections must still make sense when analysts test them.|绝不粉饰数字。预测必须经得起分析师检验。
+376|Fees are explained up front, after the diagnosis and before work begins.|费用在诊断之后、开工之前预先说明。
+377|Want to Check for Yourself First?|想先自己检测？
+378|A reasonable limit based on cash flow, by interest rate and tenor.|依据现金流，按利率与期限估算合理额度。
+379|DSCR Calculator|DSCR 计算器
+380|The ratio that most often decides a loan.|最常决定贷款成败的比率。
+381|How ready your business is to meet investors.|您的企业面见投资者的准备程度。
+382|Funding Method Module|融资方法模块
+383|Our eight working steps, open for anyone to read.|我们的八个工作步骤，公开可读。
+384|Frequently Asked Questions|常见问题
+385|Do the financial statements have to be audited already?|财务报表必须已经审计吗？
+386|For small credit limits, banks generally still accept unaudited financial statements. For large limits and for investors, an audited report is almost always requested. We confirm what you need during the diagnosis; if an audit is required, it runs through Audit Support.|小额授信时，银行一般仍接受未经审计的财务报表。大额授信及投资者则几乎都会要求审计报告。我们会在诊断阶段确认您的需求；如需审计，则通过审计辅导服务办理。
+387|How long does it take?|需要多长时间？
+388|The diagnosis generally takes 1 to 2 weeks once the data is complete. How long the decision takes after submission depends on the bank or investor and is beyond our control.|资料齐全后，诊断一般需 1 至 2 周。提交后的决定时间取决于银行或投资者，非我们所能控制。
+389|Does FA Indonesia guarantee that the loan will be disbursed?|FA Indonesia 保证贷款发放吗？
+390|No. What we make sure of is a file that is honest, orderly, and ready to be tested. The decision remains with the bank or investor.|不保证。我们确保的是诚实、有条理、经得起检验的文件。决定权仍在银行或投资者。
+391|Which banks or investors can be approached?|可以接洽哪些银行或投资者？
+392|State-owned banks, private national banks, sharia banks, rural banks (BPR), and equity investors, chosen to fit the business profile and the amount needed.|国有银行、全国性民营银行、伊斯兰银行、农村银行（BPR）及股权投资者，依企业情况与资金需求选择。
+393|How is company data kept confidential?|公司数据如何保密？
+394|Data is used only for the engagement and can be covered by a non-disclosure agreement (NDA) from the start. Work can be done remotely via Drive and WhatsApp, from any city.|数据仅用于本项目，并可从一开始就签订保密协议（NDA）。无论您在哪个城市，都可通过 Drive 与 WhatsApp 远程开展工作。
+395|Tell Us How Much You Need, We Run the Numbers First|告诉我们资金需求，我们先帮您测算
+396|Send your latest financial statements and an estimate of the funds needed. The initial discussion is free of charge.|请发送最近的财务报表及预计资金需求。初步讨论不收费。
+397|Discuss via WhatsApp|通过 WhatsApp 讨论
+398|Product 02 · Audit Support|产品 02 · 审计辅导
+399|Audit Support, from Messy Data to Ready for Examination|审计辅导：从杂⁠乱数据到可供审计
+400|Audits often run late because the data the auditor asked for is not ready, not because of the auditor.|审计常常延误，是因为审计师所需的资料尚未备妥，而不是因为审计师。
+401|Send Your Trial Balance via WhatsApp|通过 WhatsApp 发送试算平衡表
+402|Download Document Checklist (PDF)|下载文件清单（PDF）
+403|Audit Readiness Check, 2 Minutes|审计准备度检测，2 分钟
+404|SABH deadline: written warnings from the Directorate General of AHU run from 1 to 31 December 2026, and SABH access is blocked from 2 January 2027 for companies that have not filed their 2025 annual report (Law Minister Regulation 49/2025). Companies subject to mandatory audit need an independent auditor’s report first.|SABH 截止期限：法律行政总局（Ditjen AHU）的书面警告期为 2026 年 12 月 1 日至 31 日；尚未提交 2025 年度报告的公司，自 2027 年 1 月 2 日起将被封锁 SABH 访问权限（法律部长条例 49/2025）。依法须审计的公司，应先取得独立审计师报告。
+405|Eight questions about the data auditors usually ask for. The result appears immediately and can be sent to our team via WhatsApp.|八个问题，涵盖审计师通常索取的资料。结果即时显示，并可通过 WhatsApp 发送给我们的团队。
+406|Trial balance or financial statements for the current year|本年度试算平衡表或财务报表
+407|Yes|已有
+408|Not yet|尚无
+409|Bank statements for all accounts, 12 months|所有账户 12 个月的银行对账单
+410|Cash and bank balances match the bank statements|现金及银行余额与对账单一致
+411|Receivables and payables listed by name|按名称列示的应收与应付清单
+412|Inventory and fixed asset lists|存货与固定资产清单
+413|Evidence of large transactions and contracts|大额交易凭证与合同
+414|Deed, business ID (NIB), tax ID (NPWP), and annual tax return|公司章程、营业识别号（NIB）、税号（NPWP）及年度纳税申报表
+415|Prior-year financial statements|上年度财务报表
+416|Not Filled In Yet|尚未填写
+417|Choose Yes or Not yet on each line. The result appears here.|请在每行选择“已有”或“尚无”，结果将显示在此处。
+418|Still missing|尚缺资料
+419|Purpose of the audit|审计用途
+420|Bank|银行
+421|Tender or SBU|投标或 SBU
+422|SABH or shareholders’ meeting|SABH 或股东大会
+423|Investor|投资者
+424|Send Result via WhatsApp|通过 WhatsApp 发送结果
+425|This result is an initial picture of data completeness, not an auditor’s assessment. The audit is performed independently by an OJK-registered audit firm.|本结果仅初步反映资料完整程度，并非审计师的评价。审计由 OJK 注册会计师事务所独立执行。
+426|FA Indonesia · Consulting, Business Wrapping, and Valuation|FA Indonesia · 咨询、企业整备与估值
+427|=
+428|Bookkeeping and Financial Statement Preparation|记账与财务报表编制
+429|=
+430|Public Accountant · Financial Statement Audit|注册会计师 · 财务报表审计
+431|FA Indonesia supports the company’s side. The financial statement preparer and the auditor are always different parties.|FA Indonesia 站在企业一方提供辅导。财务报表编制方与审计师始终是不同的机构。
+432|Who Does What|各方分工
+433|Task|工作
+434|You|您
+435|Preparer|编制方
+436|Auditor|审计方
+437|=
+438|Hand over data and transaction evidence|提交资料与交易凭证
+439|Tidy up bookkeeping and reconciliations|整理账簿与对账
+440|Prepare the financial statements|编制财务报表
+441|Prepare the documents the auditor requests|准备审计师索取的文件
+442|Examine and issue the opinion|执行审计并出具意见
+443|Discuss audit adjustments|讨论审计调整
+444|The preparer and the auditor are always different parties. An audit firm does not prepare the financial statements it audits.|编制方与审计师始终是不同的机构。会计师事务所不编制由其审计的财务报表。
+445|Each party’s role|各方角色
+446|Your company.|贵公司。
+447|Owner of the data and the financial statements.|数据与财务报表的所有者。
+448|Preparer.|编制方。
+449|An accounting firm (KJA) licensed by the Ministry of Finance, or your own finance team. Tidies up the books and prepares financial statements under SAK EMKM, SAK EP, or PSAK.|持财政部执照的会计服务事务所（KJA），或您自己的财务团队。整理账簿，并依据 SAK EMKM、SAK EP 或 PSAK 编制财务报表。
+450|Auditor.|审计师。
+451|An independent audit firm (KAP) registered with OJK. Examines independently and issues the opinion.|在 OJK 注册的独立会计师事务所（KAP）。独立执行审计并出具意见。
+452|FA Indonesia.|FA Indonesia。
+453|Support on the company’s side: managing the flow, preparing the documents the auditor requests, and answering technical questions.|企业一方的辅导者：统筹流程、准备审计师索取的文件并回答技术问题。
+454|Audits often run late because the data the auditor asked for is not ready, not because of the auditor. We stand on the company’s side: tidying data, preparing documents, and answering the auditor’s questions in the auditor’s own language.|审计常常延误，是因为审计师所需的资料尚未备妥，而不是因为审计师。我们站在企业一方：整理数据、准备文件，并以审计师的语言回答其提问。
+455|Data Check|资料检查
+456|a few working days|数个工作日
+457|Tidy Up and Prepare|整理与编制
+458|depends on data condition|视数据状况而定
+459|Audit by an Audit Firm|会计师事务所审计
+460|schedule in the audit firm’s proposal|时间表见事务所报价函
+461|Report in Use|报告投入使用
+462|SABH, bank, tender|SABH、银行、投标
+463|Data Check.|资料检查。
+464|Send the trial balance, bank statements, and general ledger you have. We map what is missing and how long it will take to put in order.|请发送现有的试算平衡表、银行对账单与总账。我们会梳理缺少的内容及整理所需时间。
+465|Tidy Up and Prepare.|整理与编制。
+466|Overdue bookkeeping is brought up to date, bank, receivable, and payable reconciliations are settled, then the financial statements are prepared by a licensed preparer.|补齐滞后的账务，完成银行、应收与应付对账，然后由持牌编制方编制财务报表。
+467|Audit by an Audit Firm.|会计师事务所审计。
+468|The auditor sets the plan and the document request list. We prepare the documents and take part in discussing audit adjustments until everything is settled.|审计师制定计划与文件需求清单。我们准备文件，并参与讨论审计调整直至完成。
+469|Report in Use.|报告投入使用。
+470|The independent auditor’s report is ready to use for SABH, bank credit, tenders, SBU, vendor registration, or shareholders’ meetings.|独立审计师报告可用于 SABH、银行信贷、投标、SBU、供应商登记或股东大会。
+471|When a Company Must Be Audited|公司何时必须审计
+472|Situation|情形
+473|Legal basis|依据
+474|Audit required|须审计
+475|Company (PT) with assets or turnover of at least IDR 50 billion|资产或营业额不低于 500 亿印尼盾的有限公司（PT）
+476|Company Law, Article 68|《有限公司法》第 68 条
+477|Company raising public funds, listed company|向公众募集资金的公司、上市公司
+478|Foundation with grants or wealth above the threshold|受助金额或资产超过限额的基金会
+479|Foundation Law, Article 52|《基金会法》第 52 条
+480|Contractor with a Medium or Large SBU|持中型或大型 SBU 的承包商
+481|Public Works Regulation 6/2025|公共工程部长条例 6/2025
+482|Large credit limit, investor, prospective buyer|大额授信、投资者、潜在买方
+483|requested by the party concerned|应相关方要求
+484|Read the full explanation: when a company must be audited|阅读完整说明：公司何时必须审计
+485|Our Experience|辅导经验
+486|Clients and consultations supported by the FA Indonesia team, described anonymously.|由 FA Indonesia 团队辅导的客户与咨询，以匿名方式呈现。
+487|Integrated poultry farm in Sukabumi: financial statement audit support for SABH reporting|苏加武眉的一体化养鸡企业：为 SABH 申报提供财务报表审计辅导
+488|Company in Bekasi: bank credit support|勿加泗的企业：银行信贷辅导
+489|Company in South Jakarta: investor funding preparation|南雅加达的企业：投资者融资筹备
+490|Hospital in Central Java: owner-side support for a share sale|中爪哇的医院：从业主方辅导股权出售
+491|Five rural banks (BPR) in Central Java and investors acquiring BPR and BPRS|中爪哇五家农村银行（BPR）及 BPR、BPRS 收购投资者
+492|Foreign-owned companies (PT PMA) in Bali, SOE and oil and gas vendors, contractors, developers, cargo, and culinary small businesses|巴厘岛外资企业（PT PMA）、国企及油气供应商、承包商、开发商、货运及餐饮中小企业
+493|Written list of data gaps and work schedule|书面的资料缺口清单与工作时间表
+494|Complete financial statements with notes|附注齐全的完整财务报表
+495|Auditor request documents, already completed|已填妥的审计师索取文件
+496|Support in audit adjustment meetings|陪同参加审计调整讨论会议
+497|Independent auditor’s report from the audit firm|会计师事务所出具的独立审计师报告
+498|Existing trial balance or financial statements|现有的试算平衡表或财务报表
+499|Bank statements for all company accounts|公司全部账户的银行对账单
+500|Deed, business ID (NIB), and legal documents|公司章程、营业识别号（NIB）及法律文件
+501|Contracts and evidence of large transactions|合同与大额交易凭证
+502|Special Situations by Sector|各行业特殊情形
+503|Hospitals|医院
+504|Clinics|诊所
+505|Contractors and SBU|承包商与 SBU
+506|Foundations|基金会
+507|SPPG, MBG Partner Foundations|SPPG、MBG 合作基金会
+508|Reading Before an Audit|审计前阅读
+509|Financial statement audit for contractor SBU|承包商 SBU 财务报表审计
+510|How to read an audit firm’s proposal|如何阅读事务所报价函
+511|Audit finished by year end?|年底前能完成审计吗？
+512|5 things before preparing company financial statements|编制公司财务报表前的 5 件事
+513|Messy financial statements, tidy in 30 days|杂乱的财务报表，30 天理清
+514|Mining and contractors in Kalimantan|加里曼丹的矿业与承包商
+515|FA Indonesia does not perform audits. The opinion belongs entirely to the audit firm as independent auditor.|FA Indonesia 不执行审计。审计意见完全由作为独立审计师的会计师事务所负责。
+516|We never promise a particular opinion, including an unqualified one (WTP). What we pursue is complete, testable data.|我们不承诺任何特定意见，包括无保留意见（WTP）。我们追求的是完整且可检验的数据。
+517|The support fee is agreed in writing up front; the audit fee is stated in the audit firm’s proposal.|辅导费用事先书面约定；审计费用载于会计师事务所报价函。
+518|Does FA Indonesia audit our financial statements?|由 FA Indonesia 审计我们的财务报表吗？
+519|No. The audit and opinion are done independently by an OJK-registered audit firm. FA Indonesia supports the company’s side until its data and financial statements are ready to be examined.|不是。审计与意见由 OJK 注册会计师事务所独立完成。FA Indonesia 站在企业一方提供辅导，直至资料与财务报表可供审计。
+520|Our bookkeeping is behind or messy. Is it still possible?|我们的账务滞后或杂乱，还来得及吗？
+521|Yes. That is actually the situation we see most often. We start from the bank statements and evidence available, then the financial statements are rebuilt by a licensed preparer before the audit.|可以。这正是我们最常遇到的情况。我们从现有的银行对账单与凭证入手，再由持牌编制方重新编制财务报表，然后进入审计。
+522|Does the audit firm also prepare our financial statements?|执行审计的事务所也编制我们的财务报表吗？
+523|No. The preparer and the auditor are always different parties. The financial statements are prepared by a licensed accounting firm (KJA) or your own finance team, then examined by the audit firm (KAP).|不会。编制方与审计师始终是不同的机构。财务报表由持牌会计服务事务所（KJA）或您自己的财务团队编制，再由会计师事务所（KAP）审计。
+524|Can an unqualified opinion (WTP) be guaranteed?|能保证无保留意见（WTP）吗？
+525|No, and it must not be promised. An opinion is the auditor’s conclusion on the evidence. The chance of a good opinion comes from complete data, and that is where our work lies.|不能，也不允许承诺。审计意见是审计师依据证据得出的结论。获得良好意见的机会来自完整的数据，而这正是我们的工作。
+526|Can it be done remotely from outside Java?|爪哇岛以外可以远程办理吗？
+527|Yes. Data is sent via Drive and WhatsApp, including for companies in central and eastern Indonesia. Visits are made if the auditor needs them.|可以。资料通过 Drive 与 WhatsApp 传送，包括印尼中部与东部的企业。如审计师需要，则安排现场走访。
+528|Start with Your Trial Balance|从试算平衡表开始
+529|Send your trial balance or latest financial statements. We reply with a list of gaps and an estimated schedule.|请发送试算平衡表或最近的财务报表。我们会回复资料缺口清单与预计时间表。
+530|Send via WhatsApp|通过 WhatsApp 发送
+531|Product 03 · Management Consulting|产品 03 · 管理咨询
+532|Management Consulting: Know the True Cost, Then Decide|管理咨询：先弄清真实成本，再作决策
+533|Many businesses know their revenue but not which service, product, or project is actually losing money.|许多企业清楚营业额，却不知道究竟哪项服务、产品或项目在亏损。
+534|Tell Us the Problem via WhatsApp|通过 WhatsApp 说明问题
+535|Try the Hospital Unit Cost Calculator|试用医院单位成本计算器
+536|Problems We See Most Often|我们最常遇到的问题
+537|Sector|行业
+538|Problem|问题
+539|What We Calculate|我们计算什么
+540|Decision|决策
+541|INA-CBG tariffs do not cover the cost of certain services|INA-CBG 收费标准无法覆盖部分服务的成本
+542|Unit cost per service (ABC), ABC-VEN for medicines|各项服务单位成本（ABC）、药品 ABC-VEN 分析
+543|Tariffs, flagship services, medicine efficiency|收费标准、重点服务、药品效率
+544|Manufacturing|制造业
+545|Product costs are averaged; best sellers may not be profitable|成本取平均值，畅销产品未必盈利
+546|Cost per product and per line, idle capacity|各产品与生产线成本、闲置产能
+547|Selling prices, lines worth keeping|售价、应保留的生产线
+548|Contractors and Developers|承包商与开发商
+549|Project profit is known only after completion|项目完工后才知道利润
+550|Budget versus actual cost per project, project cash flow|各项目预算与实际成本、项目现金流
+551|Whether to join a tender, bid price|是否参与投标、投标价格
+552|Trading and Distribution|贸易与分销
+553|Cash locked up in receivables and inventory|资金被应收账款与存货占用
+554|Cash cycle, margin per customer and product|现金周期、各客户与产品毛利
+555|Customer credit terms, stock levels|客户信用条件、库存水平
+556|Explanation by sector|各行业说明
+557|Hospitals and Clinics.|医院与诊所。
+558|INA-CBG tariffs do not cover the cost of certain services, BPJS claims are delayed, and medicine costs are hard to control. We provide unit cost per service with activity based costing, ABC-VEN analysis of medicines, and financial preparation for accreditation.|INA-CBG 收费标准无法覆盖部分服务成本，BPJS 理赔延迟，药品成本难以控制。我们以作业成本法计算各项服务的单位成本，进行药品 ABC-VEN 分析，并为评审认证做好财务准备。
+559|Manufacturing.|制造业。
+560|Product costs are averaged, so best sellers are not necessarily profitable. We break costs down per product and per line, including the cost of idle capacity.|产品成本取平均值，因此畅销产品未必盈利。我们将成本细分至各产品与各生产线，包括闲置产能成本。
+561|Contractors and Developers.|承包商与开发商。
+562|Profit per project is known only after completion, sometimes too late. We set cost budgets per project, monitor progress against cost, and project the cash flow.|各项目利润要到完工后才知道，有时为时已晚。我们编制各项目成本预算，监控进度与成本，并预测项目现金流。
+563|Trading, Distribution, and Services.|贸易、分销与服务业。
+564|Working capital is locked up in receivables and inventory even as sales rise. We look at the cash cycle, margin per customer and per product, and a reasonable working capital need.|销售额上升，流动资金却被应收账款与存货占用。我们分析现金周期、各客户与各产品毛利，以及合理的流动资金需求。
+565|Many businesses know their revenue but not which service, product, or project is actually losing money. We calculate it from your own data, then turn it into decisions: tariffs, margins, efficiency, and priorities.|许多企业清楚营业额，却不知道究竟哪项服务、产品或项目在亏损。我们用您自己的数据进行计算，再转化为决策：收费标准、毛利、效率与优先次序。
+566|Example: Same Tariff, Different Cost|示例：收费相同，成本不同
+567|Service A|服务 A
+568|profit|盈利
+569|Service B|服务 B
+570|loss|亏损
+571|Service C|服务 C
+572|Service D|服务 D
+573|Illustration with sample numbers, not client data. White bar = cost per case, line = tariff. Above the line means a loss per case.|示意图采用示例数字，并非客户数据。白色柱 = 每例成本，横线 = 收费标准。高于横线表示每例亏损。
+574|Start from the Decision|从决策出发
+575|first week|第一周
+576|Collect and Calculate|收集与计算
+577|depends on data completeness|视资料完整程度而定
+578|Recommendations with Numbers|以数字支撑的建议
+579|report and presentation|报告与汇报
+580|Support the Rollout|陪同实施
+581|early period|初期
+582|Start from the Decision.|从决策出发。
+583|What needs deciding: raise tariffs, close a service, add a line, or join a tender. From there we determine the data that is really needed.|需要决定什么：提高收费、关闭服务、增加生产线，还是参与投标。由此确定真正需要的数据。
+584|Collect and Calculate.|收集与计算。
+585|Data from the general ledger, the hospital system (SIMRS) or production system, and interviews with work units. Costs are allocated by activity, not averaged.|数据来自总账、医院信息系统（SIMRS）或生产系统，以及对各部门的访谈。成本按作业分配，而非取平均值。
+586|Recommendations with Numbers.|以数字支撑的建议。
+587|Several options with their impact on profit and cash flow, presented to the board of directors.|提供多个方案及其对利润与现金流的影响，并向董事会汇报。
+588|Support the Rollout.|陪同实施。
+589|SOPs, monthly management reports, and indicators the directors monitor until everything runs on its own.|标准作业流程、月度管理报告及董事会监控的指标，直至能够自行运转。
+590|Team for Hospitals and Clinics|医院与诊所团队
+591|=
+592|Hospital management and strategy, with a background as a hospital director.|医院管理与战略，曾任医院董事。
+593|=
+594|Hospital accreditation, strategy, and digitalization.|医院评审认证、战略与数字化。
+595|Consulting, business wrapping, and valuation; unit cost and funding.|咨询、企业整备与估值；单位成本与融资。
+596|7 years|7 年
+597|continuous support, private laboratory in Jakarta|持续辅导，雅加达民营实验室
+598|Independent|自主运行
+599|finance function now runs on its own, national private company|财务职能最终独立运作，全国性民营企业
+600|Per project|按项目
+601|costs and revenue separated, construction services company|成本与收入分开核算，建筑服务公司
+602|National private companies, 2019 to present.|全国性民营企业，2019 年至今。
+603|Governance, finance SOPs, internal control, and reporting put in order until the finance function ran on its own.|梳理公司治理、财务流程、内部控制与报告，直至财务职能独立运作。
+604|Private laboratory in Jakarta, 2018-24.|雅加达民营实验室，2018-24 年。
+605|Financial statements, internal control, and tax as a continuous client for seven years.|财务报表、内部控制与税务，连续合作七年。
+606|Construction services company, 2023-24.|建筑服务公司，2023-24 年。
+607|Financial statements prepared from start to finish, with costs and revenue separated per project.|从头到尾编制财务报表，按项目分开核算成本与收入。
+608|Also Available|其他服务
+609|A CFO function without a full-time hire: monthly management reports, budgets, cash flow, and bank relationships.|无需全职聘用即可拥有 CFO 职能：月度管理报告、预算、现金流及银行关系。
+610|Governance and Finance SOPs|公司治理与财务流程
+611|Internal control, segregation of duties, and reporting that make a company auditable and bankable.|内部控制、职责分离与报告体系，使企业可审计、可融资。
+612|PT PMA in Bali, NTB, NTT|巴厘、西努沙登加拉、东努沙登加拉的外资企业（PT PMA）
+613|Financial support for foreign-owned companies (PT PMA), in English or Indonesian.|为外资企业（PT PMA）提供财务辅导，可使用英语或印尼语。
+614|Calculators You Can Try|可试用的计算工具
+615|Hospital Unit Cost Calculator|医院单位成本计算器
+616|Unit cost per service with activity based costing.|以作业成本法计算各项服务的单位成本。
+617|ABC-VEN Medicine Analysis|药品 ABC-VEN 分析
+618|Which medicines absorb the budget.|哪些药品消耗预算最多。
+619|BPJS Coding Check|BPJS 编码检测
+620|INA-CBG tariff difference per case.|每例 INA-CBG 收费差额。
+621|Financial Ratios|财务比率
+622|A quick picture of business health.|快速了解企业健康状况。
+623|How is this different from financial statement preparation?|与财务报表编制服务有何不同？
+624|Financial statements are prepared for outside parties such as banks, auditors, and the government. Management consulting uses the same numbers for decisions inside the company: tariffs, margins, efficiency, and priorities.|财务报表面向银行、审计师和政府等外部方。管理咨询则用同样的数字支持企业内部决策：收费标准、毛利、效率与优先次序。
+625|What data is needed?|需要哪些数据？
+626|Generally a 12-month general ledger, service or production volumes, HR data, and an asset list. If something is not available yet, we start with what exists and flag the assumptions.|一般需要 12 个月的总账、服务量或产量数据、人力资源数据及资产清单。如有缺少，我们从现有资料入手，并标明假设。
+627|How long does an engagement take?|一个项目需要多长时间？
+628|It depends on the decision to be made and how complete the data is. We give a written schedule estimate after seeing the data.|取决于要作出的决策与数据完整程度。看过数据后，我们会提供书面的预计时间表。
+629|Does it have to be face to face?|必须面对面吗？
+630|Not always. Most of the work can be done remotely; visits are made for work unit interviews or presentations to directors when needed.|不一定。大部分工作可远程完成；必要时才到场进行部门访谈或向董事会汇报。
+631|Can it continue into funding?|之后可以衔接融资吗？
+632|Yes. The calculations usually become a strong basis for projections to banks or investors, through Funding Support.|可以。计算结果通常可作为面向银行或投资者预测的坚实基础，并通过融资辅导服务继续推进。
+633|Start with One Question|从一个问题开始
+634|For example: which service is losing money, what is the true product cost, or which project is draining cash. Tell us, and we will work out the data needed.|例如：哪项服务亏损、真实的产品成本是多少、哪个项目在消耗现金。告诉我们，我们来确定所需数据。
+635|Tell Us via WhatsApp|通过 WhatsApp 告诉我们

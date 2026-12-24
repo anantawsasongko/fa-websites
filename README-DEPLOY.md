@@ -1263,3 +1263,12 @@ Urutan setelah `fa_saturn_kop`: `fa_saturn_form5`, `fa_saturn_nce`, `fa_saturn_e
   5. `us_terang_20261224.py`: kotak US tidak lagi hitam di perangkat mode gelap (halamannya putih).
 - Email Search Console 24 Des: US 404 dinyatakan beres; FA "Duplicate, Google chose different canonical" = 15 URL daerah dan industri lama yang sudah 301 (crawl 12 Nov sampai 5 Des), tidak perlu perbaikan.
 - Uji: 691 halaman x 375 dan 1280 tanpa scroll horizontal dan tanpa error JS, JSON-LD valid, layout_check OK, pembanding kata dan tag dengan HEAD (tidak ada teks hilang).
+
+## 24 Des 2026 (bahasa): Bahasa ID / EN / 中文 Diperbaiki di Semua Halaman FA
+- Pemicu (Bos): "English Indonesia Mandarin situs FA rusak. Selesaikan".
+- Akar masalah: (1) wadah tombol `.hright` ikut terbuang dari ±12.500 halaman dalam saat menu dirombak 17 Des, jadi pengunjung tidak bisa ganti atau kembali bahasa; (2) kamus I18N beranda dan /layanan/ dari sebelum penulisan ulang 16 Des, isinya tetap Indonesia walau EN/中文 dipilih; (3) terjemahan Google merusak istilah (KAP menjadi "HOOD").
+- Sekarang satu mesin untuk semua halaman: `js/fa-lang.js` (tombol dibuat sendiri bila header tidak memuatnya) + kamus `js/fa-i18n.json`. Blok I18N lama di beranda, /layanan/, /galaxy/ dibuang.
+- Terjemahan tertulis penuh: menu, footer, beranda, /layanan/, /pendampingan-pendanaan/, /jasa-pendampingan-audit/, /konsultan-manajemen/. Halaman lain: menu dan footer dari kamus, isi oleh Google di browser dengan istilah dijaga (daftar ISTILAH di fa-lang.js). Halaman ber-hreflang tetap pindah ke versi resminya.
+- `fa_bahasa_20261224.py` (idempoten, --dry, JALANKAN PALING AKHIR; MENGGANTIKAN fa_lang_global_20261114.py, jangan dijalankan lagi). Sumber: `fa_content/bahasa/` (nomor|English|中文). Setiap kali teks halaman inti atau menu berubah: jalankan script, baca baris "BELUM ADA DI KAMUS", tambahkan ke `tambahan.json`. Kalau terlewat, kalimat itu ditangani Google, tidak lagi macet di bahasa Indonesia.
+- Mengubah isi fa-lang.js atau kamus: naikkan V di script dan di fa-lang.js supaya cache browser berganti.
+- Tidak disentuh: app /saturn/ (antarmuka tetap Indonesia), CA, US. Tanpa URL baru; HTML asli dan SEO tidak berubah.
