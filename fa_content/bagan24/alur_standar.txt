@@ -1,0 +1,214 @@
+# slug | judul bagan | tahap > tahap ; '+' = sejajar
+psak/102 | Dari Pemberian Opsi ke Beban | Tanggal pemberian > Nilai wajar instrumen > Periode vesting > Lawan ekuitas + Lawan liabilitas kas > Beban karyawan
+psak/103 | Dari Imbalan ke Goodwill | Tanggal akuisisi > Imbalan dibayar + Aset neto nilai wajar > Selisihnya goodwill > Uji penurunan nilai tahunan
+psak/105 | Kapan Aset Pindah Kelompok | Siap dijual segera > Sangat mungkin laku 12 bulan > Nilai terendah: tercatat atau wajar neto > Stop penyusutan + Saji terpisah
+psak/106 | Perjalanan Biaya Eksplorasi | Pengeluaran eksplorasi > Dibebankan + Dikapitalisasi > Uji penurunan nilai > Layak tambang: reklasifikasi
+psak/107 | Tiga Risiko yang Dibuka | Instrumen keuangan > Risiko kredit + Risiko likuiditas + Risiko pasar > Catatan dan analisis sensitivitas
+psak/108 | Dari Laporan Internal ke Segmen | Laporan untuk direksi > Segmen operasi > Ambang 10% > Segmen dilaporkan + Segmen gabungan lain > Rekonsiliasi ke total
+psak/109 | Memilih Kategori Aset Keuangan | Model bisnis + Uji SPPI > Biaya diamortisasi + Nilai wajar OCI + Nilai wajar laba rugi > Cadangan ECL
+psak/110 | Menyatukan Induk dan Anak | Kekuasaan + Imbal hasil variabel > Pengendalian > Gabung baris per baris > Eliminasi antarperusahaan > Pemilik induk + Nonpengendali
+psak/111 | Dua Jenis Pengaturan Bersama | Persetujuan suara bulat > Pengendalian bersama > Operasi bersama + Ventura bersama > Akui bagian aset + Metode ekuitas
+psak/112 | Yang Diungkap per Kepentingan | Kepentingan di entitas lain > Entitas anak + Asosiasi dan ventura + Entitas terstruktur > Pertimbangan, ringkasan, risiko
+psak/113 | Hierarki Nilai Wajar | Harga keluar di pasar utama > Level 1: harga kuotasi + Level 2: input terobservasi + Level 3: input tak terobservasi > Ungkap teknik dan input
+psak/115 | Lima Langkah Pendapatan | Kontrak > Kewajiban pelaksanaan > Harga transaksi > Alokasi harga > Titik waktu + Sepanjang waktu
+psak/116 | Sewa Masuk Neraca | Kontrak sewa > Jangka pendek atau nilai rendah: beban + Lainnya: nilai kini > Aset hak guna + Liabilitas sewa > Penyusutan + Bunga
+psak/117 | Tiga Model Kontrak Asuransi | Kelompok kontrak > Model umum + Alokasi premi + Imbalan variabel > Arus kas pemenuhan dan CSM > Pendapatan jasa
+psak/118 | Kategori Baru Laba Rugi | Operasi > Laba operasi > Investasi > Laba sebelum pendanaan dan pajak > Pendanaan + Pajak
+psak/119 | Siapa Boleh Memakai PSAK 119 | Entitas anak > Tanpa akuntabilitas publik > Induk konsolidasi SAK > Ukur tetap PSAK penuh + Ungkap lebih ringkas
+psak/120 | Selisih Tarif Jadi Aset atau Utang | Tarif diatur regulator > Biaya belum tertagih + Tarif kelebihan > Aset regulatori + Liabilitas regulatori > Tarif masa depan
+psak/201 | Lima Laporan, Satu Paket | Transaksi setahun > Posisi keuangan + Laba rugi dan OCI + Perubahan ekuitas + Arus kas > Catatan atas laporan keuangan
+psak/202 | Nilai Persediaan di Neraca | Biaya beli + Biaya konversi > FIFO + Rata-rata > Bandingkan dengan NRV > Pakai yang terendah
+psak/207 | Kas Dibagi Tiga Aktivitas | Kas awal > Operasi + Investasi + Pendanaan > Kas akhir > Cocok dengan neraca
+psak/208 | Mundur atau Maju | Ada perubahan > Kebijakan + Kesalahan + Estimasi > Retrospektif + Prospektif > Ungkap dampaknya
+psak/210 | Peristiwa Setelah Tanggal Neraca | Tanggal neraca > Peristiwa terjadi > Kondisi sudah ada: sesuaikan + Kondisi baru: ungkapkan > Otorisasi terbit
+psak/212 | Dua Lapis Beban Pajak | Laba akuntansi > Beda tetap + Beda temporer > Pajak kini + Pajak tangguhan > Beban pajak
+psak/216 | Umur Sebuah Aset Tetap | Perolehan > Komponen signifikan > Model biaya + Model revaluasi > Penyusutan > Telaah tahunan > Pelepasan
+psak/219 | Imbalan Kerja Terpecah Dua | Data karyawan > Hitungan aktuaris > Biaya jasa dan bunga + Pengukuran kembali > Laba rugi + OCI
+psak/220 | Hibah Mengikuti Beban | Syarat hibah terpenuhi > Terkait beban + Terkait aset > Laba rugi sistematis + Pendapatan tangguhan
+psak/221 | Kurs yang Dipakai | Mata uang fungsional > Pos moneter + Pos nonmoneter > Kurs penutup + Kurs transaksi > Selisih ke laba rugi
+psak/223 | Kapitalisasi Bunga | Aset kualifikasian > Mulai: keluar dana, bunga, aktivitas > Pinjaman khusus + Pinjaman umum > Berhenti saat siap pakai
+psak/224 | Peta Pihak Berelasi | Perusahaan > Induk dan sepengendali + Manajemen kunci + Keluarga pengendali > Transaksi, saldo, jaminan > CALK
+psak/226 | Dana Purnakarya | Iuran masuk > Investasi nilai wajar > Program iuran pasti + Program manfaat pasti > Aset neto + Nilai kini aktuarial
+psak/227 | Tiga Pilihan di Laporan Tersendiri | Investasi di anak dan asosiasi > Biaya perolehan + PSAK 109 + Metode ekuitas > Konsisten per kategori > Dividen ke laba rugi
+psak/228 | Metode Ekuitas Bergerak | Pengaruh signifikan 20% > Biaya perolehan awal > Tambah bagian laba + Kurangi dividen > Uji penurunan nilai
+psak/229 | Angka Disetarakan Indeks | Ekonomi hiperinflasi > Pos moneter: tetap + Pos nonmoneter: indeks harga > Posisi moneter neto > Laba rugi
+psak/232 | Utang atau Ekuitas | Baca substansi kontrak > Ada kewajiban bayar + Tanpa kewajiban bayar > Liabilitas + Ekuitas > Majemuk: dipisah
+psak/233 | Dua Angka Laba per Saham | Laba untuk pemilik > Rata-rata saham beredar + Saham potensial > Dasar + Dilusian > Laba rugi
+psak/234 | Laporan di Tengah Tahun | Tahunan terakhir > Kebijakan sama + Tarif pajak tahunan > Lengkap + Ringkas > Peristiwa signifikan
+psak/236 | Uji Penurunan Nilai | Ada indikasi > Nilai pakai + Nilai wajar neto > Ambil yang tertinggi > Bandingkan nilai tercatat > Rugi penurunan nilai
+psak/237 | Provisi, Diungkap, atau Diam | Kewajiban kini > Besar kemungkinan bayar + Mungkin bayar + Kecil kemungkinan > Catat provisi + Ungkap di CALK + Tidak perlu
+psak/238 | Riset dan Pengembangan | Pengeluaran > Tahap riset + Tahap pengembangan > Jadi beban + Jadi aset bila memenuhi kriteria > Amortisasi atau uji tahunan
+psak/239 | Lindung Nilai yang Sah | Dokumentasi di awal > Lindung nilai wajar + Lindung arus kas > Uji efektivitas 80% sampai 125% > Laba rugi + OCI
+psak/240 | Properti untuk Sewa | Biaya perolehan > Model biaya + Model nilai wajar > Disusutkan + Selisih ke laba rugi > Pindah bila penggunaan berubah
+psak/241 | Dari Kebun ke Gudang | Aset biologis > Nilai wajar dikurangi biaya jual > Panen > Produk agrikultur > Persediaan PSAK 202
+psak/338 | Penggabungan Sepengendali | Pemegang saham pengendali sama > Gabung nilai tercatat > Selisih ke modal disetor > Tanpa goodwill
+psak/370 | Aset Pengampunan Pajak | Surat keterangan > Aset sesuai surat + Uang tebusan > Neraca dan modal disetor + Laba rugi > Ungkap di CALK
+psak/401 | Laporan Entitas Syariah | Kegiatan entitas > Laporan utama + Dana zakat + Dana kebajikan > Catatan > Selaras PSAK 118
+psak/402 | Jual Beli Murabahah | Beli barang > Aset murabahah > Akad harga jual > Piutang murabahah + Keuntungan tangguh > Diakui selama akad
+psak/403 | Bayar di Muka, Barang Belakangan | Modal salam dibayar > Pembeli: piutang salam + Penjual: liabilitas salam > Barang diserahkan > Selesai
+psak/404 | Proyek Istishna' | Akad pesanan > Biaya per akad > Hasil terukur andal + Tidak terukur > Persentase penyelesaian + Akad selesai
+psak/405 | Dana Mudharabah | Pemilik dana > Pengelola dana > Usaha berjalan > Untung: bagi nisbah + Rugi tanpa kelalaian: pemilik dana
+psak/406 | Kongsi Musyarakah | Mitra aktif + Mitra pasif > Dana usaha bersama > Bagi hasil + Porsi menurun > Akhir akad
+psak/407 | Sewa Ijarah | Pemilik objek > Objek disusutkan + Pendapatan ijarah > Akhir masa akad > Kembali + Pindah milik lewat hibah atau jual
+psak/408 | Kontribusi Peserta Dibagi | Kontribusi peserta > Dana tabarru' + Ujrah pengelola + Dana investasi > Klaim dan surplus + Pendapatan entitas
+psak/409 | Aliran Dana Zakat | Muzakki > Dana zakat + Infak dan sedekah > Bagian amil + Penyaluran > Mustahik
+psak/410 | Dua Sisi Sukuk | Sukuk terbit > Investor + Penerbit > Biaya atau nilai wajar + Liabilitas atau dana syirkah
+psak/411 | Janji Belum Jadi Akad | Wa'd > Mengikat + Tidak mengikat > Ungkap bila material > Akad terjadi: baru dicatat
+psak/412 | Wakaf Terus Bekerja | Wakif > Nazhir: aset wakaf > Dikelola > Hasil pengelolaan > Mauquf 'alaih
+standar-audit/smm-1 | Siklus Sistem Manajemen Mutu | Sasaran mutu > Risiko mutu > Respons > Pemantauan > Akar penyebab > Evaluasi tahunan
+standar-audit/smm-2 | Sebelum Laporan Diberi Tanggal | Reviewer eligible > Masa jeda > Baca berkas signifikan > Diskusi dengan rekan > Setuju: laporan bertanggal + Ragu: diselesaikan dulu
+standar-audit/sa-220 | Tanggung Jawab Rekan Perikatan | Etika tim > Penerimaan klien > Sumber daya + Supervisi + Konsultasi > Reviu mutu > Tanda tangan
+standar-audit/sa-200 | Menuju Keyakinan Memadai | Etika + Skeptisisme + Pertimbangan > Bukti cukup dan tepat > Risiko audit rendah > Opini
+standar-audit/sa-210 | Sebelum Surat Diteken | Kerangka dapat diterima + Manajemen paham tanggung jawab > Prasyarat terpenuhi > Surat perikatan > Telaah tiap tahun
+standar-audit/sa-230 | Umur Sebuah Kertas Kerja | Prosedur dikerjakan > Siapa, kapan, item apa > Direviu > Berkas dirakit > Dikunci: ubah harus beralasan
+standar-audit/sa-240 | Segitiga ke Prosedur | Tekanan + Kesempatan + Rasionalisasi > Diskusi tim > Risiko kecurangan > Uji jurnal + Estimasi + Transaksi tak lazim
+standar-audit/sa-250 | Dua Jenis Peraturan | Regulasi klien > Dampak langsung ke LK + Mendasar bagi operasi > Bukti cukup + Tanya dan inspeksi > Indikasi pelanggaran > Dampak ke opini
+standar-audit/sa-260 | Siapa Mendengar Apa | Rencana dan lingkup > Risiko signifikan > Temuan signifikan + Independensi > Dewan Komisaris dan Komite Audit > Umpan balik
+standar-audit/sa-265 | Menyaring Defisiensi | Defisiensi ditemukan > Signifikan + Cukup penting + Ringan > Surat ke tata kelola + Ke manajemen + Catat saja
+standar-audit/sa-300 | Strategi Turun Jadi Program | Penerimaan klien > Strategi audit > Rencana audit > Supervisi tim > Dimutakhirkan bila berubah
+standar-audit/sa-315 | Dari Paham Entitas ke Risiko | Entitas dan industri + Pengendalian internal + Lingkungan TI > Risiko inheren > Risiko pengendalian > Risiko signifikan > Stand-back
+standar-audit/sa-320 | Angka Materialitas Bertingkat | Tolok ukur > Materialitas keseluruhan > Materialitas pelaksanaan > Batas jelas remeh > Revisi bila data berubah
+standar-audit/sa-330 | Risiko Dijawab Prosedur | Risiko dinilai > Respons menyeluruh + Prosedur lanjutan > Uji pengendalian + Uji substantif > Cocokkan tutup buku
+standar-audit/sa-402 | Bila Klien Memakai Jasa Luar | Entitas pengguna > Organisasi jasa > Laporan tipe 1: rancangan + Laporan tipe 2: efektivitas > Cek CUEC > Cukup sebagai bukti
+standar-audit/sa-450 | Nasib Setiap Salah Saji | Salah saji ditemukan > Jelas remeh + Dikumpulkan > Minta koreksi > Dikoreksi + Ditolak > Nilai agregat ke materialitas
+standar-audit/sa-500 | Kapan Bukti Layak Dipakai | Informasi masuk > Relevan + Andal > Cukup jumlahnya > Mendukung asersi > Tidak konsisten: tambah prosedur
+standar-audit/sa-501 | Tiga Unsur yang Wajib Dilihat | Persediaan + Litigasi + Segmen > Hadir stock opname + Surat ke penasihat hukum + Uji metode alokasi > Kesimpulan
+standar-audit/sa-505 | Perjalanan Surat Konfirmasi | Auditor pilih saldo > Kirim langsung > Dijawab cocok + Dijawab beda + Tidak dijawab > Selesai + Investigasi + Prosedur alternatif
+standar-audit/sa-510 | Mengejar Saldo Awal | Laporan tahun lalu > Saldo penutup dibawa benar > Reviu auditor pendahulu + Bukti tahun berjalan > Yakin + Opini dimodifikasi
+standar-audit/sa-520 | Ekspektasi Melawan Catatan | Data andal > Susun ekspektasi > Tentukan ambang selisih > Bandingkan > Wajar + Tanyakan dan buktikan
+standar-audit/sa-530 | Dari Populasi ke Kesimpulan | Tujuan uji > Populasi > Ukuran sampel > Pilih dan uji > Proyeksikan salah saji > Evaluasi
+standar-audit/sa-540 | Menguji Sebuah Estimasi | Metode + Asumsi + Data > Risiko inheren > Uji cara manajemen + Peristiwa kemudian + Estimasi auditor > Cek bias
+standar-audit/sa-550 | Melacak Pihak Berelasi | Daftar dari manajemen > Waspada di dokumen > Transaksi luar biasa > Inspeksi kontrak + Rasional bisnis > Representasi tertulis
+standar-audit/sa-560 | Tiga Rentang Waktu | Tanggal neraca > Aktif mencari peristiwa > Tanggal laporan auditor > Bertindak bila tahu fakta > Laporan terbit
+standar-audit/sa-570 | Jalan ke Opini Kelangsungan Usaha | Indikasi masalah > Rencana manajemen 12 bulan > Tanpa ketidakpastian + Tidak pasti, diungkap + Tidak diungkap > Wajar + Bagian khusus + Modifikasi
+standar-audit/sa-580 | Surat Representasi | Bukti terkumpul > Tanggung jawab LK + Informasi lengkap > Diteken direksi > Tanggal mendekati laporan > Menolak: tidak menyatakan pendapat
+standar-audit/sa-600 | Audit Grup dari Atas ke Bawah | Auditor grup > Risiko tingkat grup > Materialitas komponen > Komponen A + Komponen B + Komponen C > Konsolidasi bukti
+standar-audit/sa-610 | Layak Dipakaikah Auditor Internal | Objektivitas + Kompetensi + Pendekatan sistematis > Lolos ketiganya > Risiko rendah: pakai + Risiko tinggi: kerjakan sendiri
+standar-audit/sa-620 | Memakai Pakar Auditor | Butuh keahlian lain > Nilai kompetensi pakar > Sepakati lingkup > Uji asumsi dan data > Tetap tanggung jawab auditor
+standar-audit/sa-700 | Merangkai Laporan Auditor | Bukti cukup > Salah saji dievaluasi > Opini > Basis opini > KAM + Tanggung jawab > Tanda tangan dan tanggal
+standar-audit/sa-701 | Penyaringan Hal Audit Utama | Hal dibahas dengan tata kelola > Butuh perhatian signifikan > Paling signifikan > Diuraikan di laporan
+standar-audit/sa-705 | Memilih Modifikasi Opini | Salah saji material + Bukti tidak cukup > Tidak pervasif: WDP + Salah saji pervasif: tidak wajar + Bukti kurang, pervasif: tidak menyatakan pendapat
+standar-audit/sa-706 | Penekanan atau Hal Lain | Ada hal penting > Sudah diungkap di LK + Tidak ada di LK > Paragraf penekanan + Paragraf hal lain > Opini tidak berubah
+standar-audit/sa-710 | Dua Cara Melihat Angka Lalu | Informasi komparatif > Angka koresponding + LK komparatif > Opini periode berjalan + Opini tiap periode
+standar-audit/sa-720 | Membaca Laporan Tahunan | Peroleh laporan tahunan > Baca informasi lain > Bandingkan dengan LK + Bandingkan pengetahuan audit > Beda material: minta koreksi
+standar-audit/sa-800 | Kerangka Bertujuan Khusus | Kebutuhan pengguna tertentu > Basis kas + Basis kontrak + Basis regulator > Audit sesuai SA > Penekanan: tujuan khusus
+standar-audit/sa-805 | Satu Unsur, Tetap Audit | Satu laporan + Satu akun > Kerangka diterima > Materialitas lebih kecil > Uji unsur terkait > Opini terpisah
+standar-audit/sa-810 | Ikhtisar dari LK Auditan | LK lengkap diaudit > Kriteria ikhtisar > Bandingkan angka > Konsisten > Laporan atas ikhtisar
+standar-audit/kerangka-asurans | Lima Unsur Asurans | Praktisi + Penanggung jawab + Pengguna > Hal pokok dan kriteria > Bukti > Memadai + Terbatas > Laporan
+standar-audit/spr-2400 | Alur Reviu LK | Prasyarat > Pahami entitas > Tanya jawab + Prosedur analitis > Ada indikasi: tambah prosedur > Kesimpulan terbatas
+standar-audit/spr-2410 | Reviu Interim oleh Auditor | Pemahaman dari audit tahunan > Tanya personel + Analitis triwulan > Cocok ke catatan > Kesimpulan reviu
+standar-audit/spa-3000 | Asurans Nonkeuangan | Hal pokok sesuai + Kriteria sesuai > Terima perikatan > Asurans memadai + Asurans terbatas > Bukti > Laporan
+standar-audit/spa-3400 | Prakiraan dan Proyeksi | Informasi prospektif > Prakiraan: estimasi terbaik + Proyeksi: hipotetis > Uji asumsi > Uji hitungan > Keyakinan negatif
+standar-audit/spa-3402 | Tipe 1 dan Tipe 2 | Organisasi jasa > Deskripsi sistem > Tipe 1: desain, satu tanggal + Tipe 2: efektif, satu periode > Auditor pengguna
+standar-audit/spa-3410 | Menghitung Emisi | Batas organisasi > Sumber emisi > Faktor emisi > Ketidakpastian > Memadai + Terbatas > Laporan emisi
+standar-audit/spa-3420 | Menyusun Angka Proforma | Angka historis > Peristiwa atau transaksi > Penyesuaian terkait langsung > Didukung fakta > Informasi proforma
+standar-audit/sjt-4400 | Prosedur yang Disepakati | Pihak sepakat prosedur > Dilaksanakan persis > Temuan faktual > Laporan tanpa opini > Pembaca menyimpulkan
+standar-audit/sjt-4410 | Kompilasi Bukan Audit | Data manajemen > Praktisi menyusun > Ada yang janggal: tanya > Manajemen setuju > Laporan tanpa keyakinan
+artikel/psak-401-isak-403-syariah-2027 | Siapa Kena Apa | Entitas syariah > SAK Indonesia + SAK EP atau SAK EMKM > PSAK 401 baru + Laporan dana sosial (ISAK 403) > Siap untuk tahun buku 2027
+artikel/amendemen-psak-228-opsi-nilai-wajar | Metode Ekuitas atau Nilai Wajar | Investasi di asosiasi > Entitas umum + Entitas dengan aktivitas utama investasi > Metode ekuitas + Opsi nilai wajar
+artikel/amendemen-psak-221-mata-uang-penyajian-hiperinflasi | Kapan Amendemen Berlaku | Mata uang fungsional normal > Mata uang penyajian hiperinflasi > Kurs penutup terakhir > Laporan dan komparatif
+artikel/cara-menghitung-pph-badan-2026-tarif-22-persen-31e | Jalur Tarif PPh Badan | Laba kena pajak > Omzet sampai Rp50 miliar + Omzet di atas Rp50 miliar > Fasilitas Pasal 31E + Tarif 22% > PPh terutang
+artikel/penyusutan-fiskal-vs-komersial-cara-hitung-pajak-tangguhan | Dua Penyusutan, Satu Aset | Aset tetap > Umur ekonomis + Kelompok fiskal > Selisih beban > Koreksi fiskal > Pajak tangguhan
+artikel/bunga-flat-efektif-anuitas-cara-hitung-cicilan-kredit-usaha | Tiga Cara Bunga Dihitung | Pokok pinjaman > Flat: dari pokok awal + Efektif: dari sisa pokok + Anuitas: cicilan tetap > Bandingkan total bunga
+artikel/cara-menghitung-wacc-dan-valuasi-dcf-perusahaan-indonesia | Dari WACC ke Nilai Perusahaan | Biaya ekuitas + Biaya utang setelah pajak > WACC > Diskonto arus kas + Nilai terminal > Enterprise value > Nilai ekuitas
+# halaman lain tanpa daftar yang bisa digambar | judul | tahap | bagan dipasang sesudah H2 ini (opsional)
+jasa-penyusunan-laporan-keuangan | Dari Data Seadanya ke Laporan Siap Pakai | Rekening koran + Nota dan bon + Catatan kas > Pembukuan dan rekonsiliasi > Laporan keuangan dan CALK > Pajak + Bank + Auditor
+komite-audit-komisaris-independen | Posisi Komite Audit | Direksi menyusun laporan > Audit internal + Auditor eksternal > Komite Audit menelaah > Dewan Komisaris
+cfo-direktur-keuangan-ipo | Pekerjaan CFO Menuju IPO | Laporan keuangan PSAK + Pengendalian internal > Audit > Prospektus dan uji tuntas > Regulator dan bursa > Emiten
+laporan-keuangan-umkm | Laporan UMKM Dipakai untuk Apa | Catatan harian > Laba rugi + Neraca + Catatan > SPT + KUR dan bank + Mitra usaha
+laporan-tahunan-pt | Jalur Laporan Tahunan PT | Tutup buku > Laporan keuangan > Diaudit bila wajib > RUPS > Akta notaris > SABH | Isi Minimal
+artikel/psak-119-entitas-anak-tanpa-akuntabilitas-publik | Tiga Syarat, Satu Pilihan | Entitas anak > Tanpa akuntabilitas publik > Induk menyusun konsolidasi untuk publik > Pengungkapan ringkas PSAK 119
+artikel/psak-120-aset-liabilitas-regulatori | Beda Waktu Tarif dan Biaya | Biaya terjadi tahun ini > Ditagih lewat tarif nanti + Tarif sudah kelebihan > Aset regulatori + Liabilitas regulatori
+audit-ready | Cara Kerja Jupiter | Upload COA dan GL > Jurnal penyesuaian > Neraca saldo > Laporan keuangan + CALK + Checklist auditor | Cara Memakai
+cek-psak-118 | Pos Lama ke Kategori Baru | Laba rugi PSAK 201 > Aktivitas utama perusahaan > Operasi + Investasi + Pendanaan > Laba rugi PSAK 118 | Dasar Klasifikasi
+saturn/metodologi | Lima Tahap Audit | Pra perikatan > Perencanaan > Eksekusi > Kesimpulan > Pelaporan | Alur Fase
+kalkulator-pph-21 | Potongan Januari sampai Desember | Penghasilan bruto > Januari sampai November: TER + Desember: Pasal 17 > Dikurangi yang sudah dipotong > PPh 21 terutang | Dasar Perhitungan
+kalkulator-pph-badan | Memilih Tarif PPh | Laba kena pajak > Pasal 31E bila omzet sampai Rp50 miliar + Tarif umum 22% > Dikurangi kredit pajak > Kurang atau lebih bayar | Dasar Perhitungan
+kalkulator-potput-ppn | Satu Invoice, Dua Pajak | Nilai jasa > Ditambah PPN + Dikurangi PPh dipotong > Uang diterima vendor + Pajak ke negara | Dasar Perhitungan
+kalkulator-penyusutan-fiskal | Dua Buku, Satu Aset | Harga perolehan > Umur manfaat komersial + Kelompok harta fiskal > Selisih penyusutan > Koreksi fiskal + Pajak tangguhan | Dasar Perhitungan
+kalkulator-cicilan-pinjaman | Isi Setiap Cicilan | Plafon, bunga, tenor > Anuitas + Flat + Efektif > Porsi pokok + Porsi bunga > Sisa pinjaman | Dasar Perhitungan
+kalkulator-valuasi-dcf | Dari Arus Kas ke Harga Saham | Proyeksi arus kas > WACC > Nilai kini + Nilai terminal > Nilai perusahaan > Dikurangi utang bersih > Nilai ekuitas | Dasar Perhitungan
+kalkulator-rasio-keuangan | Empat Sudut Kesehatan Usaha | Neraca + Laba rugi > Likuiditas + Utang + Laba + Perputaran > Altman Z > Sehat atau waspada | Dasar Perhitungan
+bankability-index | Skor Menentukan Langkah | Jawab pertanyaan > Skor kesiapan > Siap: susun paket kredit + Hampir: tutup celah + Belum: rapikan laporan | Setelah Skor
+audit-back-office-kap | Kerja di Balik KAP | KAP menerima klien > Data klien > Kertas kerja disiapkan > KAP mereviu > KAP menandatangani opini | Alur Kerja
+bursa-komite-audit | Mempertemukan Perusahaan dan Kandidat | Kebutuhan perusahaan + Profil profesional > Cek syarat dan independensi > Wawancara > Diangkat Dewan Komisaris | Alur untuk
+kalkulator-valuasi-rumah-sakit | Yang Menggerakkan Harga Rumah Sakit | Pasien dan tempat tidur > EBITDA > Multiple + Nilai aset > Dikurangi utang > Kisaran harga | Faktor yang
+fa-venus-rumah-sakit | Dari Angka RS ke Keputusan | Biaya + Obat + Koding klaim > Analisis > Tarif dan layanan > Margin rumah sakit
+kalkulator-unit-cost-rumah-sakit | Biaya Mengikuti Aktivitas | Gaji + Alat + Obat dan BMHP > Aktivitas layanan > Pemicu biaya > Unit cost per tindakan > Bandingkan tarif | Kenapa Activity
+analisis-abc-ven-obat-rumah-sakit | Obat Dipilah Dua Kali | Daftar obat > ABC: nilai belanja + VEN: tingkat vital > Matriks prioritas > Stok ketat + Stok longgar | Metode yang
+cek-koding-bpjs-ina-cbg | Dari Rekam Medis ke Klaim | Resume medis > Kode diagnosis + Kode tindakan > Grouper > Tarif klaim > Dibayar + Pending | Kenapa Kualitas
+artikel/alasan-kredit-bank-ditolak | Saringan Permohonan Kredit | Permohonan masuk > SLIK > Arus kas > Laporan keuangan dan pajak > Agunan > Disetujui + Diperbaiki
+artikel/kmk-vs-kredit-investasi | Pilih Menurut Penggunaan | Kebutuhan dana > Stok dan piutang + Gedung dan mesin > Kredit modal kerja + Kredit investasi > Tenor pendek + Tenor panjang
+artikel/rumah-sakit-future-proof-medical-tourism-layanan-unggulan | Sebelum Membuka Layanan Unggulan | Permintaan pasien > Dokter dan alat > Unit cost > Titik impas > Buka bertahap + Tunda
+cek-kapasitas-kredit | Dua Pintu Dana | Angka usaha > Kemampuan bayar + Kesiapan ekuitas > Kredit bank + Investor atau IPO | Cara Bank
+artikel/aplikasi-laporan-keuangan-gratis-sesuai-sak-emkm-ep-psak | Aplikasi Menurut Kerangka | Ukuran dan kebutuhan usaha > SAK EMKM + SAK EP + SAK Indonesia > Laporan keuangan dan CALK
+en/accountant-indonesia | One Team, Separate Roles | Your company > FA Indonesia: coordination > Licensed accountant: books + Licensed KAP: audit > Bank, investor, annual report
+kalkulator-pajak | Pajak Mana yang Dihitung | Transaksi usaha > Gaji: PPh 21 + Jasa: PPh dan PPN + Laba: PPh Badan > Setor dan lapor | Kalkulator Pajak untuk
+aplikasi-akuntansi-gratis | Dari Transaksi ke Laporan | Transaksi > Jurnal > Buku besar > Laporan keuangan + CALK > Siap diaudit | Mana yang
+aplikasi-audit-kap | Dua Pihak, Satu Berkas | Perusahaan: data dan PBC + KAP: rencana audit > Pengujian > Kertas kerja > Laporan auditor | Untuk Perusahaan
+artikel/laporan-keuangan-audit-sppg-yayasan-mitra-mbg | Tiga Lapis Laporan SPPG | Kegiatan dapur harian > Laporan penggunaan dana > Laporan yayasan > Diaudit bila memenuhi kriteria
+artikel/audit-pajak-kredit-bank-nusa-tenggara-timur | Urutan Realistis di NTT | Pembukuan bulanan > Laporan keuangan > Review atau audit sesuai permintaan bank > Kredit pertama
+artikel/audit-pajak-hotel-pma-bali | Hotel PMA Melayani Banyak Pembaca | Pembukuan hotel > Laporan audited > Induk di luar negeri + Bank + Pajak pusat dan daerah
+artikel/audit-pajak-kredit-bank-kalimantan-barat-selatan | Dari Kontrak ke Kredit | Kontrak berjalan > Umur piutang > Laporan keuangan + Penilaian aset > Kredit bank
+artikel/ipo-baru-7-dari-target-50-sektor-kesehatan | Saat Pintu IPO Menyempit | Butuh dana > IPO + Investor swasta + Kredit bank > Laporan audited tetap jadi syarat
+layanan/kap | Kapan Mencari KAP | Laporan keuangan selesai > Bank + Tender + Wajib menurut UU > KAP memeriksa > Laporan auditor
+layanan/kjpp | Kapan Mencari KJPP | Aset atau usaha > Agunan kredit + Jual beli + Laporan keuangan > KJPP menilai > Laporan penilaian
+layanan/konsultan-pajak | Kapan Mencari Konsultan Pajak | Transaksi usaha > Lapor rutin + Surat dari kantor pajak + Pemeriksaan > Konsultan berizin > Pajak tertib
+layanan/kja | Kapan Mencari KJA | Bon dan rekening > Pembukuan + Laporan keuangan + Pajak > Siap ke bank atau auditor
+kap-murah | Biaya Audit Turun Karena Rapi | Data rapi > Jam audit berkurang > Biaya wajar > Kualitas terjaga
+kota | Cari Kantor di Kota Anda | Pilih provinsi > Pilih kota > KAP + KJA + KJPP + Konsultan pajak > Cek izin
+cek-kebutuhan | Satu Pertanyaan, Satu Kantor | Untuk apa laporannya? > Opini: KAP + Pembukuan: KJA + Nilai aset: KJPP + Pajak: konsultan pajak
+akuntan-restoran-cafe | Siapa Mengurus Apa di Restoran | Kasir dan bahan baku > KJA: food cost dan laporan > Konsultan pajak: pajak restoran > KAP: bila bank atau investor meminta
+akuntan-manufaktur | Siapa Mengurus Apa di Pabrik | Bahan, tenaga kerja, mesin > KJA: harga pokok produksi > KJPP: nilai pabrik + KAP: audit > Bank dan pembeli
+akuntan-travel-umrah | Siapa Mengurus Apa di Travel | Dana jamaah dipisah > KJA: laporan keuangan > KAP: audit untuk izin > Kementerian terkait
+akuntan-umkm | Naik Kelas Bertahap | Catat harian > KJA: laporan sederhana > Konsultan pajak: SPT > KAP: saat usaha membesar
+akuntan-kontraktor | Siapa Mengurus Apa di Kontraktor | Kontrak dan progres > KJA: pendapatan proyek > KAP: audit untuk SBU > Tender + Bank garansi
+akuntan-hotel | Siapa Mengurus Apa di Hotel | Kamar, restoran, acara > KJA: laporan per departemen > Konsultan pajak: pajak hotel + KJPP: nilai properti > KAP: audit
+akuntan-distributor | Siapa Mengurus Apa di Distributor | Gudang dan piutang > KJA: stok dan umur piutang > Konsultan pajak: PPN > KAP: audit untuk bank dan prinsipal
+kalender-kewajiban | Mundur dari 30 Juni 2027 | Tutup buku 31 Desember > Laporan keuangan > Audit bila wajib > SPT Badan April > RUPS paling lambat Juni | Jadwal Mundur
+kewajiban/audit-yayasan | Kapan Yayasan Diaudit | Yayasan > Bantuan Rp500 juta atau lebih + Kekayaan Rp20 miliar atau lebih > Audit akuntan publik > Laporan tahunan
+artikel/penomoran-psak-3-digit | Membaca Tiga Digit | Nomor PSAK > Awalan 1: rujukan IFRS + Awalan 2: rujukan IAS + Awalan 3: lokal + Awalan 4: syariah
+artikel/rekonsiliasi-tarif-pajak-efektif | Kenapa Tarif Tidak Tepat 22% | Laba sebelum pajak > Tarif berlaku > Beda tetap + Fasilitas + Koreksi tahun lalu > Tarif efektif
+artikel/contoh-jurnal-psak-116-sewa | Jurnal Sewa Tahun Pertama | Nilai kini pembayaran > Aset hak guna + Liabilitas sewa > Penyusutan + Bunga + Bayar sewa > Saldo akhir
+artikel/pembukuan-usaha-perorangan-pisahkan-keuangan-pribadi | Dua Dompet | Uang masuk usaha > Rekening usaha > Biaya usaha + Prive pemilik > Rekening pribadi
+artikel/usaha-perorangan-menjadi-cv-atau-pt-saldo-awal | Memindahkan Usaha ke Badan Baru | Tanggal peralihan > Aset + Utang > Modal disetor + Pinjaman pemilik > Saldo awal PT atau CV
+materi/cadangan-piutang-ecl-distributor | Membongkar Cadangan 1% | Umur piutang > Tingkat kerugian per umur > Cadangan ECL > Selisih dari cadangan lama > Jurnal dan pajak tangguhan
+materi/pendapatan-proyek-kontraktor-psak-115 | Tagihan Bukan Progres | Biaya terjadi > Persentase progres > Pendapatan seharusnya > Lebih dari tagihan: aset kontrak + Kurang dari tagihan: liabilitas kontrak
+materi/sewa-gudang-dibayar-di-muka-psak-116 | Memindahkan Akun Sewa | Biaya dibayar di muka > Masuk ruang lingkup? > Gudang: aset hak guna + Mobil 6 bulan dan printer: beban > Jurnal reklasifikasi
+materi/persediaan-usang-dan-cut-off | Dua Masalah di Satu Gudang | Persediaan akhir tahun > Barang lambat laku + Barang sudah dikirim > Turun ke NRV + Cek saat kendali pindah > Persediaan benar
+materi/imbalan-kerja-belum-dicatat-penyajian-kembali | Mundur ke Tahun Lalu | Liabilitas belum dicatat > Koreksi kesalahan > Saldo awal disajikan kembali > Komparatif berubah > Jurnal tahun berjalan
+materi/rekonsiliasi-fiskal-dan-pajak-tangguhan | Satu Kertas Kerja Pajak | Laba akuntansi > Beda tetap + Beda temporer > Laba kena pajak > PPh kini + Pajak tangguhan > Tarif efektif
+materi/kapitalisasi-bunga-gudang-baru | Bunga Masuk Gudang | Bunga pinjaman > Dikurangi hasil deposito > Dikapitalisasi selama dibangun > Gudang siap: berhenti > Penyusutan
+materi/covenant-kredit-dilanggar-reklasifikasi | Tanggal Waiver Menentukan | DSCR di bawah batas 31 Desember > Waiver sebelum tanggal neraca + Waiver sesudahnya > Tetap jangka panjang + Pindah ke jangka pendek
+materi/calon-emiten-viii-g7-materialitas-pihak-berelasi | Tiga Uji Draf Emiten | Draf laporan > Agregasi + Saling hapus + Pihak berelasi > Pisahkan pos + Batalkan kompensasi + Ungkap rinci
+update-psak-terbaru | Urutan Berlaku | 2026: PSAK 109 dan 107 > 2027: PSAK 118 + 2027: PSAK 119 + 2027: PSAK 401 > 2029: PSAK 120
+dosen/bahan-ajar | Kasus Masuk Kelas | Pilih standar > Bagikan fakta kasus > Mahasiswa menghitung > Bahas jawaban > Nilai kertas kerja
+dosen/panduan-submit-scopus | Naskah sampai Terbit | Pilih jurnal > Rapikan naskah > Cover letter > Reviu sejawat > Balas reviewer > Terbit
+dosen/jurnal-scopus-gratis | Tiga Jalur Tanpa Biaya Besar | Naskah siap > Diamond open access + APC rendah + Jurnal langganan > Cek sebelum submit
+penerapan-psak | Mulai dari Mana | Jenis entitas > SAK EMKM + SAK EP + SAK Indonesia > Pilih standar terkait > Kebijakan dan jurnal > CALK
+akuntansi-rumah-sakit | Uang Klaim di Rumah Sakit | Layanan diberikan > Klaim diajukan > Disetujui + Pending + Dispute > Piutang dan cadangan > Kas masuk
+kertas-kerja | Dari Template ke CALK | Pilih PSAK > Isi sel kuning > Hitungan otomatis > Jurnal + CALK | Cara Pakai
+akuntansi-restoran-cafe | Food Cost Terbentuk | Bahan masuk > Resep standar > Terjual + Terbuang > Stok opname > Food cost
+akuntansi-manufaktur | Persediaan Tiga Lapis | Bahan baku > Barang dalam proses > Barang jadi > Harga pokok penjualan
+akuntansi-travel-umrah | Dana Jamaah Belum Jadi Pendapatan | Setoran jamaah > Liabilitas > Biaya paket dibayar di muka > Berangkat: pendapatan + Batal: refund
+akuntansi-umkm | Tiga Laporan dari Satu Buku | Catatan harian > Laba rugi + Posisi keuangan + Catatan > SPT + KUR
+akuntansi-kontraktor | Progres Bertemu Tagihan | Biaya proyek > Progres > Pendapatan > Aset kontrak + Liabilitas kontrak + Retensi
+akuntansi-hotel | Deposit Menjadi Pendapatan | Deposit tamu > Liabilitas > Menginap tiap malam > Pendapatan kamar + Service charge + Pajak hotel
+akuntansi-distributor | Perjalanan Satu Karton | Beli dari prinsipal > Rabat mengurangi biaya > Gudang > Terjual + Retur + Kedaluwarsa > Piutang
+artikel/step-down-double-distribution-activity-based-costing-perbandingan | Biaya Pindah ke Unit Layanan | Unit penunjang > Sederhana: sekali + Step-down: berurutan + Double: dua putaran > Unit produksi > Unit cost
+analis-ai-rumah-sakit | Pertanyaan Anda, Dijawab dari Angka | Data rumah sakit > Tanya dalam bahasa sehari-hari > AI menghitung dan menjelaskan > Tim FA mereviu bila perlu | Yang Bisa
+artikel/kap-murah-apakah-bijak | Dua Jenis Biaya Rendah | Biaya audit rendah > Data klien rapi + Prosedur dipotong > Opini kuat + Opini diragukan bank | Murah karena
+jasa-penyusunan-laporan-keuangan-bpr | Laporan BPR Tiap Periode | Core banking > Klasifikasi kredit dan PPKA > Laporan bulanan + Laporan publikasi > OJK dan pemegang saham | Yang Kami
+laporan-keuangan-cafe-restoran | Dari Kasir ke Laba Rugi | Data kasir + Nota bahan baku + Aplikasi pesan antar > Food cost > Laba per outlet > Laporan keuangan | Yang Kami
+laporan-keuangan-klinik | Dari Kunjungan ke Laporan | Tunai + BPJS + Asuransi > Piutang klaim > Stok obat > Laba per layanan > Laporan keuangan | Yang Kami
+laporan-keuangan-perusahaan | Satu Paket Laporan PT | Transaksi setahun > Jurnal dan rekonsiliasi > Neraca + Laba rugi + Arus kas > CALK > RUPS | Yang Kami
+laporan-keuangan-kontraktor | Proyek Menjadi Laporan | Kontrak > Biaya per proyek > Progres dan termin > Pendapatan > SBU + Tender + Bank | Yang Kami
+laporan-keuangan-koperasi | Dari Unit Usaha ke RAT | Simpan pinjam + Toko + Unit lain > Digabung > SHU > Laporan pengurus > RAT | Yang Kami
+laporan-keuangan-yayasan-sekolah | Dana Terikat Dipisah | SPP + Donasi + Dana BOS > Dengan pembatasan + Tanpa pembatasan > Laporan yayasan > Pembina | Yang Kami
+laporan-keuangan-toko-distributor | Stok Menentukan Laba | Pembelian > Kartu stok > Penjualan > Umur piutang > Laba rugi dan neraca | Yang Kami
+cek-kelayakan-ipo | Dari Angka ke Papan Bursa | Laba dan aset > Riwayat audit > Papan utama + Papan pengembangan + Papan akselerasi > Tutup celah | Ringkasan
+kalkulator-dscr | Membaca DSCR | Kas operasi > Dibagi pokok dan bunga > Di atas 1,25x: longgar + Sekitar 1x: pas-pasan + Di bawah 1x: kurang | Rumus DSCR
+jasa-buku-besar | Isi Buku Besar yang Bisa Diuji | Bukti transaksi > Jurnal > Buku besar per akun > Rekonsiliasi saldo > Neraca saldo > Auditor | Yang Dikerjakan
+konsultan-penerapan-psak | Lima Tahap Penerapan | Petakan transaksi > Cari selisih dengan PSAK > Kebijakan akuntansi > Jurnal penyesuaian > CALK dan pelatihan | Cara Kerja
+kalkulator-tp-doc | Wajib TP Doc atau Tidak | Transaksi afiliasi > Omzet + Nilai transaksi + Tarif pajak lawan > Dokumen induk + Dokumen lokal > SPT Badan | Cara Memakai
+audit-ready/sop | Dari Kebiasaan Menjadi SOP | Cara kerja sekarang > Siapa dan dokumen apa > Titik kendali > SOP tertulis > Akun terkait

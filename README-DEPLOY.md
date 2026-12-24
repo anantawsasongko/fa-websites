@@ -1252,3 +1252,13 @@ Urutan setelah `fa_saturn_kop`: `fa_saturn_form5`, `fa_saturn_nce`, `fa_saturn_e
 - ATURAN BARU: jangan menulis nama atau logo KAP DHN, PA Global, KKP DHN, dan KJA Farhani di faindonesia.co.id. KAP milik Bos belum boleh disebut sampai izin AP dan izin usaha KAP terbit.
 - BELUM: ca. dan us.faindonesia.co.id masih menyebut kedua kantor (di luar permintaan 24 Des).
 - Cek: JSON-LD valid semua, rerun --dry 0, gambar rusak 0, Playwright 13 halaman x 1280 dan 375, layout_check LAYOUT OK.
+
+## 24 Des 2026 (2): Lipat tulisan, bagan beranimasi, CA dipangkas, judul SEO (FA, CA, US)
+- Bos: "Yang terlalu banyak tulisan, lipat. Lebih banyak animasi dan bagan. Untuk semua situs", "terakhir optimalkan SEO nya", dan "Jangan kebanyakan halaman". Tidak ada halaman atau URL baru.
+- URUTAN WAJIB sesudah semua generator, prep.py, dan `fa_lepas_kap_kja_20261224.py` (semua idempoten, ada --dry):
+  1. `caus_lepas_kap_kja_20261224.py`: nama dan logo KAP DHN dan KJA Farhani dilepas dari kalimat jasa CA dan US. Daftar registri Kemenkeu dan editor jurnal (perorangan) tetap.
+  2. `ca_pangkas_20261224.py`: CA 12.034 jadi 1.671 halaman. 10.363 halaman yang SUDAH noindex sejak November (KDMP provinsi sampai desa, kecamatan, kawasan) dihapus fisik dan 301 lewat out/cariakuntan/_redirects ke /kdmp/ atau /kota/<kota>/. Batal: git revert. prep.py akan membuatnya lagi, jadi script ini wajib dijalankan ulang.
+  3. `bagan_lipat_20261224.py`: 636 halaman sitemap. 1.233 bagan (alur, langkah, cabang, simpul, ubin, cek, awas, waktu, batang) dan 2.812 lipatan `<details class="lp24">`; seluruh teks tetap di HTML. Alur tulisan tangan di `fa_content/bagan24/alur_standar.txt` (format: slug | judul | tahap > tahap ; " + " = sejajar | H2 jangkar opsional). Gaya dan gerak: `fa_content/bagan24/bagan24.css|js`, disalin ke out/<situs>/css|js. Kelas bagan berawalan b4 supaya tidak bentrok dengan CSS situs. Mengubah hasil: `git checkout` halaman dari sebelum penanda `<!--b24-->`, lalu jalankan ulang.
+  4. `seo_judul_20261224.py`: 126 title atau description (title maksimum 78 karakter, description kembar dan terlalu pendek ditulis ulang), lastmod sitemap. H1 dan og: tidak berubah.
+- Email Search Console 24 Des: US 404 dinyatakan beres; FA "Duplicate, Google chose different canonical" = 15 URL daerah dan industri lama yang sudah 301 (crawl 12 Nov sampai 5 Des), tidak perlu perbaikan.
+- Uji: 691 halaman x 375 dan 1280 tanpa scroll horizontal dan tanpa error JS, JSON-LD valid, layout_check OK, pembanding kata dan tag dengan HEAD (tidak ada teks hilang).

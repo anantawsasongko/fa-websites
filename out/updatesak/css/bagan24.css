@@ -6,13 +6,13 @@
 .b24 ol,.b24 ul{list-style:none!important;margin:0!important;padding:0!important;display:block}
 .b24 li{margin:0!important;padding:0;font-size:14px!important;line-height:1.4!important;font-family:inherit!important;color:inherit!important}
 .b24 li:before,.b24 li:after{content:none}
-.b24 .b4n{display:flex;align-items:center;justify-content:center;text-align:center;border:1px solid var(--b-ln);border-radius:9px;padding:10px 9px;background:transparent;font-weight:600;font-size:13.5px;line-height:1.3;min-height:44px;hyphens:auto;overflow-wrap:anywhere}
+.b24 .b4n{display:flex;align-items:center;justify-content:center;text-align:center;border:1px solid var(--b-ln);border-radius:9px;padding:10px 9px;background:transparent;font-weight:600;font-size:13.5px;line-height:1.3;min-height:44px;overflow-wrap:break-word}
 .b24 .b4o{flex:0 0 28px;width:28px;height:28px;border-radius:50%;border:1.5px solid var(--b-a);color:var(--b-ink);display:grid;place-items:center;font-size:12.5px;font-weight:600;background:var(--b-cd);font-variant-numeric:tabular-nums}
 .b24 small{display:block;font-weight:400;color:var(--b-mu);font-size:13px;line-height:1.4;margin-top:3px;letter-spacing:0;text-transform:none}
 /* alur bercabang */
 .b24-alur{display:flex;flex-direction:column;align-items:stretch}
-.b24-alur .b4k{display:flex;gap:8px;justify-content:center}
-.b24-alur .b4k .b4n{flex:1 1 0;min-width:0;max-width:260px}
+.b24-alur .b4k{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.b24-alur .b4k .b4n{flex:1 1 0;min-width:min-content;max-width:260px}
 .b24-alur .b4k.b4z .b4n{border-color:var(--b-a);background:color-mix(in srgb,var(--b-a) 13%,transparent)}
 .b24-alur .b4p{position:relative;width:2px;height:24px;margin:2px auto;background:var(--b-ln)}
 .b24-alur .b4p:after{content:"";position:absolute;left:50%;top:0;width:7px;height:7px;margin-left:-3.5px;border-radius:50%;background:var(--b-a);opacity:0}
