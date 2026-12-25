@@ -17,7 +17,7 @@
 16|Financial Statement Preparation|财务报表编制
 17|For PT and CV companies|适用于 PT 与 CV 公司
 18|Monthly Financial Reports|月度财务报告
-19|Done for you every month|每月全程代办
+19|Monthly bookkeeping and closing|每月记账与结账
 20|General Ledger Services|总账服务
 21|A clean, audit-ready general ledger|总账清晰，可供审计
 22|Small Business Financial Statements|中小微企业财务报表

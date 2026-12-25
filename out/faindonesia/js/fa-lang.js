@@ -6,7 +6,7 @@
    HTML asli tidak berubah, jadi SEO tidak terpengaruh. */
 (function () {
   if (window.__faLang) return; window.__faLang = 1;
-  var KEY = 'fa-lang', V = '20261224h', D = document, H = D.documentElement;
+  var KEY = 'fa-lang', V = '20261226a', D = document, H = D.documentElement;
   var GT = { id: 'id', en: 'en', zh: 'zh-CN' };
   var src = (H.lang || 'id').slice(0, 2).toLowerCase(), pick = null;
   try { pick = localStorage.getItem(KEY); } catch (e) {}

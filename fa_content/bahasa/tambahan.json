@@ -2875,6 +2875,214 @@
   "Rekonsiliasi EDC dan QRIS": [
    "EDC and QRIS Reconciliation",
    "EDC 与 QRIS 对账"
+  ],
+  "Audit Laporan Keuangan, dari Data sampai Opini": [
+   "Financial Statement Audit, from Data to Opinion",
+   "财务报表审计：从数据到审计意见"
+  ],
+  "FA Indonesia menyiapkan data dan menjawab permintaan auditor bersama Anda. Pemeriksaan dilakukan KAP terdaftar OJK secara independen.": [
+   "FA Indonesia prepares the data and answers auditor requests together with you. The audit is performed independently by an OJK-registered public accounting firm.",
+   "FA Indonesia 与您一起准备数据并回应审计师的要求。审计由在 OJK 注册的会计师事务所独立执行。"
+  ],
+  "Neraca saldo": [
+   "Trial balance",
+   "试算平衡表"
+  ],
+  "Faktur dan kontrak": [
+   "Invoices and contracts",
+   "发票与合同"
+  ],
+  "Daftar aset dan stok": [
+   "Asset and inventory lists",
+   "资产与库存清单"
+  ],
+  "Yang Dicocokkan Auditor": [
+   "What the Auditor Matches",
+   "审计师核对的内容"
+  ],
+  "Ilustrasi": [
+   "Illustration",
+   "示例"
+  ],
+  "Kas dan bank": [
+   "Cash and bank",
+   "现金与银行存款"
+  ],
+  "Aset tetap": [
+   "Fixed assets",
+   "固定资产"
+  ],
+  "rekening koran, konfirmasi bank": [
+   "bank statements, bank confirmation",
+   "银行对账单、银行函证"
+  ],
+  "faktur, konfirmasi pelanggan": [
+   "invoices, customer confirmation",
+   "发票、客户函证"
+  ],
+  "stock opname, kartu stok": [
+   "physical count, stock cards",
+   "实地盘点、库存卡"
+  ],
+  "bukti beli, cek fisik": [
+   "purchase documents, physical check",
+   "购买凭证、实物检查"
+  ],
+  "perjanjian kredit, konfirmasi": [
+   "loan agreement, confirmation",
+   "借款合同、函证"
+  ],
+  "RUPS dan SABH": [
+   "Shareholders' meeting and SABH",
+   "股东大会与 SABH 申报"
+  ],
+  "Tender dan SBU": [
+   "Tenders and SBU",
+   "投标与 SBU 资质"
+  ],
+  "Investor": [
+   "Investors",
+   "投资者"
+  ],
+  "Lihat Pendampingan Audit": [
+   "See Audit Support",
+   "查看审计辅导"
+  ],
+  "Kapan Wajib Diaudit": [
+   "When an Audit Is Mandatory",
+   "何时必须审计"
+  ],
+  "Cara Auditor Menelusuri Satu Angka": [
+   "How an Auditor Traces One Number",
+   "审计师如何追查一个数字"
+  ],
+  "Pilih akun. Setiap angka di laporan keuangan harus bisa ditarik sampai ke bukti; bukti inilah yang kami bantu siapkan. Angka di bawah hanya ilustrasi.": [
+   "Pick an account. Every number in the financial statements must trace back to evidence, and that evidence is what we help you prepare. The figures below are illustrative.",
+   "请选择科目。财务报表中的每个数字都必须能追溯到凭证，我们协助您准备的正是这些凭证。以下数字仅为示例。"
+  ],
+  "Rp350 juta": [
+   "Rp350 million",
+   "3.5 亿印尼盾"
+  ],
+  "Rp1.240 juta": [
+   "Rp1,240 million",
+   "12.4 亿印尼盾"
+  ],
+  "Rp900 juta": [
+   "Rp900 million",
+   "9 亿印尼盾"
+  ],
+  "Rp2.100 juta": [
+   "Rp2,100 million",
+   "21 亿印尼盾"
+  ],
+  "Rp1.500 juta": [
+   "Rp1,500 million",
+   "15 亿印尼盾"
+  ],
+  "Buku bank": [
+   "Bank ledger",
+   "银行日记账"
+  ],
+  "Saldo akhir tahun Rp350 juta": [
+   "Year-end balance Rp350 million",
+   "年末余额 3.5 亿印尼盾"
+  ],
+  "Rekening koran Rp310 juta ditambah setoran dalam perjalanan Rp40 juta": [
+   "Bank statement Rp310 million plus deposits in transit Rp40 million",
+   "对账单 3.1 亿加在途存款 0.4 亿印尼盾"
+  ],
+  "Bukti dari luar": [
+   "External evidence",
+   "外部证据"
+  ],
+  "Surat konfirmasi bank Rp310 juta": [
+   "Bank confirmation letter Rp310 million",
+   "银行函证 3.1 亿印尼盾"
+  ],
+  "Daftar umur piutang": [
+   "Receivables aging",
+   "应收账款账龄表"
+  ],
+  "Tiga pelanggan: Rp620 juta, Rp380 juta, dan Rp240 juta": [
+   "Three customers: Rp620 million, Rp380 million, and Rp240 million",
+   "三位客户：6.2 亿、3.8 亿和 2.4 亿印尼盾"
+  ],
+  "Dokumen penjualan": [
+   "Sales documents",
+   "销售单据"
+  ],
+  "Faktur dan surat jalan tiap pelanggan": [
+   "Invoices and delivery notes for each customer",
+   "每位客户的发票与送货单"
+  ],
+  "Jawaban konfirmasi, atau pelunasan di rekening koran Januari": [
+   "Confirmation replies, or payments shown in the January bank statement",
+   "函证回函，或一月对账单中的收款"
+  ],
+  "Kartu stok": [
+   "Stock cards",
+   "库存卡"
+  ],
+  "3.000 unit dikali Rp300 ribu": [
+   "3,000 units at Rp300 thousand each",
+   "3,000 件，每件 30 万印尼盾"
+  ],
+  "Hitung fisik": [
+   "Physical count",
+   "实地盘点"
+  ],
+  "Stock opname akhir tahun: 3.000 unit": [
+   "Year-end count: 3,000 units",
+   "年末盘点：3,000 件"
+  ],
+  "Harga perolehan": [
+   "Purchase cost",
+   "采购成本"
+  ],
+  "Faktur pembelian terakhir Rp300 ribu per unit": [
+   "Latest purchase invoice Rp300 thousand per unit",
+   "最近采购发票每件 30 万印尼盾"
+  ],
+  "Daftar aset": [
+   "Asset register",
+   "资产登记表"
+  ],
+  "Harga perolehan Rp3.000 juta dikurangi penyusutan Rp900 juta": [
+   "Cost Rp3,000 million less depreciation Rp900 million",
+   "原值 30 亿减折旧 9 亿印尼盾"
+  ],
+  "Bukti kepemilikan": [
+   "Proof of ownership",
+   "所有权证明"
+  ],
+  "Faktur, sertifikat, dan BPKB atas nama perusahaan": [
+   "Invoices, land certificates, and vehicle titles in the company's name",
+   "公司名下的发票、产权证与车辆所有权证"
+  ],
+  "Cek fisik": [
+   "Physical check",
+   "实物检查"
+  ],
+  "Aset dilihat di lokasi dan masih dipakai": [
+   "Assets seen on site and still in use",
+   "现场查看，资产仍在使用"
+  ],
+  "Jadwal angsuran": [
+   "Repayment schedule",
+   "还款计划"
+  ],
+  "Plafon Rp2.000 juta dikurangi pokok terbayar Rp500 juta": [
+   "Facility Rp2,000 million less principal repaid Rp500 million",
+   "额度 20 亿减已还本金 5 亿印尼盾"
+  ],
+  "Bunga, tenor, agunan, dan kovenan": [
+   "Interest, tenor, collateral, and covenants",
+   "利率、期限、抵押与约定条款"
+  ],
+  "Surat konfirmasi bank Rp1.500 juta": [
+   "Bank confirmation letter Rp1,500 million",
+   "银行函证 15 亿印尼盾"
   ]
  },
  "pola": [
@@ -2896,8 +3104,8 @@
  ],
  "judul": {
   "/": [
-   "FA Indonesia | Funding, Audit Support, Management Consulting",
-   "FA Indonesia | 融资、审计辅导、管理咨询"
+   "FA Indonesia | Financial Statement Audit Support and Funding",
+   "FA Indonesia | 财务报表审计辅导与融资"
   ],
   "/layanan/": [
    "Services and Track Record | FA Indonesia",

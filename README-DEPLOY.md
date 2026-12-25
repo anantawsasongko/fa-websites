@@ -1309,3 +1309,18 @@ Urutan setelah `fa_saturn_kop`: `fa_saturn_form5`, `fa_saturn_nce`, `fa_saturn_e
 ## 25 Des 2026 (2): Kepala app Saturn di HP
 - Pemicu (Bos, screenshot iPhone): info klien terjepit satu kata per baris dan menabrak label Industri. Akar: `.eng` flex 1 dengan min-width 0, dan dropdown Safari iOS lebih sempit daripada Chrome, jadi semua dipaksa satu baris. Uji di Chrome saja tidak menampakkannya.
 - `fa_saturn_kepala_hp_20261225.py` (hanya CSS, idempoten, 3 file app Saturn, jalankan sesudah script Saturn lain): info klien punya baris sendiri di bawah 1100 px, dropdown berdampingan, kepala tidak lengket di HP, tombol Asisten AI jadi ikon.
+
+## 26 Des 2026: Rapikan FA, CA, US: audit lebih menonjol, alat yang mati dihidupkan (tanpa halaman atau URL baru)
+- Bos 25 Des malam: rapikan 3 situs, lebih banyak animasi dan bagan, tulisan dilipat, SEO, fokus audit LK dan pendampingan audit, bereskan semua error.
+- `fa_rapi3_20261226.py` (idempoten, --dry; sesudah semua script 24 dan 25 Des, SEBELUM fa_bahasa_20261224.py). Sumber bagan: `fa_content/rapi26/` (beranda_audit.html, telusur.py, ca_musim.html, us_rel.html). prep.py atau generator lama akan mengembalikan sebagian kerusakan, jadi script ini wajib dijalankan ulang.
+- ALAT CA YANG MATI SEJAK 16 DES (wadah hasil yang kosong ikut terbuang saat pisah CA/US): pencarian izin KAP, KJA, KJPP di 114 halaman (/cek-izin/ dan semua /kota/), dan kuis /cek-wajib-audit/. Keduanya hidup lagi; hasil kuis kini mengarah ke Cek Kesiapan Audit FA.
+- Tulisan tidak terbaca: kuis /cek-kebutuhan/ (putih di atas putih), judul kartu US /dosen/bahan-ajar/, kotak UpdateSAK di 18 artikel FA (dibuang, tidak punya link).
+- Halaman profil Bos: tombol lihat sertifikat error (wadah keterangannya hilang).
+- US: tombol Kosongkan di kalkulator beranda error (tombol ber-id "reset" menutupi form.reset()).
+- Audit: beranda FA (jalur audit beranimasi, kartu audit pertama, title), /jasa-pendampingan-audit/ (telusur satu angka per akun, 5 akun, angka ilustrasi yang tie), CA /pendampingan-audit/ (jadwal musim audit) dan beranda (pemicu audit), US /menghadapi-auditor/ (lima tahap audit dan SA). 66 halaman CA bertopik audit: kotak penutup tanpa tombol diganti satu link ke #cek-siap; 94 lainnya ke /cek-kebutuhan/.
+- Kicker di atas judul dibuang di FA (artikel jadi breadcrumb biasa) dan blok Apps CA/US. Blok Apps di beranda CA dan US jadi empat kartu, rincian dilipat. Kota KAP di /layanan/kap/, 23 industri di halaman penyusunan LK, dan galeri di /artikel/ dilipat.
+- /artikel/: audit paling atas, 9 artikel salah topik dipindah, jumlah dihitung ulang (110, dulu tertulis 158), berita 12 Des yang sudah berhenti dibuang.
+- CA: kalimat "lewat WhatsApp" tanpa tombol dibuang (keputusan 16 Des CA dan US tanpa WA tetap berlaku); form screening tidak lagi mengaku "terkirim"; nomor izin KAP dan KJA lama dilepas dari kredensial.
+- FA: "terima beres" di menu dan kartu dibuang; description terlalu panjang ditulis ulang; link dan anchor mati dibetulkan.
+- PELAJARAN: jangan membuang elemen kosong yang ber-id atau ber-class (diisi JS). Uji klik wajib: `node tools/uji_klik.js` (server lokal 8801/8802/8803) menekan semua tombol dan mengisi kolom di semua URL sitemap.
+- Uji: 604 URL x 375 dan 1280: 0 scroll horizontal, 0 error JS saat muat dan saat diklik (kecuali izin clipboard di browser uji), JSON-LD valid, layout_check OK, rerun --dry 0.

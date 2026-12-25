@@ -805,7 +805,7 @@ function downloadDoc(nama) {
   x.href = u; x.download = ({cf: "Laporan Arus Kas ", eq: "Laporan Perubahan Ekuitas ", lk: "Laporan Keuangan "}[mode] || "CALK ") + (nama || "Perusahaan").replace(/[^\w .-]/g, "") + ".doc"; document.body.appendChild(x); x.click(); x.remove(); setTimeout(() => URL.revokeObjectURL(u), 1000);
 }
 $("#go").onclick = run;
-$("#reset").onclick = () => { $("#form").reset(); $$(".finx input").forEach(i => i.value = ""); $("#hasil").hidden = true; refresh(); yearLabels(); };
+$("#reset").onclick = () => { HTMLFormElement.prototype.reset.call($("#form")); $$(".finx input").forEach(i => i.value = ""); $("#hasil").hidden = true; refresh(); yearLabels(); };
 
 const SAMPLE = {
   nama: "PT Contoh Karya Nusantara", kota: "Batam", industri: "dagang", status: "privat",
