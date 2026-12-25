@@ -43,6 +43,7 @@ const PRODUCTS = {
   "tpl-rs-coding": {"name": "Template Excel Cek Koding BPJS (FA Venus) + Konsultasi WhatsApp", "price": 25000, "kind": "unlock", "back": "/cek-koding-bpjs-ina-cbg/"},
   "tpl-rs-ai": {"name": "Template Excel Analis AI RS (FA Venus) + Konsultasi WhatsApp", "price": 25000, "kind": "unlock", "back": "/analis-ai-rumah-sakit/"},
   /* PAID13:end */
+  "rekon-edc": { name: "Jupiter Rekonsiliasi EDC dan QRIS", price: 24900, kind: "unlock", back: "/audit-ready/rekonsiliasi-edc-qris/" }, /* fa_rekon_edc_20261225.py */
   "custom":     { name: "Layanan FA Indonesia", price: 0, kind: "service" }
 };
 const SITE = "https://faindonesia.co.id";

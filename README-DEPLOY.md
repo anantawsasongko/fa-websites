@@ -1295,3 +1295,13 @@ Urutan setelah `fa_saturn_kop`: `fa_saturn_form5`, `fa_saturn_nce`, `fa_saturn_e
 - Menambah atau mengubah lipatan: edit peta.py atau isi.json lalu jalankan ulang nomor 1.
 - Uji: 678 muatan (FA semua sitemap, CA 113 kota) di 1280 dan 375 dengan semua lipatan dibuka: 0 scroll horizontal, 0 error JS; semua link internal dan anchor hidup; 12.277 URL lama semuanya berakhir di halaman hidup.
 - PELAJARAN _redirects: aturan statis harus DI ATAS baris wildcard pertama. Sesudah wildcard, semua aturan dihitung dinamis (maks 100) dan sisanya diabaikan diam-diam. Terjadi di push pertama c9ef1cb67 (sebagian artikel dan /indonesia-timur/ sempat 404), diperbaiki di push berikutnya.
+
+## 25 Des 2026: Jupiter, Rekonsiliasi EDC dan QRIS dari Excel (1 URL baru atas izin Bos)
+- Pemicu (Bos): thread Threads tentang usaha 24 jam yang pencairan EDC/QRIS-nya tidak cocok dengan settlement walau MDR sudah dipotong. "Buatkan fitur baru di Jupiter, download Excel template simpel, upload, push live, SEO, Rp24.900 lewat Midtrans atau QRIS."
+- URL: /audit-ready/rekonsiliasi-edc-qris/. Kunci struktur sampai 31 Jan 2027 dibuka khusus untuk satu URL ini (jawaban Bos 25 Des), sesudahnya berlaku lagi.
+- `fa_rekon_edc_20261225.py` (idempoten, --dry, --excel untuk membuat ulang file Excel). Jalankan sesudah fa_semua_berbayar_20261113.py, sebelum fa_bahasa_20261224.py. Kerangka halaman diambil dari /audit-ready/sop/. Sumber di `fa_content/rekon/`: mesin.js (hitungan), ui.js, main.html, template.py, contoh.json; js/jupiter-rekon.js adalah hasil gabungan, jangan diedit.
+- Mesin: mencoba jam cut-off per 5 menit x jeda cair H+0 sampai H+3 x hari kerja/kalender x tarif MDR (termasuk QRIS sampai Rp100.000 bebas MDR sejak 1 Okt 2026, dan Rp500.000 usaha mikro), lalu mencocokkan berurutan: batas batch bergeser, gabungan libur, transaksi tertinggal, susulan, selisih. Uji: `node fa_content/rekon/uji.js` harus SEMUA LULUS sebelum deploy.
+- Gratis: template, data contoh (hasil lengkap terbuka), ringkasan data sendiri + 3 baris pertama. Setelah lunas: rincian, belum cair, buku piutang, jurnal, Excel. Produk worker `rekon-edc` Rp24.900 (kind unlock, sekali bayar, tanpa batas waktu), order di localStorage fa_pay_rekon-edc, bisa dibuka di perangkat lain dengan nomor order. Harga hanya tampil di kotak buka hasil dan /bayar/.
+- File pembeli tidak dikirim ke server; disimpan di IndexedDB fa-rekon saat pindah ke /bayar/ dan dibaca lagi setelah lunas.
+- Batasan: penguncian ada di browser (sama seperti template aplikasi lain), jadi orang teknis bisa melewatinya. Belum untuk GoFood/marketplace.
+- Link masuk: bar Jupiter, /apps/, /apps/jupiter/, artikel rekening koran, llms.txt, sitemap.
