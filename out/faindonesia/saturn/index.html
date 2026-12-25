@@ -415,6 +415,13 @@ table.cap td:not(:first-child),table.cap th:not(:first-child){text-align:center;
 @keyframes stIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){.sstep,.fbox{animation:none}}
 </style>
+<style id="sat-kepala-hp">
+@media(max-width:1100px){.top-inner{row-gap:10px}.top .eng{order:3;flex:1 0 100%}.top .ind{margin-left:auto}}
+@media(max-width:900px){.top{position:static}.top .brand{flex:1 0 100%}.top .eng{order:2}.top .eng strong{white-space:normal}
+.top .ind,.top .role{order:3;flex:1 1 0;min-width:0;margin:0;flex-direction:column;align-items:stretch;gap:5px}.top .ind select,.top .role select{width:100%;min-width:0;box-sizing:border-box;min-height:42px}
+#faai-b{width:50px;height:50px;padding:0!important;justify-content:center;right:14px;bottom:14px}#faai-b .t{position:absolute!important;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+#faDonPill{bottom:18px!important}main,.shell{padding-bottom:84px}}
+</style>
 <header class="top">
 <div class="top-inner">
 <div class="brand"><a aria-label="Kembali ke FA Apps" class="fa" href="/apps/"><img alt="FA Consult" class="mk" src="/img/brand/mark-light.png"/><span class="bt"><b>Saturn</b><small>by FA Indonesia</small></span></a></div>
@@ -1037,7 +1044,7 @@ function renderBar(){var el=document.getElementById('demobar');if(!el)return;
   if(isCli()){var lk=licOK();el.innerHTML=(lk?'<span class="tag" style="border-style:solid;color:var(--ok);border-color:var(--ok)">KLIEN</span><span>Data klien sendiri · <span id="drvStat">'+esc(drvStatus())+'</span></span><button class="linkbtn" data-action="view" data-v="drv" style="color:var(--ok)">Google Drive &amp; Tim</button>':'<span class="tag" style="border-style:solid;color:var(--warn);border-color:var(--warn)">COBA</span><span>Mode coba tanpa lisensi: semua fitur bisa dicoba, data tidak disimpan.</span><button class="linkbtn" data-action="view" data-v="lic" style="color:var(--ok)">Aktifkan lisensi</button>')+
    '<button class="linkbtn" data-action="view" data-v="imp">Setup & import TB/GL</button><button class="linkbtn" data-action="'+(licOK()?'c-export':'c-nolic')+'">Export project</button><label class="linkbtn" for="prjF2" style="cursor:pointer">Import project</label><input id="prjF2" type="file" accept=".json" style="display:none">'+
    '<button class="linkbtn" data-action="view" data-v="met">Metodologi</button><button class="linkbtn" data-action="c-mode" data-m="demo">Kembali ke demo</button>';return}
-  el.innerHTML='<span class="tag">DEMO</span><span>Semua klien dummy. Pilih industri dan ganti peran di kanan atas.</span>'+
+  el.innerHTML='<span class="tag">DEMO</span><span>Semua klien dummy. Pilih industri dan ganti peran di atas.</span>'+
    '<button class="linkbtn" data-action="c-mode" data-m="client" style="color:var(--ok)">Pakai data klien sendiri (upload TB &amp; GL)</button>'+
    '<button class="linkbtn" data-action="jump">Lompat ke kondisi siap LAI</button><button class="linkbtn" data-action="reset">Reset demo</button><a class="linkbtn" href="/galaxy/#saturn">Panduan alur kerja</a><button class="linkbtn" data-action="view" data-v="met">Metodologi</button>'+
    '<a class="linkbtn" href="https://wa.me/6282245260121?text=Halo%20Pak%20Ananta%2C%20saya%20ingin%20demo%20FA%20Saturn%20untuk%20KAP%20kami.">Minta demo: Chat Ananta, CPA</a>'}

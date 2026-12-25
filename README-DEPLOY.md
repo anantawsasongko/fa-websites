@@ -1305,3 +1305,7 @@ Urutan setelah `fa_saturn_kop`: `fa_saturn_form5`, `fa_saturn_nce`, `fa_saturn_e
 - File pembeli tidak dikirim ke server; disimpan di IndexedDB fa-rekon saat pindah ke /bayar/ dan dibaca lagi setelah lunas.
 - Batasan: penguncian ada di browser (sama seperti template aplikasi lain), jadi orang teknis bisa melewatinya. Belum untuk GoFood/marketplace.
 - Link masuk: bar Jupiter, /apps/, /apps/jupiter/, artikel rekening koran, llms.txt, sitemap.
+
+## 25 Des 2026 (2): Kepala app Saturn di HP
+- Pemicu (Bos, screenshot iPhone): info klien terjepit satu kata per baris dan menabrak label Industri. Akar: `.eng` flex 1 dengan min-width 0, dan dropdown Safari iOS lebih sempit daripada Chrome, jadi semua dipaksa satu baris. Uji di Chrome saja tidak menampakkannya.
+- `fa_saturn_kepala_hp_20261225.py` (hanya CSS, idempoten, 3 file app Saturn, jalankan sesudah script Saturn lain): info klien punya baris sendiri di bawah 1100 px, dropdown berdampingan, kepala tidak lengket di HP, tombol Asisten AI jadi ikon.
