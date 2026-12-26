@@ -748,7 +748,7 @@ function g7(d) {
   ${mat.length ? `<p><b>Wajib disajikan terpisah (${mat.length} pos):</b> ${mat.map(x => esc(x.lab)).join("; ")}.</p>` : ""}
   ${kecil.length ? `<p><b>Boleh digabung bila bukan komponen utama (${kecil.length} pos):</b> ${kecil.map(x => esc(x.lab)).join("; ")}. Kalau gabungannya menjadi material, unsur terbesar tetap disajikan terpisah.</p>` : ""}
   ${rel.length ? `<p><b>Pihak berelasi:</b> ${rel.map(x => esc(x[0]) + " " + rp(x[1]) + (modal ? (x[1] > rpt ? " (wajib diungkapkan rinci)" : " (di bawah batas)") : "")).join("; ")}. Pengungkapan mencakup sifat hubungan, persentase terhadap total aset atau liabilitas dan pendapatan atau beban terkait, jaminan, serta cadangan kerugian.</p>` : ""}
-  <p class="lock">Ketentuan A.4 peraturan ini: bila SAK berubah, emiten mengikuti SAK terkini, termasuk PSAK 118 mulai 2027. Pelajari kasusnya di <a href="/materi/calon-emiten-viii-g7-materialitas-pihak-berelasi/">Materi VIII.G.7</a>.</p>`;
+  <p class="lock">Ketentuan A.4 peraturan ini: bila SAK berubah, emiten mengikuti SAK terkini. VIII.G.7 sudah dicabut POJK 25/2026 dan hanya dipakai untuk tahun buku yang dimulai sebelum 1 Januari 2027; sesudahnya mengikuti pedoman baru OJK. Pelajari kasusnya di <a href="/materi/calon-emiten-viii-g7-materialitas-pihak-berelasi/">Materi VIII.G.7</a>.</p>`;
 }
 
 /* ---------- Panel indikasi langsung ---------- */

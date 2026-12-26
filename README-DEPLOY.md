@@ -1324,3 +1324,10 @@ Urutan setelah `fa_saturn_kop`: `fa_saturn_form5`, `fa_saturn_nce`, `fa_saturn_e
 - FA: "terima beres" di menu dan kartu dibuang; description terlalu panjang ditulis ulang; link dan anchor mati dibetulkan.
 - PELAJARAN: jangan membuang elemen kosong yang ber-id atau ber-class (diisi JS). Uji klik wajib: `node tools/uji_klik.js` (server lokal 8801/8802/8803) menekan semua tombol dan mengisi kolom di semua URL sitemap.
 - Uji: 604 URL x 375 dan 1280: 0 scroll horizontal, 0 error JS saat muat dan saat diklik (kecuali izin clipboard di browser uji), JSON-LD valid, layout_check OK, rerun --dry 0.
+
+## 26 Des 2026 (2): POJK 25/2026 mencabut VIII.G.7
+- `fa_pojk25_20261226.py` (idempoten, --dry; sesudah fa_rapi3_20261226.py, sebelum fa_bahasa_20261224.py). Tanpa URL baru.
+- US: artikel VIII.G.7 dulu menulis "masih berlaku"; sekarang judul, jawaban singkat, tanya jawab, JSON-LD, garis waktu transisi, studi kasus, kalkulator (js/app.js), eksplor, materi, dan llms.txt sudah benar: dicabut 2 Des 2026, tetap dipakai untuk tahun buku yang dimulai sebelum 1 Jan 2027.
+- FA: bagian POJK 25 di /artikel/panduan-implementasi-psak-118/ dan /jasa-implementasi-psak-118/. Janji "template bisa di-download gratis" dibuang karena template ada di paket PSAK 118 Studio.
+- 15 judul <title> bertopik audit dan LK dipendekkan.
+- Kalau PADK pedoman akuntansi emiten terbit: ubah kalimat "belum terbit per 26 Desember 2026" di script itu lalu jalankan ulang.
