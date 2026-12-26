@@ -1375,3 +1375,11 @@ Urutan setelah `fa_saturn_kop`: `fa_saturn_form5`, `fa_saturn_nce`, `fa_saturn_e
 - Halaman lain: satu kotak WA di akhir sesuai topik (pesan ikut topiknya), tombol di hero halaman jasa, bar WA di bawah layar HP yang menyingkir bila tombol lain terlihat. Hasil kuis /cek-wajib-audit/ dan /cek-kebutuhan/ terbawa ke pesan WA. EN, 中文, dan 福建話 punya tombol lagi. Tanpa WA: /magang/ dan profil.
 - Semua klik tercatat di GA4 `generate_lead` dan pesan membawa `[ref: ca/<halaman> | sumber]` (js/lead.js).
 - PELAJARAN: uji idempoten sebelum push. Versi awal menghapus kotaknya sendiri saat dijalankan kedua kali.
+
+## 26 Des 2026 (9): UpdateSAK jadi etalase keahlian FA Indonesia (Bos 21.56)
+- MENCABUT "US tanpa WA" dan "sebut FA hanya di beranda" (27 Nov dan 16 Des). JANGAN menjalankan ulang `caus_pisah_20261216.py`.
+- Script `us_etalase_20261226.py` (idempoten, `--dry`), sesudah `ca_wa_20261226.py` (CSS dan JS tombol diambil dari sana).
+- Beranda: bagian #etalase, 6 studi kasus /materi/ dengan angka sebelum dan sesudah koreksi. Angkanya disalin dari halaman kasusnya; kalau kasus diubah, ubah juga daftar K di script.
+- 184 halaman: kotak "hasil kerja yang Anda terima" (3 hasil khas per PSAK atau SA), tombol WA sesuai topik, link contoh pengerjaan, dan satu link ke layanan FA yang cocok. Kotak lama "Butuh Pendampingan?" yang tidak punya tombol dibuang.
+- Tanpa WA (pengunjungnya mahasiswa, dosen, pelamar): /dosen/, /jadwal-ujian/, jurnal, artikel gaji akuntan dan peta belajar ujian.
+- Pesan WA membawa `[ref: us/<halaman> | sumber]`.

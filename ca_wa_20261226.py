@@ -4,7 +4,7 @@ MENCABUT keputusan 16 Des "CA tanpa WA". JANGAN jalankan caus_pisah_20261216.py 
 Idempoten, --dry. Halaman kota dibuat shared/pppk/kota.py (dipanggil dari sini); sisanya di file ini. Jalankan sesudah seo_ctr_tautan."""
 import re,os,sys,glob,subprocess
 from urllib.parse import quote
-DRY='--dry' in sys.argv; CA='out/cariakuntan/'; NO='6282245260121'; V='20261226c'
+DRY='--dry' in sys.argv; CA='out/cariakuntan/'; NO='6282245260121'; V='20261226g'
 wa=lambda m:f'https://wa.me/{NO}?text='+quote('Halo Pak Ananta, saya dari CariAkuntan. '+m)
 A=lambda m,label,kls='btn btn-wa wa26':f'<a class="{kls}" href="{wa(m)}" rel="nofollow noopener" target="_blank">{label}</a>'
 # topik: (pola slug, judul kotak, keterangan, label tombol, pesan)
@@ -39,7 +39,7 @@ CSS='''.wa26{display:inline-flex;align-items:center;gap:9px}.wa26:before{content
 .wa26h{margin:24px 0 0}.wa26b{margin:44px 0 0;padding:26px 28px;border-radius:14px;background:#eef6f1;border:1px solid #cfe5d9;display:grid;gap:18px;grid-template-columns:minmax(0,1fr) auto;align-items:center}.wa26b h2,.wa26b h3{margin:0 0 6px;font-size:1.35rem;line-height:1.25;border:0;padding:0}.wa26b h2:after,.wa26b h2:before{display:none}.wa26b p{margin:0;color:#3d4a44;line-height:1.55}.wa26b .r{display:flex;flex-direction:column;gap:10px;align-items:flex-start}.wa26b .r a:not(.btn){font-size:.95rem;color:#0b5a39}
 .wa26f{display:none}
 @media(max-width:760px){.wa26b{grid-template-columns:minmax(0,1fr);padding:22px 20px}.wa26b .btn{width:100%;justify-content:center;box-sizing:border-box}
-.wa26f{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;background:#0b7a4b;color:#fff!important;text-decoration:none;font-weight:600;font-size:1rem;justify-content:center;padding:15px 16px calc(15px + env(safe-area-inset-bottom,0px));transition:transform .25s}.wa26f.off{transform:translateY(110%)}body.wa26p{padding-bottom:54px}}
+.wa26f{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;background:#0b7a4b;color:#fff!important;text-decoration:none;font-weight:600;font-size:1rem;justify-content:center;padding:15px 16px calc(15px + env(safe-area-inset-bottom,0px));transition:transform .25s}.wa26f.off{transform:translateY(110%)}body.wa26p{padding-bottom:54px}body.wa26p #faDonPill{bottom:66px!important}}
 '''
 # bar bawah HP; menyingkir saat tombol WA lain terlihat atau saat mengetik
 JS='''(function(){var f=document.querySelector('.wa26f');if(!f||!('IntersectionObserver' in window))return;document.body.classList.add('wa26p');var n=new Set(),k=false;function u(){f.classList.toggle('off',k||n.size>0)}var o=new IntersectionObserver(function(e){e.forEach(function(x){x.isIntersecting?n.add(x.target):n.delete(x.target)});u()});document.querySelectorAll('main a[href*="wa.me/62"]').forEach(function(a){o.observe(a)});document.addEventListener('focusin',function(e){k=/INPUT|SELECT|TEXTAREA/.test(e.target.tagName);u()});document.addEventListener('focusout',function(){k=false;u()})})();

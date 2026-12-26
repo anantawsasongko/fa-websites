@@ -37,7 +37,7 @@ PAPUA = ("Papua", "Papua Irian Jaya", "Papua Barat", "Papua Selatan", "Papua Ten
 
 
 # 26 Des 2026 (8), Bos: halaman kota mengarah ke WhatsApp, bukan cuma daftar kantor. Gaya: css/wa26.css (ca_wa_20261226.py)
-WAV = "20261226c"
+WAV = "20261226g"
 def wa(m, label, kls="btn btn-wa wa26"):
     from urllib.parse import quote
     return '<a class="%s" href="https://wa.me/6282245260121?text=%s" rel="nofollow noopener" target="_blank">%s</a>' % (kls, quote("Halo Pak Ananta, saya dari CariAkuntan. " + m), label)
