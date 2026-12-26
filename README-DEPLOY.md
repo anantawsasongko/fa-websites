@@ -1357,3 +1357,4 @@ Urutan setelah `fa_saturn_kop`: `fa_saturn_form5`, `fa_saturn_nce`, `fa_saturn_e
 - Papan nama, spanduk, kartu ID, bordir baju, dan pelat mobil dipotong atau disamarkan (klien anonim). Caption netral; foto rapat berasal dari acara seleksi direktur RS, jadi JANGAN diberi caption "audit".
 - Revisi 19.43 (Bos menolak pilihan pertama): hero = lobi-klien di sisi kanan, kartu beranda dan penutup = teras-klien, galeri berwarna dengan teras paling besar dan caption di bawah foto. Aturan: wajah tidak boleh ketutup judul atau caption; foto rapat dan selfie hanya ukuran kecil di galeri.
 - Revisi 20.12 (Bos: "jangan yang itu di hero"): hero = teras-hero.jpg, BUKAN foto lobi; penutup tanpa foto; galeri teras dan lobi di baris atas, tiga lainnya kecil di bawah.
+- Revisi 20.44 (Bos: "tumpuk dengan tulisan"): hero latar penuh, teras-lebar.jpg (sisi kiri diperpanjang kabur supaya orang di kanan) dan teras-hero.jpg untuk layar di bawah 900px.
