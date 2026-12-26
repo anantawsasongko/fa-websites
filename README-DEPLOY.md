@@ -1338,3 +1338,9 @@ Urutan setelah `fa_saturn_kop`: `fa_saturn_form5`, `fa_saturn_nce`, `fa_saturn_e
 - Label "Minggu Ini" berubah sendiri jadi "Terbaru" bila item teratas lewat 7 hari. Hitung mundur (tutup buku, SPT Badan, RUPS, PSAK 118) berganti sendiri.
 - FA: panel kaca di hero, garis emas bergerak, layanan jadi bento. CA: dua hero dilebur, 5 pintu masuk jadi bento, deadline lewat hilang dari daftar (kw30.js). US: panel di hero, 7 kartu update tidak terpotong lagi, emoji dibuang.
 - **JANGAN jalankan prep.py / build.py lama.** Itu menimpa ribuan halaman `out/` dengan versi lama dan menaruh lagi berkas kk Saturn ke `out/`. Sumber kebenaran sekarang `out/` + script bertanggal.
+
+## 26 Des 2026 (4): beranda diringkas dan dilipat
+- Script `beranda_lipat_20261226.py` (idempoten, `--dry`), sesudah beranda_mingguan, sebelum fa_bahasa. Teks tetap di HTML.
+- Tinggi di HP: FA 4.607 jadi 4.350 px, CA 7.914 jadi 6.181, US 9.875 jadi 6.735.
+- FA: tiga prinsip kerja jadi lipatan. CA: "Siapa Mengerjakan Apa" dan daftar registri dilipat, kalimat sisa "Mau Dicekkan" dibuang. US: peta kerangka, linimasa, 4 dari 7 update, dan karakteristik transaksi dilipat. CA dan US: video dan alat tiap aplikasi dilipat (link #app-... tetap membuka lipatannya).
+- Jadwal ujian US: CA dan CPMA 2026 ditandai selesai. Per 26 Des jadwal 2027 IAPI, IAI, dan IAMI belum ditemukan; perbarui kalau terbit.
