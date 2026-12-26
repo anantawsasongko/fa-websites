@@ -1355,3 +1355,4 @@ Urutan setelah `fa_saturn_kop`: `fa_saturn_form5`, `fa_saturn_nce`, `fa_saturn_e
 ## 26 Des 2026 (6): foto kegiatan sendiri di pendampingan audit
 - Foto stok `img/p16/audit.jpg` dihapus. Gantinya 5 foto kegiatan kiriman Bos di `img/kegiatan/`: kartu beranda (lobi-klien), hero (rapat-klien), penutup (teras-klien), dan galeri 5 foto di "Pengalaman Pendampingan" /jasa-pendampingan-audit/. Script `fa_foto_kegiatan_20261226.py`, sesudah beranda_lipat, sebelum fa_bahasa.
 - Papan nama, spanduk, kartu ID, bordir baju, dan pelat mobil dipotong atau disamarkan (klien anonim). Caption netral; foto rapat berasal dari acara seleksi direktur RS, jadi JANGAN diberi caption "audit".
+- Revisi 19.43 (Bos menolak pilihan pertama): hero = lobi-klien di sisi kanan, kartu beranda dan penutup = teras-klien, galeri berwarna dengan teras paling besar dan caption di bawah foto. Aturan: wajah tidak boleh ketutup judul atau caption; foto rapat dan selfie hanya ukuran kecil di galeri.
