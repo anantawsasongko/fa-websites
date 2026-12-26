@@ -1359,3 +1359,11 @@ Urutan setelah `fa_saturn_kop`: `fa_saturn_form5`, `fa_saturn_nce`, `fa_saturn_e
 - Revisi 20.12 (Bos: "jangan yang itu di hero"): hero = teras-hero.jpg, BUKAN foto lobi; penutup tanpa foto; galeri teras dan lobi di baris atas, tiga lainnya kecil di bawah.
 - Revisi 20.44 (Bos: "tumpuk dengan tulisan"): hero latar penuh, teras-lebar.jpg (sisi kiri diperpanjang kabur supaya orang di kanan) dan teras-hero.jpg untuk layar di bawah 900px.
 - Revisi 20.50 (Bos kirim contoh hero /konsultan-manajemen/): hero hitam putih gelap, foto penuh di belakang tulisan (teras-lebar.jpg, HP teras-tinggi.jpg), galeri hitam putih. STANDAR hero FA: gaya .p16-poster seperti /konsultan-manajemen/, jangan berwarna dan jangan foto terpisah dari tulisan.
+
+## 26 Des 2026 (7): jawaban langsung di artikel ber-CTR rendah + link internal relevan (FA, CA, US)
+- Script `seo_ctr_tautan_20261226.py` (idempoten, `--dry`), sesudah fa_pojk25 (yang menimpa sebagian judul) dan sebelum fa_bahasa. Peta link CA dan US: `fa_content/tautan26/peta.json`, dibuat dengan `--peta`; buat ulang hanya bila ada artikel baru. Tanpa URL baru.
+- FA: 13 artikel dengan impresi besar tetapi sedikit klik (GSC 3 bulan) mendapat jawaban satu sampai tiga kalimat di paragraf pertama; 12 di antaranya judul baru yang memakai kata pencari (contoh "Perbedaan KJA dan KAP", "WDP Artinya Apa?"). H1 dan URL tetap.
+- Link internal: halaman sitemap dengan paling banyak 2 link masuk turun dari 124 menjadi 7. Di CA, "Wawasan Lainnya" dulu menaut ke segelintir artikel yang sama; sekarang ke artikel terdekat menurut isi. US: Baca Juga ikut diperbarui, 9 studi kasus saling menaut. 7 halaman akuntan per industri CA saling menaut.
+- Bug: 32 artikel CA menutup lipatan `<details>` dengan `</div>`; dibetulkan.
+- CA /artikel/: blok "Berita Terkini, diperbarui otomatis setiap hari" dibuang karena berhenti sejak 12 Des.
+- Ukur 26 Jan 2027: CTR 13 artikel itu dibanding baseline di claude/status-26des-ctr-tautan.md.
