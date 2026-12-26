@@ -36,6 +36,13 @@ PROV = {"Aceh": ("Nanggroe Aceh Darussalam", "Nangroe Aceh Darussalam", "Aceh"),
 PAPUA = ("Papua", "Papua Irian Jaya", "Papua Barat", "Papua Selatan", "Papua Tengah", "Papua Barat Daya", "Papua Pegunungan")
 
 
+# 26 Des 2026 (8), Bos: halaman kota mengarah ke WhatsApp, bukan cuma daftar kantor. Gaya: css/wa26.css (ca_wa_20261226.py)
+WAV = "20261226c"
+def wa(m, label, kls="btn btn-wa wa26"):
+    from urllib.parse import quote
+    return '<a class="%s" href="https://wa.me/6282245260121?text=%s" rel="nofollow noopener" target="_blank">%s</a>' % (kls, quote("Halo Pak Ananta, saya dari CariAkuntan. " + m), label)
+
+
 def ribu(n): return f"{n:,}".replace(",", ".")
 def tglid(s): y, m, d = map(int, s.split("-")); return f"{d} {BLN[m - 1]} {y}"
 def induk(n): return Z.slug(re.sub(r"\s+[Cc]abang\b.*", "", n))
@@ -185,11 +192,15 @@ def isi(D, k):
     dp = PAPUA if c[1] in PAPUA else PROV.get(c[1], (c[1],))
     pv = {t: sum(1 for r in D.reg["sets"][t] if r.get("p") in dp and Z.st_cls(r["s"]) == "ok") for t in LAB}
     h = ['<header class="rxh kt-h"><div class="kt-g"><div><p class="crumb"><a href="/">Beranda</a> / <a href="/kota/">Wilayah</a> / <a href="/kota/#%s">%s</a></p><h1>KAP, KJA, dan KJPP di %s</h1><p class="sub">%s</p>' % (c[2], wl, N, E(kalimat(D, k)))]
-    h.append('<div class="kt-c"><a class="btn btn-wa" href="%s">%s</a><a class="btn btn-line" href="/cek-kebutuhan/">Cek Kebutuhan</a></div></div>%s</div>' % ((("#cek-izin", "Lihat Daftar Kantor") if D.tot[k] else ("#terdekat", "Lihat Kota Terdekat")) + (radar(D, k),)))
+    Nk = D.nm[k]; q = lambda x: "Saya butuh %s di %s." % (x, Nk)
+    h.append('<p class="sub">Tidak perlu menghubungi satu per satu. Ceritakan kebutuhannya, kami bantu sampai bertemu kantor yang sesuai.</p><div class="kt-c">%s<a class="btn btn-line" href="%s">%s</a></div></div>%s</div>' % ((wa("Saya mencari akuntan di %s." % Nk, "Tanya untuk %s" % N),) + (("#cek-izin", "Lihat Daftar Kantor") if D.tot[k] else ("#terdekat", "Lihat Kota Terdekat")) + (radar(D, k),)))
     h.append('<div class="kt-n">' + "".join('<div><b>%d</b><span>%s</span><i style="--w:%d%%"></i><small>%s</small></div>' % (n[t], LAB[t], round(100 * n[t] / pv[t]) if pv[t] else 0, ("dari %d di %s" % (pv[t], E(pr)) if pv[t] > n[t] else ("semua yang ada di " + E(pr) if n[t] else "belum ada di " + E(pr)))) for t in LAB) + "</div></header>")
+    h.append('<section class="kt-s"><h2>Butuh untuk Apa di %s?</h2><div class="kt-w">%s</div></section>' % (N, "".join(wa(q(m), "<b>%s</b><span>%s</span>" % (a, b), "kt-wa") for a, b, m in (
+        ("Audit Laporan Keuangan", "Untuk RUPS, SABH, tender, atau bank", "audit laporan keuangan"), ("Susun Laporan Keuangan", "Dari catatan atau mutasi rekening", "penyusunan laporan keuangan"),
+        ("Penilaian Aset", "Tanah, bangunan, mesin, atau usaha", "penilaian aset oleh KJPP"), ("Pajak Perusahaan", "SPT Badan, SP2DK, atau Coretax", "bantuan pajak perusahaan")))))
     T = temuan(D, k)
     if T: h.append('<section class="kt-s"><h2>Yang Terbaca dari Registri</h2><div class="kt-k">' + "".join('<article%s><h3>%s</h3><p>%s</p>%s</article>' % (' class="v"' if v else "", a, b, v) for a, b, v in T) + "</div></section>")
-    if D.tot[k] or sum(len(v) for v in D.semua[k].values()): h.append(blok(D, k))
+    if D.tot[k] or sum(len(v) for v in D.semua[k].values()): h.append('<details class="kt-d kt-s"><summary>Daftar Kantor Berizin di %s <small>%s aktif, untuk mengecek izin</small></summary>%s</details>' % (N, ribu(D.tot[k]), blok(D, k)))
     h.append('<section class="kt-s" id="terdekat"><h2>Pilihan di Sekitar %s</h2><div class="kt-t"><table><thead><tr><th>Kota</th><th>Jarak</th><th>KAP</th><th>KJA</th><th>KJPP</th></tr></thead><tbody>%s</tbody></table></div><p class="kt-f">Jarak garis lurus, perkiraan. Data registri PPPK Kementerian Keuangan per %s%s</p></section>' % (N, "".join('<tr><th><a href="/kota/%s/">%s</a></th><td>%s km</td><td>%d</td><td>%d</td><td>%d</td></tr>' % (j, E(D.nm[j]), ribu(d), D.n[j]["kap"], D.n[j]["kja"], D.n[j]["kjpp"]) for d, j in D.dekat[k][:6]), tg, (", termasuk Kabupaten %s." % KAB[k]) if k in KAB else ". Kota dan kabupaten bernama sama dihitung bersama."))
     h.append('<nav class="kt-l" aria-label="Langkah berikutnya"><a href="/cek-wajib-audit/"><b>Cek Wajib Audit</b><span>Kuis 1 menit</span></a><a href="/artikel/beda-kap-kja-kkp-kjpp/"><b>Beda KAP, KJA, dan KJPP</b><span>Siapa mengerjakan apa</span></a><a href="/pendampingan-audit/"><b>Jadwal Musim Audit</b><span>Tutup buku sampai RUPS</span></a></nav>')
     return "<!--kt26-->" + "".join(h) + "<!--/kt26-->"
@@ -205,7 +216,7 @@ def kepala(t, title, desc, url, ld, noindex):
     t = re.sub(r'<meta name="robots" content="noindex,follow">', "", t)
     if noindex: t = t.replace("<head>", '<head><meta name="robots" content="noindex,follow">', 1)
     t = re.sub(r'<style id="(?:area-layanan-css|dhn-css|dhn2-css|ca-tanya-css|ecobar-css|pag-css|tshare-css)">.*?</style>', "", t, flags=re.S)
-    v = "20261226"; t = re.sub(r'/js/izin\.js(?:\?v=\w+)?"', '/js/izin.js?v=20261226"', t)
+    v = "20261226b"; t = re.sub(r'/js/izin\.js(?:\?v=\w+)?"', '/js/izin.js?v=20261226"', t)
     if "kt26-css" not in t: t = t.replace("</head>", '<link href="/css/kt26.css?v=%s" id="kt26-css" rel="stylesheet"/></head>' % v, 1)
     return re.sub(r"/css/kt26\.css\?v=\w+", "/css/kt26.css?v=" + v, t)
 
@@ -215,6 +226,13 @@ def remah(*L): return {"@type": "BreadcrumbList", "itemListElement": [{"@type": 
 
 def ganti_main(t, x, kelas="wrap art kt26"):
     i = t.index("<main"); j = t.index("</main>"); return t[:i] + '<main class="%s">' % kelas + x + t[j:]
+
+
+def bingkai(t, m, label):
+    """css wa26, bar WA bawah di HP, js"""
+    t = re.sub(r"<!--waf26-->.*?<!--/waf26-->\n?", "", t, flags=re.S); t = re.sub(r'<link href="/css/wa26\.css[^>]*>', "", t)
+    t = t.replace("</head>", '<link href="/css/wa26.css?v=%s" rel="stylesheet"/></head>' % WAV, 1); i = t.rindex("</body>")
+    return t[:i] + "<!--waf26-->" + wa(m, label, "wa26 wa26f") + '<script defer src="/js/wa26.js?v=%s"></script><!--/waf26-->\n' % WAV + t[i:]
 
 
 def halaman(D, k, t):
@@ -228,6 +246,7 @@ def halaman(D, k, t):
         de = "Belum ada KAP, KJA, atau KJPP aktif yang tercatat di %s. Terdekat di %s, sekitar %s km, dengan %d kantor." % (N, D.nm[j], ribu(d), D.tot[j])
     u = "%s/kota/%s/" % (BASE, k)
     ld = {"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "name": ti, "url": u, "description": de, "inLanguage": "id", "dateModified": tg, "isBasedOn": Z.BASE, "about": {"@type": "Place", "name": N, "geo": {"@type": "GeoCoordinates", "latitude": XY[k][0], "longitude": XY[k][1]}}}, remah(("Beranda", "/"), ("Wilayah", "/kota/"), (N, "/kota/%s/" % k))]}
+    t = bingkai(t, "Saya mencari akuntan di %s." % N, "Tanya untuk %s" % E(N))
     return ganti_main(kepala(t, ti, de, u, ld, k not in D.buka), isi(D, k))
 
 
@@ -236,12 +255,13 @@ def pusat_kota(D, t):
     mx = max(D.tot.values()); dots = "".join('<circle cx="%.0f" cy="%.0f" r="%.1f" style="--i:%d"%s/>' % (X(XY[k][1]), Y(XY[k][0]), 2.5 + 20 * math.sqrt(D.tot[k] / mx), i % 9, "" if D.tot[k] else ' class="z"') for i, k in enumerate(sorted(XY, key=lambda k: (-D.tot[k], k))))
     lb = "".join('<text x="%.0f" y="%.0f">%s</text>' % (X(XY[k][1]) + dx, Y(XY[k][0]) + dy, D.nm[k]) for k, dx, dy in (("medan", 12, 4), ("jakarta", -48, -28), ("surabaya", 2, -18), ("makassar", 12, 4), ("samarinda", 12, 4), ("denpasar", 0, 26), ("manado", 10, 4), ("jayapura", -62, -8), ("pekanbaru", 12, -4), ("ambon", 8, 4)))
     atas = sorted(D.buka, key=lambda k: (-D.tot[k], k))
-    x = ['<header class="rxh kt-h"><p class="crumb"><a href="/">Beranda</a> / Wilayah</p><h1>Direktori KAP, KJA, dan KJPP Berizin dari Aceh hingga Papua</h1><p class="sub">%s kantor aktif di 113 kota. Makin besar titiknya, makin banyak pilihannya.</p><svg class="kt-id" viewBox="0 0 %d %d" role="img" aria-label="Sebaran kantor berizin di Indonesia, terbanyak di %s">%s%s</svg></header>' % (ribu(tot), W, H, dan(D.nm[k] for k in atas[:3]), dots, lb)]
+    x = ['<header class="rxh kt-h"><p class="crumb"><a href="/">Beranda</a> / Wilayah</p><h1>Direktori KAP, KJA, dan KJPP Berizin dari Aceh hingga Papua</h1><p class="sub">%s kantor aktif di 113 kota. Tidak perlu memilih sendiri: sebutkan kota dan kebutuhannya, kami bantu sampai bertemu kantor yang sesuai.</p><div class="kt-c">%s</div><svg class="kt-id" viewBox="0 0 %d %d" role="img" aria-label="Sebaran kantor berizin di Indonesia, terbanyak di %s">%s%s</svg></header>' % (ribu(tot), wa("Saya mencari akuntan untuk perusahaan kami.", "Tanya Lewat WhatsApp"), W, H, dan(D.nm[k] for k in atas[:3]), dots, lb)]
     x.append('<section class="kt-s"><h2>Kota dengan Pilihan Terbanyak</h2><div class="kt-a">' + "".join('<a href="/kota/%s/"><b>%s</b><span>%s kantor</span><i style="--w:%d%%"></i></a>' % (k, E(D.nm[k]), ribu(D.tot[k]), max(4, round(100 * math.sqrt(D.tot[k] / mx)))) for k in atas) + "</div></section>")
     x.append('<section class="kt-s"><h2>Semua Kota</h2>' + "".join('<details class="kt-d" id="%s"><summary>%s <small>%d kota, %s kantor</small></summary><div>%s</div></details>' % (w, l, len(ks), ribu(sum(D.tot[k] for k in ks)), "".join('<a href="/kota/%s/">%s <small>%s</small></a>' % (k, E(D.nm[k]), D.tot[k]) for k in ks)) for w, l in WIL for ks in [sorted((k for k in XY if D.meta[k][2] == w), key=lambda k: (-D.tot[k], k))]) + '<p class="kt-f">Registri PPPK Kementerian Keuangan per %s. <a href="/cek-izin/">Cari nama kantor di seluruh Indonesia</a></p></section>' % tglid(D.reg["updated"]))
     ti = "Direktori KAP, KJA, KJPP Berizin di 113 Kota | CariAkuntan"; de = "%s kantor akuntan dan penilai berizin aktif di 113 kota, dari registri Kementerian Keuangan per %s." % (ribu(tot), tglid(D.reg["updated"])); u = BASE + "/kota/"
     ld = {"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "name": ti, "url": u, "description": de, "inLanguage": "id", "dateModified": D.reg["updated"]}, remah(("Beranda", "/"), ("Wilayah", "/kota/"))]}
     js = "<script>(function(){function b(){var e=location.hash&&document.getElementById(location.hash.slice(1));if(e&&e.tagName=='DETAILS'){e.open=true;e.scrollIntoView()}}b();addEventListener('hashchange',b)})();</script>"
+    t = bingkai(t, "Saya mencari akuntan untuk perusahaan kami.", "Tanya Lewat WhatsApp")
     return ganti_main(kepala(t, ti, de, u, ld, False), "<!--kt26-->" + "".join(x) + js + "<!--/kt26-->")
 
 

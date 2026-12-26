@@ -1367,3 +1367,11 @@ Urutan setelah `fa_saturn_kop`: `fa_saturn_form5`, `fa_saturn_nce`, `fa_saturn_e
 - Bug: 32 artikel CA menutup lipatan `<details>` dengan `</div>`; dibetulkan.
 - CA /artikel/: blok "Berita Terkini, diperbarui otomatis setiap hari" dibuang karena berhenti sejak 12 Des.
 - Ukur 26 Jan 2027: CTR 13 artikel itu dibanding baseline di claude/status-26des-ctr-tautan.md.
+
+## 26 Des 2026 (8): CariAkuntan mengarah ke WhatsApp (Bos 21.13)
+- MENCABUT keputusan 16 Des "CA tanpa WA" (US tetap tanpa WA). JANGAN menjalankan ulang `caus_pisah_20261216.py`: membuang tombol WA dan merusak wadah alat.
+- Script `ca_wa_20261226.py` (idempoten, `--dry`), sesudah seo_ctr_tautan. Memanggil `shared/pppk/kota.py`, jadi update registri bulanan tidak menghapus tombol WA di halaman kota.
+- Halaman kota (113) dan /kota/: tombol utama "Tanya untuk <kota>", empat pilihan kebutuhan (audit, susun LK, penilaian aset, pajak) langsung ke WA dengan nama kota di pesan. Daftar kantor dilipat, tetap ada di HTML. Judul, H1, dan status indeks tidak berubah.
+- Halaman lain: satu kotak WA di akhir sesuai topik (pesan ikut topiknya), tombol di hero halaman jasa, bar WA di bawah layar HP yang menyingkir bila tombol lain terlihat. Hasil kuis /cek-wajib-audit/ dan /cek-kebutuhan/ terbawa ke pesan WA. EN, 中文, dan 福建話 punya tombol lagi. Tanpa WA: /magang/ dan profil.
+- Semua klik tercatat di GA4 `generate_lead` dan pesan membawa `[ref: ca/<halaman> | sumber]` (js/lead.js).
+- PELAJARAN: uji idempoten sebelum push. Versi awal menghapus kotaknya sendiri saat dijalankan kedua kali.
