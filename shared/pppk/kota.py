@@ -79,10 +79,10 @@ def radar(D, k):
     """peta arah dan jarak 6 kota terdekat; posisi dihitung dari koordinat"""
     L = D.dekat[k][:6]; mx = L[-1][0]; W, H, cx, cy = 440, 380, 220, 190; o = []; la, lo = XY[k]
     for i, f in enumerate((.36, .68, 1)):
-        o.append('<circle class="r" cx="%d" cy="%d" r="%d"/>' % (cx, cy, 128 * f))
+        o.append('<circle class="r" cx="%d" cy="%d" r="%d"/>' % (cx, cy, 112 * f))
     lb = []
     for d, j in L:
-        a, b = XY[j]; an = math.atan2((a - la), (b - lo) * math.cos(math.radians(la))); rr = 42 + 78 * (d / mx) ** .7
+        a, b = XY[j]; an = math.atan2((a - la), (b - lo) * math.cos(math.radians(la))); rr = 40 + 62 * (d / mx) ** .7
         x, y = cx + rr * math.cos(an), cy - rr * math.sin(an); lb.append([y, x, j, d])
     lb.sort(); K = []
     for n, (y, x, j, d) in enumerate(lb):
@@ -103,7 +103,7 @@ def radar(D, k):
             for r in K:
                 if abs(r[1] - q[8]) < 20 + R(r[3]) and kiri(q) - 5 < r[2] + R(r[3]) and kiri(q) + q[5] + 5 > r[2] - R(r[3]):
                     q[7] = r[2] - R(r[3]) - 6 if q[6] else r[2] + R(r[3]) + 6
-        q[7] = max(q[7], q[5] - 8) if q[6] else min(q[7], W + 8 - q[5])
+        q[7] = max(q[7], q[5] - 19) if q[6] else min(q[7], W + 19 - q[5])
     for n, y, x, j, sub, lb2, ki, kn, ty in K:
         o.append('<path class="l" pathLength="1" style="--i:%d" d="M%d %dL%d %d"/><circle class="%s" cx="%d" cy="%d" r="%.1f"/><text x="%d" y="%d"%s><tspan>%s</tspan><tspan class="s" x="%d" dy="15">%s</tspan></text>' % (n, cx, cy, x, y, "t" if D.tot[j] else "t z", x, y, R(j), kn, ty, ' text-anchor="end"' if ki else "", E(D.nm[j]), kn, sub))
     o.append('<circle class="p" cx="%d" cy="%d" r="13"/><circle class="c" cx="%d" cy="%d" r="8"/>' % (cx, cy, cx, cy))
