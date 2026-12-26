@@ -1383,3 +1383,6 @@ Urutan setelah `fa_saturn_kop`: `fa_saturn_form5`, `fa_saturn_nce`, `fa_saturn_e
 - 183 halaman: kotak "hasil kerja yang Anda terima" (3 hasil khas per PSAK atau SA), tombol WA sesuai topik, link contoh pengerjaan, dan satu link ke layanan FA yang cocok. Kotak lama "Butuh Pendampingan?" yang tidak punya tombol dibuang.
 - Tanpa WA (pengunjungnya mahasiswa, dosen, pelamar): /dosen/, /jadwal-ujian/, jurnal, artikel gaji akuntan dan peta belajar ujian.
 - Pesan WA membawa `[ref: us/<halaman> | sumber]`.
+
+## 27 Des 2026: batch sosmed p13 sampai p18
+- Poster, naskah per kanal, dan sumbernya di `fa_content/sosmed/20261228/` (poster.py membuat HTML, r.js merender PNG 1080 x 1350, naskah.py membuat naskah.md dengan UTM). Situs tidak berubah.
