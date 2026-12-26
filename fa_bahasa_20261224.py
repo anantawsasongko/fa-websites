@@ -10,7 +10,7 @@ Idempoten. --dry tanpa menulis. JALANKAN PALING AKHIR (menggantikan fa_lang_glob
 import os, re, json, sys, glob
 from bs4 import BeautifulSoup, Comment
 ROOT = os.path.dirname(os.path.abspath(__file__)); OUT = os.path.join(ROOT, "out", "faindonesia"); B = os.path.join(ROOT, "fa_content", "bahasa")
-V = "20261226c"; DRY = "--dry" in sys.argv
+V = "20261226d"; DRY = "--dry" in sys.argv
 TAG = '<script defer id="fa-lang-js" src="/js/fa-lang.js?v=%s"></script>' % V
 INTI = ["/", "/layanan/", "/pendampingan-pendanaan/", "/jasa-pendampingan-audit/", "/konsultan-manajemen/", "/apps/"]
 UI = '<script>window.__ui=function(k){return ({id:{copy:"Salin",copied:"Tersalin",selected:"Terpilih"},en:{copy:"Copy",copied:"Copied",selected:"Selected"},zh:{copy:"复制",copied:"已复制",selected:"已选中"}}[(document.documentElement.lang||"id").slice(0,2)]||{copy:"Salin",copied:"Tersalin",selected:"Terpilih"})[k]};</script>'

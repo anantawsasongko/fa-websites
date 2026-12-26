@@ -1351,3 +1351,7 @@ Urutan setelah `fa_saturn_kop`: `fa_saturn_form5`, `fa_saturn_nce`, `fa_saturn_e
 - DIBUKA untuk Google hanya 21 kota dengan minimal 20 kantor aktif (`fa_content/kota26/indeks.txt`, otomatis masuk sitemap). 92 kota lain tetap noindex. JANGAN membuka sisanya sekaligus; tunggu 21 ini terindeks dan mendapat impresi.
 - `izin.py` memanggil kota.py, jadi update registri bulanan (tanggal 1) memperbarui daftar, angka, dan temuan sekaligus. Alias nama ditambah: Banyumas ke Purwokerto, Buleleng ke Singaraja, Mimika ke Timika, Banggai ke Luwuk, dan salah eja registri (dulu kantornya tidak terhitung).
 - Bug lama js/izin.js: klik tab KJA/KJPP menyembunyikan seluruh daftar. Diperbaiki, versi ?v=20261226.
+
+## 26 Des 2026 (6): foto kegiatan sendiri di pendampingan audit
+- Foto stok `img/p16/audit.jpg` dihapus. Gantinya 5 foto kegiatan kiriman Bos di `img/kegiatan/`: kartu beranda (lobi-klien), hero (rapat-klien), penutup (teras-klien), dan galeri 5 foto di "Pengalaman Pendampingan" /jasa-pendampingan-audit/. Script `fa_foto_kegiatan_20261226.py`, sesudah beranda_lipat, sebelum fa_bahasa.
+- Papan nama, spanduk, kartu ID, bordir baju, dan pelat mobil dipotong atau disamarkan (klien anonim). Caption netral; foto rapat berasal dari acara seleksi direktur RS, jadi JANGAN diberi caption "audit".

@@ -258,7 +258,7 @@ PENDANAAN.update({
     "terima_ic": ["doc", "chart", "file", "list", "users"],
 })
 AUDIT.update({
-    "bg": "/img/p16/audit.jpg",
+    "bg": "/img/kegiatan/rapat-klien.jpg",
     "matrix_h": "Siapa Mengerjakan Apa",
     "matrix_cols": ["Anda", "Penyusun", "KAP", "FA"],
     "matrix": [("Menyerahkan data dan bukti transaksi", [1, 0, 0, 0]),
@@ -291,7 +291,7 @@ MANAJEMEN.update({
 APPS.update({"bg": "/img/p16/apps.jpg"})
 BERANDA.update({
     "kartu": [("/img/p16/pendanaan.jpg", "Pendampingan Pendanaan", "/pendampingan-pendanaan/", "Kredit bank, sindikasi, investor"),
-              ("/img/p16/audit.jpg", "Pendampingan Audit", "/jasa-pendampingan-audit/", "Siap diperiksa KAP terdaftar OJK"),
+              ("/img/kegiatan/rapat-klien.jpg", "Pendampingan Audit", "/jasa-pendampingan-audit/", "Siap diperiksa KAP terdaftar OJK"),
               ("/img/p16/manajemen.jpg", "Konsultan Manajemen", "/konsultan-manajemen/", "Unit cost RS, manufaktur, kontraktor"),
               ("/img/p16/apps.jpg", "FA Apps", "/apps/", "Jupiter, Saturn, Venus, Galaxy")],
     "prinsip_ic": ["search", "shield", "chart"],
