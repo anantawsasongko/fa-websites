@@ -1380,6 +1380,6 @@ Urutan setelah `fa_saturn_kop`: `fa_saturn_form5`, `fa_saturn_nce`, `fa_saturn_e
 - MENCABUT "US tanpa WA" dan "sebut FA hanya di beranda" (27 Nov dan 16 Des). JANGAN menjalankan ulang `caus_pisah_20261216.py`.
 - Script `us_etalase_20261226.py` (idempoten, `--dry`), sesudah `ca_wa_20261226.py` (CSS dan JS tombol diambil dari sana).
 - Beranda: bagian #etalase, 6 studi kasus /materi/ dengan angka sebelum dan sesudah koreksi. Angkanya disalin dari halaman kasusnya; kalau kasus diubah, ubah juga daftar K di script.
-- 184 halaman: kotak "hasil kerja yang Anda terima" (3 hasil khas per PSAK atau SA), tombol WA sesuai topik, link contoh pengerjaan, dan satu link ke layanan FA yang cocok. Kotak lama "Butuh Pendampingan?" yang tidak punya tombol dibuang.
+- 183 halaman: kotak "hasil kerja yang Anda terima" (3 hasil khas per PSAK atau SA), tombol WA sesuai topik, link contoh pengerjaan, dan satu link ke layanan FA yang cocok. Kotak lama "Butuh Pendampingan?" yang tidak punya tombol dibuang.
 - Tanpa WA (pengunjungnya mahasiswa, dosen, pelamar): /dosen/, /jadwal-ujian/, jurnal, artikel gaji akuntan dan peta belajar ujian.
 - Pesan WA membawa `[ref: us/<halaman> | sumber]`.
