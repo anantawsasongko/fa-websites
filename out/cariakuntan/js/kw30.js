@@ -7,6 +7,7 @@
   /* 1. countdown */
   [].forEach.call(document.querySelectorAll('[data-kw-d]'),function(el){
     var d=sisa(el.getAttribute('data-kw-d')),n=el.querySelector('.kw-n');
+    if(d<0&&el.closest('.kw-next')){el.remove();return}
     if(d<0){el.classList.add('kw-past');if(n)n.innerHTML='Lewat';return}
     if(d<=45)el.classList.add('kw-soon');
     if(n)n.innerHTML=(d===0?'Hari ini':d+' <small>hari lagi</small>');

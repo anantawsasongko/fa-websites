@@ -1331,3 +1331,10 @@ Urutan setelah `fa_saturn_kop`: `fa_saturn_form5`, `fa_saturn_nce`, `fa_saturn_e
 - FA: bagian POJK 25 di /artikel/panduan-implementasi-psak-118/ dan /jasa-implementasi-psak-118/. Janji "template bisa di-download gratis" dibuang karena template ada di paket PSAK 118 Studio.
 - 15 judul <title> bertopik audit dan LK dipendekkan.
 - Kalau PADK pedoman akuntansi emiten terbit: ubah kalimat "belum terbit per 26 Desember 2026" di script itu lalu jalankan ulang.
+
+## 26 Des 2026 (3): beranda baru 3 situs + panel "Minggu Ini"
+- Script `beranda_mingguan_20261226.py` (idempoten, `--dry`), data di `fa_content/mingguan/minggu.json`. Urutan: fa_rapi3, fa_pojk25, beranda_mingguan, lalu fa_bahasa paling akhir.
+- **Cara update mingguan:** tambah item yang benar-benar terbit di atas daftar tiap situs (tgl = tanggal terbit; judul FA wajib isi ID, EN, ZH), naikkan versi V di fa_bahasa_20261224.py dan out/faindonesia/js/fa-lang.js, jalankan dua script tadi, commit, push. Lastmod beranda ikut tanggal item teratas.
+- Label "Minggu Ini" berubah sendiri jadi "Terbaru" bila item teratas lewat 7 hari. Hitung mundur (tutup buku, SPT Badan, RUPS, PSAK 118) berganti sendiri.
+- FA: panel kaca di hero, garis emas bergerak, layanan jadi bento. CA: dua hero dilebur, 5 pintu masuk jadi bento, deadline lewat hilang dari daftar (kw30.js). US: panel di hero, 7 kartu update tidak terpotong lagi, emoji dibuang.
+- **JANGAN jalankan prep.py / build.py lama.** Itu menimpa ribuan halaman `out/` dengan versi lama dan menaruh lagi berkas kk Saturn ke `out/`. Sumber kebenaran sekarang `out/` + script bertanggal.

@@ -133,7 +133,7 @@ function refresh() {
   $$(".finx td[data-t]").forEach(td => td.textContent = fmt(t[+td.dataset.y][td.dataset.t]));
   const any = IDS.some(id => v[id][1]);
   const el = $("#cek");
-  if (!any) { el.className = "chk"; el.textContent = "⚖️ Cek Balance: isi angka, nanti terlihat apakah Total Aset sudah sama dengan Liabilitas + Ekuitas."; return; }
+  if (!any) { el.className = "chk"; el.textContent = "Cek Balance: isi angka, nanti terlihat apakah Total Aset sudah sama dengan Liabilitas + Ekuitas."; return; }
   const msg = [];
   for (const y of [1, 0]) {
     if (y === 0 && !IDS.some(id => v[id][0])) continue;

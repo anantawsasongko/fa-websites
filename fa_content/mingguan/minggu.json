@@ -1,0 +1,22 @@
+{
+ "_cara": "Tiap minggu: tambah item baru di ATAS (hanya update yang benar-benar terbit, tgl = tanggal terbit), lalu jalankan python3 beranda_mingguan_20261226.py dan fa_bahasa_20261224.py. Tiga item teratas tampil. Judul FA perlu terjemahan: isi [judul, EN, ZH].",
+ "faindonesia": [
+  {"tgl": "2026-12-26", "judul": ["POJK 25/2026: aturan laporan keuangan emiten berganti", "POJK 25/2026: new reporting rules for listed companies", "POJK 25/2026：上市公司财务报告新规"], "url": "/artikel/panduan-implementasi-psak-118/#pojk-25-2026-emiten"},
+  {"tgl": "2026-12-26", "judul": ["Cara auditor menelusuri satu angka", "How an auditor traces one number", "审计师如何追查一个数字"], "url": "/jasa-pendampingan-audit/#telusur"},
+  {"tgl": "2026-12-25", "judul": ["Alat baru: rekonsiliasi EDC dan QRIS", "New tool: card terminal and QRIS reconciliation", "新工具：刷卡机与 QRIS 对账"], "url": "/audit-ready/rekonsiliasi-edc-qris/"}
+ ],
+ "cariakuntan": [
+  {"tgl": "2026-12-26", "judul": "Contoh jadwal audit tahun buku 2026, dari tutup buku sampai RUPS", "url": "/pendampingan-audit/#musim-audit"},
+  {"tgl": "2026-12-26", "judul": "Kuis wajib audit: hasil dan dasar hukumnya langsung tampil", "url": "/cek-wajib-audit/"},
+  {"tgl": "2026-12-26", "judul": "Cari izin KAP, KJA, dan KJPP langsung di halaman kota", "url": "/cek-izin/"}
+ ],
+ "updatesak": [
+  {"tgl": "2026-12-26", "judul": "VIII.G.7 dicabut POJK 25/2026, ini masa transisinya", "url": "/artikel/peraturan-viii-g7-penyajian-laporan-keuangan-emiten/"},
+  {"tgl": "2026-12-26", "judul": "Lima tahap audit dan Standar Audit yang mendasarinya", "url": "/menghadapi-auditor/#tahap-audit"},
+  {"tgl": "2026-12-26", "judul": "Studi kasus calon emiten: materialitas dan pihak berelasi", "url": "/materi/calon-emiten-viii-g7-materialitas-pihak-berelasi/"}
+ ],
+ "tenggat": {
+  "faindonesia": [["2026-12-31", "menuju tutup buku 2026"], ["2027-04-30", "menuju batas SPT Badan 2026"], ["2027-06-30", "menuju batas RUPS tahunan"], ["2027-12-31", "menuju tutup buku 2027"]],
+  "updatesak": [["2027-01-01", "menuju PSAK 118 berlaku"], ["2027-12-31", "menuju tutup buku pertama dengan PSAK 118"]]
+ }
+}
