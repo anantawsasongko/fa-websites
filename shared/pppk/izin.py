@@ -32,12 +32,17 @@ def slug(t):
     t = unicodedata.normalize("NFKD", str(t)).encode("ascii", "ignore").decode().lower()
     return re.sub(r"[^a-z0-9]+", "-", t).strip("-")
 
+# 26 Des 2026: ejaan registri dan nama kabupaten yang ibu kotanya punya halaman kota (dulu kantornya tidak terhitung)
+ALIAS = {"palangkaraya": "palangka raya", "tanjung pinang": "tanjungpinang", "tangerang selaran": "tangerang selatan", "pontianak selatan": "pontianak",
+         "jakarta pusat 10130": "jakarta", "jakarta selata": "jakarta", "banyumas": "purwokerto", "buleleng": "singaraja", "mimika": "timika", "banggai": "luwuk",
+         "manggarai barat": "labuan bajo", "sikka": "maumere", "sumbawa": "sumbawa besar", "halmahera tengah": "weda"}
+
 def norm_city(v):
     v = " ".join(str(v or "").split()).lower()
     v = re.sub(r"^(kota adm\.?|kota administrasi|kota|kab\.|kabupaten|kab)\s+", "", v)
     v = re.sub(r"^jakarta\s+(selatan|pusat|utara|barat|timur)$", "jakarta", v)
     if v in ("null", "none", "-", ""): return ""
-    return v
+    return ALIAS.get(v, v)
 
 def load():
     if not os.path.exists(REG): return None
@@ -115,7 +120,7 @@ function search(box){var inp=q("input",box),sel=q("select",box),out=q(".pk-r",bo
 all(".pk").forEach(function(box){var inp=q("input",box),sel=q("select",box);if(!inp)return;var t;
  inp.addEventListener("focus",function(){load()});inp.addEventListener("input",function(){clearTimeout(t);t=setTimeout(function(){search(box)},180)});
  if(sel)sel.addEventListener("change",function(){search(box)});
- all(".pk-tabs button",box).forEach(function(b){b.addEventListener("click",function(){all(".pk-tabs button",box).forEach(function(x){x.setAttribute("aria-selected",x===b)});all(".pk-city",box).forEach(function(e){e.hidden=e.getAttribute("data-t")!==b.getAttribute("data-t")})})})});
+ all(".pk-tabs button",box).forEach(function(b){b.addEventListener("click",function(){all(".pk-tabs button",box).forEach(function(x){x.setAttribute("aria-selected",x===b)});all(".pk-city",box).forEach(function(e){var t=e.getAttribute("data-t");e.hidden=!!t&&t!==b.getAttribute("data-t")})})})});
 })();"""
 
 def wa_url(city, prof=None):
@@ -371,12 +376,13 @@ def apply(out_dir, fresh=True):
             d = os.path.join(kota, sl)
             if not os.path.isdir(d): continue
             city = names.get(sl) or " ".join(w.capitalize() for w in sl.split("-"))
-            if os.path.exists(os.path.join(d, "index.html")) and inject(os.path.join(d, "index.html"), block(reg, idx, city, None, "ca"), "ca-scr", fresh): n += 1
+            if os.path.exists(os.path.join(d, "index.html")) and "<!--kt26-->" not in open(os.path.join(d, "index.html"), encoding="utf-8").read() and inject(os.path.join(d, "index.html"), block(reg, idx, city, None, "ca"), "ca-scr", fresh): n += 1
             for sub, pre in PRE.items():
                 p = os.path.join(d, sub, "index.html")
                 if os.path.exists(p) and inject(p, block(reg, idx, city, pre, "ca"), "ca-scr", fresh): n += 1
         hub_page(ca, reg, idx, names, fresh)
         if fresh: link_home(ca)
+        import kota as _k; _k.apply(out_dir, reg)   # halaman kota: angka, temuan, dan daftar dihitung ulang bersama
     fa = os.path.join(out_dir, "faindonesia")
     if os.path.isdir(fa):
         ensure_assets(fa, reg)

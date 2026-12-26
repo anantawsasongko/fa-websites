@@ -1344,3 +1344,10 @@ Urutan setelah `fa_saturn_kop`: `fa_saturn_form5`, `fa_saturn_nce`, `fa_saturn_e
 - Tinggi di HP: FA 4.607 jadi 4.350 px, CA 7.914 jadi 6.181, US 9.875 jadi 6.735.
 - FA: tiga prinsip kerja jadi lipatan. CA: "Siapa Mengerjakan Apa" dan daftar registri dilipat, kalimat sisa "Mau Dicekkan" dibuang. US: peta kerangka, linimasa, 4 dari 7 update, dan karakteristik transaksi dilipat. CA dan US: video dan alat tiap aplikasi dilipat (link #app-... tetap membuka lipatannya).
 - Jadwal ujian US: CA dan CPMA 2026 ditandai selesai. Per 26 Des jadwal 2027 IAPI, IAI, dan IAMI belum ditemukan; perbarui kalau terbit.
+
+## 26 Des 2026 (5): halaman kota CA dirombak dari data registri
+- Masalah: 113 halaman /kota/<kota>/ CA noindex sejak 16 Des dan isinya template (kemiripan tertinggi antarhalaman, shingle 5 kata, median 0,59, maks 0,74). GSC cariakuntan.com: 30 klik dan 1,73 rb impresi untuk /kota/, jatuh ke nol 9 Nov saat halaman massal menumpuk.
+- `shared/pppk/kota.py` (idempoten, `--dry`) menulis ulang 113 halaman + /kota/ dari `registry.json`: peta 6 kota terdekat, cabang dan kota pusatnya, jumlah akuntan publik per KAP, tahun registrasi, jenis kantor yang tidak ada dan kota terdekatnya, kantor non-aktif. Template jasa, daftar kecamatan/desa, FAQ seragam, dan "Pencarian Populer" (tumpukan link kata kunci) dibuang. Kemiripan sekarang median 0,29; antar 21 kota yang dibuka maks 0,18.
+- DIBUKA untuk Google hanya 21 kota dengan minimal 20 kantor aktif (`fa_content/kota26/indeks.txt`, otomatis masuk sitemap). 92 kota lain tetap noindex. JANGAN membuka sisanya sekaligus; tunggu 21 ini terindeks dan mendapat impresi.
+- `izin.py` memanggil kota.py, jadi update registri bulanan (tanggal 1) memperbarui daftar, angka, dan temuan sekaligus. Alias nama ditambah: Banyumas ke Purwokerto, Buleleng ke Singaraja, Mimika ke Timika, Banggai ke Luwuk, dan salah eja registri (dulu kantornya tidak terhitung).
+- Bug lama js/izin.js: klik tab KJA/KJPP menyembunyikan seluruh daftar. Diperbaiki, versi ?v=20261226.

@@ -23,6 +23,7 @@ jadi 240/37 pada 9 Des) bersamaan December 2026 spam update. FA sekarang noindex
 keluarga layanan (FA_FAM: <keluarga>/<kota|kabupaten|provinsi>/...). Yang tetap index: beranda, pilar tiap keluarga, artikel,
 profil, halaman satuan, dan satu halaman per kota /wilayah/<kota>/. Semua sitemap*.xml FA ikut dibersihkan.
 JANGAN dibuka lagi tanpa keputusan Bos dan data GSC yang pulih.
+26 Des 2026: /kota/<kota>/ CA dirombak dari data registri (shared/pppk/kota.py). Yang index hanya kota di fa_content/kota26/indeks.txt; robots dan sitemap-nya diatur kota.py.
 Idempoten. Dipanggil dari prep.py setelah semua build. Mode lokal: python3 shared/thin_noindex.py out cariakuntan [--dry]
 """
 import os, re

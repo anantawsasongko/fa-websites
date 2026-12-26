@@ -18,5 +18,5 @@ function search(box){var inp=q("input",box),sel=q("select",box),out=q(".pk-r",bo
 all(".pk").forEach(function(box){var inp=q("input",box),sel=q("select",box);if(!inp)return;var t;
  inp.addEventListener("focus",function(){load()});inp.addEventListener("input",function(){clearTimeout(t);t=setTimeout(function(){search(box)},180)});
  if(sel)sel.addEventListener("change",function(){search(box)});
- all(".pk-tabs button",box).forEach(function(b){b.addEventListener("click",function(){all(".pk-tabs button",box).forEach(function(x){x.setAttribute("aria-selected",x===b)});all(".pk-city",box).forEach(function(e){e.hidden=e.getAttribute("data-t")!==b.getAttribute("data-t")})})})});
+ all(".pk-tabs button",box).forEach(function(b){b.addEventListener("click",function(){all(".pk-tabs button",box).forEach(function(x){x.setAttribute("aria-selected",x===b)});all(".pk-city",box).forEach(function(e){var t=e.getAttribute("data-t");e.hidden=!!t&&t!==b.getAttribute("data-t")})})})});
 })();
